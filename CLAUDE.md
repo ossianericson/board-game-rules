@@ -50,9 +50,11 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, roulette.
 
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
+
+Roulette: logic is `rou...` in `t7_logic.js`, the screen is `t8_roulette.js`. One zero, standard payments, no la partage. A bet is a key such as `s17` or `p17-20`, listed above `rouSpots()`. All bets are open, so 1–4 players share the table: tap a name, then bet. The number is drawn and saved before the wheel turns, so leaving during the spin never gives a new one. The buttons 1, 2, 3, 4, 6 choose how many numbers a chip covers, and a tap goes to the nearest such place, because lines between numbers are too thin for a finger. With reduced motion on, the wheel does not spin. `test_logic.js` checks that every bet loses exactly 1/37, `test_roulette.py` taps all 145 places.
 
 ## Traps
 
@@ -70,9 +72,9 @@ Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Si
 - From general knowledge: some player colors (Carcassonne, Dune, Power Grid, Terraforming Mars, Robo Rally robots).
 - Backgammon has no doubling cube in the playable version. The computer looks one turn ahead at most, so only Easy and Normal are offered. `src/tests/tune_backgammon.js` trains its weights by self-play.
 - Blackjack: the table rules above, start chips and bet steps are choices by Claude, except 3:2, the dealer's 17, double and split, which Ossian asked for.
+- Roulette: start chips, smallest bet (10), chip values and no largest bet are choices by Claude. Rules checked against Wikipedia, except the 11:1 for 0-1-2 and 0-2-3, which is general knowledge.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
 
 1. **Texas hold'em:** the rules exist. Playable for one person against 1–5 computer players, so no hands need hiding. Side pots, blinds that rise.
-2. **Roulette:** rules and a playable single-zero wheel for 1–4 players. Play chips only.

@@ -1,4 +1,4 @@
-const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay'.split(' ');
+const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay'.split(' ');
 const L=new Function(fs.readFileSync(__dirname+'/../js/t7_logic.js','utf8')+';return {'+N.join(',')+'}')();
 const {yz,ysum,rnew,rmoves,rplay,rcount,rbest,bnew,blegal,ball,bdo,bwin,bbest,bpip,gscore,gbest,fdrop,bn_}=L;const R=n=>Math.floor(Math.random()*n);let bad=0;const eq=(n,a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b)){bad++;console.log('FAIL',n,a,b)}};
 eq('ones',yz(0,[1,1,3,1,5]),3);eq('pair',yz(6,[3,3,5,5,1]),10);eq('2p',yz(7,[3,3,5,5,1]),16);eq('2p same',yz(7,[4,4,4,4,1]),0);eq('3',yz(8,[2,2,2,5,5]),6);eq('4',yz(9,[6,6,6,6,6]),24);eq('ls',yz(10,[5,4,3,2,1]),15);eq('ls no',yz(10,[6,4,3,2,1]),0);eq('ss',yz(11,[2,3,4,5,6]),20);eq('fh',yz(12,[6,6,6,2,2]),22);eq('fh5',yz(12,[6,6,6,6,6]),0);eq('ch',yz(13,[1,2,3,4,6]),16);eq('y',yz(14,[1,1,1,1,1]),50);eq('y no',yz(14,[1,1,1,1,2]),0);eq('bonus',ysum([3,6,9,12,15,18]).t,113);eq('no bonus',ysum([2,6,9,12,15,18]).t,62);
@@ -56,4 +56,17 @@ if(c.d&&(t===11&&u<11||t===10&&u<10||t===9&&I(3,6)))return'd';if(t>16)return's';
 const n=1e6;let S={ch:[1e9],bet:[10],r:1,sh:[]},mh=0,ok=true;for(let i=0;i<n;i++){const b0=S.ch[0];jdeal(S,R);while(S.f==='play'){jnext(S);if(S.f==='play'&&!jact(S,bs(S)))throw'illegal'}while(jbank(S));jpay(S);mh=Math.max(mh,S.H.length);if(S.H.every(h=>h.sp||!jbj(h.c))&&!jbj(S.D)&&S.H.some(h=>jsum(h.c).t<22)&&jsum(S.D).t<17)ok=false;if(S.H.length>4||S.ch[0]%5)ok=false}
 const e=(S.ch[0]-1e9)/n/10*100;console.log('blackjack, basic strategy:',e.toFixed(2)+' % per bet, most hands',mh);eq('blackjack edge',e<-0.05&&e>-0.8,true);eq('blackjack rounds',[ok,mh],[true,4]);
 const c={};jshoe(R).forEach(x=>c[x]=(c[x]||0)+1);eq('shoe',[Object.keys(c).length,Object.values(c).every(x=>x===6)],[52,true])}
+// roulette
+{const {ROUW,rouCol,rouNums,rouSpots,rouBack,rouSum,rouPut,rouUndo,rouPay}=L,A=rouSpots(),O=['d1','d2','d3','k1','k2','k3','red','black','even','odd','low','high'];
+eq('wheel',[ROUW.length,[...ROUW].sort((a,b)=>a-b).every((x,i)=>x===i),ROUW.slice(1).every((n,i)=>i===0||rouCol(n)!==rouCol(ROUW[i]))],[37,true,true]);
+const by={};A.forEach(q=>by[q.m]=(by[q.m]||0)+1);eq('spots',by,{1:37,2:60,3:14,4:23,6:11});eq('unique',new Set(A.map(q=>[...rouNums(q.k)].sort((a,b)=>a-b).join())).size,A.length);
+eq('sizes',A.every(q=>rouNums(q.k).length===q.m&&rouNums(q.k).every(n=>n>=0&&n<37)),true);
+// neighbours on the table, checked apart from how the keys are made
+const xy=n=>[(n-1)%3,Math.ceil(n/3)];eq('splits touch',A.filter(q=>q.m===2).every(q=>{const [a,b]=rouNums(q.k);if(!a)return b<4;const p=xy(a),r=xy(b);return Math.abs(p[0]-r[0])+Math.abs(p[1]-r[1])===1}),true);
+eq('corner',rouNums('c17'),[17,18,20,21]);eq('street',rouNums('t34'),[34,35,36]);eq('six',rouNums('l31'),[31,32,33,34,35,36]);eq('column',rouNums('k3').slice(0,3),[3,6,9]);
+// every bet loses exactly 1/37 on average
+eq('edge',A.map(q=>q.k).concat(O).filter(k=>ROUW.reduce((t,n)=>t+rouBack(k,360,n),0)!==360*36),[]);
+eq('odds',['s7','p7-8','t7','c7','l7','f','z1','d1','red'].map(k=>rouBack(k,10,rouNums(k)[0])/10-1),[35,17,11,8,5,8,11,2,1]);eq('zero',O.filter(k=>rouBack(k,10,0)),[]);
+const N=()=>({f:'bet',ch:[100,50],b:[{},{}],h:[[],[]],l:[null,null],hi:[]});let g=N();rouPut(g,0,[['red',50]]);rouPut(g,0,[['red',20]]);eq('too much',rouPut(g,0,[['s1',50]]),false);rouPut(g,1,[['s17',10]]);eq('stakes',[g.ch,g.b],[[30,40],[{red:70},{s17:10}]]);rouUndo(g,0);eq('undo',[g.ch[0],g.b[0]],[50,{red:50}]);rouUndo(g,0);eq('undo all',[g.ch[0],g.b[0],rouUndo(g,0)],[100,{},false]);rouPut(g,0,[['red',50],['s17',10]]);g.n=17;rouPay(g);eq('paid',[g.ch,g.w[0].o,g.b,g.f],[[400,400],360,[{},{}],'done']);
+let bal=0;const c=Array(37).fill(0),n=370000,K=A.map(q=>q.k).concat(O);for(let i=0;i<n;i++){const x=R(37);c[x]++;bal+=rouBack(K[i%K.length],1,x)-1}console.log('roulette, all bets in turn:',(bal/n*100).toFixed(2)+' % per bet');eq('even wheel',Math.max(...c)<10600&&Math.min(...c)>9400,true)}
 console.log('fel',bad);

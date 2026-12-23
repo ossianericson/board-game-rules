@@ -87,3 +87,18 @@ else if(k==='n')CN.forEach(function(z){add(r+z[0],c+z[1])});else if(k==='k'){for
 else{var D=k==='r'?CR:k==='b'?CB:CR.concat(CB);D.forEach(function(z){var y=r+z[0],x=c+z[1];while(add(y,x)){y+=z[0];x+=z[1]}})}}return o.filter(function(m){return !cchk(cdo(s,m),w)})}
 function cpos(s){var e='';if(s.e>-1&&cmoves(s).some(function(m){return m.t===s.e&&s.b[m.f].toLowerCase()==='p'}))e=s.e;return s.b.join('')+s.w+s.c+e}
 function cend(s,seen){if(!cmoves(s).length)return cchk(s,s.w)?'mate':'stale';if(s.h>=100)return 'fifty';var k=cpos(s);if(seen&&seen.filter(function(x){return x===k}).length>2)return 'three';var r=s.b.filter(function(x){return x!=='.'&&x.toLowerCase()!=='k'}).join('').toLowerCase();if(!r||r==='n'||r==='b')return 'bare';if(r==='bb'){var q=[];s.b.forEach(function(x,i){if(x.toLowerCase()==='b')q.push(((i>>3)+i)%2)});if(q[0]===q[1])return 'bare'}return ''}
+/* roulette with one zero. A bet is a key: s17 one number, p17-20 split, t16 street and l16 six line from the first number, c16 corner from the lowest number, z1 = 0 1 2, z2 = 0 2 3, f = 0 1 2 3, d1-d3 dozens, k1-k3 columns, red black even odd low high */
+var ROUW=[0,32,15,19,4,21,2,25,17,34,6,27,13,36,11,30,8,23,10,5,24,16,33,1,20,14,31,9,22,18,29,7,28,12,35,3,26],ROUR=[1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36],ROUMIN=10;
+function rouCol(n){return n?ROUR.indexOf(n)<0?'black':'red':'green'}
+function rouNums(k){var a=[],i,n=+k.slice(1),z={red:function(i){return rouCol(i)==='red'},black:function(i){return rouCol(i)==='black'},even:function(i){return i%2===0},odd:function(i){return i%2===1},low:function(i){return i<19},high:function(i){return i>18}}[k];
+if(z){for(i=1;i<37;i++)if(z(i))a.push(i);return a}
+switch(k[0]){case 's':return[n];case 'p':return k.slice(1).split('-').map(Number);case 't':return[n,n+1,n+2];case 'l':return[n,n+1,n+2,n+3,n+4,n+5];case 'c':return[n,n+1,n+3,n+4];case 'z':return n===1?[0,1,2]:[0,2,3];case 'f':return[0,1,2,3];case 'd':for(i=1;i<13;i++)a.push((n-1)*12+i);return a;case 'k':for(i=0;i<12;i++)a.push(i*3+n);return a}return a}
+/* every bet with its place: x in columns 0-3, y in rows 0-13 where row 0 is the zero. m = how many numbers */
+function rouSpots(){var o=[],n;function add(k,m,x,y){o.push({k:k,m:m,x:x,y:y})}add('s0',1,1.5,.5);for(n=1;n<37;n++){var c=(n-1)%3,r=Math.ceil(n/3);add('s'+n,1,c+.5,r+.5);if(c<2)add('p'+n+'-'+(n+1),2,c+1,r+.5);if(r<12)add('p'+n+'-'+(n+3),2,c+.5,r+1);if(r===1)add('p0-'+n,2,c+.5,1);if(!c)add('t'+n,3,.1,r+.5);if(!c&&r<12)add('l'+n,6,.1,r+1);if(c<2&&r<12)add('c'+n,4,c+1,r+1)}add('z1',3,1,1);add('z2',3,2,1);add('f',4,.1,1);return o}
+/* what a winning bet gives back, the bet itself included */
+function rouBack(k,b,n){var a=rouNums(k);return a.indexOf(n)<0?0:b*36/a.length}
+function rouSum(b){return Object.keys(b).reduce(function(t,k){return t+b[k]},0)}
+/* a = [[key,amount]...], one undo step */
+function rouPut(s,p,a){var t=a.reduce(function(t,q){return t+q[1]},0);if(s.f!=='bet'||!(t>0)||t>s.ch[p])return false;a.forEach(function(q){s.b[p][q[0]]=(s.b[p][q[0]]||0)+q[1]});s.ch[p]-=t;s.h[p].push(a);return true}
+function rouUndo(s,p){var a=s.f==='bet'&&s.h[p].pop();if(!a)return false;a.forEach(function(q){s.b[p][q[0]]-=q[1];s.ch[p]+=q[1];if(!s.b[p][q[0]])delete s.b[p][q[0]]});return true}
+function rouPay(s){s.w=s.b.map(function(b,p){var o={i:rouSum(b),o:0,k:[]};Object.keys(b).forEach(function(k){var v=rouBack(k,b[k],s.n);if(v){o.o+=v;o.k.push([k,v-b[k]])}});s.ch[p]+=o.o;if(o.i)s.l[p]=b;return o});s.b=s.b.map(function(){return{}});s.h=s.h.map(function(){return[]});s.hi.unshift(s.n);s.hi.length=Math.min(s.hi.length,12);s.f='done';return s}

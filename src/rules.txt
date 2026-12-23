@@ -1781,3 +1781,50 @@ The simple ancestor of bridge. Win more tricks than the other pair.
 ## Plan ahead
 - Lead your longest suit.
 - Second player low, third player high.
+
+@@ Casino games
+
+# Roulette|classic|#8a2331|1–8 players and a bank · any length|https://en.wikipedia.org/wiki/Roulette
+## At a glance
+Guess where the ball stops on the wheel. Bet on one number for a big win, or on many numbers for a better chance. These rules are for a wheel with **one zero**. Play with chips that are worth nothing.
+## The wheel
+- 37 pockets: 1–36, half red and half black, and a green 0.
+- The numbers are not in order around the wheel. Red and black take turns.
+- The table shows 1–36 in three columns with twelve rows, and 0 at the end.
+## A round
+1. Everyone places chips on the table. You may make as many bets as you like, and several players may bet on the same thing.
+2. The bank spins the wheel one way and rolls the ball the other way.
+3. You may bet until the bank says **no more bets**. Then nobody touches the chips.
+4. The ball stops in a pocket. The bank marks the number on the table.
+5. The bank takes the losing bets first, and then pays the winning ones.
+## Bets inside the table
+| Bet | Place the chip | Pays
+| One number (straight up) | On the number | 35:1
+| Two numbers (split) | On the line between them | 17:1
+| Three in a row (street) | At the end of the row | 11:1
+| Four in a square (corner) | Where the four meet | 8:1
+| Six numbers, two rows (six line) | At the end, between the rows | 5:1
+With the zero:
+- 0 can be split with 1, 2 or 3. Pays 17:1.
+- 0, 1, 2 or 0, 2, 3 is a bet on three numbers. Pays 11:1.
+- 0, 1, 2, 3 is a bet on four numbers. Pays 8:1.
+## Bets outside the table
+| Bet | Wins on | Pays
+| Red or black | The color | 1:1
+| Even or odd | Even or odd numbers | 1:1
+| Low or high | 1–18 or 19–36 | 1:1
+| Dozen | 1–12, 13–24 or 25–36 | 2:1
+| Column | The twelve numbers in the column | 2:1
+- On **0**, all these bets lose. Zero is not even, odd, red or black.
+## Payment
+- **35:1** means that a bet of 10 wins 350, and you also keep the 10 you bet.
+- Each bet counts on its own. Some may win while others lose.
+## Agree before you start
+- How many chips does everyone get, and what are the smallest and largest bets?
+- **La partage:** on 0 you lose only half of a bet that pays 1:1.
+- **En prison:** on 0 a bet that pays 1:1 stays for one more spin. If it wins then, you get it back without a profit.
+- An American wheel also has 00. The payments are the same, so the bank wins more.
+## Good to know
+- The bank keeps 1/37 of all bets on average, about 2.7 %. It is the same for every bet here.
+- The wheel has no memory. After five reds in a row, red is just as likely as before.
+- No betting system beats the wheel in the long run. Doubling after each loss only makes the losses rarer and bigger.

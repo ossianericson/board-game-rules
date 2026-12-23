@@ -481,3 +481,48 @@ Bridgens enkla föregångare. Ta fler stick än det andra paret.
 ## Planera
 - Spela ut din längsta färg.
 - Andra hand lågt, tredje hand högt.
+
+# Roulette|1–8 spelare och en bank · valfri längd
+## I korthet
+Gissa var kulan stannar på hjulet. Satsa på ett enda nummer för en stor vinst, eller på många nummer för bättre chans. Reglerna gäller ett hjul med **en nolla**. Spela med marker som inte är värda något.
+## Hjulet
+- 37 fack: 1–36, hälften röda och hälften svarta, och en grön 0.
+- Numren ligger inte i ordning runt hjulet. Rött och svart turas om.
+- Bordet visar 1–36 i tre kolumner med tolv rader, och 0 i änden.
+## En runda
+1. Alla lägger marker på bordet. Du får lägga hur många insatser du vill, och flera spelare får satsa på samma sak.
+2. Banken snurrar hjulet åt ena hållet och rullar kulan åt det andra.
+3. Du får satsa tills banken säger **inga fler insatser**. Sedan rör ingen markerna.
+4. Kulan stannar i ett fack. Banken markerar numret på bordet.
+5. Banken tar först de insatser som förlorat och betalar sedan dem som vunnit.
+## Insatser inne på bordet
+| Insats | Lägg marken | Betalar
+| Ett nummer (straight up) | På numret | 35:1
+| Två nummer (split) | På linjen mellan dem | 17:1
+| Tre i rad (street) | I änden av raden | 11:1
+| Fyra i en ruta (corner) | Där de fyra möts | 8:1
+| Sex nummer, två rader (six line) | I änden, mellan raderna | 5:1
+Med nollan:
+- 0 kan delas med 1, 2 eller 3. Betalar 17:1.
+- 0, 1, 2 eller 0, 2, 3 är en insats på tre nummer. Betalar 11:1.
+- 0, 1, 2, 3 är en insats på fyra nummer. Betalar 8:1.
+## Insatser utanför bordet
+| Insats | Vinner på | Betalar
+| Rött eller svart | Färgen | 1:1
+| Jämnt eller udda | Jämna eller udda nummer | 1:1
+| Lågt eller högt | 1–18 eller 19–36 | 1:1
+| Dussin | 1–12, 13–24 eller 25–36 | 2:1
+| Kolumn | De tolv numren i kolumnen | 2:1
+- På **0** förlorar alla de här insatserna. Nollan är varken jämn, udda, röd eller svart.
+## Betalning
+- **35:1** betyder att en insats på 10 vinner 350, och du behåller också de 10 du satsade.
+- Varje insats räknas för sig. Vissa kan vinna medan andra förlorar.
+## Bestäm innan ni börjar
+- Hur många marker får alla, och vilka är de minsta och största insatserna?
+- **La partage:** på 0 förlorar du bara halva insatsen om den betalar 1:1.
+- **En prison:** på 0 ligger en insats som betalar 1:1 kvar ett snurr till. Vinner den då får du tillbaka den utan vinst.
+- Ett amerikanskt hjul har även 00. Betalningen är densamma, så banken vinner mer.
+## Bra att veta
+- Banken behåller i snitt 1/37 av alla insatser, ungefär 2,7 %. Det är lika för alla insatser här.
+- Hjulet har inget minne. Efter fem röda i rad är rött precis lika troligt som förut.
+- Inget system slår hjulet i längden. Att dubbla efter varje förlust gör bara förlusterna ovanligare och större.
