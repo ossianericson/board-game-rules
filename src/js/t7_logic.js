@@ -102,3 +102,24 @@ function rouSum(b){return Object.keys(b).reduce(function(t,k){return t+b[k]},0)}
 function rouPut(s,p,a){var t=a.reduce(function(t,q){return t+q[1]},0);if(s.f!=='bet'||!(t>0)||t>s.ch[p])return false;a.forEach(function(q){s.b[p][q[0]]=(s.b[p][q[0]]||0)+q[1]});s.ch[p]-=t;s.h[p].push(a);return true}
 function rouUndo(s,p){var a=s.f==='bet'&&s.h[p].pop();if(!a)return false;a.forEach(function(q){s.b[p][q[0]]-=q[1];s.ch[p]+=q[1];if(!s.b[p][q[0]])delete s.b[p][q[0]]});return true}
 function rouPay(s){s.w=s.b.map(function(b,p){var o={i:rouSum(b),o:0,k:[]};Object.keys(b).forEach(function(k){var v=rouBack(k,b[k],s.n);if(v){o.o+=v;o.k.push([k,v-b[k]])}});s.ch[p]+=o.o;if(o.i)s.l[p]=b;return o});s.b=s.b.map(function(){return{}});s.h=s.h.map(function(){return[]});s.hi.unshift(s.n);s.hi.length=Math.min(s.hi.length,12);s.f='done';return s}
+/* chinese checkers: 121 holes, row z from -8 (top) to 8, b[i] = 0 or player + 1. Corners clockwise from the bottom; the goal of corner c is (c+3)%6 */
+var HXP=[],HXN=[],HXJ=[],HXC=[[],[],[],[],[],[]],HXD=[],HXS={2:[0,3],3:[0,2,4],4:[1,2,4,5],6:[0,1,2,3,4,5]};
+(function(){var ix={},i,c,k,D=[[1,-1,0],[1,0,-1],[0,1,-1],[-1,1,0],[-1,0,1],[0,-1,1]],T=[[-4,-4,8],[-8,4,4],[-4,8,-4],[4,4,-8],[8,-4,-4],[4,-8,4]];for(var z=-8;z<9;z++)for(var x=-8;x<9;x++){var y=-x-z;if(x<5&&y<5&&z<5||x>-5&&y>-5&&z>-5){ix[x+','+z]=HXP.length;HXP.push([x,y,z])}}
+function at(p,d,n){var j=ix[(p[0]+d[0]*n)+','+(p[2]+d[2]*n)];return j==null?-1:j}
+for(i=0;i<HXP.length;i++){var p=HXP[i];HXN.push(D.map(function(d){return at(p,d,1)}));HXJ.push(D.map(function(d){return at(p,d,2)}));k=[p[2]>4,p[0]<-4,p[1]>4,p[2]<-4,p[0]>4,p[1]<-4];for(c=0;c<6;c++)if(k[c])HXC[c].push(i)}
+for(c=0;c<6;c++)HXD.push(HXP.map(function(p){return Math.max(Math.abs(p[0]-T[c][0]),Math.abs(p[1]-T[c][1]),Math.abs(p[2]-T[c][2]))}))})();
+function hxnew(n){var b=[],i;for(i=0;i<121;i++)b.push(0);HXS[n].forEach(function(c,p){HXC[c].forEach(function(j){b[j]=p+1})});return b}
+/* where the piece on f may go. Returns [[to, hole before it], ...]; hops come after the steps. g = goal corner: a piece that is there stays there */
+function hxmoves(b,f,g,mx){var o=[],i,k,t,v=b[f],inn=HXD[g][f]<4,seen={},q=[[f,-1,0]];for(k=0;k<6;k++){t=HXN[f][k];if(t>-1&&!b[t]&&(!inn||HXD[g][t]<4))o.push([t,f,[f,t]])}
+b[f]=0;seen[f]=[f];for(i=0;i<q.length;i++){if(mx&&q[i][2]>=mx)continue;var a=q[i][0];for(k=0;k<6;k++){t=HXJ[a][k];if(t>-1&&!b[t]&&b[HXN[a][k]]&&!seen[t]){seen[t]=seen[a].concat(t);q.push([t,a,q[i][2]+1]);if(!inn||HXD[g][t]<4)o.push([t,a,seen[t]])}}}b[f]=v;return o}
+function hxall(b,p,g,mx){var o=[];for(var i=0;i<121;i++)if(b[i]===p+1)hxmoves(b,i,g,mx).forEach(function(m){o.push({f:i,t:m[0],w:m[2]})});return o}
+/* won: no empty hole left in the goal, and at least one piece there is your own */
+function hxwin(b,p,g){var n=0;for(var i=0;i<10;i++){var v=b[HXC[g][i]];if(!v)return false;if(v===p+1)n++}return n>0}
+function hxin(b,p,g){return HXC[g].filter(function(i){return b[i]===p+1}).length}
+/* lower is better: distance to the tip, extra for stragglers, and the way from pieces outside to a free hole */
+function hxcost(b,p,g){var e=[],s=0,i,j,d,m,A,B,D=HXD[g],C=HXC[g];for(j=0;j<10;j++)if(!b[C[j]])e.push(C[j]);for(i=0;i<121;i++)if(b[i]===p+1){d=D[i];s+=d+.05*d*d;if(d>3){A=HXP[i];m=99;for(j=0;j<e.length;j++){B=HXP[e[j]];m=Math.min(m,Math.max(Math.abs(A[0]-B[0]),Math.abs(A[1]-B[1]),Math.abs(A[2]-B[2])))}if(m<99)s+=.4*m}}return !e.length&&hxwin(b,p,g)?s-1000:s}
+function hxlook(b,p,g,d,w){var M=hxall(b,p,g),c0=hxcost(b,p,g),r=c0,L=M.map(function(m){b[m.f]=0;b[m.t]=p+1;var c=hxcost(b,p,g);b[m.t]=0;b[m.f]=p+1;return[c,m]});L.sort(function(x,y){return x[0]-y[0]});for(var i=0;i<L.length&&i<w;i++){var m=L[i][1],c=L[i][0];if(d>1&&c>-500){b[m.f]=0;b[m.t]=p+1;c=.4*c+.6*hxlook(b,p,g,d-1,w);b[m.t]=0;b[m.f]=p+1}if(c<r)r=c}return r}
+/* S = corner of each player, l = last own move [from,to], which is not taken straight back. Level 0 sees at most two hops and is careless, 1 looks at its own next moves too */
+function hxbest(b,S,p,lv,R,l){b=b.slice();var g=(S[p]+3)%6,M=hxall(b,p,g,lv?0:2),o=[],best=1e9,n=hxin(b,p,g);if(!M.length)return null;if(!lv&&n<6&&R(6)===0){var fw=M.filter(function(m){return HXD[g][m.t]<HXD[g][m.f]});if(fw.length)return fw[R(fw.length)]}
+M.forEach(function(m){b[m.f]=0;b[m.t]=p+1;m.c=hxcost(b,p,g)+(l&&l[0]===m.t&&l[1]===m.f?3:0)+(lv?R(100)/1e3:R(100)/40);b[m.t]=0;b[m.f]=p+1});M.sort(function(x,y){return x.c-y.c});if(!lv||M[0].c<-500)return M[0];
+M.slice(0,18).forEach(function(m){b[m.f]=0;b[m.t]=p+1;var c=.5*m.c+.5*hxlook(b,p,g,n>6?2:1,n>6?10:20);S.forEach(function(s,q){var h=(s+3)%6,e;if(q===p)return;e=HXC[h].filter(function(i){return !b[i]});if(e.length<2&&hxin(b,q,h)&&(!e.length||hxall(b,q,h).some(function(x){return x.t===e[0]&&HXD[h][x.f]>3})))c+=60});b[m.t]=0;b[m.f]=p+1;if(c<best){best=c;o=m}});return o}

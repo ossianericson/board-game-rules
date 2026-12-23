@@ -249,6 +249,43 @@ Spelet slutar efter turen då sista brickan läggs. Räkna ofärdiga delar och f
 - Se till att rivalernas delar kräver sällsynta brickor, så sitter deras meeplar fast.
 - En tidig bonde i ett centralt fält kan vara värd mycket. Tre är oftast för många.
 
+# Chinese checkers|2, 3, 4 eller 6 spelare · 15–30 min
+## I korthet
+Flytta först av alla dina **10 pjäser** över stjärnan till hörnet mittemot. Steg går långsamt. Långa kedjor av hopp går fort.
+## Förberedelser
+@star
+Alla tar varsin färg och fyller ett hörn med 10 pjäser.
+| Spelare | Hörn som används
+| 2 | 1 och 4, mittemot varandra
+| 3 | 1, 3 och 5, vartannat hörn. Alla siktar på ett tomt hörn
+| 4 | 2, 3, 5 och 6, två par mittemot varandra
+| 6 | Alla
+Lotta vem som börjar. Sedan går turen medurs.
+## Din tur
+Flytta **en** pjäs på ett av två sätt. Du får inte göra båda på samma tur.
+- **Steg:** till ett tomt hål precis bredvid, åt något av de 6 hållen.
+- **Hopp:** över en pjäs precis bredvid, till det tomma hålet direkt bakom.
+- Efter ett hopp får du hoppa igen med samma pjäs, och byta riktning. Sluta när du vill.
+- Du får hoppa över både egna och andras pjäser.
+- Inget slås ut. Alla pjäser stannar på brädet.
+## Hörnen
+- En pjäs får stanna i vilket hörn som helst, även i andras.
+- En pjäs som nått ditt målhörn får flytta inne i det, men inte lämna det.
+## Vinna
+Du vinner när du har fyllt **alla lediga hål** i ditt målhörn. Står någon annans pjäs kvar där hindrar den dig inte. Minst en pjäs i hörnet måste vara din.
+## Husregler
+Kom överens innan ni börjar.
+- **Byte:** blockerar någon annans pjäs ett hål i ditt mål får du byta plats med den i stället för att göra ett drag.
+- **Alla tio:** du måste få in alla 10 pjäser. Då kan en kvarlämnad pjäs blockera dig.
+- **Spela vidare:** de andra fortsätter om andra plats och så vidare.
+- **Lag:** med 4 eller 6 spelare kan de som sitter mittemot varandra spela som ett par.
+## Tänk framåt
+- Bygg en stege av pjäser med ett tomt hål mellan varje, så att många kan hoppa samma väg.
+- Håll dig i mitten. Vägen runt sidorna är längre.
+- Lämna ingen pjäs ensam längst bak. Den har inget att hoppa över.
+- Använd de andras pjäser, och se efter vilka stegar du lämnar öppna för dem.
+- Fyll målets spets först, så att vägen in hålls öppen.
+
 # Conan|2–5 spelare · 60–90 min · Monolith
 ## I korthet
 En Overlord mot 1–4 hjältar i ett scenario med eget mål och egen tidsgräns. Allt drivs av **energistenar**. Skador tar dina stenar, så skadade hjältar orkar mindre.

@@ -50,11 +50,13 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, roulette.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, roulette, Chinese checkers.
 
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
 Roulette: logic is `rou...` in `t7_logic.js`, the screen is `t8_roulette.js`. One zero, standard payments, no la partage. A bet is a key such as `s17` or `p17-20`, listed above `rouSpots()`. All bets are open, so 1–4 players share the table: tap a name, then bet. The number is drawn and saved before the wheel turns, so leaving during the spin never gives a new one. The buttons 1, 2, 3, 4, 6 choose how many numbers a chip covers, and a tap goes to the nearest such place, because lines between numbers are too thin for a finger. With reduced motion on, the wheel does not spin. `test_logic.js` checks that every bet loses exactly 1/37, `test_roulette.py` taps all 145 places.
+
+Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.js`, id `chinese`. 121 holes, corners 0–5 clockwise from the bottom, goal = corner + 3. 2, 3, 4 or 6 seats, each a person, computer easy or computer normal (`skip` in `PG` hides the name box for a computer seat). Asked for by Ossian: you win when no hole in the goal is empty and at least one piece there is yours. A tap takes the closest usable hole within 0.8 hole widths, and sliding shows a ring and a magnifier before release. The game saves moves, not boards, and Undo goes back to the latest move by a person. Easy sees at most two hops; normal also looks at its own next move. `@star` in `rules.txt` draws the board.
 
 ## Traps
 
@@ -73,6 +75,7 @@ Roulette: logic is `rou...` in `t7_logic.js`, the screen is `t8_roulette.js`. On
 - Backgammon has no doubling cube in the playable version. The computer looks one turn ahead at most, so only Easy and Normal are offered. `src/tests/tune_backgammon.js` trains its weights by self-play.
 - Blackjack: the table rules above, start chips and bet steps are choices by Claude, except 3:2, the dealer's 17, double and split, which Ossian asked for.
 - Roulette: start chips, smallest bet (10), chip values and no largest bet are choices by Claude. Rules checked against Wikipedia, except the 11:1 for 0-1-2 and 0-2-3, which is general knowledge.
+- Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet

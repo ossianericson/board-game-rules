@@ -250,6 +250,43 @@ The game ends after the turn in which the last tile is placed. Score unfinished 
 - Make rivals' features need rare tiles, and their meeples stay stuck.
 - One early farmer in a central field can be worth a lot. Three is usually too many.
 
+# Chinese checkers|classic|#7d4a1a|2, 3, 4 or 6 players · 15–30 min|https://fgbradleys.com/wp-content/uploads/rules/Chinese_Checkers_Rules.pdf
+## At a glance
+Be first to move your **10 pieces** across the star to the corner straight opposite. Steps are slow. Long chains of hops are fast.
+## Setup
+@star
+Each player takes one color and fills a corner with 10 pieces.
+| Players | Corners in use
+| 2 | 1 and 4, opposite each other
+| 3 | 1, 3 and 5, every other corner. All aim for an empty corner
+| 4 | 2, 3, 5 and 6, two pairs opposite each other
+| 6 | All of them
+Draw who starts. Then play goes clockwise.
+## Your turn
+Move **one** piece in one of two ways. You may not do both in the same turn.
+- **Step:** to an empty hole right beside it, in any of the 6 directions.
+- **Hop:** over one piece right beside it, to the empty hole directly behind.
+- After a hop you may hop again with the same piece, and change direction. Stop when you like.
+- You may hop over your own pieces and everyone else's.
+- Nothing is captured. All pieces stay on the board.
+## Corners
+- A piece may stop in any corner, also one that belongs to others.
+- A piece that has reached your goal corner may move inside it, but not leave it.
+## Winning
+You win when you have filled **every free hole** in your goal corner. If someone else's piece is still standing there, it does not stop you. At least one piece in the corner must be yours.
+## House rules
+Agree before you start.
+- **Swap:** if someone else's piece blocks a hole in your goal, you may trade places with it instead of making a move.
+- **All ten:** you must get all 10 pieces in. Then a piece left behind can block you.
+- **Play on:** the others continue for second place and so on.
+- **Teams:** with 4 or 6 players, those opposite each other can play as a pair.
+## Plan ahead
+- Build a ladder of pieces with one empty hole between them, so that many can hop the same way.
+- Keep to the middle. The way round the sides is longer.
+- Do not leave a piece alone at the back. It has nothing to hop over.
+- Use the others' pieces, and look at which ladders you leave open for them.
+- Fill the tip of the goal first, so the way in stays open.
+
 # Conan|2016|#8c1f1f|2–5 players · 60–90 min · Monolith|https://goblins.net/files/downloads/CONAN_barbarian_heroesrulebook_US_low.pdf
 ## At a glance
 One Overlord against 1–4 heroes in a scenario with its own goal and time limit. Everything runs on **energy gems**. Wounds take your gems, so hurt heroes do less.

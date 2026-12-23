@@ -24,6 +24,14 @@ def board():
     o.append('</svg><p class="cap">'+T('Light checkers are yours. You move from 24, round to 1.','Ljusa brickor är dina. Du går från 24 runt till 1.')+'</p>')
     # shift so points fit both halves
     return ''.join(o)
+def star():
+    P=[(x,-x-z,z) for z in range(-8,9) for x in range(-8,9) if max(x,-x-z,z)<5 or min(x,-x-z,z)>-5];assert len(P)==121
+    F=['#c62f2f','#2563b8','#2f7d3a','#f0c22e','#262626','#f7f7f4'];o=[f'<svg viewBox="-150 -152 300 304" role="img" aria-label="{T("Star board with six corners, numbered clockwise from the bottom. Corner 1 is across from 4, 2 from 5 and 3 from 6.","Stjärnbräde med sex hörn, numrerade medurs nerifrån. Hörn 1 är mittemot 4, 2 mittemot 5 och 3 mittemot 6.")}" style="max-width:340px;margin-inline:auto"><rect x="-150" y="-152" width="300" height="304" rx="6" fill="#4a2f1c"/><path d="M0 138.6L120 -69.3H-120zM0 -138.6L-120 69.3H120z" fill="#e6d2b0" stroke="#e6d2b0" stroke-width="20" stroke-linejoin="round"/>']
+    for x,y,z in P:
+        c=next((k for k,v in enumerate((z>4,x<-4,y>4,z<-4,x>4,y<-4)) if v),None);u,v=(x+z/2)*20,z*17.32
+        o.append(f'<circle cx="{u:.0f}" cy="{v:.1f}" r="{5 if c is None else 8}" fill="{"#b99b72" if c is None else F[c]}" stroke="#1b1f1e" stroke-width="{0 if c is None else 1}"/>')
+    for k,(u,v) in enumerate(((32,136),(-128,100),(-128,-90),(32,-126),(128,-90),(128,100))): o.append(f'<text x="{u}" y="{v}" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">{k+1}</text>')
+    return ''.join(o)+'</svg><p class="cap">'+T('All six corners filled, as with 6 players. The numbers are used in the table below.','Alla sex hörn fyllda, som med 6 spelare. Siffrorna används i tabellen nedan.')+'</p>'
 games=[];g=None;cat=''
 for l in open('rules.txt',encoding='utf8'):
     l=l.rstrip()
@@ -46,6 +54,7 @@ def body(ls):
     while i<len(ls):
         l=ls[i]
         if l=='@board': out.append(board());i+=1
+        elif l=='@star': out.append(star());i+=1
         elif l[0]=='|':
             rows=[]
             while i<len(ls) and ls[i][0]=='|':
@@ -68,7 +77,7 @@ SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
 CAT={'Board games':'Brädspel','Backgammon and mahjong':'Backgammon och mahjong','Card games':'Kortspel','Casino games':'Casinospel'}
-NAME={'Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)'}
+NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)'}
 H=[];XC=[]
 def exps(gi,g):
     inp=[];sec=[]
@@ -91,7 +100,7 @@ def wbox(t,c=''):
 def pcat():
     return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{len(picker.PLAY)}</span></summary><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in picker.PLAY)+'</div></details>'
 def pbt(t):
-    i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack','Roulette':'roulette'}.get(t)
+    i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack','Roulette':'roulette','Chinese checkers':'chinese'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
 def render():
     H.clear()
