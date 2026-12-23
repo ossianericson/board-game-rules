@@ -1,4 +1,4 @@
-const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos'.split(' ');
+const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay'.split(' ');
 const L=new Function(fs.readFileSync(__dirname+'/../js/t7_logic.js','utf8')+';return {'+N.join(',')+'}')();
 const {yz,ysum,rnew,rmoves,rplay,rcount,rbest,bnew,blegal,ball,bdo,bwin,bbest,bpip,gscore,gbest,fdrop,bn_}=L;const R=n=>Math.floor(Math.random()*n);let bad=0;const eq=(n,a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b)){bad++;console.log('FAIL',n,a,b)}};
 eq('ones',yz(0,[1,1,3,1,5]),3);eq('pair',yz(6,[3,3,5,5,1]),10);eq('2p',yz(7,[3,3,5,5,1]),16);eq('2p same',yz(7,[4,4,4,4,1]),0);eq('3',yz(8,[2,2,2,5,5]),6);eq('4',yz(9,[6,6,6,6,6]),24);eq('ls',yz(10,[5,4,3,2,1]),15);eq('ls no',yz(10,[6,4,3,2,1]),0);eq('ss',yz(11,[2,3,4,5,6]),20);eq('fh',yz(12,[6,6,6,2,2]),22);eq('fh5',yz(12,[6,6,6,6,6]),0);eq('ch',yz(13,[1,2,3,4,6]),16);eq('y',yz(14,[1,1,1,1,1]),50);eq('y no',yz(14,[1,1,1,1,2]),0);eq('bonus',ysum([3,6,9,12,15,18]).t,113);eq('no bonus',ysum([2,6,9,12,15,18]).t,62);
@@ -32,4 +32,28 @@ eq('pos4',[1,2,3].map(d=>cp(fen('r3k2r/Pppp1ppp/1b3nbN/nP6/BBP1P3/q4N2/Pp1P2PP/R
 eq('pos5',[1,2,3].map(d=>cp(fen('rnbq1k1r/pp1Pbppp/2p5/8/2B5/8/PPP1NnPP/RNBQK2R w KQ -'),d)),[44,1486,62379]);
 eq('mate',L.cend(fen('rnb1kbnr/pppp1ppp/8/4p3/6Pq/5P2/PPPPP2P/RNBQKBNR w KQkq -')),'mate');eq('stale',L.cend(fen('7k/5Q2/6K1/8/8/8/8/8 b - -')),'stale');eq('bare',L.cend(fen('7k/8/6K1/8/8/8/8/6N1 b - -')),'bare');eq('not bare',L.cend(fen('7k/8/6K1/8/8/8/8/6R1 b - -')),'');
 let q=L.cnew(),sn=[L.cpos(q)],r='';for(const [f,t] of [[62,45],[6,21],[45,62],[21,6],[62,45],[6,21],[45,62],[21,6]]){q=L.cdo(q,{f,t});sn.push(L.cpos(q));r=L.cend(q,sn)}eq('three',r,'three');
+// blackjack: cards by rank, 0 = ace, 12 = king
+{const {jsum,jbj,jshoe,jcan,jdeal,jact,jnext,jbank,jback,jpay}=L,v=(...c)=>jsum(c);
+eq('j soft',v(0,5),{t:17,s:true});eq('j aces',v(0,13,8),{t:21,s:true});eq('j hard',v(0,5,9),{t:17,s:false});eq('j 4 aces',v(0,13,26,39),{t:14,s:true});eq('j bust',v(9,11,1),{t:22,s:false});eq('j bj',[jbj([0,12]),jbj([0,4,4])],[true,false]);
+const H=(c,b,o)=>Object.assign({p:0,c,b},o),K=(h,D)=>jback(h,D);
+eq('pay bj 3:2',K(H([0,12],10),[9,8]),25);eq('bj push',K(H([0,12],10),[9,0]),10);eq('21 loses to bj',K(H([6,6,6],10),[9,0]),0);eq('bj beats 21',K(H([0,12],10),[6,6,6]),25);eq('split 21 is 1:1',K(H([0,12],10,{sp:1}),[9,8]),20);eq('split 21 push',K(H([0,12],10,{sp:1}),[6,6,6]),10);eq('push',K(H([9,8],10),[8,9]),10);eq('both bust',K(H([9,8,5],10),[9,5,9]),0);eq('dealer bust',K(H([1,1],10),[9,5,9]),20);
+// scripted shoe, cards come from the end
+const T=(ch,bet,c)=>jdeal({ch,bet,r:1,sh:Array(100).fill(1).concat(c.reverse())},R);
+let g=T([100],[50],[7,9,20,6,9,9]);eq('can split',jcan(g),{h:true,s:true,d:true,p:true});jact(g,'p');eq('split',[g.H.length,g.ch[0],jcan(g).d],[2,0,false]);eq('no chips',jact(g,'d'),false);
+g=T([100],[60],[7,9,20,6]);eq('cannot pay',[jcan(g).d,jcan(g).p],[false,false]);
+g=T([500],[10],[0,9,13,6,8,26]);jact(g,'p');eq('split aces done',[g.H.every(h=>h.x&&h.c.length===2),g.H.length],[true,2]);
+g=T([500],[10],[9,9,12,6]);eq('10 and king is no pair',jcan(g).p,false);
+g=T([500],[10],[4,9,5,6,9]);jact(g,'d');eq('double',[g.H[0].b,g.H[0].x,g.H[0].c.length,g.ch[0]],[20,1,3,480]);jnext(g);while(jbank(g));jpay(g);eq('double wins',g.ch[0],520);
+g=T([500],[10],[4,9,5,0]);eq('dealer bj ends round',g.f,'bank');jpay(g);eq('lost',g.ch[0],490);
+g=T([500],[10],[9,0,9,5]);jact(g,'s');jnext(g);eq('stands on soft 17',[jbank(g),g.D.length],[false,2]);
+g=T([500,500],[0,10],[9,9,9,5]);eq('sits out',[g.H.length,g.H[0].p],[1,1]);
+g=T([500],[10],[9,9,5,5,9]);jact(g,'h');jnext(g);eq('all bust, no draw',jbank(g),false);
+// basic strategy for 6 decks, dealer stands on soft 17. Known house edge is about 0.4 %
+const bs=g=>{const c=jcan(g),h=g.H[g.t],q=jsum(h.c),t=q.t,u=L.jval(g.D[0]),r=h.c[0]%13+1,I=(a,b)=>u>=a&&u<=b;
+if(c.p){if(r===1||r===8)return'p';if((r===2||r===3||r===7)&&I(2,7))return'p';if(r===4&&I(5,6))return'p';if(r===6&&I(2,6))return'p';if(r===9&&(I(2,6)||I(8,9)))return'p'}
+if(q.s){if(c.d&&(t<15&&I(5,6)||(t===15||t===16)&&I(4,6)||(t===17||t===18)&&I(3,6))&&t>12)return'd';return t>18||t===18&&u<9?'s':'h'}
+if(c.d&&(t===11&&u<11||t===10&&u<10||t===9&&I(3,6)))return'd';if(t>16)return's';if(t>12)return u<7?'s':'h';if(t===12)return I(4,6)?'s':'h';return'h'};
+const n=1e6;let S={ch:[1e9],bet:[10],r:1,sh:[]},mh=0,ok=true;for(let i=0;i<n;i++){const b0=S.ch[0];jdeal(S,R);while(S.f==='play'){jnext(S);if(S.f==='play'&&!jact(S,bs(S)))throw'illegal'}while(jbank(S));jpay(S);mh=Math.max(mh,S.H.length);if(S.H.every(h=>h.sp||!jbj(h.c))&&!jbj(S.D)&&S.H.some(h=>jsum(h.c).t<22)&&jsum(S.D).t<17)ok=false;if(S.H.length>4||S.ch[0]%5)ok=false}
+const e=(S.ch[0]-1e9)/n/10*100;console.log('blackjack, basic strategy:',e.toFixed(2)+' % per bet, most hands',mh);eq('blackjack edge',e<-0.05&&e>-0.8,true);eq('blackjack rounds',[ok,mh],[true,4]);
+const c={};jshoe(R).forEach(x=>c[x]=(c[x]||0)+1);eq('shoe',[Object.keys(c).length,Object.values(c).every(x=>x===6)],[52,true])}
 console.log('fel',bad);

@@ -15,6 +15,7 @@ NOTE={'Brass: Birmingham':('s','Turordningen lottas inför första rundan. Tryck
 'Hearts':('d','Lotta vem som ger. Den som har klöver 2 spelar ut först.','Draw who deals. Whoever has the 2 of clubs leads.'),
 'Gin rummy':('d','Lotta vem som ger. Den andra börjar.','Draw who deals. The other player starts.'),
 'Uno':('d','Enligt reglerna drar alla ett kort och högsta siffran ger. Spelaren till vänster börjar.','By the rules, everyone draws a card and the highest number deals. The player on the left starts.')}
+NOTE['Blackjack']=('d','Lotta vem som är bank. Spelaren till vänster om banken börjar.','Draw who is the dealer. The player left of the dealer starts.')
 for g in ('Vändtia','Skitgubbe','Vändåtta','Whist'): NOTE[g]=('d',*DEAL)
 for g in ('Canasta','Chicago','Kasino','Plump',"Poker: Texas hold'em"): NOTE[g]=('d',*D1)
 SK={'Klondike (Harpan)'}
@@ -163,6 +164,6 @@ CSS='''.w>summary small{display:block;line-height:1.25;font-weight:400;font-size
 #pad.done p{display:none}
 .qc{min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;margin-bottom:10px;border:1px solid var(--ln);border-radius:4px;background:var(--th);font-size:20px;line-height:1.4}
 '''
-JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t4_round.js','t6_dice.js','t7_logic.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t5_play.js'))
+JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t4_round.js','t6_dice.js','t7_logic.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t8_blackjack.js','t5_play.js'))
 CSS+=open('play.css',encoding='utf8').read()
-PLAY=[('klondike','#1d6a4f','Klondike','Harpan','1 player','1 spelare','solitaire patiens'),('freecell','#275f80','FreeCell','FreeCell','1 player, all cards open','1 spelare, öppna kort','solitaire patiens'),('yatzy','#8a5a12','Yatzy','Yatzy','1–6 players','1–6 spelare','dice tärningar yahtzee'),('chess','#44525d','Chess','Schack','2 players','2 spelare',''),('reversi','#2c6e47','Reversi','Reversi','like Othello, 1–2 players','som Othello, 1–2 spelare','othello'),('backgammon','#6b2d3c','Backgammon','Backgammon','1–2 players','1–2 spelare',''),('pairs','#61468a','Find pairs','Hitta par','1–4 players, for kids too','1–4 spelare, även barn','memory'),('golf','#1f6f73','Golf (cards)','Golf (kort)','1–4 players','1–4 spelare','')]
+PLAY=[('klondike','#1d6a4f','Klondike','Harpan','1 player','1 spelare','solitaire patiens'),('freecell','#275f80','FreeCell','FreeCell','1 player, all cards open','1 spelare, öppna kort','solitaire patiens'),('yatzy','#8a5a12','Yatzy','Yatzy','1–6 players','1–6 spelare','dice tärningar yahtzee'),('chess','#44525d','Chess','Schack','2 players','2 spelare',''),('reversi','#2c6e47','Reversi','Reversi','like Othello, 1–2 players','som Othello, 1–2 spelare','othello'),('backgammon','#6b2d3c','Backgammon','Backgammon','1–2 players','1–2 spelare',''),('pairs','#61468a','Find pairs','Hitta par','1–4 players, for kids too','1–4 spelare, även barn','memory'),('golf','#1f6f73','Golf (cards)','Golf (kort)','1–4 players','1–4 spelare',''),('blackjack','#1e5945','Blackjack','Blackjack','1–4 against the dealer','1–4 mot banken','21 tjugoett cards kort kortspel chips marker casino kasino')]

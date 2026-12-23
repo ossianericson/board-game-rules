@@ -45,6 +45,22 @@ function gv(c){var r=c%13;return r===12?0:r===1?-2:r>9?10:r+1}
 function gscore(g){var t=0;for(var i=0;i<3;i++){var a=g[i],b=g[i+3];if(a.c%13!==b.c%13)t+=gv(a.c)+gv(b.c)}return t}
 function gexp(a,b){var U=5.46;if(a.u&&b.u)return a.c%13===b.c%13?0:gv(a.c)+gv(b.c);return(a.u?gv(a.c):U)+(b.u?gv(b.c):U)-(a.u||b.u?.3:0)}
 function gbest(g,c,end){var b={i:-1,v:-1e9};for(var i=0;i<6;i++){var o=g[(i+3)%6],n={c:c,u:1},w=gexp(g[i],o)-gexp(n,o);if(!g[i].u){w+=.2;var left=g.filter(function(x){return !x.u}).length;if(left===1&&!end){var h=g.slice();h[i]=n;w-=gscore(h.map(function(x){return x}))>6?3:0}}if(w>b.v)b={i:i,v:w}}return b}
+/* blackjack. s = {ch chips, bet, sh shoe, D dealer, H hands, t hand in turn, f phase: bet play bank done, r round}. Hand = {p player, c cards, b bet, sp split, d doubled, x finished, w paid back}. Bets are in tens, so 3:2 is always whole */
+var JD=6,JMIN=10;
+function jval(c){var r=c%13;return r===0?11:r>9?10:r+1}
+function jsum(C){var t=0,a=0;C.forEach(function(c){var v=jval(c);t+=v;if(v===11)a++});while(t>21&&a){t-=10;a--}return{t:t,s:a>0}}
+function jbj(C){return C.length===2&&jsum(C).t===21}
+function jshoe(R){var a=[],i,j,t;for(i=0;i<52*JD;i++)a.push(i%52);for(i=a.length-1;i>0;i--){j=R(i+1);t=a[i];a[i]=a[j];a[j]=t}return a}
+function jcan(s){var h=s.f==='play'&&s.H[s.t];if(!h||h.x)return{};var two=h.c.length===2,pay=s.ch[h.p]>=h.b;return{h:true,s:true,d:two&&pay,p:two&&pay&&h.c[0]%13===h.c[1]%13&&s.H.filter(function(q){return q.p===h.p}).length<4}}
+function jdeal(s,R){if(s.sh.length<78)s.sh=jshoe(R);s.H=[];s.D=[];s.bet.forEach(function(b,i){if(b>0){s.ch[i]-=b;s.H.push({p:i,c:[],b:b})}});for(var k=0;k<2;k++){s.H.forEach(function(h){h.c.push(s.sh.pop())});s.D.push(s.sh.pop())}
+s.H.forEach(function(h){if(jbj(h.c))h.x=1});s.t=0;s.f=jbj(s.D)?'bank':'play';return s}
+function jact(s,a){var h=s.H[s.t];if(!jcan(s)[a])return false;if(a==='s'){h.x=1;return true}
+if(a==='p'){var n={p:h.p,c:[h.c.pop()],b:h.b,sp:1},A=n.c[0]%13===0;s.ch[h.p]-=h.b;h.sp=1;h.c.push(s.sh.pop());n.c.push(s.sh.pop());s.H.splice(s.t+1,0,n);[h,n].forEach(function(q){if(A||jsum(q.c).t===21)q.x=1});return true}
+if(a==='d'){s.ch[h.p]-=h.b;h.b*=2;h.d=1}h.c.push(s.sh.pop());if(h.d||jsum(h.c).t>20)h.x=1;return true}
+function jnext(s){while(s.t<s.H.length&&s.H[s.t].x)s.t++;if(s.t>=s.H.length)s.f='bank';return s}
+function jbank(s){var live=s.H.some(function(h){return jsum(h.c).t<22&&(h.sp||!jbj(h.c))});if(live&&jsum(s.D).t<17){s.D.push(s.sh.pop());return true}return false}
+function jback(h,D){var t=jsum(h.c).t,d=jsum(D).t,b=jbj(h.c)&&!h.sp,k=jbj(D);if(t>21)return 0;if(b)return k?h.b:h.b*2.5;if(k)return 0;return d>21||t>d?h.b*2:t===d?h.b:0}
+function jpay(s){s.H.forEach(function(h){h.w=jback(h,s.D);s.ch[h.p]+=h.w});s.f='done';return s}
 /* solitaire: cards 0-51, face down = -(card+1) */
 function cid(c){return c<0?-c-1:c}function crk(c){return c%13}function csu(c){return c/13|0}function crd(c){var s=csu(c);return s===1||s===2}
 function kdeal(k){var p=[],i,j,n=0;for(i=0;i<13;i++)p.push([]);for(i=0;i<7;i++)for(j=0;j<=i;j++)p[i].push(j===i?k[n++]:-(k[n++]+1));while(n<52)p[7].push(-(k[n++]+1));return p}

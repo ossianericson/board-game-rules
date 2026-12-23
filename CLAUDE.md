@@ -50,11 +50,15 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack.
+
+Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
 ## Traps
 
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
+- CSS classes are shared by the whole page. `.big`, `.cap`, `.ok` and more are taken, so give new games their own prefix.
+- `test_boards.py` takes about ten minutes. Do not edit `test.sh` while it runs.
 - `#pk` is the tools panel and exists once. It moves to the game that is open.
 - Keep the Back button reachable when a start panel is open.
 - Playwright: `pg.evaluate("...")` calls the result if it is a function. End with `;0`.
@@ -65,10 +69,10 @@ Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find p
 - Assumed: Quacks bonus die has 1 point on two sides. Pandemic Hinterlands die has four colors and two blanks.
 - From general knowledge: some player colors (Carcassonne, Dune, Power Grid, Terraforming Mars, Robo Rally robots).
 - Backgammon has no doubling cube in the playable version. The computer looks one turn ahead at most, so only Easy and Normal are offered. `src/tests/tune_backgammon.js` trains its weights by self-play.
+- Blackjack: the table rules above, start chips and bet steps are choices by Claude, except 3:2, the dealer's 17, double and split, which Ossian asked for.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
 
-1. **Blackjack:** rules in both languages and a playable game for 1–4 against the dealer. Play chips only.
-2. **Texas hold'em:** the rules exist. Playable for one person against 1–5 computer players, so no hands need hiding. Side pots, blinds that rise.
-3. **Roulette:** rules and a playable single-zero wheel for 1–4 players. Play chips only.
+1. **Texas hold'em:** the rules exist. Playable for one person against 1–5 computer players, so no hands need hiding. Side pots, blinds that rise.
+2. **Roulette:** rules and a playable single-zero wheel for 1–4 players. Play chips only.

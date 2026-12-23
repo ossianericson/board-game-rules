@@ -34,6 +34,62 @@ Inga kort kvar? Då är du säker. Den sista som har kort förlorar.
 - Bli av med låga kort medan talongen räcker.
 - Att ta upp en liten hög tidigt är ibland bra: det kan ge dig fyra lika.
 
+# Blackjack|2–8 spelare, en av dem är bank
+## I korthet
+Slå banken, inte varandra. Kom närmare **21** än banken utan att gå över. Spela med marker som inte är värda något.
+## Kortens värde
+| Kort | Värde
+| 2–10 | Sin siffra
+| Knekt, dam, kung | 10
+| Ess | 1 eller 11, det som passar handen bäst
+- En hand där esset räknas som 11 kallas **mjuk**. Den kan inte bli tjock på nästa kort, för esset kan sjunka till 1.
+- **Blackjack** är ett ess och ett kort värt 10 som dina två första kort. Det slår alla andra 21.
+- Färgerna spelar ingen roll.
+## Förberedelser
+- Välj en bank, som också delar ut. Alla andra får lika många marker.
+- En kortlek räcker för några få spelare. Blanda ihop två eller fler om ni är många.
+## En runda
+1. Alla satsar.
+2. Dela ut två kort var, uppvända. Banken får ett uppvänt och ett nedvänt.
+3. Visar banken ett ess eller ett kort värt 10 tittar banken på det dolda kortet. Vid blackjack är rundan slut direkt.
+4. Spelarna har sina turer, med start till vänster om banken.
+5. Banken vänder upp det dolda kortet och drar efter fasta regler.
+6. Jämför händerna och betala.
+## Din tur
+- **Ta kort (hit):** ta ett kort till. Gör det så många gånger du vill.
+- **Stanna (stand):** ta inga fler kort.
+- **Dubbla (double down):** dubbla insatsen på dina två första kort. Du får exakt ett kort till.
+- **Dela (split):** med två kort av samma valör gör du två händer. Lägg en lika stor insats på den nya. Varje hand får ett andra kort och spelas för sig.
+- Över 21 är du **tjock (bust)**. Du förlorar insatsen direkt, även om banken blir tjock senare.
+När du delar:
+- Delade ess får bara ett kort var.
+- 21 med ess och 10 efter en delning är en vanlig 21, inte blackjack.
+## Banken
+- Banken har inga val: ta kort på **16 eller mindre**, stanna på **17 eller mer**.
+- Här stannar banken även på mjuk 17, till exempel ess och 6.
+- Är alla spelare tjocka behöver banken inte dra.
+## Betalning
+| Resultat | Du får
+| Blackjack | 3:2, alltså 15 för en insats på 10
+| Närmare 21, eller banken är tjock | 1:1, alltså 10 för en insats på 10
+| Samma summa | Insatsen tillbaka
+| Lägre summa, eller tjock | Du förlorar insatsen
+- Har både du och banken blackjack får du tillbaka insatsen.
+- Har bara banken blackjack slår den alla andra händer, även 21.
+## Bestäm innan ni börjar
+- Tar banken kort på mjuk 17? Det är vanligt, och lite sämre för spelarna.
+- Får man dela igen om man får ett nytt par? Ofta upp till 4 händer.
+- Får man dubbla efter en delning? Ofta ja.
+- Får man dela två olika kort värda 10, till exempel kung och dam?
+- **Försäkring (insurance):** visar banken ett ess får du satsa upp till halva din insats på att banken har blackjack. Det betalar 2:1.
+- När byter ni bank? Till exempel var 10:e runda, eller när någon får blackjack.
+## Planera
+- Med 12–16 stannar du om banken visar 4–6. Ta kort om banken visar 7 eller högre.
+- Stanna alltid på 17 eller mer utan ess som räknas som 11.
+- Dela alltid ess och 8:or. Dela aldrig 5:or eller 10:or.
+- Dubbla på 11 om banken inte visar ett ess, och på 10 om banken visar 9 eller lägre.
+- Hoppa över försäkringen. Den förlorar i längden.
+
 # Canasta|4 spelare i par, eller 2 · 60–90 min
 ## I korthet
 Samla kort av samma valör med din partner. Sju lika är en **canasta**, och ni behöver en för att gå ut. Första sidan till **5 000** vinner.

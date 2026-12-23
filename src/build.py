@@ -91,7 +91,7 @@ def wbox(t,c=''):
 def pcat():
     return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{len(picker.PLAY)}</span></summary><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in picker.PLAY)+'</div></details>'
 def pbt(t):
-    i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon'}.get(t)
+    i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
 def render():
     H.clear()
