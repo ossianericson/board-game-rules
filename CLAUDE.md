@@ -32,6 +32,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
+| `src/js/t7_holdem.js` | Pure logic for Texas hold'em, tested by `test_holdem.js` |
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
 
 ## Rules for the content
@@ -50,7 +51,7 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, roulette, Chinese checkers.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers.
 
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
@@ -58,8 +59,12 @@ Roulette: logic is `rou...` in `t7_logic.js`, the screen is `t8_roulette.js`. On
 
 Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.js`, id `chinese`. 121 holes, corners 0–5 clockwise from the bottom, goal = corner + 3. 2, 3, 4 or 6 seats, each a person, computer easy or computer normal (`skip` in `PG` hides the name box for a computer seat). Asked for by Ossian: you win when no hole in the goal is empty and at least one piece there is yours. A tap takes the closest usable hole within 0.8 hole widths, and sliding shows a ring and a magnifier before release. The game saves moves, not boards, and Undo goes back to the latest move by a person. Easy sees at most two hops; normal also looks at its own next move. `@star` in `rules.txt` draws the board.
 
+Texas hold'em: logic is `nlh...` in `t7_holdem.js` (state described at the top), the screen is `t8_holdem.js`, CSS prefix `hq`. One person (seat 0) against 1–5 computer players. No limit. All amounts are in tens; an odd ten in a split goes to the first winner left of the button. An all-in smaller than a full raise does not open the betting again for those who have acted, unless several together make a full raise. The button moves to the next player still in; with two left, whoever had the big blind gets the button. Unmatched bets go back before the pots are made. A side pot can have one owner left if the others in it folded. `nlhcpu` may only use its own cards, the board and the betting; a test swaps all hidden cards and expects the same move. Normal beats Easy in the test. When the person folds, the hand can be skipped to the end.
+
 ## Traps
 
+- Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`) and fetch `main` again just before the push.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
 - CSS classes are shared by the whole page. `.big`, `.cap`, `.ok` and more are taken, so give new games their own prefix.
 - `test_boards.py` takes about ten minutes. Do not edit `test.sh` while it runs.
@@ -76,8 +81,9 @@ Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.j
 - Blackjack: the table rules above, start chips and bet steps are choices by Claude, except 3:2, the dealer's 17, double and split, which Ossian asked for.
 - Roulette: start chips, smallest bet (10), chip values and no largest bet are choices by Claude. Rules checked against Wikipedia, except the 11:1 for 0-1-2 and 0-2-3, which is general knowledge.
 - Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
+- Texas hold'em: blind levels (`NLHB`), start chips, how often blinds rise, that all hands are shown at showdown, and the strength of the computer are choices by Claude.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
 
-1. **Texas hold'em:** the rules exist. Playable for one person against 1–5 computer players, so no hands need hiding. Side pots, blinds that rise.
+Nothing right now.

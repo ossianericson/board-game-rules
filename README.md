@@ -4,6 +4,6 @@ Condensed rules for board games, card games, backgammon and mahjong, with select
 
 Site: https://ossianericson.github.io/board-game-rules/
 
-Games to play in the app: Klondike, FreeCell, Yatzy, chess, Reversi, backgammon, Find pairs, six-card Golf, blackjack, roulette and Chinese checkers.
+Games to play in the app: Klondike, FreeCell, Yatzy, chess, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette and Chinese checkers.
 
 The page is generated from `src/`. See `CLAUDE.md`.
