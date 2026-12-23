@@ -1563,6 +1563,59 @@ When all 13 fours are down, whoever has most wins.
 ## Plan ahead
 - Remember who asked for what. They have at least one of it.
 
+# Fyrmanswhist|classic|#2f5d62|4 players in pairs · 30–45 min|https://en.wikipedia.org/wiki/Swedish_whist
+## At a glance
+Swedish whist. No trumps. Each deal is either **play** (spel), where you want tricks, or **nolo**, where you avoid them. First pair to **13 points** wins.
+## Setup
+- 4 players in fixed pairs. Partners sit opposite each other.
+- An ordinary pack of 52 cards, no jokers. Ace is high, 2 is low.
+- Draw who deals first. After each deal, the player on the left deals next.
+- Deal all the cards one at a time, **13 each**, starting left of the dealer.
+## Bidding
+1. Everyone looks at their hand and puts one card at the bottom. **Red** (hearts or diamonds) means play. **Black** (spades or clubs) means nolo.
+2. The player left of the dealer shows the bottom card first. If it is black, the next player shows, and so on.
+3. The **first red card** ends the bidding. It is play, and that pair must take at least 7 tricks. The others do not show.
+4. **Four black** cards mean nolo.
+Choose the card yourself, but everyone sees it. It goes back into your hand.
+## Play
+| Kind of deal | Who leads first
+| Play | The player to the **right** of the one who showed red
+| Nolo | The player to the **left** of the dealer
+- **Follow suit** if you can. Otherwise play any card.
+- The highest card of the suit led wins the trick. The winner leads next.
+- Partners may not tell each other what they hold.
+## Scoring
+Only one pair scores in each deal.
+| Result | Points
+| Play: the pair that showed red gets 7 or more tricks | 1 for each trick over 6
+| Play: the other pair gets 7 or more tricks | **2** for each trick over 6
+| Nolo: the pair with fewest tricks | 1 for each trick under 7
+The game ends as soon as a pair has **13 points** or more. That pair wins.
+## Example of a deal
+Clockwise around the table: Anna, Bo, Cilla and Dan. Anna and Cilla are partners. Anna deals.
+1. Bo shows a black card. Cilla shows a red one, so it is **play**. Dan and Anna do not show.
+2. Bo sits to the right of Cilla and leads the 5 of hearts. Cilla plays the king, Dan the 2 and Anna the 7. Cilla wins the trick and leads next.
+3. After 13 tricks, Anna and Cilla have 8, and Bo and Dan have 5. Anna and Cilla score 8 − 6 = **2 points**.
+- **If it had gone wrong:** Anna and Cilla take 5 and the others 8. Bo and Dan score 2 × 2 = **4 points**.
+- **If all had shown black:** Anna and Cilla take 4 tricks in nolo and the others 9. Anna and Cilla score 7 − 4 = **3 points**.
+## Common mistakes
+- The wrong player leads. In play it is the one to the **right** of the red card, not the one to the left of the dealer.
+- Showing cards after the first red one. That gives away information for nothing.
+- Forgetting to double when the pair that showed red loses.
+- Counting only your own tricks. The pair's tricks count together, in nolo too.
+- Showing an ace as your bottom card without thinking. Everyone now knows where it is.
+## Cheat sheet
+| | Play | Nolo
+| Bottom card | First red | Four black
+| Goal | 7 tricks or more | 6 tricks or fewer
+| Leads | Right of red | Left of dealer
+| Points | 1 per trick over 6, or 2 against | 1 per trick under 7
+No trumps. Follow suit. Play to 13.
+## Plan ahead
+- Show red with several aces and kings, or a long strong suit. Show black with mostly low cards.
+- In play: lead your long suit until the others run out of it.
+- In nolo: get rid of high cards when someone else is already winning the trick.
+
 # Gin rummy|classic|#2e6b3e|2 players · 20–30 min|https://pagat.com/rummy/ginrummy.html
 ## At a glance
 Collect sets and runs in your hand. End the hand when your loose cards are worth **10 or less**. First to **100** wins.
@@ -1843,7 +1896,7 @@ The simple ancestor of bridge. Win more tricks than the other pair.
 - Highest trump wins, or the highest card of the suit led. The winner leads next.
 ## Scoring
 - 1 point for each trick over **6**. First pair to **5** wins. Many play to 7.
-- Swedish whist adds bidding and is usually played without trumps. Agree on which you play.
+- Swedish whist adds bidding and is usually played without trumps. It has its own page here: **Fyrmanswhist**.
 ## Plan ahead
 - Lead your longest suit.
 - Second player low, third player high.

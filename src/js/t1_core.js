@@ -29,7 +29,7 @@ function oldNote(){var s=ST[key];if(!s||!s.at||new Date(s.at).toDateString()===n
 function setup(){pal=g.p||STD;var s=ST[key];if(s&&Array.isArray(s.pl)&&s.pl.length>1&&s.pl.every(function(p){return p&&C[p.c]&&typeof p.n==='string'})){P=cp(s.pl);return}
 var used={},max=g.m||11;P=last.slice(0,Math.min(max,pal.length)).map(function(p){return{n:p.n,c:p.c}});
 var want=P.map(function(p){return p.n&&mem[key+'|'+p.n]||p.c});P.forEach(function(p,i){p.c=null;if((pal.indexOf(want[i])>-1||mem[key+'|'+p.n]===want[i])&&C[want[i]]&&!used[want[i]]){p.c=want[i];used[p.c]=1}});
-P.forEach(function(p){if(!p.c){p.c=pal.filter(function(c){return !used[c]})[0];used[p.c]=1}})}
+P.forEach(function(p){if(!p.c){p.c=pal.filter(function(c){return !used[c]})[0];used[p.c]=1}});if(SC[key]&&SC[key].four)pad4()}
 function keep(){var n=P.map(function(p){return{n:p.n,c:C[p.c]&&STD.indexOf(p.c)>-1?p.c:null}});n.forEach(function(p,i){if(!p.c)p.c=(last[i]||{}).c||STD[i]});
 if(n.length>=last.length||!g.m||n.length<Math.min(last.length,g.m,pal.length))last=n;else last=n.concat(last.slice(n.length));
 P.forEach(function(p){if(p.n.trim()){mem[key+'|'+p.n]=p.c;nameOf[p.c]=p.n}});save('players',last);save('playerColors',mem);save('colorNames',nameOf);if(ST[key]){ST[key].pl=cp(P);put()}

@@ -197,6 +197,59 @@ När alla 13 fyrtal ligger på bordet vinner den som har flest.
 ## Planera
 - Kom ihåg vem som frågat efter vad. De har minst ett av det.
 
+# Fyrmanswhist|4 spelare i par · 30–45 min
+## I korthet
+Kallas även svensk whist. Ingen trumf. Varje giv blir antingen **spel**, där ni vill ta stick, eller **nolo**, där ni vill slippa dem. Första paret till **13 poäng** vinner.
+## Förberedelser
+- 4 spelare i fasta par. Partner sitter mitt emot varandra.
+- En vanlig kortlek med 52 kort, utan jokrar. Ess är högst, 2 är lägst.
+- Lotta vem som ger först. Efter varje giv går given vidare till vänster.
+- Dela ut alla kort ett i taget, **13 var**, med början till vänster om givaren.
+## Budgivning
+1. Alla tittar på sin hand och lägger ett kort underst. **Rött** (hjärter eller ruter) betyder spel. **Svart** (spader eller klöver) betyder nolo.
+2. Spelaren till vänster om givaren visar sitt understa kort först. Är det svart visar nästa spelare sitt, och så vidare.
+3. Det **första röda kortet** avslutar budgivningen. Då blir det spel, och det paret måste ta minst 7 stick. Övriga visar inget.
+4. **Fyra svarta** kort betyder nolo.
+Du väljer kortet själv, men alla får se det. Det går sedan tillbaka till handen.
+## Spelets gång
+| Typ av giv | Vem spelar ut först
+| Spel | Spelaren till **höger** om den som visade rött
+| Nolo | Spelaren till **vänster** om givaren
+- **Bekänn färg** om du kan. Annars lägger du vilket kort som helst.
+- Högsta kortet i den utspelade färgen tar sticket. Vinnaren spelar ut nästa.
+- Partner får inte berätta för varandra vad de har på handen.
+## Poäng
+Bara ett par får poäng i varje giv.
+| Resultat | Poäng
+| Spel: paret som visade rött tar 7 stick eller fler | 1 för varje stick över 6
+| Spel: det andra paret tar 7 stick eller fler | **2** för varje stick över 6
+| Nolo: paret med minst antal stick | 1 för varje stick under 7
+Spelet är slut så snart ett par har **13 poäng** eller mer. Det paret vinner.
+## Exempel på en giv
+Medurs runt bordet: Anna, Bo, Cilla och Dan. Anna och Cilla är partner. Anna ger.
+1. Bo visar ett svart kort. Cilla visar ett rött, så det blir **spel**. Dan och Anna visar inget.
+2. Bo sitter till höger om Cilla och spelar ut hjärter 5. Cilla lägger kungen, Dan 2:an och Anna 7:an. Cilla tar sticket och spelar ut nästa.
+3. Efter 13 stick har Anna och Cilla 8, och Bo och Dan 5. Anna och Cilla får 8 − 6 = **2 poäng**.
+- **Om det hade gått fel:** Anna och Cilla tar 5 och de andra 8. Bo och Dan får 2 × 2 = **4 poäng**.
+- **Om alla hade visat svart:** Anna och Cilla tar 4 stick i nolo och de andra 9. Anna och Cilla får 7 − 4 = **3 poäng**.
+## Vanliga misstag
+- Fel spelare spelar ut. I spel är det den till **höger** om det röda kortet, inte den till vänster om givaren.
+- Att visa kort efter det första röda. Då avslöjar man något i onödan.
+- Att glömma dubbla poängen när paret som visade rött förlorar.
+- Att bara räkna sina egna stick. Parets stick räknas ihop, även i nolo.
+- Att visa ett ess underst utan att tänka efter. Nu vet alla var det finns.
+## Fusklapp
+| | Spel | Nolo
+| Understa kortet | Första röda | Fyra svarta
+| Mål | 7 stick eller fler | 6 stick eller färre
+| Spelar ut | Höger om rött | Vänster om givaren
+| Poäng | 1 per stick över 6, eller 2 emot | 1 per stick under 7
+Ingen trumf. Bekänn färg. Spela till 13.
+## Planera
+- Visa rött med flera ess och kungar, eller en lång stark färg. Visa svart med mest låga kort.
+- I spel: spela ut din långa färg tills de andra har slut på den.
+- I nolo: gör dig av med höga kort när någon annan redan tar sticket.
+
 # Gin rummy|2 spelare · 20–30 min
 ## I korthet
 Samla tretal och stegar på handen. Avsluta given när dina lösa kort är värda **10 eller mindre**. Först till **100** vinner.
@@ -477,7 +530,7 @@ Bridgens enkla föregångare. Ta fler stick än det andra paret.
 - Högsta trumf vinner, annars högsta kortet i utspelad färg. Vinnaren spelar ut nästa.
 ## Poäng
 - 1 poäng för varje stick över **6**. Första paret till **5** vinner. Många spelar till 7.
-- Svensk whist har budgivning och spelas oftast utan trumf. Bestäm vilken ni spelar.
+- Svensk whist har budgivning och spelas oftast utan trumf. Den har en egen sida här: **Fyrmanswhist**.
 ## Planera
 - Spela ut din längsta färg.
 - Andra hand lågt, tredje hand högt.

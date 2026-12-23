@@ -401,6 +401,16 @@ Den som har lägsta kortet på handen, oftast en 3:a, börjar och måste lägga 
 ## Krypkasino
 Tvärtom: ta så **få** poäng som möjligt. En tabbe kostar dig 5 straffpoäng, och spelaren före dig får −5.
 
+# Fyrmanswhist
+## Alla ger en gång
+I stället för att spela till 13 ger alla **en gång** var. Paret med flest poäng efter 4 givar vinner. Poängräknaren följer det du bockar i här.
+## Enkla poäng emot
+Det andra paret får bara **1 poäng** per stick över 6 när paret som visade rött förlorar, i stället för 2.
+## Vänster om givaren spelar alltid ut
+Spelaren till vänster om givaren spelar ut först även i **spel**, inte bara i nolo.
+## Minuspoäng i nolo
+Paret med minst antal stick får inga poäng. I stället **förlorar** paret med flest stick 1 poäng för varje stick över 6. Känt från Minnesota whist, en nära släkting.
+
 # Gin rummy
 ## Oklahoma
 Det första uppvända kortet bestämmer **knackgränsen**: 10 för klädda kort, annars dess värde. Spelas ofta till 150.

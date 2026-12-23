@@ -28,6 +28,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t1_core.js` | Players, colors, saved data, who starts (wheel, fingers, question) |
 | `src/js/t2_timer.js` | Turn timer, time bank, shared timer, the bar at the bottom |
 | `src/js/t3_score.js` | Score sheets per game (`SC`) |
+| `src/js/t3_fyrman.js` | Score sheet for Fyrmanswhist, with its own screen |
 | `src/js/t4_round.js` | Round helper per game (`RD`) |
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
 | `src/js/t6_dice.js` | Dice per game |
@@ -63,10 +64,18 @@ Texas hold'em: logic is `nlh...` in `t7_holdem.js` (state described at the top),
 
 Kalaha: logic is `kal...` in `t7_logic.js` (`kalsow` plays one move, `kalbest` is the computer), the screen is `t8_kalaha.js`. Ossian's rules: 3–6 balls, extra turn, capture of the last ball and the bowl opposite, and the player whose side is empty gets the balls left on the other side (as in Swedish rulebooks; the English rules let each keep their own). This also holds when a capture empties the other player's side. The screen shows the board `v` while balls are sown one at a time, but the finished move is saved at once. `test_logic.js` checks 20,000 random games against a separate referee. `test_kalaha.py` tests the screen.
 
+## Score sheets with their own screen
+
+Most games use the fields in `SC`. A game that needs more gives `SC` a `draw` function: `'Name':{draw:fn}`. Players hold real cards, so the app never deals or shows hands.
+
+Fyrmanswhist: logic is `fw...` in `t7_logic.js`, the screen is `t3_fyrman.js`. Four seats clockwise, seats 1+3 against 2+4 (`four:1` in `SC` fills up to four players). Each deal is entered as play or nolo, who showed red, and tricks for pair 1. The app shows who deals and who leads. Tap an old deal to change or delete it. Undo steps back through additions, changes and deletions. The four variants are the chips in `exp.txt` and change the score sheet directly. Standard rules: right of the red card leads in play, left of the dealer in nolo, double when the red pair loses, first to 13. Tests: `test_logic.js`, `test_fyrman.py`.
+
 ## Traps
 
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`) and fetch `main` again just before the push.
+- Never add `<details>` inside the tools panel. The language switch matches them by position.
+- In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
 - CSS classes are shared by the whole page. `.big`, `.cap`, `.ok` and more are taken, so give new games their own prefix.
 - `test_boards.py` takes about ten minutes. Do not edit `test.sh` while it runs.
@@ -85,8 +94,9 @@ Kalaha: logic is `kal...` in `t7_logic.js` (`kalsow` plays one move, `kalbest` i
 - Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
 - Texas hold'em: blind levels (`NLHB`), start chips, how often blinds rise, that all hands are shown at showdown, and the strength of the computer are choices by Claude.
 - Kalaha, chosen by Claude because the Swedish rulebooks do not say: if the bowl opposite is empty you still take your last ball, and a full lap (13+ balls) also puts a ball in the bowl you emptied. Who starts is drawn, then alternates.
+- Fyrmanswhist: the sources agree except on who leads in play. Swedish sources (kortspel.se, spelguru.com, kortspel.lyckans-talisman.se) say right of the red card, English Wikipedia says left of the dealer, which is offered as a variant. Assumed: 30–45 minutes, the shown card goes back to the hand, and the tips and common mistakes.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
 
-Nothing right now.
+1. **Rules and score sheets, one game per chat:** Bismarck (three players, required tricks), Canasta (better score sheet: pairs or single, red threes, first meld), Bridge (for beginners, score from contract, zone, doubling and tricks).

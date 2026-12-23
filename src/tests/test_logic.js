@@ -1,4 +1,4 @@
-const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay HXP HXN HXC HXS HXD hxnew hxmoves hxall hxwin hxin hxbest kalnew kalsow kalbest'.split(' ');
+const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay HXP HXN HXC HXS HXD hxnew hxmoves hxall hxwin hxin hxbest kalnew kalsow kalbest fwpts fwsum fwlead'.split(' ');
 const L=new Function(fs.readFileSync(__dirname+'/../js/t7_logic.js','utf8')+';return {'+N.join(',')+'}')();
 const {yz,ysum,rnew,rmoves,rplay,rcount,rbest,bnew,blegal,ball,bdo,bwin,bbest,bpip,gscore,gbest,fdrop,bn_}=L;const R=n=>Math.floor(Math.random()*n);let bad=0;const eq=(n,a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b)){bad++;console.log('FAIL',n,a,b)}};
 eq('ones',yz(0,[1,1,3,1,5]),3);eq('pair',yz(6,[3,3,5,5,1]),10);eq('2p',yz(7,[3,3,5,5,1]),16);eq('2p same',yz(7,[4,4,4,4,1]),0);eq('3',yz(8,[2,2,2,5,5]),6);eq('4',yz(9,[6,6,6,6,6]),24);eq('ls',yz(10,[5,4,3,2,1]),15);eq('ls no',yz(10,[6,4,3,2,1]),0);eq('ss',yz(11,[2,3,4,5,6]),20);eq('fh',yz(12,[6,6,6,2,2]),22);eq('fh5',yz(12,[6,6,6,6,6]),0);eq('ch',yz(13,[1,2,3,4,6]),16);eq('y',yz(14,[1,1,1,1,1]),50);eq('y no',yz(14,[1,1,1,1,2]),0);eq('bonus',ysum([3,6,9,12,15,18]).t,113);eq('no bonus',ysum([2,6,9,12,15,18]).t,62);
@@ -103,4 +103,15 @@ let ok=true,most=0,len=0;for(let g=0;g<20000;g++){const k=3+g%4;let b=kalnew(k),
 eq('kal referee',ok,true);console.log('kalaha: most balls in a small bowl',most,'longest game',len);
 const kg=(l1,l2)=>{let b=kalnew(3+R(4)),t=R(2),mx=0;for(;;){const lv=t?l2:l1,x=Date.now();let i;if(lv<0){const m=[0,1,2,3,4,5].map(q=>q+(t?7:0)).filter(q=>b[q]);i=m[R(m.length)]}else i=kalbest(b,t,lv,R);mx=Math.max(mx,Date.now()-x);const z=kalsow(b,t,i);if(!z)throw'kalaha illegal';b=z.b;t=z.t;if(z.e)return[Math.sign(b[6]-b[13]),mx]}};
 console.log('kalaha easy-random',tour(kg,0,-1,200),'med-easy',tour(kg,1,0,200),'hard-med',tour(kg,2,1,40))}
+
+// fyrmanswhist
+{const {fwpts,fwsum,fwlead}=L,o={},P=(w,t)=>({k:0,w,t}),Z=t=>({k:1,t});
+eq('fw play made',[7,8,13].map(t=>fwpts(P(2,t),o)),[[1,0],[2,0],[7,0]]);eq('fw play made, other pair',[6,5,0].map(t=>fwpts(P(1,t),o)),[[0,1],[0,2],[0,7]]);
+eq('fw play lost, double',[fwpts(P(0,6),o),fwpts(P(2,5),o),fwpts(P(0,0),o),fwpts(P(3,7),o),fwpts(P(1,13),o)],[[0,2],[0,4],[0,14],[2,0],[14,0]]);
+eq('fw nolo',[0,4,6,7,9,13].map(t=>fwpts(Z(t),o)),[[7,0],[3,0],[1,0],[0,1],[0,3],[0,7]]);
+for(let t=0;t<14;t++){const a=fwpts(Z(t),o),own=Math.min(t,13-t);eq('fw nolo is 7 minus own tricks '+t,a[0]+a[1],7-own);for(let w=0;w<4;w++){const p=fwpts(P(w,t),o),m=fwpts(P((w+1)%4,13-t),o);eq('fw one pair scores',p.filter(x=>x>0).length,1);eq('fw mirrored',p,[m[1],m[0]])}}
+eq('fw variants',[fwpts(P(0,5),{one:1}),fwpts(Z(4),{minus:1}),fwpts(Z(7),{minus:1}),fwpts(P(0,5),{minus:1})],[[0,2],[0,-3],[-1,0],[0,4]]);
+eq('fw who leads: right of red, else left of dealer',[0,1,2,3].map(w=>fwlead(P(w,7),0,o)).concat([0,1,2,3].map(g=>fwlead(Z(7),g,o)),fwlead(P(2,7),3,{left:1})),[3,0,1,2,1,2,3,0,0]);
+eq('fw 12 is not enough',fwsum([P(0,13),P(0,11)],o),{t:[12,0],w:-1});eq('fw 13 wins',fwsum([P(0,13),P(0,12)],o),{t:[13,0],w:0});eq('fw first to 13 stays winner',fwsum([P(0,0),P(1,13)],o),{t:[14,14],w:1});
+eq('fw four deals',[fwsum([P(0,0),P(0,7),P(0,7)],{four:1}).w,fwsum([P(0,0),P(0,7),P(0,7),Z(6)],{four:1}),fwsum([P(0,7),P(1,6),Z(6),Z(7)],{four:1})],[-1,{t:[3,14],w:1},{t:[2,2],w:2}])}
 console.log('fel',bad);process.exit(bad?1:0)

@@ -137,3 +137,8 @@ function hxlook(b,p,g,d,w){var M=hxall(b,p,g),c0=hxcost(b,p,g),r=c0,L=M.map(func
 function hxbest(b,S,p,lv,R,l){b=b.slice();var g=(S[p]+3)%6,M=hxall(b,p,g,lv?0:2),o=[],best=1e9,n=hxin(b,p,g);if(!M.length)return null;if(!lv&&n<6&&R(6)===0){var fw=M.filter(function(m){return HXD[g][m.t]<HXD[g][m.f]});if(fw.length)return fw[R(fw.length)]}
 M.forEach(function(m){b[m.f]=0;b[m.t]=p+1;m.c=hxcost(b,p,g)+(l&&l[0]===m.t&&l[1]===m.f?3:0)+(lv?R(100)/1e3:R(100)/40);b[m.t]=0;b[m.f]=p+1});M.sort(function(x,y){return x.c-y.c});if(!lv||M[0].c<-500)return M[0];
 M.slice(0,18).forEach(function(m){b[m.f]=0;b[m.t]=p+1;var c=.5*m.c+.5*hxlook(b,p,g,n>6?2:1,n>6?10:20);S.forEach(function(s,q){var h=(s+3)%6,e;if(q===p)return;e=HXC[h].filter(function(i){return !b[i]});if(e.length<2&&hxin(b,q,h)&&(!e.length||hxall(b,q,h).some(function(x){return x.t===e[0]&&HXD[h][x.f]>3})))c+=60});b[m.t]=0;b[m.f]=p+1;if(c<best){best=c;o=m}});return o}
+
+/* fyrmanswhist: a deal is {k:0 play or 1 nolo, w:seat 0-3 that showed red, t:tricks for seats 0 and 2}. Options: one (single points against), minus (minus in nolo), four (four deals), left (left of dealer always leads) */
+function fwpts(d,o){var hi=d.t>6?0:1,n=(hi?13-d.t:d.t)-6,r=[0,0];if(!d.k)r[hi]=n*(o.one||d.w%2===hi?1:2);else if(o.minus)r[hi]=-n;else r[1-hi]=n;return r}
+function fwsum(r,o){var t=[0,0],w=-1;r.forEach(function(d,i){var p=fwpts(d,o);t[0]+=p[0];t[1]+=p[1];if(w<0)w=o.four?(i===3?(t[0]===t[1]?2:t[0]>t[1]?0:1):-1):t[0]>12?0:t[1]>12?1:-1});return{t:t,w:w}}
+function fwlead(d,g,o){return d.k||o.left?(g+1)%4:(d.w+3)%4}

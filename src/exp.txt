@@ -812,6 +812,16 @@ Whoever has the lowest card in hand, usually a 3, starts and must play it. If ti
 ## Krypkasino
 Turned around: take as **few** points as possible. A tabbe costs you 5 penalty points, and the player before you gets −5.
 
+# Fyrmanswhist
+## Four deals
+Instead of playing to 13, everyone deals **once**. The pair with most points after 4 deals wins. The score sheet follows what you tick here.
+## Single points against
+The other pair gets only **1 point** per trick over 6 when the pair that showed red loses, instead of 2.
+## Left of the dealer always leads
+The player left of the dealer leads first in **play** too, not only in nolo.
+## Minus points in nolo
+The pair with fewest tricks scores nothing. Instead, the pair with most tricks **loses** 1 point for each trick over 6. Known from Minnesota whist, a close relative.
+
 # Gin rummy
 ## Oklahoma
 The first card turned up sets the **knock limit**: 10 for face cards, otherwise its value. Often played to 150.
