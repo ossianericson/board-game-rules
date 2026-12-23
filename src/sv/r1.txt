@@ -1,0 +1,386 @@
+# Agricola|1–5 spelare · 30 min per spelare · originalutgåvan
+## I korthet
+Bygg den mest mångsidiga gården på **14 rundor**. Varje runda placerar du familjemedlemmar på handlingsrutor, en per ruta. Sex skördar tvingar dig att mata familjen. Flest poäng vinner.
+## Förberedelser
+- Varje spelare: gårdsplan med trähus på 2 rum, 2 familjemedlemmar, 15 staket, 4 stall.
+- Startspelaren får **2 mat**, alla andra **3 mat**.
+- Dela ut 7 yrken (occupations) och 7 små förbättringar (minor improvements) till varje spelare. Hoppa över i familjespelet.
+- Lägg fram de 10 stora förbättringarna. Stapla rundkorten efter etapp, etapp 1 överst.
+- Lägg fram de extra handlingskorten för ert spelarantal (inga med 1–2 spelare).
+## Varje runda
+1. **Vänd upp** nästa rundkort. Handlingen finns kvar resten av spelet.
+2. **Fyll på:** lägg varor på alla rutor som samlar på hög, ovanpå det som redan ligger där.
+3. **Arbeta:** startspelaren börjar. Turas om att placera en familjemedlem och utför handlingen direkt. En ruta rymmer en person.
+4. **Gå hem.** Efter runda 4, 7, 9, 11, 13 och 14 är det skörd.
+## Fasta handlingsrutor
+- Bygg rum och/eller stall.
+- Bli startspelare, och du får spela 1 liten förbättring.
+- Ta 1 säd.
+- Plöj 1 åker.
+- Spela 1 yrke. Ditt första är gratis, senare kostar 1 mat (kolla kortet för ert spelarantal).
+- Daglönare: ta 2 mat.
+- Samlar på hög: 3 trä, 1 lera, 1 vass, 1 mat (fiske).
+## Rundkort per etapp
+| Etapp | Rundor | Handlingar som dyker upp
+| 1 | 1–4 | Så och/eller baka; får; bygg staket; stor eller liten förbättring
+| 2 | 5–7 | Utöka familjen, sedan en liten förbättring; renovera, sedan en förbättring; sten
+| 3 | 8–9 | Grönsak; vildsvin
+| 4 | 10–11 | Nötboskap; en andra stenruta
+| 5 | 12–13 | Plöj och/eller så; utöka familjen utan att behöva rum
+| 6 | 14 | Renovera, bygg sedan staket
+## Byggen och kostnader
+| Bygg | Kostnad
+| Nytt rum | 5 av husets material + 2 vass
+| Stall | 2 trä (max 4)
+| Staket | 1 trä styck (max 15)
+| Renovera hela huset | 1 nytt material per rum + 1 vass
+- Renovering går trä → lera → sten. Du kan inte hoppa över ett steg.
+- Nya rum måste ligga intill huset. Nya åkrar måste ligga intill befintliga.
+- Hagar måste vara helt inhägnade och hänga ihop med varandra. Även gårdens ytterkant behöver staket.
+## Utöka familjen
+- Kräver fler rum än personer, utom på rutan i etapp 5. Högst 5 personer.
+- Den nyfödda arbetar från nästa runda. Den äter bara 1 mat om den föds i en skörderunda.
+## Grödor
+- Så säd: lägg 1 på en tom åker och lägg till 2 från förrådet (totalt 3).
+- Så grönsak: lägg 1 på en tom åker och lägg till 1 (totalt 2).
+## Hålla djur
+- En hage rymmer **2 djur per ruta**, alla av samma sort. Varje stall i hagen dubblar hela hagens plats.
+- Ett stall utan staket rymmer 1 djur. Huset rymmer 1 husdjur.
+- Djur du inte har plats för måste tillagas direkt eller släppas fria.
+## Skörd
+1. **Åker:** ta 1 gröda från varje sådd åker.
+2. **Mata:** 2 mat per person, 1 för en nyfödd. Rå säd och grönsaker räknas som 1 mat styck. Ta ett **tiggarkort (−3 poäng)** för varje mat som saknas.
+3. **Föröka:** med minst 2 av en sort får du exakt 1 till, om du har plats. Du får inte tillaga den nyfödda direkt.
+## Stora förbättringar
+- **Öppen spis, Fireplace (×2)** (1 poäng). Kostnad: 2 eller 3 lera. När som helst: grönsak 2, får 2, vildsvin 2, nöt 3 mat. Baka: säd 2 styck.
+- **Köksspis, Cooking hearth (×2)** (1 poäng). Kostnad: 4 eller 5 lera, eller lämna tillbaka en Fireplace. När som helst: grönsak 3, får 2, vildsvin 3, nöt 4. Baka: säd 3 styck.
+- **Lerugn, Clay oven** (2 poäng). Kostnad: 3 lera, 1 sten. Baka 1 säd till 5 mat. Baka en gång när den byggs.
+- **Stenugn, Stone oven** (3 poäng). Kostnad: 1 lera, 3 sten. Baka upp till 2 säd till 4 mat styck. Baka en gång när den byggs.
+- **Snickeri, Joinery** (2 poäng). Kostnad: 2 trä, 2 sten. Skörd: 1 trä → 2 mat. Slutet: 3/5/7 trä = 1/2/3 p.
+- **Krukmakeri, Pottery** (2 poäng). Kostnad: 2 lera, 2 sten. Skörd: 1 lera → 2 mat. Slutet: 3/5/7 lera = 1/2/3 p.
+- **Korgmakare, Basketmaker** (2 poäng). Kostnad: 2 vass, 2 sten. Skörd: 1 vass → 3 mat. Slutet: 2/4/5 vass = 1/2/3 p.
+- **Brunn, Well** (4 poäng). Kostnad: 1 trä, 3 sten. 1 mat i var och en av de 5 följande rundorna.
+## Poäng
+| Sak | −1 | 1 | 2 | 3 | 4
+| Åkrar | 0–1 | 2 | 3 | 4 | 5+
+| Hagar | 0 | 1 | 2 | 3 | 4+
+| Säd | 0 | 1–3 | 4–5 | 6–7 | 8+
+| Grönsaker | 0 | 1 | 2 | 3 | 4+
+| Får | 0 | 1–3 | 4–5 | 6–7 | 8+
+| Vildsvin | 0 | 1–2 | 3–4 | 5–6 | 7+
+| Nötboskap | 0 | 1 | 2–3 | 4–5 | 6+
+- Oanvänd ruta på gården: −1 styck. Inhägnat stall: 1 styck.
+- Lerrum: 1. Stenrum: 2. Familjemedlem: 3.
+- Lägg till poäng och bonusar från kort. Vid lika delar man på segern.
+## Planera
+- Vet var maten till nästa skörd kommer ifrån innan du gör något annat.
+- Ett extra rum och sedan en större familj är oftast den bästa tidiga satsningen.
+- Lite av allt slår mycket av en sak: varje tom kategori kostar poäng.
+
+# Ark Nova|1–4 spelare · 90–150 min
+## I korthet
+Bygg en djurpark med fem handlingskort vars **styrka är deras plats, 1 till 5**. Markörerna för attraktion (appeal) och naturvård (conservation) börjar i var sin ände av samma spår. När någons markörer möts tar spelet slut.
+## Förberedelser
+- Ställ pausmarkören på startrutan för ert spelarantal. Lägg 6 kort i displayen.
+- Lägg fram 3 grundprojekt för naturvård (4 med fyra spelare). Lägg fram 5 partnerzoon och 3 universitet.
+- Varje spelare: en parkkarta, **25 pengar**, 7 spelarmarkörer, 4 medarbetare varav 1 är aktiv.
+- Attraktion börjar på 0 / 1 / 2 / 3 i turordning.
+- Dra 2 slutpoängskort och håll dem hemliga. Dra 8 zookort och **behåll 4**.
+- Handlingskort: Animals ligger på plats 1. Lägg de andra fyra slumpvis.
+## Din tur
+1. Välj ett handlingskort. Styrkan X är platsens nummer, plus 1 för varje X-markör du betalar.
+2. Utför handlingen.
+3. Flytta kortet till plats 1 och skjut korten före det ett steg åt höger.
+- Eller ta **1 X-markör** i stället: kortet du valde flyttas ändå till plats 1. Du får ha högst 5.
+## Handlingen Cards
+- Flytta pausmarkören **2 steg**, dra sedan från leken så många kort som din styrka visar.
+- **Snap:** med styrka 5 får du i stället ta valfritt kort i displayen.
+- **Sida II:** du får även dra från displayen inom ditt ryktesområde, och göra snap från styrka 3.
+## Handlingen Build
+- Bygg **en** byggnad med storlek upp till X. Kostnad: **2 pengar per ruta**.
+- Din första byggnad ska ligga vid kartans kant. Senare ska ligga intill något du redan byggt.
+- Du får inte bygga på sten eller vatten utan rätt uppgradering eller effekt.
+- Kiosker måste ligga minst 3 rutor isär. En paviljong ger 1 attraktion.
+- **Sida II:** bygg flera olika byggnader med total storlek upp till X. Ger tillgång till stora fågelvoljären och reptilhuset.
+- Har du täckt alla byggbara rutor får du 7 attraktion.
+## Handlingen Animals
+- Spela så många djur från handen som din styrka visar.
+- Varje djur behöver ett tomt hägn som är stort nog, intill sten eller vatten om det krävs, samt de symboler eller partnerzoon som anges.
+- Betala kostnaden, minus **3 per matchande partnerzoo**. Vänd hägnet till upptaget och ta bonusarna.
+- **Sida II:** spela även från displayen inom ryktesområdet mot kostnaden för mappens nummer. Med styrka 5 får du först 1 rykte.
+## Handlingen Association
+| Styrka | Uppgift
+| 2 | Få 2 rykte
+| 3 | Ta ett partnerzoo (det tredje och fjärde kräver sida II)
+| 4 | Ta ett universitet
+| 5 | Stöd ett naturvårdsprojekt
+- Varje uppgift kräver en aktiv medarbetare. Att upprepa en uppgift före nästa paus kräver **2 medarbetare**.
+- Du kan bara stödja varje projekt en gång.
+- **Sida II:** gör flera olika uppgifter med total styrka upp till X, plus en donation för 1 naturvårdspoäng.
+## Handlingen Sponsors
+- Spela **en** sponsor med nivå X eller lägre.
+- Eller flytta pausmarkören X steg och ta X pengar.
+- **Sida II:** flera sponsorer med total nivå upp till X+1, även från displayen. Pausalternativet ger dubbelt.
+## Uppgradera handlingskort
+Du vänder ett kort till sida II genom: naturvårdssteg 2, ryktesspåret, ditt andra partnerzoo eller ditt andra universitet. Du behöver sida II av Cards för att komma förbi 9 i rykte.
+## Paus
+Sker i slutet av turen när markören når sista rutan. Den som utlöser pausen tar 1 X-markör.
+1. Släng ner till handgränsen: **3**, eller 5 med rätt universitet.
+2. Ta bort markörer för multiplikator, gift och strypning.
+3. Ta tillbaka medarbetare. Fyll på partnerzoon och universitet.
+4. Släng de två första korten i displayen, skjut fram och fyll på.
+5. Inkomst: pengar för attraktion, kiosker (1 per upptagen byggnad intill), sedan inkomst från kort och karta.
+6. Ställ tillbaka pausmarkören.
+## Belöningar för naturvård
+- **2:** uppgradera ett kort eller aktivera en medarbetare.
+- **5 och 8:** ta 5 pengar eller en bonusbricka.
+- **10:** första gången någon når hit slänger alla ett av sina slutpoängskort.
+## Slut och poäng
+- Utlöses när en spelares två markörer möts eller passerar varandra. Alla andra får **en tur till**. Händer det i en paus får alla en tur till.
+- Räkna slutpoängskort (upp till 4 naturvård styck) och symboler för spelets slut.
+- **Poäng = din attraktion − det lägsta attraktionsvärdet i området där din naturvårdsmarkör står.** Det kan bli negativt.
+- Lika: den som stött flest naturvårdsprojekt vinner.
+## Planera
+- Naturvård är värt mycket mer per steg än attraktion. Sikta tidigt in dina symboler på projekten.
+- Låt ett kort glida till 4 eller 5 innan du använder det. Använd svaga handlingar för att knuffa fram det.
+- Nå 2 naturvård snabbt för den första uppgraderingen.
+
+# Brass: Birmingham|2–4 spelare · 60–120 min
+## I korthet
+Bygg industrier och förbindelser under två epoker, **kanaler och sedan järnväg**. Poäng räknas i slutet av varje. Brickor ger bara poäng när de är **vända**.
+## Förberedelser
+- Ta bort kort och köpmansbrickor som är märkta för fler spelare än ni är.
+- 2 spelare: inga köpmän i Warrington eller Nottingham. 3 spelare: inga i Nottingham.
+- En öl bredvid varje köpman som inte är tom. Kolmarknaden är full utom en ruta för £1. Järnmarknaden är full utom båda rutorna för £1.
+- Varje spelare: **£17**, inkomstmarkören på 10, 8 kort på handen och 1 kort med framsidan ner som början på slänghögen.
+## Rundor och turer
+- Rundor per epok: **8** med 4 spelare, **9** med 3, **10** med 2.
+- Gör **2 handlingar** per tur, men bara 1 i spelets allra första runda.
+- Varje handling, även att passa, kostar **1 kort**. Fyll sedan på till 8 så länge leken räcker.
+- Efter varje runda: den som **gjort av med minst börjar**. Ta sedan inkomst. Ingen inkomst efter sista rundan.
+## Bygga (Build)
+- Spela ett platskort för att bygga på den platsen, även utanför ditt nätverk.
+- Spela ett industrikort för att bygga den industrin i ditt nätverk. Har du inget på brädet får du bygga var som helst.
+- Använd den lägsta nivån av den sorten. Betala pengar, kol och järn.
+- **Kanalepoken: en av dina brickor per plats.** Järnvägsepoken: ingen sådan gräns.
+- Nya kolgruvor som är kopplade till en köpman, och alla nya järnverk, säljer kuber direkt till lediga marknadsrutor, dyrast först.
+- Ett bryggeri har 1 öl i kanalepoken, 2 i järnvägsepoken.
+## Nätverk (Network)
+| Epok | Kostnad för förbindelse
+| Kanal | £3, en per handling
+| Järnväg | £5 + 1 kol, eller två för £15 + 2 kol + 1 öl
+- Förbindelser måste hänga ihop med ditt nätverk. Ölen till dubbel järnväg måste komma från ett bryggeri, inte en köpman.
+## Utveckla (Develop)
+Betala 1 järn per bricka för att ta bort 1 eller 2 brickor av lägsta nivå från din spelplan. Krukmakerier med glödlampa kan inte utvecklas bort.
+## Sälja (Sell)
+- Vänd brickor för bomull, fabrik eller krukmakeri som är kopplade till en köpman som vill ha dem. Använd så mycket öl som visas.
+- En handling kan sälja flera brickor.
+| Köpmannens öl används i | Bonus
+| Gloucester | Utveckla en bricka utan järn
+| Oxford | +2 inkomstrutor
+| Nottingham, Shrewsbury | Segerpoäng som visas
+| Warrington | £5
+## Lån och spaning (Loan, Scout)
+- **Loan:** ta £30 och gå ner 3 inkomst**nivåer**, inte rutor. Du kan inte gå under −10.
+- **Scout:** släng totalt 3 kort, ta ett jokerkort för plats och ett för industri. Inte tillåtet när du redan har en joker.
+## Kol, järn och öl
+| | Krävs koppling? | Ordning
+| Kol | Ja | Närmaste kopplade gruva (gratis), sedan marknaden. Tom marknad: £8
+| Järn | Nej | Valfritt järnverk (gratis), sedan marknaden. Tom marknad: £6
+| Öl | Egen: nej. Motståndares: ja | Vilken som helst, eller köpmannens öl vid försäljning
+- Du får använda andras kol och järn, och måste göra det innan du köper från marknaden.
+- Gruvor, järnverk och bryggerier vänds när sista kuben eller tunnan försvinner. Ägarens inkomst ökar.
+## Bygga över
+- Ersätt din egen bricka med en högre nivå av samma industri.
+- Ersätt en motståndares bara för kol eller järn, och bara när varan är helt slut på både bräde och marknad.
+## När pengarna tar slut
+Kan du inte betala negativ inkomst säljer du brickor för halva kostnaden, avrundat nedåt. Därefter förlorar du 1 poäng per £1 du fortfarande är skyldig.
+## Slutet av en epok
+1. Förbindelser: 1 poäng per förbindelsesymbol på varje plats intill, ta sedan bort dem.
+2. Vända industrier ger sina poäng. Ovända ger inget.
+3. Bara efter kanalepoken: ta bort brickor av **nivå 1**, fyll på köpmännens öl, blanda alla slängda kort och dela ut nya händer med 8.
+- Lika: högst inkomst, sedan mest pengar.
+## Planera
+- Brickor av nivå 2+ som vänds i kanalepoken ger poäng **två gånger**.
+- Lån är normalt. Ta dem tidigt, när inkomsten är lätt att bygga upp igen.
+- Ölen tar slut. Säkra din innan du planerar en stor försäljning.
+
+# Carcassonne|2–5 spelare · 35–45 min
+## I korthet
+Lägg en bricka varje tur i ett gemensamt landskap och ta vägar, städer, kloster och fält med dina meeplar. Du har få, och de flesta kommer bara tillbaka när det de står på är färdigt.
+Det här följer dagens regler. Äldre utgåvor skiljer sig, se sista avsnittet.
+## Förberedelser
+- Lägg ut startbrickan (mörkare baksida). Blanda resten med framsidan ner.
+- Varje spelare tar 8 meeplar: **7 i förrådet**, 1 på poängspåret på 0.
+- Utse en startspelare.
+## Din tur
+1. **Lägg en bricka.** Dra en och foga in den i landskapet. Alla kanter som möts måste stämma: väg mot väg, stad mot stad, fält mot fält. Passar den ingenstans läggs den i lådan och du drar en ny.
+2. **Placera en meeple** om du vill: en, på brickan du just lade.
+3. **Räkna poäng** för allt som brickan gjorde färdigt, vem som än äger det. De meeplarna går hem.
+## Placera meeplar
+- Välj en sak på brickan: väg, stad, kloster eller fält.
+- Du kan inte ta något där det redan står en meeple någonstans, varken din eller någon annans.
+- Skilda delar kan **växa ihop senare**, så flera meeplar kan hamna i samma.
+- Du får inte ta tillbaka en meeple frivilligt.
+- Du placerar före poängräkningen. Därför kan du ta något du just gjort färdigt och få tillbaka meeplen direkt.
+## Poäng
+En väg är färdig när båda ändarna är stängda, en stad när muren är hel utan luckor, ett kloster när 8 brickor ligger runt det.
+| Del | Färdig | Ofärdig vid slutet
+| Väg | 1 per bricka | 1 per bricka
+| Stad | 2 per bricka + 2 per sköld | 1 per bricka + 1 per sköld
+| Kloster | 9 | 1 + 1 per bricka runt om
+| Fält | – | 3 per färdig stad som gränsar till det
+- **Flest meeplar** tar alla poäng. Vid lika får alla som delar ledningen **fulla** poäng.
+## Bönder
+- Lägg en bonde ner på ett fält. Den ligger kvar till spelets slut.
+- Vägar, städer och floder skiljer fält åt.
+- I slutet får den med flest bönder i ett fält **3 poäng per färdig stad** som gränsar till det.
+- En stad kan räknas för flera fält.
+- Första partiet? Hoppa över bönderna.
+## Slut
+Spelet slutar efter turen då sista brickan läggs. Räkna ofärdiga delar och fält. Flest poäng vinner.
+## Äldre utgåvor
+- I tidiga regler gav en färdig stad på **två brickor** bara 1 poäng per bricka och sköld.
+- Bönder räknades också annorlunda i de första två versionerna.
+- Kom överens om en version innan ni börjar. Den nuvarande är enklast.
+## Planera
+- Ha alltid minst en meeple kvar. Att få slut gör ondare än en liten poäng hjälper.
+- Vill du dela en stor stad börjar du en egen bit i närheten och bygger ihop dem.
+- Se till att rivalernas delar kräver sällsynta brickor, så sitter deras meeplar fast.
+- En tidig bonde i ett centralt fält kan vara värd mycket. Tre är oftast för många.
+
+# Conan|2–5 spelare · 60–90 min · Monolith
+## I korthet
+En Overlord mot 1–4 hjältar i ett scenario med eget mål och egen tidsgräns. Allt drivs av **energistenar**. Skador tar dina stenar, så skadade hjältar orkar mindre.
+## Förberedelser
+- Välj ett scenario. Det bestämmer karta, hjältar, fiender, stenar och vem som börjar.
+- Hjältarna delar upp blå stenar mellan reserv och trötthet enligt scenariot och tar sina kort.
+- Overlord fyller Book of Skelos: röda stenar, återhämtningsvärde och enhetsbrickor i floden i scenariots ordning.
+- Turmarkören på 0. Sidorna turas om tills någon når sitt mål.
+## Hjältarnas tur
+1. **Start:** stenar du använde under Overlords tur går till trötthet.
+2. **Hållning:** välj aggressiv eller försiktig och återhämta stenar.
+3. **Handling:** aggressiva hjältar agerar i valfri ordning och får varva med varandra.
+4. **Slut:** alla använda stenar går till trötthet.
+| Hållning | Stenar tillbaka | Du får
+| Aggressiv | 2 | Göra allt
+| Försiktig | 5 | Bara försvara och slå om
+Återhämta 1 till om en hjälte har dött, 2 till om två eller fler har dött.
+## Hjältarnas handlingar
+- Lägg stenar på en handling, aldrig fler än dess **ansträngningsgräns** per tur.
+- Slå en tärning i handlingens färg per sten, plus vapnets tärningar. Räkna symboler.
+- **Slå om:** 1 sten per tärning. Tärningar med pilsymbol får ett gratis omslag.
+- Tärningar från svagast till starkast: gul, orange, röd.
+## Förflyttning
+- Aggressiva hjältar får sin grundförflyttning gratis. Extra steg kostar 1 sten styck.
+- Att passera en gräns kostar 1 steg, plus terräng.
+- Gör du något annat än att flytta förlorar du **resten av grundförflyttningen**.
+- **Hoppa:** 2 steg, slå sedan den hopptärning som visas för målet.
+## Hindras av fiender
+Gäller när fienderna i ditt område är lika många som eller fler än din sida.
+- Att lämna kostar 1 extra steg per fiende som inte motsvaras av en vän.
+- Avståndsattacker och svåra moment tappar 1 symbol per sådan fiende.
+- Närstrid, försvar, omslag och trollformler påverkas inte.
+## Anfall och försvar
+- **Närstrid:** mål i ditt område. Obeväpnade anfall tappar 2.
+- **Avstånd:** kräver fri sikt. Väggar blockerar, figurer gör det inte. Att skjuta nedåt från högre höjd ger en gul tärning.
+- **Områdesattack:** slå en gång och låt det gälla alla i området, även vänner.
+- **Försvar (guard):** när du sett anfallet får du lägga stenar på försvar. Vapen och sköldar kan parera närstrid. Bara sköldar eller att ducka hjälper mot avstånds- och områdesattacker.
+- **Rustning** är gratis mot varje anfall, men säg till om försvar först.
+- Skada = anfall − försvar.
+## Skador och död
+- Varje skada flyttar 1 sten till skadezonen: först från trötthet, sedan handlingsrutor, sist reserven.
+- När alla stenar är skadade dör hjälten och tappar allt.
+- Hantlangare har 1 liv. Ledare och monster har fler, enligt scenariot.
+## Föremål
+- Plocka upp, ge eller ta: enkelt moment, 1 sten, inget slag.
+- Kistor, lås och liknande: svårt moment. Slå minst svårigheten. Kistor är oftast 2.
+- Kasta: belastning 3 eller mindre, svårigheten är avståndet. Att släppa är gratis.
+- För tung belastning begränsar förflyttning och stänger av färdigheter.
+## Trollformler
+Betala stenar lika med kostnaden och lägg dem på formelkortet. Reaktionsformler får användas när som helst.
+## Overlords tur
+1. **Återhämtning:** använda stenar går till trötthet, ta sedan tillbaka stenar lika med återhämtningsvärdet.
+2. Flytta fram turmarkören.
+3. **Aktivera upp till 2 brickor.** Betala kostnaden ovanför brickan, 1 till 8 från vänster till höger. Brickan flyttas sedan sist i floden.
+4. Använda stenar går till trötthet.
+- Varje enhet på brickan flyttar sin grundförflyttning och anfaller en gång. Anfallet avslutar resten av grundförflyttningen.
+- Stenar kan också köpa extra förflyttning (1 steg styck, högst enhetens grundvärde), försvar (1 gul tärning styck) och omslag (1 tärning styck).
+- Samma bricka kan användas två gånger mot sin nya, högre kostnad.
+- När alla enheter på en bricka är döda vänds den och flyttas sist. Betala 2 stenar permanent för att ta bort den.
+- Förstärkningspoäng från händelsebrickor tar tillbaka döda figurer till angiven kostnad.
+## Planera
+- Hjältar: läs målet och turgränsen först. Det handlar sällan om att döda.
+- Spara några stenar till försvar. Bli försiktig innan du är tom, inte efter.
+- Overlord: billiga brickor till vänster varje tur slår en dyr bricka.
+
+# Concordia|2–5 spelare · 90 min
+## I korthet
+Spela ett kort per tur: flytta kolonister, bygg hus, producera, handla och köp fler kort. Korten är också din **poängräkning**, så varje kort du köper är värt poäng i slutet.
+## Förberedelser
+- Bräde: Imperium för 3–5 spelare, Italia för 2–4.
+- Lägg en slumpad stadsbricka på varje stad med rätt bokstav. Varje provins bonusmarkör visar den **mest värdefulla** varan som görs där.
+- Kort till salu: använd lekarna från I upp till ert spelarantal, med I överst. Fyll de 7 platserna.
+- Varje spelare: 7 startkort, 15 hus, 6 kolonister. Ställ 1 land- och 1 sjökolonist i Roma och 4 i förrådet.
+- Startvaror: 2 mat, 1 tegel, 1 verktyg, 1 vin, 1 tyg.
+- Pengar: första spelaren 5 sestertier, varje följande spelare 1 mer.
+- Den **sista** spelaren tar Praefectus Magnus.
+## Din tur
+Spela **ett kort** från handen och gör det som står. Spelade kort ligger kvar i din hög tills du spelar en Tribune.
+## Korten
+| Kort | Handling
+| Tribune | Ta tillbaka alla spelade kort. Få 1 sestertie för varje kort utöver det tredje, Tribune inräknad. Sedan får du ställa 1 kolonist i Roma för 1 mat + 1 verktyg
+| Architect | Flytta kolonister, bygg sedan hus
+| Prefect | Producera i en provins, eller ta in mynt
+| Mercator | Få 3 sestertier (5 på köpta kort), handla sedan med upp till **2 sorters** varor
+| Colonist | Ställ ut kolonister för 1 mat + 1 verktyg styck, i Roma eller städer där du har hus. Eller få 5 sestertier + 1 per kolonist på brädet
+| Diplomat | Kopiera det översta kortet i en annan spelares hög, men inte en Diplomat eller Tribune
+| Senator | Köp upp till 2 kort
+| Consul | Köp 1 kort, utan extrakostnaden under det
+| Specialist | Varje hus du har i den sortens stad ger 1 vara
+Du börjar med 2 Prefect och en vardera av Tribune, Architect, Mercator, Diplomat och Senator.
+## Architect i detalj
+- Steg att fördela: **lika många som dina kolonister på brädet**.
+- Landkolonister använder bruna linjer, sjökolonister blå. Att gå från en stad ut på en linje är 1 steg.
+- Du får passera en upptagen linje men inte stanna på den.
+- Bygg sedan i valfria städer intill dina kolonister. Ett hus per spelare i varje stad. Aldrig i Roma.
+| Stad | Varor | Mynt
+| Tegel | 1 mat | 1
+| Mat | 1 tegel + 1 mat | 2
+| Verktyg | 1 tegel + 1 verktyg | 3
+| Vin | 1 tegel + 1 vin | 4
+| Tyg | 1 tegel + 1 tyg | 5
+**Mynt × antal hus** i staden när ditt är byggt. Varukostnaden ökar aldrig.
+## Prefect i detalj
+- **Producera:** välj en provins vars markör visar varor. Ta 1 av varan som visas och vänd markören till mynt. **Alla** hus i provinsen, vems de än är, ger 1 av stadens vara.
+- **Ta in mynt:** ta alla mynt på vända markörer och vänd sedan tillbaka dem.
+- **Praefectus Magnus:** producerar du när du har det måste du använda det. Bonusvaran dubblas till 2. Lämna det sedan till spelaren till **höger**.
+## Handel och lager
+| Tegel | Mat | Verktyg | Vin | Tyg
+~
+- Köp- och säljpris är samma.
+- 12 lagerplatser. Varje kolonist hemma tar en, så skickar du ut dem får du plats.
+- Du får inte slänga varor för att få plats. Varor du inte kan lagra går förlorade.
+## Köpa kort
+- Betala varorna i kortets röda fält, plus dem som visas under platsen. Ett **?** är valfri vara.
+- Skjut korten åt vänster och fyll på efter din handling.
+- Nya kort tas direkt upp på handen.
+## Slut
+- Spelet tar slut när någon bygger sitt **15:e hus** eller köper det **sista kortet**.
+- Den spelaren tar Concordia-kortet, **7 poäng**. Alla andra har en tur till.
+## Slutpoäng
+Varje kort tillhör en gud. Räkna ut vad guden ger och multiplicera med **hur många kort** av den guden du har.
+| Gud | Varje kort ger
+| Vesta | 1 per 10 sestertier, varor räknas till handelspris
+| Jupiter | 1 per hus utanför tegelstäder
+| Saturnus | 1 per provins där du har hus
+| Mercurius | 2 per varusort du producerar (max 10)
+| Mars | 2 per kolonist på brädet (max 12)
+| Minerva | Per hus i kortets sorts stad: tegel, mat och verktyg 3, vin 4, tyg 5
+Lika: den som har Praefectus Magnus, eller som skulle få det härnäst.
+Första partiet? Gör en provräkning första gången varje spelare spelar Tribune, och nollställ sedan.
+## Planera
+- Välj två eller tre gudar tidigt och köp kort för dem. Anpassa sedan brädet efter det.
+- Bygg billiga städer först, i många provinser, innan andra höjer priset.
+- Fler kolonister ger fler steg och mer lager. En tidig lönar sig hela spelet.
+- Spela Tribune när handen är nästan tom, inte efter tre kort.

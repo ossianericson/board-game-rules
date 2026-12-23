@@ -1,0 +1,40 @@
+/* play here: full-screen games */
+var PG={},PST=load('play',{}),PSE=load('playSets',{}),pv=d.createElement('div'),PC=null,ptok=0,pY=0,ppush=false;
+if(!PST||typeof PST!=='object')PST={};if(!PSE||typeof PSE!=='object')PSE={};
+pv.id='pv';pv.hidden=true;pv.setAttribute('role','dialog');pv.setAttribute('aria-modal','true');d.body.appendChild(pv);
+function pq(s){return pv.querySelector(s)}function pqa(s){return [].slice.call(pv.querySelectorAll(s))}
+function psave(s){if(s)PST[PC.id]=s;else delete PST[PC.id];save('play',PST)}
+function later(ms,f){var k=ptok;setTimeout(function(){if(k===ptok&&PC)f()},ms)}
+function pbtn(id,t,c){return '<button type="button" id="'+id+'" class="'+(c||'')+'">'+t+'</button>'}
+function playOpen(id){var g=PG[id];if(!g)return;PC={id:id,g:g};ptok++;pY=scrollY;pv.hidden=false;pv.lang=H.lang;pv.style.setProperty('--fe',g.fe);pv.setAttribute('aria-label',g.n[L()]);H.classList.add('playing');
+pv.innerHTML='<header>'+pbtn('px','‹ '+X('Back','Tillbaka'))+'<b>'+g.n[L()]+'</b>'+pbtn('pn',X('New','Nytt'))+'</header><div id="pm" aria-live="polite"></div><div id="pb"></div><div id="pf"></div><div id="pp" hidden></div>';
+pq('#px').onclick=function(){if(ppush)history.back();else playClose()};pq('#pn').onclick=function(){psetup(true)};
+try{history.pushState({play:id},'');ppush=true}catch(e){ppush=false}
+var s=PST[id],ok=false;if(s)try{ok=g.resume(cp(s))!==false}catch(e){ok=false}if(!ok){psave(null);if(g.quick)g.start(pset());else psetup(false)}pq('#px').focus({preventScroll:true})}
+function playClose(){if(!PC)return;ptok++;PC=null;pv.hidden=true;pv.innerHTML='';H.classList.remove('playing');ppush=false;scrollTo(0,pY)}
+addEventListener('popstate',function(){if(PC)playClose()});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&PC){if(!pq('#pp').hidden&&pq('#pno'))pq('#pno').click();else pq('#px').click()}});
+addEventListener('resize',function(){if(PC&&PC.g.layout)PC.g.layout()});
+d.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-play]');if(b)playOpen(b.getAttribute('data-play'))});
+function msg(t){var m=pq('#pm');if(m&&m.innerHTML!==t)m.innerHTML=t}
+function ppanel(h){var p=pq('#pp');p.innerHTML='<div class="pc">'+h+'</div>';p.hidden=false;p.scrollTop=0;return p}
+function ppoff(){var p=pq('#pp');if(p){p.hidden=true;p.innerHTML=''}}
+function pend(t,s,a,f){var p=ppanel('<h3>'+t+'</h3>'+(s||'')+pbtn('pag',a||X('Play again','Spela igen'),'go')+pbtn('pno',X('Look at the table','Titta på bordet'),'go2'));pq('#pag').onclick=function(){ppoff();f()};pq('#pno').onclick=ppoff;pq('#pag').focus({preventScroll:true});return p}
+/* set-up form. o: chips [[id,label,[[value,text]]]], names: number or function, duel */
+function pset(){var o=PC.g.set||{},s=PSE[PC.id]=PSE[PC.id]||{};(o.chips||[]).forEach(function(c){if(!c[2].some(function(v){return v[0]===s[c[0]]}))s[c[0]]=c[3]});return s}
+function pcount(s){var g=PC.g;return g.count?g.count(s):0}
+function pnames(n,cols){var u={},r=[];for(var i=0;i<n;i++){var q=last[i]||{},c=cols?cols[i]:q.c;if(!C[c]||u[c]||STD.indexOf(c)<0)c=STD.filter(function(x){return !u[x]&&(cols||last.every(function(l,j){return j<=i||l.c!==x}))})[0];u[c]=1;r.push({n:(PSE.names||[])[i]!=null?PSE.names[i]:q.n||'',c:c})}return r}
+function psetup(can){var g=PC.g,s=pset(),o=g.set||{};can=can&&!!PST[PC.id];
+function draw(){var n=pcount(s),N=pnames(n,g.cols),h='<h3>'+g.n[L()]+'</h3>';(o.chips||[]).forEach(function(c){if(c[4]&&!c[4](s))return;h+='<p class="ph2">'+c[1][L()]+'</p><div class="chs" data-c="'+c[0]+'">'+c[2].map(function(v,i){return '<button type="button" data-i="'+i+'" aria-pressed="'+(v[0]===s[c[0]])+'">'+(Array.isArray(v[1])?v[1][L()]:v[1])+'</button>'}).join('')+'</div>'});
+if(n)h+='<p class="ph2">'+X('Names (optional)','Namn (valfritt)')+'</p>'+N.map(function(p,i){return '<label class="nm">'+dot(p.c)+'<input type="text" maxlength="16" autocomplete="off" data-n="'+i+'" value="'+esc(p.n)+'" placeholder="'+(g.pn?g.pn[i][L()]:cn(p.c))+'" aria-label="'+X('Name of player ','Namn på spelare ')+(i+1)+'"></label>'}).join('');
+h+=pbtn('pgo',can?X('Start a new game','Starta nytt'):X('Start','Starta'),'go')+(can?pbtn('pno',X('Keep playing','Fortsätt spela'),'go2'):'')+(g.help?'<details class="hlp"'+(can?'':' open')+'><summary>'+X('How to play','Så spelar man')+'</summary>'+g.help[L()]+'</details>':'');ppanel(h);
+pqa('[data-c] button').forEach(function(b){b.onclick=function(){var k=b.parentNode.getAttribute('data-c');s[k]=o.chips.filter(function(c){return c[0]===k})[0][2][+b.getAttribute('data-i')][0];save('playSets',PSE);var i=b.getAttribute('data-i');draw();var e=pq('[data-c="'+k+'"] [data-i="'+i+'"]');if(e)e.focus({preventScroll:true})}});
+pqa('[data-n]').forEach(function(i){i.oninput=function(){PSE.names=PSE.names||last.map(function(p){return p.n});PSE.names[+i.getAttribute('data-n')]=i.value;save('playSets',PSE)}});
+pq('#pgo').onclick=function(){save('playSets',PSE);ppoff();ptok++;g.start(s,pnames(pcount(s),g.cols))};if(pq('#pno'))pq('#pno').onclick=ppoff}draw()}
+function pnm(p,i){return p.cpu?X('Computer','Datorn'):(p.n||'').trim()||(PC.g.pn?PC.g.pn[i][L()]:cn(p.c))}
+var DUEL=[['m',['Opponent','Motståndare'],[['2',['Two players','Två spelare']],['c',['The computer','Datorn']]],'c'],['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Medium','Medel']],[2,['Hard','Svår']]],1,function(s){return s.m==='c'}]];
+function duel(s,N,cols){var P=[{n:N[0].n,c:cols[0]},{n:N[1]?N[1].n:'',c:cols[1]}];if(s.m==='c'){P[1]={n:'',c:cols[1],cpu:1};if(rnd(2))P=[{n:'',c:cols[0],cpu:1},{n:N[0].n,c:cols[1]}]}return P}
+var SU='♠♥♦♣',RK=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+function kf(c){var r=RK[crk(c)],s=SU[csu(c)]+'\uFE0E';if(L()&&crk(c)===10)r='Kn';if(L()&&crk(c)===11)r='D';return '<span class="kt">'+r+'<i>'+s+'</i></span><span class="km">'+s+'</span>'}
+function kname(c){return X(['ace','2','3','4','5','6','7','8','9','10','jack','queen','king'][crk(c)]+' of '+['spades','hearts','diamonds','clubs'][csu(c)],['spader','hjärter','ruter','klöver'][csu(c)]+' '+['ess','2','3','4','5','6','7','8','9','10','knekt','dam','kung'][crk(c)])}
+function deck(){var a=[];for(var i=0;i<52;i++)a.push(i);return mix(a)}

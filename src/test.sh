@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs all tests. Lines with FAIL, "problems [...]" that are not empty, or errors that are not [] need attention.
+cd "$(dirname "$0")/tests" || exit 1
+node test_logic.js || exit 1
+for t in app start score timer dice solo boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done

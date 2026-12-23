@@ -1,0 +1,74 @@
+# Board game rules app
+
+One self-contained web page with condensed rules, table tools and a few playable games, in English and Swedish. Owner: Ossian. He mostly uses it on an iPhone, and writes in Swedish or English.
+
+- Site: https://ossianericson.github.io/board-game-rules/ (GitHub Pages, branch `main`, root folder)
+- `index.html` and `Board game rules.html` are **generated**. Never edit them by hand. Edit `src/` and build.
+
+## Build, test, publish
+
+```
+pip install playwright --break-system-packages && playwright install chromium   # first time only
+python3 src/build.py          # writes ../index.html and "Board game rules.html"
+sh src/test.sh                # logic tests, then browser tests at phone size
+git pull --ff-only && git add -A && git commit && git push origin main
+```
+
+Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-game-rules/deployments`. Browsers can hold the old page for ten minutes. After each release, also send Ossian `Board game rules.html` for use from Drive or Files.
+
+## Files
+
+| File | Contents |
+|---|---|
+| `src/rules.txt` | English rules. `@@ Category`, `# Title\|year\|#color\|players and time\|link`, `## Section`, then `-`, `1.`, `\| table`, plain text |
+| `src/exp.txt` | English expansions and house rules. `# Title`, `## Name` (a trailing `~` marks it "overview") |
+| `src/sv/r1–r4.txt`, `e1–e2.txt` | Swedish. **Same number of lines and the same line types as the English**, checked by `svload.py`. `~` or `~5` copies lines unchanged, `## =` reuses an earlier translation |
+| `src/picker.py` | Data per game: player colors, who starts, fun questions, timer suggestions, the list of playable games, most CSS |
+| `src/play.css` | CSS for the playable games |
+| `src/js/t1_core.js` | Players, colors, saved data, who starts (wheel, fingers, question) |
+| `src/js/t2_timer.js` | Turn timer, time bank, shared timer, the bar at the bottom |
+| `src/js/t3_score.js` | Score sheets per game (`SC`) |
+| `src/js/t4_round.js` | Round helper per game (`RD`) |
+| `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
+| `src/js/t6_dice.js` | Dice per game |
+| `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
+| `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
+
+## Rules for the content
+
+- Write rules in own words, short and plain. Never copy rulebook text.
+- Every text exists in both languages. Names printed on English components stay in English.
+- Check facts against a rulebook. If something is from general knowledge or assumed, tell Ossian.
+- The rules themselves must work without JavaScript, because the iPhone file preview runs none. Tools and games may need it.
+- Everything runs offline in one file. No servers, no outside libraries, no tracking.
+
+## Playable games
+
+Requirements from Ossian: no server, no hidden hands between people on the same phone, saved games, and everything easy to find under "Play here / Spela här" at the top of the front page.
+
+Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in `PLAY` in `picker.py`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
+
+Game in progress: `psave(state)`. Finished: `psave(null)`.
+
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf.
+
+## Traps
+
+- The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
+- `#pk` is the tools panel and exists once. It moves to the game that is open.
+- Keep the Back button reachable when a start panel is open.
+- Playwright: `pg.evaluate("...")` calls the result if it is a function. End with `;0`.
+
+## Known gaps
+
+- Some expansions are marked "overview": only what changes, not every rule.
+- Assumed: Quacks bonus die has 1 point on two sides. Pandemic Hinterlands die has four colors and two blanks.
+- From general knowledge: some player colors (Carcassonne, Dune, Power Grid, Terraforming Mars, Robo Rally robots).
+- Backgammon has no doubling cube in the playable version. The computer looks one turn ahead at most, so only Easy and Normal are offered. `src/tests/tune_backgammon.js` trains its weights by self-play.
+- Not tested by Claude on a real iPhone.
+
+## Next, asked for by Ossian and not built yet
+
+1. **Blackjack:** rules in both languages and a playable game for 1–4 against the dealer. Play chips only.
+2. **Texas hold'em:** the rules exist. Playable for one person against 1–5 computer players, so no hands need hiding. Side pots, blinds that rise.
+3. **Roulette:** rules and a playable single-zero wheel for 1–4 players. Play chips only.

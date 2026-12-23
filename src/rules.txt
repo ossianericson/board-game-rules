@@ -1,0 +1,1727 @@
+@@ Board games
+# Agricola|2007|#8a5a12|1–5 players · 30 min each · original edition|https://ultraboardgames.com/agricola/game-rules.php
+## At a glance
+Build the best-rounded farm in **14 rounds**. Each round you place family members on action spaces, one per space. Six harvests make you feed the family. Most points wins.
+## Setup
+- Each player: farmyard with a 2-room wooden hut, 2 family members, 15 fences, 4 stables.
+- Starting player gets **2 food**, everyone else **3 food**.
+- Deal 7 occupations and 7 minor improvements to each player (skip in the family game).
+- Lay out the 10 major improvements. Stack the round cards by stage, stage 1 on top.
+- Put out the extra action cards for your player count (none with 1–2 players).
+## Each round
+1. **Reveal** the next round card. Its action is available from now on.
+2. **Replenish:** add goods to every accumulating space, on top of what is already there.
+3. **Work:** starting player first, take turns placing one family member and doing that action at once. A space holds one person.
+4. **Return home.** After rounds 4, 7, 9, 11, 13 and 14 there is a harvest.
+## Permanent action spaces
+- Build rooms and/or stables.
+- Become starting player, and you may play 1 minor improvement.
+- Take 1 grain.
+- Plow 1 field.
+- Play 1 occupation. Your first is free, later ones cost 1 food (check the card at your player count).
+- Day laborer: take 2 food.
+- Accumulating: 3 wood, 1 clay, 1 reed, 1 food (fishing).
+## Round cards by stage
+| Stage | Rounds | Actions that appear
+| 1 | 1–4 | Sow and/or bake; sheep; build fences; major or minor improvement
+| 2 | 5–7 | Family growth, then a minor improvement; renovate, then an improvement; stone
+| 3 | 8–9 | Vegetable; wild boar
+| 4 | 10–11 | Cattle; second stone space
+| 5 | 12–13 | Plow and/or sow; family growth without needing room
+| 6 | 14 | Renovate, then build fences
+## Building and costs
+| Build | Cost
+| New room | 5 of your house material + 2 reed
+| Stable | 2 wood (max 4)
+| Fence | 1 wood each (max 15)
+| Renovate whole house | 1 new material per room + 1 reed
+- Renovation goes wood → clay → stone, never skipping a step.
+- New rooms must touch the house. New fields must touch existing fields.
+- Pastures must be fully fenced and connected to each other. Farmyard edges need fences too.
+## Family growth
+- Needs more rooms than people, except on the stage 5 space. Maximum 5 people.
+- The newborn works from the next round. It eats only 1 food if born in the round of a harvest.
+## Crops
+- Sow grain: put 1 on an empty field and add 2 from supply (3 total).
+- Sow vegetable: put 1 on an empty field and add 1 (2 total).
+## Keeping animals
+- A pasture holds **2 animals per space**, all one type. Each stable inside doubles the capacity of that pasture.
+- An unfenced stable holds 1 animal. Your house holds 1 pet.
+- Animals you cannot house must be cooked at once or released.
+## Harvest
+1. **Field:** take 1 crop from every sown field.
+2. **Feed:** 2 food per person, 1 for a newborn. Raw grain or vegetables count as 1 food each. Take a **begging card (−3 points)** for each food you lack.
+3. **Breed:** with at least 2 of a type, gain exactly 1 of it if you have room. You cannot cook the newborn right away.
+## Major improvements
+- **Fireplace (×2)** (1 point). Cost: 2 or 3 clay. Any time: vegetable 2, sheep 2, boar 2, cattle 3 food. Bake: grain 2 each.
+- **Cooking hearth (×2)** (1 point). Cost: 4 or 5 clay, or return a fireplace. Any time: vegetable 3, sheep 2, boar 3, cattle 4. Bake: grain 3 each.
+- **Clay oven** (2 points). Cost: 3 clay, 1 stone. Bake 1 grain for 5 food. Bake once when built.
+- **Stone oven** (3 points). Cost: 1 clay, 3 stone. Bake up to 2 grain for 4 food each. Bake once when built.
+- **Joinery** (2 points). Cost: 2 wood, 2 stone. Harvest: 1 wood → 2 food. End: 3/5/7 wood = 1/2/3 pts.
+- **Pottery** (2 points). Cost: 2 clay, 2 stone. Harvest: 1 clay → 2 food. End: 3/5/7 clay = 1/2/3 pts.
+- **Basketmaker** (2 points). Cost: 2 reed, 2 stone. Harvest: 1 reed → 3 food. End: 2/4/5 reed = 1/2/3 pts.
+- **Well** (4 points). Cost: 1 wood, 3 stone. 1 food in each of the next 5 rounds.
+## Scoring
+| Item | −1 | 1 | 2 | 3 | 4
+| Fields | 0–1 | 2 | 3 | 4 | 5+
+| Pastures | 0 | 1 | 2 | 3 | 4+
+| Grain | 0 | 1–3 | 4–5 | 6–7 | 8+
+| Vegetables | 0 | 1 | 2 | 3 | 4+
+| Sheep | 0 | 1–3 | 4–5 | 6–7 | 8+
+| Wild boar | 0 | 1–2 | 3–4 | 5–6 | 7+
+| Cattle | 0 | 1 | 2–3 | 4–5 | 6+
+- Unused farmyard space: −1 each. Fenced stable: 1 each.
+- Clay room: 1. Stone room: 2. Family member: 3.
+- Add card points and bonuses. Tied players share the win.
+## Plan ahead
+- Know where the food for the next harvest comes from before you do anything else.
+- An extra room, then family growth, is usually the strongest early investment.
+- Having a little of everything beats a lot of one thing: each empty category costs you.
+
+# Ark Nova|2021|#1f6b4a|1–4 players · 90–150 min|https://www.feuerland-spiele.de/fileadmin/game/Arche_Nova/Arche_Nova_Rules_EN_Low_2022_01.pdf
+## At a glance
+Build a zoo with five action cards whose **strength is their position, 1 to 5**. Appeal and conservation counters start at opposite ends of one track. When someone's counters meet, the game ends.
+## Setup
+- Set the break token on the start space for your player count. Deal 6 cards to the display.
+- Show 3 base conservation projects (4 with four players). Stock 5 partner zoos and 3 universities.
+- Each player: a zoo map, **25 money**, 7 player tokens, 4 association workers of which 1 is active.
+- Appeal starts at 0 / 1 / 2 / 3 in turn order.
+- Draw 2 final scoring cards, kept secret. Draw 8 zoo cards and **keep 4**.
+- Action cards: Animals goes in slot 1. Place the other four randomly.
+## Your turn
+1. Choose one action card. Its strength X is its slot number, plus 1 per X-token you spend.
+2. Do the action.
+3. Move that card to slot 1 and slide the cards before it one slot right.
+- Or take **1 X-token** instead: the chosen card still moves to slot 1. You can hold 5.
+## Cards action
+- Move the break token **2 spaces**, then draw from the deck as printed for your strength.
+- **Snap:** at strength 5, take any one display card instead.
+- **Side II:** you may also draw from the display within your reputation range, and snap from strength 3.
+## Build action
+- Build **one** building of size up to X. Cost: **2 money per space**.
+- Your first building touches the map edge. Later ones touch a building you already have.
+- No building on rock or water without the matching upgrade or effect.
+- Kiosks must be at least 3 spaces apart. A pavilion gives 1 appeal.
+- **Side II:** build several different buildings with total size up to X. Unlocks the large bird aviary and reptile house.
+- Covering every buildable space gives 7 appeal.
+## Animals action
+- Play as many animals from hand as printed for your strength.
+- Each needs an empty enclosure that is big enough, next to rock or water if shown, and any listed icons or partner zoo.
+- Pay the cost, minus **3 per matching partner zoo**. Flip the enclosure to occupied and take the bonuses.
+- **Side II:** also play from the display within reputation range, paying the folder number extra. At strength 5, gain 1 reputation first.
+## Association action
+| Strength | Task
+| 2 | Gain 2 reputation
+| 3 | Take a partner zoo (third and fourth need side II)
+| 4 | Take a university
+| 5 | Support a conservation project
+- Each task uses an active worker. Repeating a task before the next break takes **2 workers**.
+- You can support each project only once.
+- **Side II:** do several different tasks with total strength up to X, plus one donation for 1 conservation point.
+## Sponsors action
+- Play **one** sponsor of level X or lower.
+- Or move the break token X spaces and take X money.
+- **Side II:** several sponsors with total level up to X+1, also from the display. The break option pays double.
+## Upgrading action cards
+Flip a card to side II through: conservation space 2, the reputation track, your second partner zoo, or your second university. You need side II of Cards to go past 9 reputation.
+## Break
+Happens at the end of the turn when the token reaches the last space. Whoever triggers it takes 1 X-token.
+1. Discard to your hand limit: **3**, or 5 with the right university.
+2. Remove multiplier, venom and constriction tokens.
+3. Take workers back. Restock partner zoos and universities.
+4. Discard the first two display cards, slide and refill.
+5. Income: appeal money, kiosks (1 per adjacent filled building), then card and map income.
+6. Reset the break token.
+## Conservation rewards
+- **2:** upgrade a card or activate a worker.
+- **5 and 8:** take 5 money or a bonus tile.
+- **10:** the first time anyone gets here, everyone discards one final scoring card.
+## End and scoring
+- Triggered when a player's two counters meet or pass. Everyone else gets **one more turn**. If it happens in a break, everyone does.
+- Score final scoring cards (up to 4 conservation each) and end-of-game icons.
+- **Points = your appeal − the lowest appeal value in the area where your conservation counter stands.** This can be negative.
+- Tie: whoever supported more conservation projects.
+## Plan ahead
+- Conservation is worth far more per step than appeal. Aim your icons at projects early.
+- Let a card slide to 4 or 5 before using it; use weak actions to push it along.
+- Get to 2 conservation quickly for the first upgrade.
+
+# Brass: Birmingham|2018|#5b3a29|2–4 players · 60–120 min|https://rulespal.com/brass-birmingham/rulebook
+## At a glance
+Build industries and links across two eras, **canal then rail**. You score at the end of each. Tiles score only when **flipped**.
+## Setup
+- Remove cards and merchant tiles marked for more players than you have.
+- 2 players: no merchants at Warrington or Nottingham. 3 players: none at Nottingham.
+- One beer beside each non-blank merchant. Coal market full except one £1 space. Iron market full except both £1 spaces.
+- Each player: **£17**, income marker on 10, 8 cards in hand, 1 card face down as the start of the discard pile.
+## Rounds and turns
+- Rounds per era: **8** with 4 players, **9** with 3, **10** with 2.
+- Take **2 actions** per turn, but only 1 in the very first round of the game.
+- Every action, or pass, costs **1 card**. Then refill to 8 while the deck lasts.
+- After each round: whoever **spent least goes first**. Then collect income. No income after the final round.
+## Build
+- Play a location card to build in that place, even outside your network.
+- Play an industry card to build that industry inside your network. With nothing on the board, you may build anywhere.
+- Use the lowest-level tile of that type. Pay money, coal and iron.
+- **Canal era: one of your tiles per location.** Rail era: no such limit.
+- New coal mines connected to a merchant, and all new iron works, sell cubes straight into open market spaces, dearest first.
+- A brewery holds 1 beer in the canal era, 2 in the rail era.
+## Network
+| Era | Link cost
+| Canal | £3, one per action
+| Rail | £5 + 1 coal, or two for £15 + 2 coal + 1 beer
+- Links must connect to your network. The beer for a double rail must come from a brewery, not a merchant.
+## Develop
+Pay 1 iron per tile to remove 1 or 2 lowest-level tiles from your mat. Potteries with a lightbulb cannot be developed.
+## Sell
+- Flip cotton, manufacturer or pottery tiles connected to a merchant that wants them, using the beer shown.
+- One action can sell several tiles.
+| Merchant beer used at | Bonus
+| Gloucester | Develop one tile, no iron
+| Oxford | +2 income spaces
+| Nottingham, Shrewsbury | Victory points shown
+| Warrington | £5
+## Loan and scout
+- **Loan:** take £30 and drop 3 income **levels**, not spaces. You cannot go below −10.
+- **Scout:** discard 3 cards in total, take one wild location and one wild industry. Not allowed while you hold a wild card.
+## Coal, iron and beer
+| | Needs connection? | Order
+| Coal | Yes | Nearest connected mine (free), then market. Empty market: £8
+| Iron | No | Any iron works (free), then market. Empty market: £6
+| Beer | Own: no. Opponent's: yes | Any of these, or merchant beer when selling
+- You can use other players' coal and iron, and must before buying from the market.
+- Mines, iron works and breweries flip when their last cube or barrel goes. The owner's income rises.
+## Overbuilding
+- Replace your own tile with a higher level of the same industry.
+- Replace an opponent's only for coal or iron, and only when none of that resource is left on the board or market.
+## Running short
+If you cannot pay negative income, sell tiles for half their cost, rounded down. After that, lose 1 point per £1 still owed.
+## End of an era
+1. Links: 1 point per link icon in each adjacent location, then remove them.
+2. Flipped industries score their points. Unflipped ones score nothing.
+3. After the canal era only: remove **level 1** tiles, refill merchant beer, shuffle all discards, deal new hands of 8.
+- Tie: higher income, then more money.
+## Plan ahead
+- Level 2+ tiles flipped in the canal era score **twice**.
+- Loans are normal. Take them early, when income is easy to rebuild.
+- Beer runs out. Secure yours before you plan a big sell.
+
+# Carcassonne|2000|#4b6a1e|2–5 players · 35–45 min|https://www.hans-im-glueck.de/wp-content/uploads/2023/06/Carc-Big-Box_Rulebook_EN-komprimiert.pdf-komprimiert_1.pdf
+## At a glance
+Add one tile each turn to a shared landscape and claim its roads, cities, monasteries and fields with your meeples. You have few meeples, and most come back only when what they stand on is finished.
+This follows the current rules. Older printings differ, see the last section.
+## Setup
+- Place the start tile (darker back). Shuffle the rest face down.
+- Each player takes 8 meeples: **7 in supply**, 1 on the score track at 0.
+- Pick a first player.
+## Your turn
+1. **Place a tile.** Draw one and join it to the landscape. Every touching edge must match: road to road, city to city, field to field. If it fits nowhere, put it back in the box and draw another.
+2. **Place a meeple** if you like: one, on the tile you just placed.
+3. **Score** everything this tile completed, whoever owns it. Those meeples go home.
+## Placing meeples
+- Choose one feature of the tile: road, city, monastery or field.
+- You cannot claim a feature that already has a meeple anywhere along it, yours or not.
+- Separate features can **join up later**, so several meeples can end up sharing one.
+- You cannot take a meeple back by choice.
+- You place before scoring, so you can claim a feature you just finished and get the meeple straight back.
+## Scoring
+A road is finished when both ends are closed, a city when it is walled in with no gaps, a monastery when 8 tiles surround it.
+| Feature | Completed | Unfinished at the end
+| Road | 1 per tile | 1 per tile
+| City | 2 per tile + 2 per shield | 1 per tile + 1 per shield
+| Monastery | 9 | 1 + 1 per tile around it
+| Field | – | 3 per completed city touching it
+- **Most meeples** on a feature takes all its points. If tied, each tied player gets **full** points.
+## Farmers
+- Lay a farmer down in a field. It stays there until the end of the game.
+- Roads, cities and rivers separate fields.
+- At the end, the player with most farmers in a field scores **3 points per completed city** touching it.
+- One city can count for several fields.
+- First game? Leave farmers out.
+## End
+The game ends after the turn in which the last tile is placed. Score unfinished features and fields. Most points wins.
+## Older printings
+- In early rules, a finished **two-tile city** scored only 1 point per tile and shield.
+- Farmer scoring was also counted differently in the first two versions.
+- Agree on one version before you start. The current one is simplest.
+## Plan ahead
+- Keep at least one meeple in hand. Running out hurts more than a small feature helps.
+- To take a share of a big city, start a separate piece nearby and join them.
+- Make rivals' features need rare tiles, and their meeples stay stuck.
+- One early farmer in a central field can be worth a lot. Three is usually too many.
+
+# Conan|2016|#8c1f1f|2–5 players · 60–90 min · Monolith|https://goblins.net/files/downloads/CONAN_barbarian_heroesrulebook_US_low.pdf
+## At a glance
+One Overlord against 1–4 heroes in a scenario with its own goal and time limit. Everything runs on **energy gems**. Wounds take your gems, so hurt heroes do less.
+## Setup
+- Pick a scenario. It sets the map, heroes, enemies, gems and who starts.
+- Heroes split blue gems between reserve and fatigue as told, and take their cards.
+- The Overlord fills the Book of Skelos: red gems, recovery value, and unit tiles in the river in scenario order.
+- Turn marker on 0. Sides alternate until one completes its objective.
+## Heroes' turn
+1. **Start:** gems you used on the Overlord's turn go to fatigue.
+2. **Stance:** choose aggressive or cautious and recover gems.
+3. **Action:** aggressive heroes act in any order and can interleave.
+4. **End:** all used gems go to fatigue.
+| Stance | Gems recovered | You may
+| Aggressive | 2 | Do everything
+| Cautious | 5 | Only guard and reroll
+Recover 1 more if one hero has died, 2 more if two or more have.
+## Hero actions
+- Put gems on an action, never more than its **exertion limit** per turn.
+- Roll one die of that action's colour per gem, plus weapon dice. Count symbols.
+- **Reroll:** 1 gem per die. Dice with an arrow icon get one free reroll.
+- Dice from weakest to strongest: yellow, orange, red.
+## Moving
+- Aggressive heroes get their base movement free. Extra points cost 1 gem each.
+- Crossing a border costs 1 point, plus terrain.
+- Doing anything other than moving ends your **remaining base movement**.
+- **Leap:** 2 points, then roll the leap die shown for your target.
+## Hindering
+Applies when enemies in your area equal or outnumber your side.
+- Leaving costs 1 extra point per enemy not matched by a friend.
+- Ranged attacks and complex manipulation lose 1 symbol per unmatched enemy.
+- Melee, guard, rerolls and spells are not affected.
+## Attack and defense
+- **Melee:** target in your area. Unarmed attacks lose 2.
+- **Ranged:** needs line of sight. Walls block it, models do not. Shooting down from higher ground adds a yellow die.
+- **Area attack:** roll once and apply to everyone in the area, friends too.
+- **Guard:** after seeing the attack, spend gems on defense. Weapons and shields can parry melee. Only shields or dodging work against ranged and area attacks.
+- **Armor** is free on every attack, but declare any guard first.
+- Damage = attack − defense.
+## Wounds and death
+- Each damage moves 1 gem to the wound zone: from fatigue first, then action spaces, then reserve.
+- With all gems wounded, the hero dies and drops everything.
+- Minions have 1 life. Leaders and monsters have more, set by the scenario.
+## Objects
+- Pick up, give or take: simple manipulation, 1 gem, no roll.
+- Chests, locks and similar: complex manipulation. Roll at least the difficulty. Chests are usually 2.
+- Throw: encumbrance 3 or less, difficulty equals distance. Dropping is free.
+- Too much encumbrance limits movement and switches off skills.
+## Spells
+Pay gems equal to the cost, onto the spell card. Reaction spells can be cast at any time.
+## Overlord's turn
+1. **Recovery:** used gems go to fatigue, then recover gems equal to the recovery value.
+2. Advance the turn marker.
+3. **Activate up to 2 tiles.** Pay the cost above the tile, 1 to 8 from left to right. The tile then goes to the end of the river.
+4. Used gems go to fatigue.
+- Each unit on the tile moves its base movement and attacks once. Attacking ends its remaining base movement.
+- Gems can also buy extra movement (1 point each, up to the unit's base), guard (1 yellow die each) and rerolls (1 die each).
+- The same tile can go twice, paying its new higher cost.
+- When all units on a tile are dead, flip it and move it to the end. Pay 2 gems permanently to remove it.
+- Reinforcement points from event tiles bring back dead models at their listed cost.
+## Plan ahead
+- Heroes: read the objective and the turn limit first. Killing is rarely the goal.
+- Hold back a few gems for guarding. Go cautious before you are empty, not after.
+- Overlord: cheap tiles on the left every turn beat one expensive tile.
+
+# Concordia|2013|#6f5420|2–5 players · 90 min|https://ultraboardgames.com/concordia/game-rules.php
+## At a glance
+Play one card a turn: move colonists, build houses, produce, trade and buy more cards. Your cards are also your **scoring**, so each one you buy is worth points at the end.
+## Setup
+- Board: Imperium for 3–5 players, Italia for 2–4.
+- Put a random city token on each city with the matching letter. Each province's bonus marker shows the **most valuable** good made there.
+- Cards for sale: use decks I up to your number of players, stacked with I on top. Fill the 7 display spaces.
+- Each player: 7 starting cards, 15 houses, 6 colonists. Put 1 land and 1 sea colonist in Roma and 4 in your storehouse.
+- Starting goods: 2 food, 1 brick, 1 tool, 1 wine, 1 cloth.
+- Money: first player 5 sestertii, each next player 1 more.
+- The **last** player takes the Praefectus Magnus.
+## Your turn
+Play **one card** from hand and do what it says. Played cards stay in your discard pile until you play a Tribune.
+## The cards
+| Card | Action
+| Tribune | Take back all played cards. Get 1 sestertius for each beyond the third, Tribune included. Then you may place 1 colonist in Roma for 1 food + 1 tool
+| Architect | Move colonists, then build houses
+| Prefect | Produce in one province, or collect coins
+| Mercator | Get 3 sestertii (5 on bought ones), then trade up to **2 kinds** of goods
+| Colonist | Place colonists for 1 food + 1 tool each, in Roma or cities with your house. Or get 5 sestertii + 1 per colonist on the board
+| Diplomat | Copy the top card of another player's discard pile, but not a Diplomat or Tribune
+| Senator | Buy up to 2 cards
+| Consul | Buy 1 card, without the extra cost below it
+| Specialist | Each of your houses in that kind of city makes 1 good
+You start with 2 Prefects and one each of Tribune, Architect, Mercator, Diplomat and Senator.
+## Architect in detail
+- Steps to share out: **as many as your colonists on the board**.
+- Land colonists use brown lines, sea colonists blue. Leaving a city onto a line is 1 step.
+- You may pass an occupied line but not stop on it.
+- Then build in any cities next to your colonists. One house per player in each city. Never in Roma.
+| City | Goods | Coins
+| Brick | 1 food | 1
+| Food | 1 brick + 1 food | 2
+| Tool | 1 brick + 1 tool | 3
+| Wine | 1 brick + 1 wine | 4
+| Cloth | 1 brick + 1 cloth | 5
+**Coins × number of houses** in the city after yours is built. The goods never increase.
+## Prefect in detail
+- **Produce:** pick a province whose marker shows goods. Take 1 of the good shown and flip the marker to coins. **Every** house in the province, anyone's, makes 1 of its city's good.
+- **Collect:** take all the coins shown on flipped markers, then flip them back.
+- **Praefectus Magnus:** if you produce while holding it, you must use it. The bonus good is doubled to 2. Then pass it to the player on your **right**.
+## Trade and storage
+| Brick | Food | Tool | Wine | Cloth
+| 3 | 4 | 5 | 6 | 7
+- Buying and selling prices are the same.
+- 12 storage spaces. Each colonist at home takes one, so sending them out makes room.
+- You cannot throw goods away to make room. Goods you cannot store are lost.
+## Buying cards
+- Pay the goods in the card's red field, plus those shown below its space. A **?** is any good.
+- Slide the display left and refill it after your action.
+- New cards go straight to your hand.
+## End
+- The game ends when someone builds their **15th house** or buys the **last card** in the display.
+- That player takes the Concordia card, **7 points**. Everyone else has one more turn.
+## Final scoring
+Each card belongs to a god. Work out what the god gives you, then multiply by **how many cards** of that god you have.
+| God | Each card gives
+| Vesta | 1 per 10 sestertii, goods counted at trade price
+| Jupiter | 1 per house outside brick cities
+| Saturnus | 1 per province with your house
+| Mercurius | 2 per kind of good you produce (max 10)
+| Mars | 2 per colonist on the board (max 12)
+| Minerva | Per house in the card's kind of city: brick, food and tool 3, wine 4, cloth 5
+Tie: whoever holds the Praefectus Magnus, or would get it next.
+First game? Do a trial scoring the first time each player plays a Tribune, then reset to zero.
+## Plan ahead
+- Pick two or three gods early and buy cards for them. Then make the board fit.
+- Build cheap cities first, in many provinces, before others raise the price.
+- More colonists means more steps and more storage. An early one pays off all game.
+- Play the Tribune when your hand is nearly empty, not after three cards.
+
+# Dune: Imperium|2020|#a4510f|1–4 players · 60–120 min|https://www.direwolfdigital.com/assets/dune/DUNE_IMPERIUM_Rules_2020_10_26.pdf
+## At a glance
+Send agents with your cards, then use the rest of your hand to buy better cards and fight. First to **10 victory points** ends the game.
+Playing the standalone Uprising? It has its own entry just below.
+## Setup
+- **Conflict deck,** 10 cards: 1 Conflict I on top, then 5 Conflict II, then 4 Conflict III.
+- 5 cards face up in the Imperium Row. Put the three reserve stacks beside it.
+- Alliance tokens on the four factions. Mentat on its space.
+- Each player: a leader, a 10-card deck, **2 agents** (the third waits beside the board), 3 troops in the garrison, 1 water and a cube at the bottom of each faction track.
+- Score starts at 0, or **1 with four players**.
+## A round
+1. **Start:** reveal a Conflict card. Everyone draws 5 cards.
+2. **Player turns:** go round, one turn each, until everyone has revealed.
+3. **Combat.**
+4. **Makers:** each maker space without an agent gets 1 bonus spice.
+5. **Recall:** check for the end. Take agents home and pass the first player marker left.
+## Agent turn
+1. Play a card and send an agent to a **free** space with one of the card's icons.
+2. Pay the cost first. Then take the effects of the card's agent box and the space, in any order.
+3. On a **combat space** you may send troops to the Conflict: all you recruited this turn, plus up to **2 from your garrison**.
+Cards without an agent icon can only be revealed.
+## Reveal turn
+Do this when you have no agents left, or do not want to use them.
+1. Reveal your remaining hand and take the effects of the reveal boxes.
+2. **Buy cards** with persuasion, from the row or the reserve. They go to your discard pile. What you do not use is lost.
+3. **Set your strength:** 2 per troop in the Conflict + 1 per sword. With no troops there it is 0.
+4. Discard everything you played or revealed. You are done for the round.
+## Combat
+- Players with troops there take turns playing combat intrigue cards or passing, until all pass in a row.
+- Highest strength takes the first reward, next the second. The **third** reward only counts with 4 players.
+- Strength 0 gets nothing.
+- **Tied for first:** nobody wins. All tied take the second reward. With 4 players and 2 tied, the others compete for the third.
+- **Tied for second:** all tied take the third reward. Tied for third: nothing.
+- Troops in the Conflict go back to your supply.
+## Factions
+| Influence | You get
+| 2 | 1 point. Lost if you drop below 2
+| 4 | The bonus on the track. Kept
+| First to 4 | The Alliance token, 1 point
+Pass the holder on the track to take the Alliance and its point from them.
+## Controlling a place
+- Some Conflicts give you control of Arrakeen, Carthag or Imperial Basin.
+- When anyone sends an agent there, you get 1 solari, or 1 spice at Imperial Basin.
+- When a Conflict for that place comes up, you may add 1 troop from supply.
+## Intrigue cards
+- **Plot:** on any of your turns. **Combat:** during combat. **Endgame:** at the end.
+## Spaces: cities and spice
+★ = combat space.
+| Space | Cost | Effect
+| Arrakeen ★ | – | 1 troop, draw a card
+| Carthag ★ | – | 1 troop, 1 intrigue
+| Research Station ★ | 2 water | Draw 3 cards
+| Sietch Tabr ★ | 2 Fremen influence | 1 troop, 1 water
+| Imperial Basin ★ | – | 1 spice + bonus
+| Hagga Basin ★ | 1 water | 2 spice + bonus
+| The Great Flat ★ | 2 water | 3 spice + bonus
+| Sell Melange | 2–5 spice | Solari as printed
+| Secure Contract | – | 3 solari
+## Spaces: Landsraad
+| Space | Cost | Effect
+| High Council | 5 solari | 2 persuasion every reveal turn. Once per game
+| Swordmaster | 8 solari | Your third agent, for good. Once per game
+| Mentat | 2 solari | Draw a card. Extra agent this round if it is free
+| Rally Troops | 4 solari | 4 troops
+| Hall of Oratory | – | 1 troop. 1 persuasion when you reveal
+## Spaces: factions
+Each also gives 1 influence with that faction.
+| Space | Cost | Effect
+| Emperor: Wealth | – | 2 solari
+| Emperor: Conspire | 4 spice | 5 solari, 2 troops, 1 intrigue
+| Guild: Foldspace | – | A Foldspace card
+| Guild: Heighliner ★ | 6 spice | 5 troops, 2 water
+| Bene Gesserit: Secrets | – | 1 intrigue. Take 1 at random from anyone with 4+
+| Bene Gesserit: Selective Breeding | 2 spice | Trash a card, draw 2
+| Fremen: Stillsuits ★ | – | 1 water
+| Fremen: Hardy Warriors ★ | 1 water | 2 troops
+## End
+- At recall, if someone has **10+ points** or the Conflict deck is empty. Play endgame cards. Most points wins.
+- Tie: most spice, then solari, then water, then troops in the garrison.
+## Two players
+- Add **House Hagal**, a dummy rival. It places agents and fights but never scores.
+- After each agent turn of the first player, turn up a Hagal card and send an agent there. If the space is taken, turn up another.
+- It pays nothing and gets only what its card shows.
+- In combat, turn up one card and add the swords to its strength.
+- It can take Alliances, but never controls a place.
+Solo uses two rivals who do score. See the Hagal sheet in the box.
+## Plan ahead
+- A third agent is worth a lot. Try to get Swordmaster by round 4 or so.
+- Two influence with each faction is 4 points. That is almost half the game.
+- Do not fight every round. Save troops for one you can win.
+- Trash starting cards whenever you can.
+
+# Dune: Imperium – Uprising|2023|#5f3b1f|1–4 or 6 players · 60–120 min · standalone|https://www.direwolfdigital.com/assets/dune/DUNE_IMPERIUM_UPRISING_Main_Rulebook_23-10-12.pdf
+## At a glance
+Same game as Dune: Imperium, with **spies**, **sandworms** and contracts. First to **10 victory points** ends the game.
+## New if you know the first game
+- No Mentat and no Foldspace cards.
+- Spies let you use taken spaces or draw cards.
+- Sandworms double your rewards.
+- Matching battle icons are worth points.
+- The board has different spaces. Swordmaster is cheaper once someone has it.
+## Setup
+- **Conflict deck,** 10 cards: 1 Conflict I on top, then 5 Conflict II, then 4 Conflict III.
+- 5 cards face up in the Imperium Row. **Shield Wall** token on the board. Alliance tokens on the factions.
+- Each player: a leader, a 10-card deck, **2 agents** (the third waits), 3 troops in the garrison, **3 spies**, 1 water and a cube on each faction track.
+- Deal 1 **objective** each, face up. It also shows who starts.
+- Score starts at 0, or **1 with four players**.
+## A round
+1. **Start:** reveal a Conflict card. Everyone draws 5 cards.
+2. **Player turns:** one turn each, until everyone has revealed.
+3. **Combat.**
+4. **Makers:** Deep Desert, Hagga Basin and Imperial Basin get 1 bonus spice if no agent is there.
+5. **Recall:** check for the end. Take agents home and pass the first player marker left.
+## Agent turn
+1. Play a card and send an agent to a **free** space with one of its icons.
+2. Meet the requirement and pay the cost. Then take the effects of the card and the space.
+3. On a **combat space** you may send units to the Conflict: all you recruited this turn, plus up to **2 from your garrison**.
+## Spies
+- A spy icon: put a spy on a free observation post. If all 3 are out, you may take one back first.
+- A post is connected to one or more spaces. Take back a connected spy to do **one** of these:
+- **Infiltrate:** send your agent to a space someone else has taken.
+- **Gather intelligence:** draw 1 card after placing your agent there.
+You may do both only with two different spies.
+## Sandworms
+- You need a **maker hooks** token, from Sietch Tabr.
+- Summon them at Hagga Basin (1) or Deep Desert (2) instead of taking the spice. They go straight to the Conflict.
+- A sandworm has strength **3**. Afterwards it returns to the bank.
+- With at least one there, your combat rewards are **doubled**, but not control or battle icons.
+- **Shield Wall:** while it stands, no sandworms in Conflicts at Arrakeen, Spice Refinery or Imperial Basin. An effect that blows it up removes it for good.
+## Reveal turn
+1. Reveal your remaining hand and take the reveal effects.
+2. **Buy cards** with persuasion. They go to your discard pile. What you do not use is lost.
+3. **Strength:** 2 per troop + 3 per sandworm + 1 per sword. With no units there it is 0.
+4. Discard everything you played or revealed. You are done for the round.
+## Combat
+- Take turns playing combat intrigue cards or passing, until all pass in a row.
+- Highest strength takes the first reward, next the second. The **third** only counts with 4 or 6 players.
+- **Tied for first:** nobody wins the card. All tied take the second reward. With 4 or 6 players and exactly 2 tied, the others compete for the third.
+- **Tied for second:** all tied take the third reward. Tied for third: nothing.
+- **Battle icons:** the winner takes the Conflict card. If its icon matches another face-up card of yours, objective included, turn both down for **1 point**.
+## Factions
+| Influence | You get
+| 2 | 1 point. Lost if you drop below 2
+| 4 | The bonus on the track. Kept
+| First to 4 | The Alliance token, 1 point
+Pass the holder on the track to take the Alliance and its point from them.
+## Spaces: cities and spice
+★ = combat space.
+| Space | Cost | Effect
+| Arrakeen ★ | – | 1 troop, draw a card
+| Spice Refinery ★ | 0 or 1 spice | 2 or 4 solari
+| Research Station ★ | 2 water | 2 troops, draw 2 cards
+| Sietch Tabr ★ | 2 Fremen influence | Maker hooks, 1 troop and 1 water. Or 1 water and remove the Shield Wall
+| Imperial Basin ★ | – | 1 spice + bonus
+| Hagga Basin ★ | 1 water | Bonus + 2 spice or 1 sandworm
+| Deep Desert ★ | 3 water | Bonus + 4 spice or 2 sandworms
+| Accept Contract | – | Draw a card, 2 solari (or a contract)
+| Shipping | 3 spice, 2 Guild influence | 5 solari, 1 influence anywhere
+If you control Arrakeen or Spice Refinery you get 1 solari when anyone goes there. Imperial Basin gives 1 spice.
+## Spaces: Landsraad
+| Space | Cost | Effect
+| High Council | 5 solari | First visit: 2 persuasion every reveal turn. Later: 2 spice, 1 intrigue, 3 troops
+| Swordmaster | 8 solari, 6 once anyone has one | Your third agent, for good
+| Imperial Privilege | 3 solari, 2 Emperor influence | May swap an intrigue card. Take back an agent, draw a card
+| Assembly Hall | – | 1 intrigue. 1 persuasion when you reveal
+| Gather Support | 0 or 2 solari | 2 troops. If you paid, 1 water
+## Spaces: factions
+Each also gives 1 influence with that faction.
+| Space | Cost | Effect
+| Emperor: Dutiful Service | – | 2 solari (or a contract)
+| Emperor: Sardaukar | 4 spice | 4 troops, 1 intrigue
+| Guild: Deliver Supplies | – | 1 water
+| Guild: Heighliner ★ | 5 spice | 5 troops
+| Bene Gesserit: Secrets | – | 1 intrigue. Take 1 at random from anyone with 4+
+| Bene Gesserit: Espionage | 1 spice | Draw a card, place a spy
+| Fremen: Fremkit ★ | – | Draw a card
+| Fremen: Desert Tactics ★ | 1 water | 1 troop, trash a card
+## End
+- At recall, if someone has **10+ points** or the Conflict deck is empty. Play endgame cards. Most points wins.
+- Tie: most spice, then solari, then water, then troops in the garrison.
+## Two players
+Add one **rival**. A card decides where it goes each turn. It pays no costs and takes only what its card shows. It never takes a reveal turn. The rules supplement in the box has the full steps.
+## Plan ahead
+- Get maker hooks early if you want to win fights. One sandworm in a rich Conflict can turn the game.
+- Look at your objective and fight for Conflicts with the same icon.
+- Place spies beside the spaces everyone wants.
+
+# Hansa Teutonica: Big Box|2020|#2b4a78|2–5 players · 45–90 min|https://pegasusna.com/media/pdf/e5/d7/fd/4250231718076_gb.pdf
+## At a glance
+Fill trade routes with your pieces, then claim them to open offices, improve skills or score. The game can end suddenly.
+## Setup
+- Choose the board side for your player count.
+- Place the 3 gold starting bonus markers on the taverns. Shuffle the rest face down.
+- Cover every skill space except the leftmost on each track.
+- Start player's supply: **5 traders and 1 merchant**. Each next player gets one more trader. The rest is your stock.
+- Traders are cubes, merchants are discs. You **spend from supply**; stock must be hired first.
+## Your turn
+Take as many actions as your Actions skill allows, starting at **2**. Any mix, any order.
+1. **Income:** move pieces from stock to supply, up to your Money level.
+2. **Place** one piece from supply on an empty route space.
+3. **Displace** an opponent's piece with one of yours.
+4. **Move** your own pieces between route spaces, up to your Book level.
+5. **Claim a route** that you fill completely.
+## Displacing
+| You remove | You also pay to stock | Its owner places
+| Trader | 1 piece | That trader + 1 from stock
+| Merchant | 2 pieces | That merchant + 2 from stock
+- The owner places them on free spaces of adjacent routes, or the nearest ones with room.
+- Being displaced is often good for you.
+## Claiming a route
+1. For each end city, its **controller scores 1 point**. Empty cities give nothing.
+2. Take the bonus marker, if there is one. Draw a new one to place at the end of your turn.
+3. Choose **one**: open an office, improve a skill, or use a special space such as Coellen. Or none.
+4. All other pieces on the route return to **stock**.
+## Offices
+- Take the leftmost free space of either end city, with the right piece: square for trader, circle for merchant.
+- You need the matching privilege color: white, orange, pink, black.
+- Control: most offices. Tie goes to the one furthest right.
+- First player to link **Arnheim and Stendal** by offices scores **7**, second 4, third 2.
+## Skills
+| Skill | Levels | Improve at
+| Town keys | 1, 2, 2, 3, 4 | Groningen
+| Actions | 2, 3, 3, 4, 4, 5 | Göttingen
+| Privilege | white, orange, pink, black | Stade
+| Book | 2, 3, 4, 5 | Halle
+| Money | 3, 5, 7, all | Lübeck
+The piece you uncover goes to your supply. Uncovering a Book space gives a merchant.
+## Bonus markers
+- Extra office, swap two neighbouring offices, +3 or +4 actions, improve a skill, remove 3 pieces.
+- Use on your turn, free, once each. Keep used ones face down for scoring.
+- A new marker goes on an empty route with no marker, next to a city with a free office space.
+## End
+Ends **at once after the action** when any of these happens:
+- Someone reaches **20 points**.
+- A bonus marker must be drawn and none is left.
+- **10 cities** are full.
+## Final scoring
+- 4 points for each fully developed skill, **not town keys**.
+- 2 points per city you control.
+- Largest network: number of offices × your town key level.
+- Merchants at Coellen: **7 / 8 / 9 / 11**.
+- Bonus markers, used or not:
+| Markers | 1 | 2–3 | 4–5 | 6–7 | 8–9 | 10+
+| Points | 1 | 3 | 6 | 10 | 15 | 21
+Tied players share the win.
+## Two players
+A pawn limits where you can act. Place, displace and claim only on routes beside its province. Move it 1–2 provinces free each turn, or anywhere for one action.
+## Big Box extras
+The box also has more maps, mission cards and emperor's favour tiles. Those change parts of these rules, so use their sheets.
+## Plan ahead
+- Improve Actions early. Everyone wants Göttingen, so expect a fight.
+- Park pieces where others need to go and get paid when they push you out.
+- Watch for a rush to 20 points.
+
+# Pandemic|2008|#2a3350|2–4 players · 45 min · co-operative · first edition|https://aadl.org/files/catalog_guides/Pandemic_Rules.pdf
+## At a glance
+You all play together against four diseases. Find all **four cures** and everyone wins at once. There are three ways to lose.
+These are the rules for the original 2008 Z-Man edition with **five roles**. The 2013 edition added two roles and gave the Operations Expert an extra move.
+## Setup
+1. Put 1 research station in Atlanta. Outbreaks marker on 0, infection rate on the first 2.
+2. Each player gets a random role and puts their pawn in Atlanta.
+3. Take the epidemic cards out. Shuffle the other player cards and deal hands.
+4. Draw 3 infection cards: **3 cubes** on each city. Then 3 more with **2 cubes**, then 3 more with **1 cube**. Discard all 9.
+5. Split the remaining player cards into as many equal piles as you use epidemics. Shuffle one epidemic into each pile and stack them.
+6. Whoever was ill most recently starts.
+| Players | 2 | 3 | 4
+| Cards each | 4 | 3 | 2
+Choose how many epidemics to use:
+| Level | Epidemics
+| Introductory | 4
+| Normal | 5
+| Heroic | 6
+## Your turn
+1. Do up to **4 actions**.
+2. Draw **2 player cards**. Resolve any epidemic at once. Hand limit is 7.
+3. **Infect:** draw infection cards equal to the infection rate. Add 1 cube to each city.
+## Moving (1 action each)
+| Action | How
+| Drive / ferry | To a connected city
+| Direct flight | Discard a card, go to **that** city
+| Charter flight | Discard the card of the city **you are in**, go anywhere
+| Shuttle flight | From one research station to another
+You may also pass.
+## Other actions (1 each)
+- **Build a research station:** discard the card of the city you are in. There are 6; if all are used, move one.
+- **Treat disease:** remove 1 cube. If that disease is cured, remove **all** of that color in the city.
+- **Share knowledge:** give or take a card with a player in the same city. It must be the card of **that city**.
+- **Discover a cure:** at any research station, discard **5 cards of one color**.
+## The five roles
+| Role | Power
+| Dispatcher | Move other pawns as if they were your own, if their player agrees. Or, for 1 action, move any pawn to a city with another pawn
+| Medic | Treat removes all cubes of one color. Cubes of cured diseases vanish wherever the Medic is, free
+| Operations Expert | Build a research station where you are without a card
+| Researcher | Give **any** card when sharing in the same city. Only when giving, on either player's turn
+| Scientist | Needs only **4** cards for a cure
+## Special event cards
+Play at any time, on anyone's turn. They cost no action but count towards your hand limit.
+| Card | Effect
+| Airlift | Move any pawn to any city, with permission
+| Forecast | Look at the top 6 infection cards and put them back in any order
+| Government grant | Add a research station to any city, no card needed
+| One quiet night | Skip the next infect step
+| Resilient population | Remove a card in the infection discard pile from the game
+## Epidemics
+1. **Increase:** move the infection rate marker one step.
+2. **Infect:** draw the **bottom** infection card. Put 3 cubes on that city and discard it.
+3. **Intensify:** shuffle the infection **discard pile** and put it on top of the deck.
+Rate track: 2, 2, 2, 3, 3, 4, 4. Remove the epidemic card from the game.
+One summary of the 2008 rules lists the shuffle before the bottom card. If the epidemic card in your box does too, follow the card.
+## Outbreaks
+- A city holds at most 3 cubes of one color. If a 4th would be added, it **breaks out** instead.
+- Move the outbreaks marker up 1 and add 1 cube of that color to every connected city.
+- That can set off more outbreaks. Each city breaks out only **once per chain**.
+- In an epidemic, a city that already has cubes fills to 3 and breaks out once.
+## Cured and eradicated
+- A cured disease still spreads. It is just easier to treat.
+- Cured with no cubes left on the board: **eradicated**. Its infection cards then do nothing.
+- You do not need to eradicate anything to win.
+## You lose if
+- The **8th outbreak** happens.
+- You need a cube of a color and none are left.
+- Someone has to draw player cards and there are not enough.
+## Table talk
+Discuss everything. In normal and heroic games you may **say** what cards you hold but not show them. In the introductory game, play with open hands. Anyone may look through the discard piles.
+## Plan ahead
+- You lose to the clock more often than to cubes. Decide early who collects which color.
+- After an epidemic, the same cities come back. Treat those with 3 cubes **before** the next one.
+- Two or three well-placed research stations save many actions.
+- Hold Forecast or One quiet night for right after an epidemic.
+
+# Power Grid|2004|#8a6d00|2–6 players · 120 min|https://www.riograndegames.com/wp-content/uploads/2018/12/Power-Grid-Recharged-Rules.pdf
+## At a glance
+Buy power plants, fuel them and connect cities. The winner is whoever **powers** the most cities in the final round, not whoever connected the most.
+## Setup
+- Choose connected regions. Each player starts with **50 Elektro**.
+- Market: plants 03–06 on top (current), 07–10 below (future).
+- Set aside plant 13 and the Step 3 card. Shuffle the rest and remove some as shown. Put 13 on top and Step 3 at the bottom.
+- Fuel: coal fills prices 1–8, oil 3–8, garbage 7–8, uranium 14 and 16.
+| Players | 2 | 3 | 4 | 5 | 6
+| Regions | 3 | 3 | 4 | 5 | 5
+| Plants removed | 8 | 8 | 4 | 0 | 0
+| Max plants each | 4 | 3 | 3 | 3 | 3
+| Step 2 at cities | 10 | 7 | 7 | 7 | 6
+| Game ends at cities | 21 | 17 | 17 | 15 | 14
+## Round order
+1. **Turn order:** most cities first. Tie: highest plant number.
+2. **Auction plants:** leader first.
+3. **Buy fuel:** last player first.
+4. **Build:** last player first.
+5. **Bureaucracy.**
+## 1–2. Order and auction
+- Offer a plant from the current market for at least its number, or pass and be out for the round.
+- Others raise or drop out. The winner pays and cannot buy again this round. If you lose your own auction, you may offer another.
+- Refill and re-sort the market after every sale.
+- Over the limit? Discard an old plant and move its fuel if it fits.
+- If nobody buys, remove the lowest plant and replace it.
+- **Round 1:** everyone must buy. Then set turn order again by plant number.
+## 3. Fuel
+- Buy cheapest first. Each plant stores up to **twice** what it burns.
+- Hybrid plants take coal and oil in any mix.
+## 4. Building
+- City cost: **10** first house, **15** second, **20** third.
+- Add the cheapest connection cost from your network. Your very first city has none.
+- One house per player per city. You may pass through cities you do not own.
+- If a market plant's number is equal to or below the most cities anyone has, remove and replace it.
+## 5. Bureaucracy
+1. Burn fuel, power cities and get paid.
+2. Refill the fuel market, dearest spaces first.
+3. Steps 1–2: put the highest future plant **under the deck** and draw a new one. Step 3: remove the lowest plant and draw.
+| Cities | Pay | Cities | Pay | Cities | Pay
+| 0 | 10 | 7 | 82 | 14 | 129
+| 1 | 22 | 8 | 90 | 15 | 134
+| 2 | 33 | 9 | 98 | 16 | 138
+| 3 | 44 | 10 | 105 | 17 | 142
+| 4 | 54 | 11 | 112 | 18 | 145
+| 5 | 64 | 12 | 118 | 19 | 148
+| 6 | 73 | 13 | 124 | 20+ | 150
+## Fuel refill
+Coal / oil / garbage / uranium.
+| Players | Step 1 | Step 2 | Step 3
+| 2 | 3/2/1/1 | 4/2/2/1 | 3/4/3/1
+| 3 | 4/2/1/1 | 5/3/2/1 | 3/4/3/1
+| 4 | 5/3/2/1 | 6/4/3/2 | 4/5/4/2
+| 5 | 5/4/3/2 | 7/5/3/2 | 5/6/5/2
+| 6 | 7/5/3/2 | 9/6/5/3 | 6/7/6/3
+Some editions and maps use other numbers. If the table in your box differs, use that.
+## The three steps
+- **Step 1:** one house per city.
+- **Step 2:** starts after the building phase in which someone reaches the number above. Two houses per city. Remove the lowest plant once.
+- **Step 3:** starts when its card is drawn. Three houses per city. Market shrinks to 6 plants, all for sale.
+- If the Step 3 card appears during the auction, treat it as the highest plant. Step 3 begins after the auction phase.
+## End
+- The game ends after the building phase in which someone reaches the end number.
+- Everyone powers what they can. Most cities powered wins. Tie: most money. No final payment.
+## Plan ahead
+- Going later is an advantage: cheaper fuel and first pick of cities. Do not lead without a reason.
+- Count everyone's capacity before the end. The win is often one city.
+- Block with a cheap city rather than an expensive plant.
+
+# Puerto Rico|2002|#0f6a73|3–5 players · 90–150 min|https://ultraboardgames.com/puerto-rico/game-rules.php
+## At a glance
+Choose a role each turn. **Everyone does the action**, but the chooser gets a privilege. Score by shipping goods and constructing buildings.
+## Setup
+| Players | 3 | 4 | 5
+| Doubloons each | 2 | 3 | 4
+| Victory points in supply | 75 | 100 | 122
+| Colonists in supply | 55 | 75 | 95
+| Colonists on ship | 3 | 4 | 5
+| Cargo ships | 4, 5, 6 | 5, 6, 7 | 6, 7, 8
+| Prospector cards | 0 | 1 | 2
+| Start with indigo | players 1–2 | 1–2 | 1–3
+| Start with corn | player 3 | 3–4 | 4–5
+Reveal one more plantation than there are players. Put the quarries in their own stack.
+## A round
+1. The governor chooses a role. Everyone acts in clockwise order from the chooser.
+2. The next player picks a different role, until each player has picked one.
+3. Put **1 doubloon on each unused role**. Return the rest. Pass the governor card left.
+## Roles
+| Role | Everyone | Privilege
+| Settler | Take 1 face-up plantation | May take a quarry instead
+| Mayor | Take colonists from the ship one by one | 1 extra from supply
+| Builder | Build 1 building | Costs 1 less
+| Craftsman | Produce goods | 1 extra good of a kind you produced
+| Trader | Sell 1 good | +1 doubloon
+| Captain | Load goods, 1 point each | +1 point, once
+| Prospector | Nothing | 1 doubloon
+## Mayor details
+- Place colonists on any empty circles. You may rearrange them all. Spares wait in San Juan.
+- You must place them if there is an empty circle.
+- Refill the ship: one per empty **building** circle across all players, at least one per player.
+- Plantations, quarries and buildings work **only when manned**.
+## Builder details
+- Each manned quarry cuts 1 doubloon, up to the building's column number (1–4).
+- You may own only one of each building.
+## Craftsman details
+- Output of a crop is the lower of manned plantations and manned processing circles.
+- Corn needs no building.
+- If supply runs short, it goes in turn order.
+## Trader details
+| Corn | Indigo | Sugar | Tobacco | Coffee
+| 0 | 1 | 2 | 3 | 4
+- The trading house takes 4 goods, all different. If full, empty it at the end of the phase.
+## Captain details
+- Each ship takes one kind of good, and no two ships the same kind.
+- On your turn you **must load** if you can, as many of the chosen kind as fit. Keep going round until no one can.
+- Afterwards, keep 1 single barrel plus whatever your warehouses hold. Discard the rest.
+- Full ships empty. Part-full ships stay.
+## Production buildings
+| Building | Cost | Points | Circles
+| Small indigo plant | 1 | 1 | 1
+| Small sugar mill | 2 | 1 | 1
+| Indigo plant | 3 | 2 | 3
+| Sugar mill | 4 | 2 | 3
+| Tobacco storage | 5 | 3 | 3
+| Coffee roaster | 6 | 3 | 2
+## Violet buildings
+| Building | Cost | Points | Effect
+| Small market | 1 | 1 | +1 when selling
+| Hacienda | 2 | 1 | Extra face-down plantation as settler phase begins for you
+| Construction hut | 2 | 1 | May take a quarry as settler
+| Small warehouse | 3 | 1 | Store 1 kind
+| Hospice | 4 | 2 | New plantation or quarry comes manned
+| Office | 5 | 2 | Sell a good already in the trading house
+| Large market | 5 | 2 | +2 when selling
+| Large warehouse | 6 | 2 | Store 2 kinds
+| Factory | 7 | 3 | 2/3/4/5 kinds produced: 1/2/3/5 doubloons
+| University | 8 | 3 | New building comes with a colonist
+| Harbor | 8 | 3 | +1 point each time you load
+| Wharf | 9 | 3 | Ship all of one kind to your own ship, once per captain phase
+## Large buildings
+Cost 10, worth 4 points, take two spaces. The bonus needs a colonist.
+| Building | Bonus points at the end
+| Guild hall | 2 per large and 1 per small production building
+| Residence | 4 for up to 9 filled island spaces; 5, 6, 7 for 10, 11, 12
+| Fortress | 1 per 3 colonists
+| Customs house | 1 per 4 victory point chips
+| City hall | 1 per violet building, itself included
+## End
+Finish the round in which one of these happens:
+- The colonist ship cannot be fully refilled.
+- Someone fills their 12th city space.
+- The last victory point chip is taken. Keep counting on paper.
+Score chips + buildings + large building bonuses. Tie: most doubloons plus goods.
+## Plan ahead
+- Ask what a role gives the **others** before you take it.
+- Take money early. Coffee or tobacco sold once can buy your key building.
+- Pick captain when rivals will be forced to throw goods away.
+
+# The Quacks of Quedlinburg|2018|#6a2c78|2–4 players · 45 min|https://www.schmidtspiele.de/files/Retail/72dpi_PNG/88220_Quack_rules_english_2024.pdf
+## At a glance
+Draw chips from your bag to fill your pot as far as you can. If your white chips add up to **more than 7**, it explodes. Buy better chips and do it again for **9 rounds**.
+## Setup
+- Orange and black books are always used. Black has a page for 2 players and one for 3–4.
+- Pick one set for green, blue, red, yellow and purple. **Set 1** for a first game.
+- Lay out green, blue and red now. Yellow arrives in round 2, purple in round 3.
+- Each player: pot, droplet on 0, full flask, rat stone, **1 ruby** and a bag of 9 chips.
+| Starting chip | Number
+| White 1 | 4
+| White 2 | 2
+| White 3 | 1
+| Orange 1 | 1
+| Green 1 | 1
+## A round
+1. **Fortune teller card.** Purple: do it now. Blue: applies all round.
+2. **Rats** (from round 2). Count the rat tails between you and the leader. Put your rat stone that many spaces past your droplet.
+3. **Potion.** Everyone draws at the same time.
+4. **Scoring,** steps A to F.
+| Round | Change
+| 2 | Yellow book opens
+| 3 | Purple book opens
+| 6 | Everyone adds a white 1 to their bag
+| 9 | Last round
+## Potion
+- Draw one chip. Place it as many spaces after the last chip as its **value**. The first one counts from your rat stone or droplet.
+- Stop whenever you want. Never look in the bag.
+- **Flask:** if the chip you just drew is white and you have not exploded, put it back. Once, then flip the flask.
+- **Exploded:** white total over 7. The last chip stays in the pot, and you must stop.
+- Your **scoring space** is the first one after your last chip.
+- Reaching space 33: you get 15 points and 35 coins.
+## Scoring
+- **A. Bonus die:** the pot that got furthest without exploding rolls. If tied, all roll.
+- **B. Chips:** black, green and purple effects.
+- **C. Ruby:** take 1 if your scoring space shows one, exploded or not.
+- **D. Points:** as shown on your scoring space.
+- **E. Shopping:** spend the coins shown on 1 or 2 chips of **different colors**. Coins are not saved.
+- **F. Rubies:** pay 2 to move your droplet 1 space, for good, or 2 to refill the flask. As often as you can pay.
+If you **exploded**, choose D **or** E. Everything else still happens, apart from the die.
+The die gives 1 or 2 points, a ruby, an orange chip or a droplet step.
+## Chip prices
+Price for a 1, 2 and 4 chip.
+| Color | Set 1 | Set 2 | Set 3 | Set 4
+| Green | 4/8/14 | 6/11/18 | 6/11/21 | 4/8/14
+| Blue | 5/10/19 | 5/10/19 | 4/8/14 | 5/10/19
+| Red | 6/10/16 | 4/8/14 | 5/9/15 | 7/11/17
+| Yellow | 8/12/18 | 9/13/19 | 8/12/18 | 8/12/18
+| Purple | 9 | 12 | 10 | 11
+Orange costs 3 and black 10. Purple, orange and black come only as 1 chips. Some printings differ slightly, so the book on the table decides.
+## Orange and black
+- **Orange:** no effect. Cheap filler, and useful with red in set 1.
+- **Black, 2 players:** as many as your opponent: droplet 1 step. More: droplet 1 step and 1 ruby.
+- **Black, 3–4 players:** more than one neighbor: droplet 1 step. More than both: droplet 1 step and 1 ruby.
+## Set 1
+- **Green:** 1 ruby for each green that is your last or next-to-last chip.
+- **Blue:** draw 1, 2 or 4 more chips, by its value. You may place one. Put the rest back.
+- **Red:** moves 1 extra with 1–2 orange in the pot, 2 extra with 3 or more.
+- **Yellow:** if the chip before it was white, you may put that white one back in the bag.
+- **Purple:** 1: 1 point. 2: 1 point and 1 ruby. 3+: 2 points and droplet 1 step.
+## Set 2
+- **Green:** last or next-to-last gives a free chip. Green 1: orange. Green 2: blue 1 or red 1. Green 4: yellow 1 or purple.
+- **Blue:** protects the next 1, 2 or 4 chips. If you explode on them, you still get both points and shopping, but not the die.
+- **Red:** set it aside. When you stop, add it to the pot or save it for a later round.
+- **Yellow:** the next chip moves double.
+- **Purple:** trade in at the end of the round. 1: black, 1 point, 1 ruby. 2: green 1, blue 2, 3 points, droplet 1. 3: yellow 4, 6 points, 1 ruby, droplet 2.
+## Set 3
+- **Green:** if your white total is **exactly 7**, move your last chip on by the total of your greens.
+- **Blue:** if it lands on a ruby space, take 1 ruby.
+- **Red:** if the chip before it was white, it moves that much further.
+- **Yellow:** the first raises the limit from 7 to 8. The third raises it to 9.
+- **Purple:** each scores by its space. 0–9: 0. 10–19: 1. 20–29: 2. 30+: 3.
+## Set 4
+- **Green:** for each that is last or next-to-last, you may pay 1 ruby to move your droplet 1 step.
+- **Blue:** if it lands on a ruby space, get points equal to its value.
+- **Red:** once one is in the pot, white 1 chips move 2.
+- **Yellow:** your first, second and third move 1, 2 and 3 extra.
+- **Purple:** upgrade a chip in your pot. How far depends on how many purple you have, see the book.
+## End
+- **Round 9:** everyone draws in step. On "Stir!", all open their hands at once. An empty hand means you stop.
+- No shopping. Instead, every **5 coins** give 1 point, and every **2 rubies** 1 point.
+- Tie: whoever filled their pot furthest in round 9.
+## Variant: test tubes
+Use the back of the pot and a second droplet. Each time you could move your droplet, you may move the one in the test tubes instead and take the reward shown.
+## Plan ahead
+- Early on, coins beat points. If you explode in the first rounds, go shopping.
+- Count your whites. At 5 or more, look at what is still in the bag before you draw.
+- Moving the droplet early pays every round. Refill the flask mostly in the second half.
+- Two chips each round thin out the whites. One big chip does not.
+
+# Robo Rally: 30th Anniversary|2024|#b0480f|2–8 players · 45–90 min · Renegade|https://hras.cz/user/related_files/roborally_rulebook_web.pdf
+## At a glance
+Program five moves in secret, then watch them go wrong. The first robot to reach every checkpoint in order wins at once.
+This follows Renegade's current rulebook. Older editions differ: there is no priority antenna here, and no timer unless you want one.
+## Setup
+- Build a course. Robots start on the docking bay with their archive token under them.
+- Each player: own 20-card deck, **3 energy** (max 10), **3 upgrade cards** face down.
+- Youngest player takes the priority token.
+## Round
+1. Upgrade.
+2. Program.
+3. Activate registers 1 to 5.
+Then pass the priority token left.
+## 1. Upgrade
+- You may pay 1 energy to draw 1 upgrade.
+- You may install 1 upgrade by paying its cost. Uninstall as many as you like.
+- Limit: 3 permanent and 3 temporary installed.
+## 2. Program
+- Draw **up to 9 cards**. Place one face down in each of your 5 registers.
+- Discard the rest, but **damage cards stay in hand**.
+- No changes once the priority player reveals register 1.
+| Card | In deck | Effect
+| Move 1 / 2 / 3 | 4 / 3 / 1 | Forward that many
+| Move back | 1 | Back 1, same facing
+| Rotate left / right | 4 / 4 | Turn 90°
+| U-turn | 1 | Turn 180°
+| Power up | 1 | Gain 1 energy
+| Again | 1 | Repeat the previous register. In register 1 it acts as SPAM
+## 3. Activate each register
+1. Everyone reveals the card. Robots act one at a time, priority player first, then clockwise.
+2. Board elements act, in this order:
+- Blue conveyors: 1 space, then 1 more if still on blue.
+- Green conveyors: 1 space.
+- Push panels, if this register number is shown.
+- Gears: red turns left, green turns right.
+- Board lasers: 1 damage per beam to the nearest robot in line.
+3. Robots fire their lasers forward: 1 damage to the first robot in line. Walls block.
+4. Robots on a battery gain 1 energy. Robots on their next checkpoint mark it.
+## Moving and pushing
+- Moving into a robot pushes it, and any robots behind it. They keep their facing.
+- Walls stop you and the whole chain.
+- Conveyors never push. If two robots would land on the same space, neither moves.
+- A curved belt turns a robot carried onto it.
+- Board edges and pits are open: go over and you reboot.
+## Damage
+- **SPAM** goes to your discard pile and clogs later hands. When it comes up in a register, remove it and play the top card of your deck instead.
+- **Haywire** goes face down under your current register and takes effect there next round. Only one per register.
+## Shutdown
+- Announce after programming, before register 1. Your robot sits out the round.
+- Return all damage from hand, registers and discard pile.
+- You can still be pushed, carried and shot, but cannot gain energy or checkpoints.
+## Reboot
+1. Take your robot off. Your round is over. Discard your registers and hand.
+2. Draw **2 damage** cards.
+3. Next round, program as usual. On your register 1 turn, place your robot on the reboot or archive token facing any way, then play the card.
+If the space is taken, push that robot one space in the arrow's direction.
+## Plan ahead
+- Trace all five registers with a finger, board elements included, before you commit.
+- Put turns early and long moves late, once you know where you will be.
+- Expect a shove near checkpoints. Leave a space from pits.
+
+# Terraforming Mars|2016|#9c3b1e|1–5 players · 120 min|
+## At a glance
+Raise temperature, oxygen and oceans until all three are complete. Each step you raise lifts your **terraform rating (TR)**, which is both income and points.
+## Setup
+- Temperature −30 °C, oxygen 0%, 9 ocean tiles ready. Everyone starts at **TR 20**.
+- Deal 2 corporations and 10 project cards each. Keep 1 corporation, and any projects for **3 M€ each**.
+- Beginner corporation: 42 M€ and keep all 10 cards free.
+- Without the Corporate Era cards, everyone starts with 1 production of each resource.
+## A generation
+1. **Player order:** pass the first player marker. Skip in generation 1.
+2. **Research:** draw 4 cards, buy any for 3 M€ each. Skip in generation 1.
+3. **Actions:** take 1 or 2 actions per turn, going round until everyone has passed. Passing is final for the generation.
+4. **Production:** everyone at the same time.
+## Actions
+- Play a card from hand.
+- Use a standard project.
+- Claim a milestone.
+- Fund an award.
+- Use a blue card's action, once per generation each.
+- Turn **8 plants** into a greenery.
+- Turn **8 heat** into 1 temperature step.
+## Playing cards
+- Pay the cost. **Steel is worth 2 M€** for building tags, **titanium 3 M€** for space tags. No change is given.
+- Requirements must be met when you play it.
+- Green: one-off, tags keep counting. Blue: ongoing effect or action. Red: event, turned face down, so its tags stop counting.
+- You must be able to carry out production losses.
+## Standard projects
+| Project | Cost | Result
+| Sell patents | – | 1 M€ per card discarded
+| Power plant | 11 | +1 energy production
+| Asteroid | 14 | +1 temperature
+| Aquifer | 18 | Place an ocean
+| Greenery | 23 | Place a greenery, +1 oxygen
+| City | 25 | Place a city, +1 M€ production
+## Global parameters
+Every step gives **+1 TR**. Once a parameter is full, no more TR from it.
+| Parameter | Goal | Bonuses on the way
+| Temperature | +8 °C, 2° steps | −24 and −20: +1 heat production. 0: place an ocean
+| Oxygen | 14% | 8%: +1 temperature
+| Oceans | 9 tiles | –
+## Tiles
+- **Ocean:** only on reserved ocean spaces. No owner.
+- **Greenery:** next to your own tiles if possible. Raises oxygen.
+- **City:** never next to another city, apart from named exceptions such as Noctis.
+- Take any bonus printed on the space, plus **2 M€ for each ocean next to it**.
+## Production
+1. All energy becomes heat.
+2. Gain M€ equal to **TR + M€ production**.
+3. Gain other resources by production. Reset used action cards.
+M€ production can go down to −5. Others never go below 0.
+## Milestones
+8 M€ each, worth 5 points. Only **3** can be claimed.
+| Milestone | You need
+| Terraformer | TR 35
+| Mayor | 3 cities
+| Gardener | 3 greeneries
+| Builder | 8 building tags
+| Planner | 16 cards in hand
+## Awards
+Only 3 can be funded, for **8, 14, then 20 M€**. At the end, first gets 5 points and second gets 2, whoever paid. With 2 players there is no second place.
+| Award | Most
+| Landlord | Tiles on the board
+| Banker | M€ production
+| Scientist | Science tags
+| Thermalist | Heat
+| Miner | Steel + titanium
+Tie for first: all get 5 and there is no second place.
+## End and scoring
+- When all three parameters are full, finish that generation, production included.
+- In turn order, each player may then turn plants into greeneries one last time.
+- Score TR + milestones + awards + 1 per greenery + 1 per greenery next to each of your cities + card points.
+- Tie: most M€.
+## Solo
+Start at TR 14 with two neutral cities, each with a greenery. No milestones or awards. Complete all three parameters by the end of **generation 14**.
+## Plan ahead
+- Buy only cards you can play soon. Each costs 3 M€ before you use it.
+- Production early, points late. Switch around the middle of the game.
+- Fund an award only when you are clearly ahead in it.
+
+# Wingspan|2019|#3f6f8f|1–5 players · 40–70 min|https://rulespal.com/wingspan/rulebook
+## At a glance
+Attract birds to three habitats. Every bird you add makes that row's action stronger. Four rounds, with fewer turns each time.
+## Setup
+- 3 face-up birds in the tray. Roll all 5 dice into the birdfeeder.
+- Choose a goal board side and place 4 random goals.
+- Each player: mat, 8 action cubes, 5 bird cards, 1 food of each type, 2 bonus cards.
+- Keep any birds you like, but **discard 1 food per bird kept**. Keep 1 bonus card.
+## Rounds
+| Round | 1 | 2 | 3 | 4
+| Turns each | 8 | 7 | 6 | 5
+You use one cube each round to mark your goal score, so you lose a turn.
+## Play a bird
+1. Put a cube at the top, on the column you will build in.
+2. Pay eggs for the column: **0, 1, 1, 2, 2**. Take them from any of your birds.
+3. Pay the food shown. Any **2 food can stand in for 1** of any type.
+4. Place it in the leftmost free space of an allowed habitat. Use its "when played" power.
+## Use a habitat
+1. Put a cube on the leftmost empty space of the row. Take what it shows.
+2. If a trade is shown, you may make it once.
+3. Move the cube left, using each brown power in the row if you want, **right to left**.
+| Row | You get | Optional trade
+| Forest | Food from the feeder | Discard a card for 1 more food
+| Grassland | Eggs | Discard a food for 1 more egg
+| Wetland | Bird cards | Discard an egg for 1 more card
+## Birdfeeder
+- Take a die and gain that food. A split die gives one of its two foods.
+- When it is empty, roll all the dice again.
+- If all dice left show the **same face**, you may reroll them all before taking.
+## Eggs and cards
+- A bird holds only as many eggs as its limit.
+- Draw from the tray or the deck. Refill the tray only when your turn is over.
+- No hand limit and no food limit.
+## Powers
+- **Brown:** when activated. **White:** when played. **Pink:** once between your turns, when others trigger it.
+- All powers are optional.
+- Cached food and tucked cards stay on the bird. Cached food cannot be spent.
+## End of round
+1. Take all cubes off your mat.
+2. Score the goal.
+3. Discard and replace the tray. Pass the first player token left.
+| Green side | 1st | 2nd | 3rd | 4th+
+| Round 1 | 4 | 1 | 0 | 0
+| Round 2 | 5 | 2 | 1 | 0
+| Round 3 | 6 | 3 | 2 | 0
+| Round 4 | 7 | 4 | 3 | 0
+- Green: you need at least 1 of the item. For ties, add the tied places and split, rounded down.
+- Blue: 1 point per item, up to 5.
+## Final scoring
+Bird points + bonus cards + goals + 1 for each egg, cached food and tucked card. Tie: most unused food.
+## Plan ahead
+- Early birds with good brown powers pay you back all game. Save high-point birds for later.
+- In round 4, laying eggs is often the best use of a turn.
+- Choose starting birds you can afford with the food you keep.
+
+@@ Backgammon and mahjong
+
+# Backgammon|classic|#6b2d3c|2 players · 5–30 min a game|
+## At a glance
+Bring your 15 checkers round the board into your home, then bear them all off before your opponent does.
+## Setup
+@board
+Points are numbered 1–24 from your own side. Your opponent's numbering is the mirror image.
+| Your point | 24 | 13 | 8 | 6
+| Checkers | 2 | 5 | 3 | 5
+- **Home board:** points 1–6. **Outer board:** 7–12.
+- You move from 24 down to 1. Your opponent moves the other way.
+## Start
+Each player rolls one die. The higher number starts and **plays both dice**. Roll again if they are equal.
+## Moving
+- Each die is a separate move, with one checker or two.
+- **Doubles:** play the number four times.
+- You may land on an empty point, your own point, or a point with **one** opposing checker.
+- Two or more opposing checkers block a point. You may jump over it but not touch down, even between two dice.
+- You **must use both dice** if there is any legal way. If only one can be played, use the larger if possible.
+- If nothing is legal, you lose the turn.
+## Hitting and the bar
+- Landing on a single checker (a blot) sends it to the **bar**.
+- With a checker on the bar you must enter it before any other move.
+- Enter in your opponent's home board: a 1 enters on your 24 point, a 6 on your 19.
+- If those points are blocked, your turn is over.
+## Bearing off
+- Only when **all 15** of your checkers are in your home board.
+- A roll of 4 takes a checker off your 4 point.
+- If that point is empty, you must move a checker from a higher point. If none is higher, take one off your highest occupied point.
+- If you are hit, bring that checker all the way home before continuing.
+- You may move inside the board instead of bearing off.
+## Winning
+| Result | When | Value
+| Single game | The loser has borne off at least one checker | 1
+| Gammon | The loser has borne off none | 2
+| Backgammon | None off, and one still on the bar or in the winner's home board | 3
+Multiply by the doubling cube.
+## Doubling cube
+- Before rolling, you may offer to double the stakes.
+- Your opponent **drops** and loses the current stake, or **takes** and now owns the cube.
+- Only the owner may double next: 2, 4, 8, 16, 32, 64.
+## Match rules
+- **Crawford:** when a player is 1 point from winning the match, the next game is played without the cube.
+- **Jacoby** (money games): gammons count only if the cube has been turned.
+- **Beaver** (optional): after a double, redouble at once and keep the cube.
+## Table manners
+- Roll in the cup on your right side. Both dice must land flat there, or roll both again.
+- Your move is over when you pick up the dice.
+- Agree first whether an illegal move must be corrected.
+## Good opening moves
+From / to, using your own numbering.
+| Roll | Play
+| 3-1 | 8/5, 6/5
+| 4-2 | 8/4, 6/4
+| 6-1 | 13/7, 8/7
+| 5-3 | 8/3, 6/3
+| 6-5 | 24/13
+| 6-4 | 24/14, or 8/2 6/2
+| 6-3 | 24/18, 13/10
+| 6-2 | 24/18, 13/11
+| 5-4 | 24/20, 13/8
+| 5-2 | 13/11, 13/8
+| 5-1 | 24/23, 13/8
+| 4-3 | 24/20, 13/10
+| 4-1 | 24/23, 13/9
+| 3-2 | 24/21, 13/11
+| 2-1 | 13/11, 6/5
+## Plan ahead
+- Know your plan: **race** if you are ahead, **block** or **hold** a point if you are behind.
+- Count pips (each checker × its point). The lower total leads the race.
+- Six blocked points in a row cannot be jumped. Build towards that.
+- Doubling: many players take with a **25%** chance or better, and drop below it.
+- Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
+
+# Mahjong for two|classic|#1d5c4f|2 players · 20–30 min a hand · Chinese style|https://sloperama.com/mjfaq/mjfaq13b.html
+## At a glance
+Take and discard tiles until you have **four sets and a pair**. Mahjong is made for four, so there is no single official two-player game. This is a common Chinese-style version. Tick a variant above for others.
+## The tiles
+136 tiles, 4 of each kind. Leave out flowers, seasons and jokers.
+| Group | Tiles
+| Three suits | Circles, bamboo, characters, each 1–9
+| Winds | East, south, west, north
+| Dragons | Red, green, white
+The 1 of bamboo is usually a bird. The white dragon can be blank or a frame.
+## Setup
+1. Shuffle all tiles face down. Build **four walls**, each 17 stacks long and 2 high, in a square.
+2. Roll dice for who is **East**, the dealer. The other player sits opposite and is **West**.
+3. Break the wall where the dice say. Take 4 tiles each in turn until both have 12.
+4. East then takes 2 more and West 1. East has **14**, West **13**.
+All four walls count as one long wall. Deal nothing to the empty seats.
+## Sets
+| Set | What it is
+| Pung | 3 identical tiles
+| Kong | 4 identical tiles
+| Chow | 3 in a row in one suit, such as 4-5-6
+| Pair | 2 identical tiles
+Winds and dragons cannot form chows.
+## Your turn
+1. **Take** a tile from the wall, or claim the tile your opponent just discarded.
+2. **Declare** a kong if you have one and want to.
+3. **Discard** one tile face up and say its name.
+East starts by discarding, without taking a tile.
+## Claiming a discard
+You may claim only the **latest** discard, and only to:
+- complete a **pung** or **kong**. Lay the set face up. It is now fixed.
+- complete your **winning hand**, with any kind of set.
+You may **not** claim a discard for a chow, except to win. With two players that would be too easy. Chows you draw yourself are fine and stay hidden in your hand.
+## Kongs
+- A kong counts as one set, so take a **replacement tile** from the other end of the wall.
+- **Hidden:** four you drew yourself. Lay them down with the end tiles face down.
+- **From a discard:** claim the fourth tile when you hold three.
+- **Added:** put the fourth tile on a pung you already have on the table. Your opponent may win on that tile, called robbing the kong.
+## Winning
+- 4 sets and a pair, **14 tiles**, plus one more for each kong. Say "mahjong" and show the hand.
+- If the wall runs out, nobody wins the hand.
+- East stays East after winning or a drawn hand. Otherwise swap seats.
+## Scoring
+Count fan, then use the second table.
+| Your hand has | Fan
+| Last tile taken from the wall | 1
+| Nothing claimed from discards | 1
+| Only chows, and a pair | 1
+| Each pung or kong of dragons | 1
+| Pung or kong of your own wind | 1
+| Only pungs and kongs | 3
+| One suit plus winds or dragons | 3
+| One suit only | 7
+What the fan are worth:
+| Fan | 0 | 1 | 2 | 3 | 4–6 | 7–9 | 10+
+| Points | 1 | 2 | 4 | 8 | 16 | 32 | 64
+The loser pays **double** the points. Experienced players often need at least **3 fan** to win. Leave that out while learning.
+## Plan ahead
+- Decide early: one suit, or mostly pungs. A mixed hand is slow and worth little.
+- Discard lone winds and dragons first.
+- Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
+- Every tile you claim shows your plan. Claim only when it really helps.
+
+@@ Card games
+
+# Vändtia|classic|#8c2f39|2–4 players · 10 min|https://pagat.com/beating/vandtia.html
+## At a glance
+Get rid of all your cards. The last player with cards left loses. **2** and **10** can be played on anything.
+House rules differ a lot. The most common ones can be ticked above.
+## Setup
+1. Each player gets **3 cards face down** in a row.
+2. Then **3 face up**, one on each.
+3. Then **3 in hand**. The rest is the stock.
+4. Before you start, swap freely between your hand and your face-up cards. Put your **best** cards face up.
+5. The player left of the dealer starts. Many let the lowest card start instead.
+Ace is high. Suits do not matter.
+## Your turn
+- Play one card, or several of the **same rank**. They must be **equal to or higher** than the top card.
+- Then draw up to 3 cards in hand, as long as the stock lasts.
+- Cannot or do not want to play? **Pick up the whole pile.** The next player starts a new one.
+- With more than 3 cards in hand, you do not draw.
+## Special cards
+| Card | Effect
+| 2 | Goes on anything. The next player can play anything on it
+| 10 | Goes on anything. **Turns the pile** away, and you play again
+| Four of a kind | Four equal cards on top turn the pile, like a 10. You play again
+## The last cards
+1. When the stock and your hand are empty, play from your **face-up** cards.
+2. Then play your **face-down** cards, one at a time without looking.
+3. If a card cannot be played, pick up the pile. You must empty your hand again before you go on with the table cards.
+Out of cards? You are safe. The last one left loses.
+## Agree before you start
+- Is 7 see-through?
+- May you try a card from the stock before picking up?
+- May you finish on a 2, 10 or ace?
+- Does a face-down card turn up at once when the card on top of it is played, or only at the end? Both are common.
+## Plan ahead
+- Put 10s, 2s and aces on the table for the end. You will need them when you cannot choose.
+- Get rid of low cards while the stock lasts.
+- Picking up a small pile early is sometimes good: it can give you four of a kind.
+
+# Canasta|classic|#7a3b69|4 players in pairs, or 2 · 60–90 min|https://pagat.com/rummy/canasta.html
+## At a glance
+Collect cards of the same rank with your partner. Seven of a kind is a **canasta**, and you need one to go out. First side to **5,000** wins.
+## Setup
+- Two decks with 4 jokers, 108 cards. Partners sit opposite each other.
+- Deal **11 cards** each. Turn up one card to start the discard pile.
+- Put any red threes face up in front of you at once and draw new cards.
+## Your turn
+1. **Draw** the top card of the stock, or take the **whole** discard pile.
+2. **Meld** if you want.
+3. **Discard** one card.
+## Melds
+- 3 or more of the same rank. Suits do not matter. No runs.
+- **Jokers and 2s are wild.** At least 2 natural cards and at most 3 wild cards in a meld.
+- You and your partner share melds.
+- 7 cards make a canasta: **natural** without wild cards, **mixed** with them.
+## Your side's first meld
+The cards you put down must together be worth at least:
+| Your score | Minimum
+| Below 0 | 15
+| 0–1,495 | 50
+| 1,500–2,995 | 90
+| 3,000+ | 120
+## The discard pile
+- To take it, use the top card at once in a meld.
+- It is **frozen** if it holds a wild card, and for a side that has not melded yet. Then you need 2 natural cards of the same rank in hand.
+- A **black three** on top stops the next player from taking it.
+## Going out
+- Your side needs at least one canasta.
+- Get rid of your last cards by melding, or melding and discarding one.
+- The hand also ends when the stock is empty.
+## Scoring
+| Card | Points
+| Joker | 50
+| Ace, 2 | 20
+| King to 8 | 10
+| 7 to 4, black 3 | 5
+Bonuses:
+| Bonus | Points
+| Natural canasta | 500
+| Mixed canasta | 300
+| Going out | 100
+| Going out hidden, all in one turn | 200
+| Each red three | 100, or −100 if you have not melded
+| All four red threes | 400 more
+Add the cards you melded. Subtract those left in your hand.
+## Plan ahead
+- The discard pile wins games. Watch what your opponents collect and do not feed them.
+- Do not go out too fast if you are far ahead on the table.
+
+# Chicago|classic|#2f5d8a|2–4 players · 30–45 min|https://pagat.com/last/chicago.html
+## At a glance
+Poker hands and tricks in one game. First to **52 points** wins.
+## A hand
+Each player gets 5 cards. The deal passes to the left.
+1. **Swap** as many cards as you like. Then the best poker hand scores.
+2. **Swap** again. The best hand scores again.
+3. **Swap** a last time. Play **5 tricks**. The last trick gives **5 points**. Then the best hand scores once more.
+## Announcing hands
+- From the dealer's left, say what you have or pass. You must match or beat the best so far.
+- If two have the same kind, compare ranks until one is better. Exactly equal hands score nothing.
+- Only the best hand scores.
+| Hand | Points
+| Pair | 1
+| Two pairs | 2
+| Three of a kind | 3
+| Straight | 4
+| Flush | 5
+| Full house | 6
+| Four of a kind | 7
+| Straight flush | 8
+| Royal straight flush | 52
+If you break up a hand that has scored, show it first.
+## The tricks
+- The player left of the dealer leads. **Follow suit** if you can. No trumps.
+- Highest card of the suit led wins and leads the next.
+- Keep your cards in front of you, since they are counted as a poker hand afterwards.
+## Chicago
+- Before the first trick, you may say **Chicago**: you will win all five tricks. You need at least 15 points.
+- Made it: **+15**. Lose a trick: **−15**, and the hand stops at once.
+## End
+- With **46 points or more** you may no longer swap cards.
+- The game ends after the hand in which someone reaches 52. Highest score wins.
+## Agree before you start
+- Does four of a kind reset the others to zero instead of giving 7?
+- Is the swap stop at 46 or 42?
+- Must you have made a Chicago to win?
+## Plan ahead
+- In the last swap, a high card in a suit you can keep is worth more than a small pair: 5 points for the last trick.
+
+# Finns i sjön|classic|#1f7a8c|2–5 players · 15 min|
+## At a glance
+Ask the others for cards and collect **four of a kind**. Most fours wins. Known in English as Go Fish.
+## Setup
+- Deal 7 cards each with 2–3 players, 5 cards with 4 or more.
+- Spread the rest face down: the lake.
+## Your turn
+1. Ask **one** player for a rank, such as "Do you have any sevens?" You must hold at least one yourself.
+2. If they have any, they give you **all** of them, and you go again.
+3. If not, they say **"Finns i sjön"**. Take a card from the lake. Your turn is over, unless you drew the rank you asked for. Then you go again.
+- Put four of a kind on the table at once.
+- Out of cards? Take one from the lake.
+## End
+When all 13 fours are down, whoever has most wins.
+## Plan ahead
+- Remember who asked for what. They have at least one of it.
+
+# Gin rummy|classic|#2e6b3e|2 players · 20–30 min|https://pagat.com/rummy/ginrummy.html
+## At a glance
+Collect sets and runs in your hand. End the hand when your loose cards are worth **10 or less**. First to **100** wins.
+## Setup
+- 10 cards each. Turn up the next card to start the discard pile.
+- The non-dealer may take it. If not, the dealer may. If neither does, the non-dealer draws from the stock.
+## Your turn
+1. Draw from the stock or take the top discard.
+2. Discard one card, but not the one you just took from the pile.
+## Sets and runs
+- **Set:** 3 or 4 of the same rank.
+- **Run:** 3 or more in a row in one suit. Ace is low.
+- A card can only be in one of them.
+- **Loose cards:** ace 1, number cards their value, face cards 10.
+## Knocking
+- With loose cards worth 10 or less, discard face down and show your hand.
+- Your opponent shows theirs and may **add** loose cards to your sets and runs.
+- **Gin:** no loose cards at all. Then nothing can be added.
+- If only 2 cards are left in the stock, the hand is void.
+## Scoring
+| Result | Points
+| You knock and have less | The difference
+| Opponent has equal or less | **They** get the difference + 10
+| Gin | Their loose cards + 20
+When the game is over:
+| End of game | Points
+| First to 100 | 100 more, 200 if the other has zero
+| Each hand won | 20
+Many play 25 for gin and 20 or 25 for the undercut. Agree first.
+## Plan ahead
+- Knock early. In the first turns your opponent has many loose cards.
+- Throw high cards that do not fit soon.
+
+# Hearts|classic|#a3263a|4 players, 3–5 possible · 30–45 min|
+## At a glance
+Avoid taking hearts and the **queen of spades**. Lowest score wins.
+## Setup
+- Deal all 52 cards, 13 each. With 3 players take out the 2 of diamonds.
+- **Pass 3 cards:** to the left in the first hand, right in the second, across in the third. No passing in the fourth. Repeat.
+## Play
+- Whoever has the **2 of clubs** leads it.
+- Follow suit if you can. Otherwise play anything. No trumps.
+- The highest card of the suit led wins and leads next. Ace is high.
+- In the **first trick** you may not play hearts or the queen of spades.
+- You may not **lead** hearts until one has been played, unless you have nothing else.
+## Scoring
+| Card | Points
+| Each heart | 1
+| Queen of spades | 13
+- **Shooting the moon:** if you take all 26 points, everyone else gets 26 and you get 0.
+- The game ends when someone reaches **100**. Lowest wins.
+## Plan ahead
+- Pass high spades unless you have several low ones to protect them.
+- Getting rid of a whole suit lets you throw bad cards.
+- If one player takes every heart, take one yourself to stop the moon.
+
+# Kasino|classic|#94601a|2–4 players · 20–30 min|https://pagat.com/fishing/nordic_casino.html
+## At a glance
+Capture cards on the table with cards from your hand. This is the usual Swedish version, without building.
+## Setup
+- 4 cards each and 4 face up on the table.
+- When hands are empty, deal 4 new ones. The table gets no more.
+## Values
+| Card | Ace | 2–10 | Jack | Queen | King
+| Value | 1 or 14 | Face value | 11 | 12 | 13
+Same values in hand and on the table. Many play that the **2 of spades is 15** and the **10 of diamonds 16** in hand.
+## Your turn
+Play one card:
+- **Capture** cards of the same value, groups that **add up** to it, or both at once. Keep them face down.
+- Or leave it on the table. You do not have to capture.
+A 9 takes a 9, and also 3 + 6, in the same turn.
+**Tabbe:** clear the whole table for 1 point. Leave the capturing card face up to remember it.
+## End of the deck
+Whoever captured **last** takes what is left on the table.
+## Scoring
+| Item | Points
+| Most spades | 2
+| Most cards | 1
+| Each ace | 1
+| 10 of diamonds, storan | 2
+| 2 of spades, lillan | 1
+| Last capture, sistan | 1
+| Each tabbe | 1
+Ties for most cards or spades give nothing. Play to **16**, or a total you agree on.
+## Plan ahead
+- Do not leave a total on the table that one card can clear.
+- Count spades. They are worth more than you think.
+
+# Klondike (Harpan)|classic|#4a5568|1 player · 10 min|
+## At a glance
+The best-known solitaire. Build all four suits from ace to king.
+## Setup
+- Deal **7 columns** with 1, 2, 3 … 7 cards. Only the last card in each is face up.
+- The other 24 cards are the stock.
+## Play
+- On the columns, build **down** in **alternating colors**, such as a red 6 on a black 7.
+- You may move a whole face-up sequence.
+- Turn up a face-down card when it is uncovered.
+- Only a **king** may go to an empty column.
+- Put aces above the columns and build **up** in suit to the king.
+- Turn cards from the stock 1 at a time, or 3 at a time for a harder game. Only the top one can be used.
+- When the stock is empty, turn the pile over and go again.
+## End
+You win when all four suits are complete.
+## Plan ahead
+- Turn up face-down cards before you use the stock.
+- Do not empty a column without a king ready.
+
+# Plump|classic|#5b4a9c|3–5 players, 2 or more possible · 45 min|https://cdn.spfseniorerna.se/publishedmedia/7n4sm79qjvcl9zjbfxzb/Spelregler_Plump.pdf
+## At a glance
+Guess **exactly** how many tricks you will take. Guess right and score. Guess wrong and you get a plump.
+## Setup
+- First round: **10 cards** each. Then 9, 8 … down to 1, and up to 10 again.
+- With more than 5 players, start with fewer.
+## A round
+1. **Bid** in turn, dealer last. From 0 to the number of cards.
+2. The bids may **not** add up to the number of tricks. The dealer must choose something else.
+3. The **highest bidder** leads. If tied, the first of them after the dealer.
+4. **Follow suit** if you can. No trumps. Highest card of the suit led wins and leads next.
+## Scoring
+| Result | Points
+| Right | 10 + number of tricks
+| Right with 0 | 5
+| Wrong | 0, a plump
+Most points after all rounds wins.
+## Agree before you start
+- Trumps or not?
+- Is a correct 0 worth 5 or 10?
+- Are the one-card rounds played with the card on your forehead, so only the others see it?
+## Plan ahead
+- Look at the bids so far. If they add up to more than the tricks, everyone will fight for them.
+- Middle cards are the dangerous ones. Throw them when you cannot follow suit.
+
+# Poker: Texas hold'em|classic|#1b4332|2–10 players|
+## At a glance
+Make the best five-card hand from your **2** cards and **5** shared ones. Or make everyone else fold.
+## Hands, best first
+| Hand | Example
+| Royal flush | A-K-Q-J-10 in one suit
+| Straight flush | 5 in a row in one suit
+| Four of a kind | 9-9-9-9
+| Full house | 8-8-8-K-K
+| Flush | 5 of one suit
+| Straight | 5 in a row, ace high or low
+| Three of a kind | 7-7-7
+| Two pairs | J-J-4-4
+| Pair | Q-Q
+| High card | None of these
+Same hand? Compare the ranks, then the other cards. Suits never decide. Equal hands split the pot.
+## A hand
+1. The dealer button moves left each hand. The next two players put in the **small** and **big blind**.
+2. Everyone gets 2 cards. First betting round, starting left of the big blind.
+3. **Flop:** 3 shared cards. Bet, starting left of the dealer.
+4. **Turn:** 1 card. Bet.
+5. **River:** 1 card. Bet.
+6. **Showdown:** best five of the seven cards wins.
+With 2 players, the dealer has the small blind and acts first before the flop, last after it.
+## Betting
+- **Check:** pass, if nobody has bet.
+- **Bet / raise:** a raise must be at least as big as the last bet or raise.
+- **Call:** match the bet. **Fold:** give up.
+- The round ends when all have put in the same.
+- **All-in:** you can win only as much from each player as you put in. The rest goes in a side pot.
+- Before each of the flop, turn and river, the dealer discards one card face down.
+## Plan ahead
+- Play few hands, and more of them when you act late.
+- If you would not raise with it, think twice before calling with it.
+
+# Skitgubbe|classic|#6b4f2a|3 players best, 2–4 possible · 20 min|https://www.pagat.com/beating/skitgubbe.html
+## At a glance
+Two games in one. First **collect** good cards, then **get rid** of them. The last one with cards is the skitgubbe.
+In parts of Sweden, Vändtia is also called Skitgubbe. This is the other game.
+## Phase 1: collect
+- 3 cards each. The rest is the stock. The player left of the dealer leads.
+- Tricks are between **two players**: you and the one to your left. Suits do not matter.
+- After each card, draw back up to 3.
+- The higher card wins both and leads again.
+- **Equal cards** stay on the table. The same two play again, and the winner takes everything.
+- Instead of playing from your hand, you may turn up the top card of the stock. Then you must play it.
+- The **last card** of the stock decides trumps. Whoever draws it keeps it hidden until phase 1 is over.
+- Phase 1 ends when someone has no card to play. Everyone keeps what is left in hand.
+## Phase 2: get rid of them
+- Pick up everything you won. The player with the trump card leads.
+- **Beat** the top card with a higher one in the same suit, or any trump.
+- If you cannot or will not, **pick up the top card**. The next player must beat the one below.
+- When the pile has as many cards as there are players, it is put aside. The last to play leads.
+- If the whole pile has been picked up, the next player leads.
+- Out of cards? You are safe.
+## Plan ahead
+- In phase 1, high cards and trumps count, not the number of cards.
+- Losing a trick with two low cards on purpose is often right.
+
+# Uno|1971|#b3202c|2–10 players · 15–30 min|https://service.mattel.com//instruction_sheets/GMM14-Eng.pdf
+## At a glance
+Match the color, number or symbol and get rid of your cards first. Say **"Uno"** when you have one card left. First to **500 points** wins, or just play single rounds.
+## Setup
+- Everyone draws a card. The highest number deals. Symbol cards count as 0.
+- Deal **7 cards** each. The rest is the draw pile. Turn up the top card to start the discard pile.
+- The player left of the dealer starts, and play goes left.
+If the first card is special:
+| First card | What happens
+| +2 | The first player draws 2 and loses the turn
+| Reverse | The dealer starts, and play goes right
+| Skip | The first player is skipped
+| Wild | The first player picks the color
+| Wild +4 | Put it back and turn up another
+## Your turn
+- Play **one** card with the same color, number or symbol as the top card. Or play a wild card.
+- Cannot play? Draw **1 card**. If it fits, you may play it at once. If not, your turn is over.
+- You may choose not to play even if you can. Then draw 1, and you may play only that card.
+- If the draw pile runs out, shuffle the discard pile and go on.
+## Special cards
+| Card | Effect
+| +2 (Draw Two) | The next player draws 2 and loses the turn
+| Reverse | Play changes direction
+| Skip | The next player loses the turn
+| Wild | Play it any time and choose the color
+| Wild +4 | Choose the color. The next player draws 4 and loses the turn
+## Challenging a Wild +4
+You may play it only if you have **no card of the current color**. Having the same number or symbol is fine.
+- The player who must draw may challenge. The other then shows their hand.
+- **Not allowed:** the one who played it draws the 4 cards instead.
+- **Allowed:** the challenger draws **6**.
+## Saying Uno
+- Say "Uno" as you play your next-to-last card.
+- If someone catches you before the next player's turn begins, draw **2 cards**.
+- You may finish on a special card. If it is a +2 or Wild +4, the next player still draws the cards.
+## Scoring
+Whoever goes out scores the cards left in everyone else's hands.
+| Card | Points
+| Number cards | Face value
+| +2, Reverse, Skip | 20
+| Wild, Wild +4 | 50
+- First to **500** wins.
+- Or give each player the points in their own hand. When someone reaches 500, the **lowest** total wins.
+## Agree before you start
+- May you stack +2 and +4? The official answer is **no**.
+- Do you draw 1 card, or draw until you can play?
+- Do 7 and 0 swap hands?
+Tick the ones you use above.
+## Plan ahead
+- Save a wild card for the end. It always fits.
+- Change to the color you have most of.
+- Watch for players with few cards and hold a +2 or Skip for them.
+
+# Vändåtta|classic|#b3541e|2–5 players · 15 min|https://pagat.com/eights/vandatta.html
+## At a glance
+Match the suit or rank and get rid of your cards first. **Eights** change the suit. The Swedish Crazy Eights.
+## Setup
+- 7 cards each. Turn up one card. If it is an 8, put it back and turn another.
+- If it is an ace, everyone draws 1 card.
+- The player left of the dealer starts.
+## Your turn
+- Play a card of the same **suit** or **rank**.
+- You may play several of the same rank at once. The last one decides the suit.
+- Cannot play? Draw up to **3 cards**, one at a time. Still nothing: pass.
+## Special cards
+| Card | Effect
+| 8 | Play on any ordinary card and choose the suit
+| Ace | Must match the suit, or another ace. Everyone else draws 1, and you play again
+You cannot play an 8 on an ace, or an 8 or ace straight on an 8.
+## Finishing
+- With one card left, say **"lappen"**. Forget it and draw 3.
+- You may not finish on an 8 or an ace.
+- For points: each 8 left in hand is 10, ace 5, others 1. Lowest wins.
+## Plan ahead
+- Save an 8 for when you are stuck, but do not keep it to the end.
+
+# Whist|classic|#3d5a80|4 players in pairs · 30 min|
+## At a glance
+The simple ancestor of bridge. Win more tricks than the other pair.
+## Setup
+- Partners sit opposite. 13 cards each.
+- The last card dealt is turned up and sets **trumps**. The dealer then takes it in hand.
+## Play
+- The player left of the dealer leads.
+- **Follow suit** if you can. Otherwise play anything, trumps included.
+- Highest trump wins, or the highest card of the suit led. The winner leads next.
+## Scoring
+- 1 point for each trick over **6**. First pair to **5** wins. Many play to 7.
+- Swedish whist adds bidding and is usually played without trumps. Agree on which you play.
+## Plan ahead
+- Lead your longest suit.
+- Second player low, third player high.

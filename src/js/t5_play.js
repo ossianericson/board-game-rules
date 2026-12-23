@@ -1,0 +1,12 @@
+/* playing time: min players, max players, minutes at min, minutes at max */
+var PLAY={'Agricola':[1,5,30,150],'Ark Nova':[1,4,90,150],'Brass: Birmingham':[2,4,60,120],'Carcassonne':[2,5,35,45],'Conan':[2,5,60,90],'Concordia':[2,5,90,90],'Dune: Imperium':[1,4,60,120],'Dune: Imperium – Uprising':[1,6,60,120],'Hansa Teutonica: Big Box':[2,5,45,90],'Pandemic':[2,4,45,45],'Power Grid':[2,6,120,120],'Puerto Rico':[3,5,90,150],'The Quacks of Quedlinburg':[2,4,45,45],'Robo Rally: 30th Anniversary':[2,8,45,90],'Terraforming Mars':[1,5,120,120],'Wingspan':[1,5,40,70],'Backgammon':[2,2,20,20],'Mahjong for two':[2,2,30,30],
+'Vändtia':[2,4,10,10],'Canasta':[2,4,60,90],'Chicago':[2,4,30,45],'Finns i sjön':[2,5,15,15],'Gin rummy':[2,2,25,25],'Hearts':[3,5,30,45],'Kasino':[2,4,20,30],'Klondike (Harpan)':[1,1,10,10],'Plump':[2,7,30,60],"Poker: Texas hold'em":[2,10,60,120],'Skitgubbe':[2,4,20,20],'Uno':[2,10,15,30],'Vändåtta':[2,5,15,15],'Whist':[4,4,30,30]};
+function est(t,n){var m=t[1]===t[0]?t[2]:t[2]+(t[3]-t[2])*(Math.min(t[1],Math.max(t[0],n))-t[0])/(t[1]-t[0]);return Math.round(m/5)*5}
+/* frame */
+function tools(){var a=[['start',X('Who starts','Vem börjar')],['timer','Timer']];if(SC[key])a.push(['score',X('Score','Poäng')]);if(RD[key])a.push(['round',X('Round','Runda')]);a.push(['dice',X('Dice','Tärning')]);return a}
+function draw(){tick++;busy=false;var a=tools(),t=a.some(function(x){return x[0]===tool})?tool:'start';pk.innerHTML='<div class="mt" role="group" aria-label="'+X('Tools','Verktyg')+'">'+a.map(function(x){return '<button type="button" data-v="'+x[0]+'" aria-pressed="'+(x[0]===t)+'">'+x[1]+'</button>'}).join('')+'</div><div id="tb"></div>';
+$$('.mt button').forEach(function(b){b.onclick=function(){tool=b.getAttribute('data-v');draw();refocus('.mt [data-v="'+tool+'"]')}});var b=$('#tb');tool=t;t==='timer'?drawTimer(b):t==='score'?drawScore(b):t==='round'?drawRound(b):t==='dice'?drawDice(b):drawStart(b);if(TM)upT()}
+function mount(w){if(host===w)return;var o=host;host=w;if(o)o.open=false;key=w.getAttribute('data-g');all=false;sel=null;g=G[key];setup();if(TM&&TM.g===key)tool='timer';w.appendChild(pk);draw()}
+W.forEach(function(w){w.addEventListener('toggle',function(){if(w.open)mount(w);else if(host===w){tick++;busy=false;host=null;pk.remove();if(TM)upT()}})});
+[].forEach.call(d.querySelectorAll('.cb'),function(c){c.addEventListener('change',function(){if(host&&tool!=='start'&&tool!=='timer')draw()})});
+if(TM)upT()})();

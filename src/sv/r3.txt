@@ -1,0 +1,496 @@
+# Puerto Rico|3–5 spelare · 90–150 min
+## I korthet
+Välj en roll varje tur. **Alla gör handlingen**, men den som valde får ett privilegium. Du får poäng för att skeppa varor och uppföra byggnader.
+## Förberedelser
+| Spelare | 3 | 4 | 5
+| Dubloner var | 2 | 3 | 4
+| Segerpoäng i förrådet | 75 | 100 | 122
+| Kolonister i förrådet | 55 | 75 | 95
+| Kolonister på skeppet | 3 | 4 | 5
+| Lastfartyg | 4, 5, 6 | 5, 6, 7 | 6, 7, 8
+| Prospector-kort | 0 | 1 | 2
+| Börjar med indigo | spelare 1–2 | 1–2 | 1–3
+| Börjar med majs | spelare 3 | 3–4 | 4–5
+Vänd upp en plantage mer än antalet spelare. Lägg stenbrotten i en egen hög.
+## En runda
+1. Guvernören väljer en roll. Alla agerar medurs från den som valde.
+2. Nästa spelare väljer en annan roll, tills alla har valt en.
+3. Lägg **1 dublon på varje oanvänd roll**. Lämna tillbaka resten. Skicka guvernörskortet åt vänster.
+## Roller
+| Roll | Alla | Privilegium
+| Settler (nybyggare) | Ta 1 uppvänd plantage | Får ta ett stenbrott i stället
+| Mayor (borgmästare) | Ta kolonister från skeppet en i taget | 1 extra från förrådet
+| Builder (byggmästare) | Uppför 1 byggnad | Kostar 1 mindre
+| Craftsman (hantverkare) | Producera varor | 1 extra vara av en sort du producerade
+| Trader (handlare) | Sälj 1 vara | +1 dublon
+| Captain (kapten) | Lasta varor, 1 poäng styck | +1 poäng, en gång
+| Prospector (guldgrävare) | Inget | 1 dublon
+## Mayor i detalj
+- Ställ kolonister på valfria tomma cirklar. Du får flytta om alla. Överskott väntar i San Juan.
+- Du måste ställa ut dem om det finns en tom cirkel.
+- Fyll på skeppet: en per tom cirkel på **byggnader** hos alla spelare, minst en per spelare.
+- Plantager, stenbrott och byggnader fungerar **bara när de är bemannade**.
+## Builder i detalj
+- Varje bemannat stenbrott sänker priset med 1 dublon, högst byggnadens kolumnnummer (1–4).
+- Du får bara ha en av varje byggnad.
+## Craftsman i detalj
+- Du får så mycket av en gröda som det lägsta av bemannade plantager och bemannade cirklar i förädlingen.
+- Majs behöver ingen byggnad.
+- Räcker inte förrådet går det i turordning.
+## Trader i detalj
+| Majs | Indigo | Socker | Tobak | Kaffe
+~
+- Handelshuset tar 4 varor, alla olika. Är det fullt töms det i slutet av fasen.
+## Captain i detalj
+- Varje skepp tar en sorts vara, och inga två skepp samma sort.
+- På din tur **måste du lasta** om du kan, så många av den valda sorten som får plats. Fortsätt runt tills ingen kan.
+- Efteråt behåller du 1 enstaka tunna plus det dina lagerhus rymmer. Släng resten.
+- Fulla skepp töms. Halvfulla ligger kvar.
+## Produktionsbyggnader
+| Byggnad | Kostnad | Poäng | Cirklar
+| Small indigo plant | 1 | 1 | 1
+| Small sugar mill | 2 | 1 | 1
+| Indigo plant | 3 | 2 | 3
+| Sugar mill | 4 | 2 | 3
+| Tobacco storage | 5 | 3 | 3
+| Coffee roaster | 6 | 3 | 2
+## Violetta byggnader
+| Byggnad | Pris | Poäng | Effekt
+| Small market | 1 | 1 | +1 när du säljer
+| Hacienda | 2 | 1 | En extra nedvänd plantage när din nybyggarfas börjar
+| Construction hut | 2 | 1 | Får ta stenbrott som nybyggare
+| Small warehouse | 3 | 1 | Lagra 1 sort
+| Hospice | 4 | 2 | Ny plantage eller nytt stenbrott kommer bemannat
+| Office | 5 | 2 | Sälj en vara som redan finns i handelshuset
+| Large market | 5 | 2 | +2 när du säljer
+| Large warehouse | 6 | 2 | Lagra 2 sorter
+| Factory | 7 | 3 | 2/3/4/5 sorter producerade: 1/2/3/5 dubloner
+| University | 8 | 3 | Ny byggnad kommer med en kolonist
+| Harbor | 8 | 3 | +1 poäng varje gång du lastar
+| Wharf | 9 | 3 | Skeppa allt av en sort på ditt eget skepp, en gång per kaptensfas
+## Stora byggnader
+Kostar 10, är värda 4 poäng och tar två rutor. Bonusen kräver en kolonist.
+| Byggnad | Bonuspoäng i slutet
+| Guild hall | 2 per stor och 1 per liten produktionsbyggnad
+| Residence | 4 för upp till 9 fyllda ö-rutor; 5, 6, 7 för 10, 11, 12
+| Fortress | 1 per 3 kolonister
+| Customs house | 1 per 4 segerpoängsmarker
+| City hall | 1 per violett byggnad, sig själv inräknad
+## Slut
+Spela klart rundan då något av detta händer:
+- Kolonistskeppet kan inte fyllas helt.
+- Någon fyller sin 12:e stadsruta.
+- Den sista segerpoängsmarken tas. Fortsätt räkna på papper.
+Räkna marker + byggnader + bonusar för stora byggnader. Lika: flest dubloner plus varor.
+## Planera
+- Fråga dig vad en roll ger de **andra** innan du tar den.
+- Skaffa pengar tidigt. Ett sålt kaffe eller en såld tobak kan betala din nyckelbyggnad.
+- Välj kapten när rivalerna tvingas slänga varor.
+
+# The Quacks of Quedlinburg|2–4 spelare · 45 min
+## I korthet
+Dra marker ur din påse och fyll kitteln så långt du kan. Blir dina vita marker **mer än 7** tillsammans exploderar den. Köp bättre marker och gör om det i **9 rundor**.
+## Förberedelser
+- Orange och svart bok används alltid. Den svarta har en sida för 2 spelare och en för 3–4.
+- Välj ett set för grön, blå, röd, gul och lila. **Set 1** för första partiet.
+- Lägg fram grön, blå och röd nu. Gul kommer i runda 2, lila i runda 3.
+- Varje spelare: kittel, droppe på 0, full flaska, råttsten, **1 rubin** och en påse med 9 marker.
+| Startmarker | Antal
+| Vit 1 | 4
+| Vit 2 | 2
+| Vit 3 | 1
+| Orange 1 | 1
+| Grön 1 | 1
+## En runda
+1. **Spåkort.** Lila: gör det nu. Blått: gäller hela rundan.
+2. **Råttor** (från runda 2). Räkna råttsvansarna mellan dig och ledaren. Lägg din råttsten så många steg framför droppen.
+3. **Brygden.** Alla drar samtidigt.
+4. **Poäng,** steg A till F.
+| Runda | Ändring
+| 2 | Gula boken öppnas
+| 3 | Lila boken öppnas
+| 6 | Alla lägger en vit 1 i sin påse
+| 9 | Sista rundan
+## Brygden
+- Dra en marker. Lägg den så många steg efter den förra som dess **värde**. Den första räknas från råttstenen eller droppen.
+- Sluta när du vill. Titta aldrig i påsen.
+- **Flaska:** är markern du just drog vit och du inte har exploderat får du lägga tillbaka den. En gång, vänd sedan flaskan.
+- **Explosion:** vita över 7 totalt. Sista markern ligger kvar i kitteln och du måste sluta.
+- Din **poängruta** är den första efter din sista marker.
+- Når du ruta 33 får du 15 poäng och 35 mynt.
+## Poäng
+- **A. Bonustärning:** den som kom längst utan att explodera slår. Vid lika slår alla de.
+- **B. Marker:** effekter av svarta, gröna och lila.
+- **C. Rubin:** ta 1 om din poängruta visar en, exploderad eller inte.
+- **D. Poäng:** enligt din poängruta.
+- **E. Köp:** använd mynten som visas till 1 eller 2 marker i **olika färger**. Mynt sparas inte.
+- **F. Rubiner:** betala 2 för att flytta droppen 1 steg, för gott, eller 2 för att fylla flaskan. Så ofta du har råd.
+Har du **exploderat** väljer du D **eller** E. Allt annat sker ändå, utom tärningen.
+Tärningen ger 1 eller 2 poäng, en rubin, en orange marker eller ett steg för droppen.
+## Priser på marker
+Pris för en marker med värde 1, 2 och 4.
+| Färg | Set 1 | Set 2 | Set 3 | Set 4
+| Grön | 4/8/14 | 6/11/18 | 6/11/21 | 4/8/14
+| Blå | 5/10/19 | 5/10/19 | 4/8/14 | 5/10/19
+| Röd | 6/10/16 | 4/8/14 | 5/9/15 | 7/11/17
+| Gul | 8/12/18 | 9/13/19 | 8/12/18 | 8/12/18
+| Lila | 9 | 12 | 10 | 11
+Orange kostar 3 och svart 10. Lila, orange och svart finns bara med värde 1. Vissa tryckningar skiljer sig lite, så boken på bordet gäller.
+## Orange och svart
+- **Orange:** ingen effekt. Billig utfyllnad, och bra ihop med röd i set 1.
+- **Svart, 2 spelare:** lika många som motståndaren: droppen 1 steg. Fler: droppen 1 steg och 1 rubin.
+- **Svart, 3–4 spelare:** fler än en granne: droppen 1 steg. Fler än båda: droppen 1 steg och 1 rubin.
+## Set 1
+- **Grön:** 1 rubin för varje grön som är din sista eller näst sista marker.
+- **Blå:** dra 1, 2 eller 4 marker till, enligt värdet. Du får lägga en. Lägg tillbaka resten.
+- **Röd:** går 1 extra med 1–2 orange i kitteln, 2 extra med 3 eller fler.
+- **Gul:** var markern före vit får du lägga tillbaka den vita i påsen.
+- **Lila:** 1: 1 poäng. 2: 1 poäng och 1 rubin. 3+: 2 poäng och droppen 1 steg.
+## Set 2
+- **Grön:** sist eller näst sist ger en gratis marker. Grön 1: orange. Grön 2: blå 1 eller röd 1. Grön 4: gul 1 eller lila.
+- **Blå:** skyddar nästa 1, 2 eller 4 marker. Exploderar du på dem får du ändå både poäng och köp, men inte tärningen.
+- **Röd:** lägg den åt sidan. När du slutar lägger du den i kitteln eller sparar den till en senare runda.
+- **Gul:** nästa marker går dubbelt.
+- **Lila:** byt in i slutet av rundan. 1: svart, 1 poäng, 1 rubin. 2: grön 1, blå 2, 3 poäng, droppen 1. 3: gul 4, 6 poäng, 1 rubin, droppen 2.
+## Set 3
+- **Grön:** är dina vita **exakt 7** flyttar du din sista marker framåt med summan av dina gröna.
+- **Blå:** hamnar den på en rubinruta tar du 1 rubin.
+- **Röd:** var markern före vit går den så mycket längre.
+- **Gul:** den första höjer gränsen från 7 till 8. Den tredje höjer den till 9.
+- **Lila:** varje ger poäng efter sin ruta. 0–9: 0. 10–19: 1. 20–29: 2. 30+: 3.
+## Set 4
+- **Grön:** för varje som är sist eller näst sist får du betala 1 rubin för att flytta droppen 1 steg.
+- **Blå:** hamnar den på en rubinruta får du poäng lika med värdet.
+- **Röd:** när en ligger i kitteln går vita 1:or 2 steg.
+- **Gul:** din första, andra och tredje går 1, 2 och 3 extra.
+- **Lila:** uppgradera en marker i kitteln. Hur mycket beror på hur många lila du har, se boken.
+## Slut
+- **Runda 9:** alla drar i takt. På "Rör om!" öppnar alla handen samtidigt. Tom hand betyder att du slutar.
+- Inga köp. I stället ger varje **5 mynt** 1 poäng, och varje **2 rubiner** 1 poäng.
+- Lika: den som kom längst i kitteln i runda 9.
+## Variant: provrör
+Använd kittelns baksida och en andra droppe. Varje gång du får flytta droppen får du i stället flytta den i provrören och ta belöningen som visas.
+## Planera
+- I början slår mynt poäng. Exploderar du i de första rundorna, välj köp.
+- Räkna dina vita. Vid 5 eller mer, tänk efter vad som är kvar i påsen innan du drar.
+- Att flytta droppen tidigt lönar sig varje runda. Fyll flaskan mest i andra halvan.
+- Två marker per runda späder ut de vita. En stor gör det inte.
+
+# Robo Rally: 30th Anniversary|2–8 spelare · 45–90 min · Renegade
+## I korthet
+Programmera fem drag i hemlighet och se dem gå fel. Den första roboten som når alla kontrollpunkter i rätt ordning vinner direkt.
+Det här följer Renegades nuvarande regelbok. Äldre utgåvor skiljer sig: här finns ingen prioritetsantenn, och ingen timer om ni inte vill ha en.
+## Förberedelser
+- Bygg en bana. Robotarna börjar på startplattan med sin arkivmarkör under sig.
+- Varje spelare: egen lek på 20 kort, **3 energi** (max 10), **3 uppgraderingskort** med framsidan ner.
+- Yngsta spelaren tar prioritetsmarkören.
+## Runda
+1. Uppgradera.
+2. Programmera.
+3. Aktivera register 1 till 5.
+Skicka sedan prioritetsmarkören åt vänster.
+## 1. Uppgradera
+- Du får betala 1 energi för att dra 1 uppgradering.
+- Du får installera 1 uppgradering mot dess kostnad. Avinstallera så många du vill.
+- Gräns: 3 permanenta och 3 tillfälliga installerade.
+## 2. Programmera
+- Dra **upp till 9 kort**. Lägg ett nedvänt i vart och ett av dina 5 register.
+- Släng resten, men **skadekort stannar på handen**.
+- Inga ändringar när prioritetsspelaren har visat register 1.
+| Kort | I leken | Effekt
+| Move 1 / 2 / 3 | 4 / 3 / 1 | Framåt så många steg
+| Move back | 1 | Bakåt 1, samma riktning
+| Rotate left / right | 4 / 4 | Vrid 90°
+| U-turn | 1 | Vrid 180°
+| Power up | 1 | Få 1 energi
+| Again | 1 | Upprepa förra registret. I register 1 fungerar det som SPAM
+## 3. Aktivera varje register
+1. Alla visar kortet. Robotarna agerar en i taget, prioritetsspelaren först, sedan medurs.
+2. Banans delar agerar i den här ordningen:
+- Blå band: 1 ruta, sedan 1 till om du fortfarande står på blått.
+- Gröna band: 1 ruta.
+- Knuffplattor, om registrets nummer visas.
+- Kugghjul: rött vrider vänster, grönt vrider höger.
+- Banans lasrar: 1 skada per stråle till närmaste robot i linjen.
+3. Robotarna skjuter sina lasrar framåt: 1 skada på första roboten i linjen. Väggar stoppar.
+4. Robotar på ett batteri får 1 energi. Robotar på sin nästa kontrollpunkt markerar den.
+## Flytta och knuffa
+- Går du in i en robot knuffar du den, och alla robotar bakom. De behåller sin riktning.
+- Väggar stoppar dig och hela kedjan.
+- Band knuffar aldrig. Skulle två robotar hamna på samma ruta flyttas ingen av dem.
+- En sväng på bandet vrider en robot som förs in på den.
+- Banans kanter och hål är öppna: åker du över startar du om.
+## Skador
+- **SPAM** läggs i din slänghög och fyller senare händer. När det kommer upp i ett register tar du bort det och spelar översta kortet i leken i stället.
+- **Haywire** läggs nedvänt under ditt nuvarande register och verkar där nästa runda. Högst ett per register.
+## Stänga av
+- Säg till efter programmeringen, före register 1. Din robot står över rundan.
+- Lämna tillbaka all skada från hand, register och slänghög.
+- Du kan fortfarande knuffas, föras och beskjutas, men inte få energi eller kontrollpunkter.
+## Starta om
+1. Ta bort din robot. Din runda är slut. Släng register och hand.
+2. Dra **2 skadekort**.
+3. Nästa runda programmerar du som vanligt. På din tur i register 1 ställer du roboten på omstarts- eller arkivmarkören i valfri riktning, och spelar sedan kortet.
+Är rutan upptagen knuffar du den roboten en ruta i pilens riktning.
+## Planera
+- Följ alla fem register med fingret, banans delar inräknade, innan du bestämmer dig.
+- Lägg svängar tidigt och långa drag sent, när du vet var du är.
+- Räkna med knuffar nära kontrollpunkter. Håll en ruta avstånd till hål.
+
+# Terraforming Mars|1–5 spelare · 120 min
+## I korthet
+Höj temperatur, syre och hav tills alla tre är klara. Varje steg du höjer ökar din **terraformeringsnivå (TR)**, som är både inkomst och poäng.
+## Förberedelser
+- Temperatur −30 °C, syre 0 %, 9 havsbrickor redo. Alla börjar på **TR 20**.
+- Dela ut 2 bolag och 10 projektkort var. Behåll 1 bolag och valfria projekt för **3 M€ styck**.
+- Nybörjarbolag: 42 M€ och behåll alla 10 kort gratis.
+- Utan korten från Corporate Era börjar alla med 1 produktion av varje resurs.
+## En generation
+1. **Turordning:** skicka startspelarmarkören vidare. Hoppa över i generation 1.
+2. **Forskning:** dra 4 kort, köp valfria för 3 M€ styck. Hoppa över i generation 1.
+3. **Handlingar:** gör 1 eller 2 handlingar per tur, runt bordet tills alla har passat. Har du passat är du ute för generationen.
+4. **Produktion:** alla samtidigt.
+## Handlingar
+- Spela ett kort från handen.
+- Använd ett standardprojekt.
+- Ta en milstolpe (milestone).
+- Finansiera en utmärkelse (award).
+- Använd ett blått korts handling, en gång per generation och kort.
+- Gör om **8 växter** till en grönyta.
+- Gör om **8 värme** till 1 temperatursteg.
+## Spela kort
+- Betala kostnaden. **Stål är värt 2 M€** för byggnadsmärken, **titan 3 M€** för rymdmärken. Du får ingen växel.
+- Kraven måste vara uppfyllda när du spelar kortet.
+- Grönt: engångseffekt, märkena räknas även senare. Blått: löpande effekt eller handling. Rött: händelse som vänds ner, så märkena slutar räknas.
+- Du måste kunna genomföra produktionsminskningar.
+## Standardprojekt
+| Projekt | Kostnad | Resultat
+| Sell patents | – | 1 M€ per slängt kort
+| Power plant | 11 | +1 energiproduktion
+| Asteroid | 14 | +1 temperatur
+| Aquifer | 18 | Lägg ett hav
+| Greenery | 23 | Lägg en grönyta, +1 syre
+| City | 25 | Lägg en stad, +1 M€-produktion
+## Globala parametrar
+Varje steg ger **+1 TR**. När en parameter är full ger den inte mer TR.
+| Parameter | Mål | Bonusar på vägen
+| Temperatur | +8 °C, 2 grader per steg | −24 och −20: +1 värmeproduktion. 0: lägg ett hav
+| Syre | 14 % | 8 %: +1 temperatur
+| Hav | 9 brickor | –
+## Brickor
+- **Hav:** bara på reserverade havsrutor. Ingen ägare.
+- **Grönyta:** intill dina egna brickor om det går. Höjer syret.
+- **Stad:** aldrig intill en annan stad, utom namngivna undantag som Noctis.
+- Ta bonusen som är tryckt på rutan, plus **2 M€ för varje hav intill**.
+## Produktion
+1. All energi blir värme.
+2. Få M€ lika med **TR + M€-produktion**.
+3. Få övriga resurser enligt produktion. Återställ använda handlingskort.
+M€-produktionen kan gå ner till −5. Övriga går aldrig under 0.
+## Milstolpar
+8 M€ styck, värda 5 poäng. Bara **3** kan tas.
+| Milstolpe | Du behöver
+| Terraformer | TR 35
+| Mayor | 3 städer
+| Gardener | 3 grönytor
+| Builder | 8 byggnadsmärken
+| Planner | 16 kort på handen
+## Utmärkelser
+Bara 3 kan finansieras, för **8, 14 och sedan 20 M€**. I slutet får etta 5 poäng och tvåa 2, vem som än betalade. Med 2 spelare finns ingen andraplats.
+| Utmärkelse | Flest / mest
+| Landlord | Brickor på brädet
+| Banker | M€-produktion
+| Scientist | Vetenskapsmärken
+| Thermalist | Värme
+| Miner | Stål + titan
+Lika om första: alla får 5 och det finns ingen andraplats.
+## Slut och poäng
+- När alla tre parametrar är fulla spelar ni klart generationen, produktionen inräknad.
+- I turordning får sedan varje spelare göra om växter till grönytor en sista gång.
+- Räkna TR + milstolpar + utmärkelser + 1 per grönyta + 1 per grönyta intill var och en av dina städer + kortpoäng.
+- Lika: mest M€.
+## Ensam
+Börja på TR 14 med två neutrala städer, var och en med en grönyta. Inga milstolpar eller utmärkelser. Gör klart alla tre parametrar före slutet av **generation 14**.
+## Planera
+- Köp bara kort du kan spela snart. Varje kostar 3 M€ innan du ens använder det.
+- Produktion tidigt, poäng sent. Byt runt mitten av spelet.
+- Finansiera en utmärkelse bara när du tydligt leder den.
+
+# Wingspan|1–5 spelare · 40–70 min
+## I korthet
+Locka fåglar till tre livsmiljöer. Varje fågel gör radens handling starkare. Fyra rundor, med färre turer varje gång.
+## Förberedelser
+- 3 uppvända fåglar i stället. Slå alla 5 tärningarna i fågelmataren.
+- Välj sida på måltavlan och lägg ut 4 slumpade mål.
+- Varje spelare: spelplan, 8 kuber, 5 fågelkort, 1 mat av varje sort, 2 bonuskort.
+- Behåll vilka fåglar du vill, men **släng 1 mat per fågel du behåller**. Behåll 1 bonuskort.
+## Rundor
+| Runda | 1 | 2 | 3 | 4
+| Turer var | 8 | 7 | 6 | 5
+Du använder en kub varje runda för att markera din målpoäng, så du får en tur mindre.
+## Spela en fågel
+1. Lägg en kub högst upp, i kolumnen där du ska bygga.
+2. Betala ägg för kolumnen: **0, 1, 1, 2, 2**. Ta dem från vilka av dina fåglar du vill.
+3. Betala maten som visas. **2 valfria mat kan ersätta 1** av valfri sort.
+4. Lägg den i den lediga ruta som är längst till vänster i en tillåten miljö. Använd förmågan för "när den spelas".
+## Använda en miljö
+1. Lägg en kub på den tomma ruta som är längst till vänster i raden. Ta det som visas.
+2. Visas ett byte får du göra det en gång.
+3. Flytta kuben åt vänster och använd varje brun förmåga i raden om du vill, **från höger till vänster**.
+| Rad | Du får | Möjligt byte
+| Skog | Mat från mataren | Släng ett kort för 1 mat till
+| Gräsmark | Ägg | Släng en mat för 1 ägg till
+| Våtmark | Fågelkort | Släng ett ägg för 1 kort till
+## Fågelmataren
+- Ta en tärning och få den maten. En delad sida ger en av sina två sorter.
+- När den är tom slår du alla tärningar igen.
+- Visar alla tärningar som är kvar **samma sida** får du slå om dem innan du tar.
+## Ägg och kort
+- En fågel rymmer bara så många ägg som dess gräns.
+- Dra från de uppvända eller från leken. Fyll på de uppvända först när din tur är slut.
+- Ingen gräns för kort på hand eller mat.
+## Förmågor
+- **Brun:** när raden aktiveras. **Vit:** när fågeln spelas. **Rosa:** en gång mellan dina turer, när andra utlöser den.
+- Alla förmågor är frivilliga.
+- Gömd mat och instoppade kort stannar på fågeln. Gömd mat kan inte betalas med.
+## Rundans slut
+1. Ta bort alla kuber från din spelplan.
+2. Räkna målet.
+3. Släng och ersätt de uppvända korten. Skicka startspelarmarkören åt vänster.
+| Grön sida | 1:a | 2:a | 3:a | 4:a+
+| Runda 1 | 4 | 1 | 0 | 0
+| Runda 2 | 5 | 2 | 1 | 0
+| Runda 3 | 6 | 3 | 2 | 0
+| Runda 4 | 7 | 4 | 3 | 0
+- Grön: du måste ha minst 1 av det som räknas. Vid lika slår ni ihop platserna och delar, avrundat nedåt.
+- Blå: 1 poäng per sak, högst 5.
+## Slutpoäng
+Fågelpoäng + bonuskort + mål + 1 för varje ägg, gömd mat och instoppat kort. Lika: mest oanvänd mat.
+## Planera
+- Tidiga fåglar med bra bruna förmågor lönar sig hela spelet. Spara fåglar med hög poäng till senare.
+- I runda 4 är det ofta bäst att lägga ägg.
+- Välj startfåglar du har råd med för maten du behåller.
+
+# Backgammon|2 spelare · 5–30 min per parti
+## I korthet
+För dina 15 brickor runt brädet till hemmaplan och ta sedan av alla före motståndaren.
+## Förberedelser
+@board
+Punkterna numreras 1–24 från din sida. Motståndarens numrering är spegelvänd.
+| Din punkt | 24 | 13 | 8 | 6
+| Brickor | 2 | 5 | 3 | 5
+- **Hemmaplan:** punkt 1–6. **Ytterplan:** 7–12.
+- Du går från 24 ner till 1. Motståndaren går åt andra hållet.
+## Start
+Båda slår en tärning. Högst börjar och **spelar båda tärningarna**. Slå om vid lika.
+## Flytta
+- Varje tärning är ett eget drag, med en bricka eller två olika.
+- **Dubbel:** spela talet fyra gånger.
+- Du får landa på en tom punkt, en egen punkt eller en punkt med **en** motståndarbricka.
+- Två eller fler motståndarbrickor blockerar en punkt. Du får hoppa över den men inte landa där, inte ens mellan två tärningar.
+- Du **måste använda båda tärningarna** om det går. Går bara en, spela den högre om möjligt.
+- Finns inget tillåtet drag förlorar du turen.
+## Slå och baren
+- Landar du på en ensam bricka (en blot) hamnar den på **baren**.
+- Har du en bricka på baren måste du få in den före alla andra drag.
+- Gå in på motståndarens hemmaplan: en 1:a går in på din punkt 24, en 6:a på din 19.
+- Är de punkterna blockerade är din tur över.
+## Ta av
+- Bara när **alla 15** brickor är på din hemmaplan.
+- En 4:a tar av en bricka från punkt 4.
+- Är punkten tom måste du flytta en bricka från en högre punkt. Finns ingen högre tar du av en från din högsta punkt.
+- Blir du slagen måste den brickan hela vägen hem innan du fortsätter.
+- Du får flytta inne på hemmaplan i stället för att ta av.
+## Vinst
+| Resultat | När | Värde
+| Enkel vinst | Förloraren har tagit av minst en bricka | 1
+| Gammon | Förloraren har inte tagit av någon | 2
+| Backgammon | Ingen av, och en kvar på baren eller på vinnarens hemmaplan | 3
+Multiplicera med dubblingskuben.
+## Dubblingskuben
+- Före ditt slag får du erbjuda dig att dubbla insatsen.
+- Motståndaren **lägger sig** och förlorar nuvarande insats, eller **antar** och äger nu kuben.
+- Bara ägaren får dubbla nästa gång: 2, 4, 8, 16, 32, 64.
+## Matchregler
+- **Crawford:** när en spelare är 1 poäng från att vinna matchen spelas nästa parti utan kuben.
+- **Jacoby** (spel om pengar): gammon räknas bara om kuben har använts.
+- **Beaver** (valfritt): efter en dubbling får du dubbla direkt igen och behålla kuben.
+## Skick och bruk
+- Slå med muggen på din högra sida. Båda tärningarna måste ligga plant där, annars slås båda om.
+- Draget är klart när du plockar upp tärningarna.
+- Bestäm först om ett otillåtet drag måste rättas.
+## Bra öppningsdrag
+Från / till, med din egen numrering.
+| Slag | Drag
+~5
+| 6-4 | 24/14, eller 8/2 6/2
+~9
+## Planera
+- Ha en plan: **kappspring** om du leder, **blockera** eller **håll** en punkt om du ligger efter.
+- Räkna steg (varje bricka × dess punkt). Lägst total leder loppet.
+- Sex blockerade punkter i rad går inte att hoppa över. Bygg mot det.
+- Dubbling: många antar med **25 %** chans eller bättre, och lägger sig under det.
+- Chansen att slå på direkt avstånd går från 11 av 36 (1 steg bort) till 17 av 36 (6 steg bort).
+
+# Mahjong for two|2 spelare · 20–30 min per giv · kinesisk stil
+## I korthet
+Ta och släng brickor tills du har **fyra set och ett par**. Mahjong är gjort för fyra, så det finns inget officiellt spel för två. Det här är en vanlig version i kinesisk stil. Bocka i en variant ovan för andra.
+## Brickorna
+136 brickor, 4 av varje. Ta bort blommor, årstider och jokrar.
+| Grupp | Brickor
+| Tre färger | Cirklar, bambu, tecken, var och en 1–9
+| Vindar | Öst, syd, väst, nord
+| Drakar | Röd, grön, vit
+Bambu 1 är oftast en fågel. Den vita draken kan vara blank eller en ram.
+## Förberedelser
+1. Blanda alla brickor med framsidan ner. Bygg **fyra murar**, var och en 17 staplar lång och 2 hög, i en kvadrat.
+2. Slå tärning om vem som är **öst**, givaren. Den andra sitter mitt emot och är **väst**.
+3. Bryt muren där tärningarna visar. Ta 4 brickor var i tur och ordning tills båda har 12.
+4. Öst tar sedan 2 till och väst 1. Öst har **14**, väst **13**.
+Alla fyra murar räknas som en enda lång mur. Dela inte ut något till de tomma platserna.
+## Set
+| Set | Vad det är
+| Pung | 3 likadana brickor
+| Kong | 4 likadana brickor
+| Chow | 3 i följd i samma färg, till exempel 4-5-6
+| Par | 2 likadana brickor
+Vindar och drakar kan inte bilda chow.
+## Din tur
+1. **Ta** en bricka från muren, eller den som motståndaren just slängde.
+2. **Visa** en kong om du har en och vill.
+3. **Släng** en bricka uppvänd och säg vad den heter.
+Öst börjar med att slänga, utan att ta en bricka.
+## Ta en slängd bricka
+Du får bara ta den **senast** slängda, och bara för att:
+- göra klart en **pung** eller **kong**. Lägg fram setet uppvänt. Nu är det låst.
+- göra klart din **vinnande hand**, med vilket set som helst.
+Du får **inte** ta en slängd bricka till en chow, utom för att vinna. Med två spelare vore det för lätt. Chow som du drar själv går bra och stannar dold på handen.
+## Kong
+- En kong räknas som ett set, så ta en **ersättningsbricka** från murens andra ände.
+- **Dold:** fyra du dragit själv. Lägg fram dem med de yttersta vända ner.
+- **Från en slängd bricka:** ta den fjärde när du har tre.
+- **Tillagd:** lägg den fjärde till en pung du redan har på bordet. Motståndaren får vinna på den brickan, det kallas att råna kongen.
+## Vinna
+- 4 set och ett par, **14 brickor**, plus en för varje kong. Säg "mahjong" och visa handen.
+- Tar muren slut vinner ingen given.
+- Öst sitter kvar efter vinst eller oavgjort. Annars byter ni plats.
+## Poäng
+Räkna fan, använd sedan den andra tabellen.
+| Din hand har | Fan
+| Sista brickan tagen från muren | 1
+| Inget taget från slängda brickor | 1
+| Bara chow, och ett par | 1
+| Varje pung eller kong av drakar | 1
+| Pung eller kong av din egen vind | 1
+| Bara pung och kong | 3
+| En färg plus vindar eller drakar | 3
+| Bara en färg | 7
+Vad fan är värda:
+~
+| Poäng | 1 | 2 | 4 | 8 | 16 | 32 | 64
+Förloraren betalar **dubbla** poängen. Vana spelare kräver ofta minst **3 fan** för att vinna. Hoppa över det medan ni lär er.
+## Planera
+- Bestäm dig tidigt: en färg, eller mest pung. En blandad hand är långsam och värd lite.
+- Släng ensamma vindar och drakar först.
+- Följ vad som slängs. Slänger motståndaren ingen bambu samlar hen troligen på det.
+- Varje bricka du tar visar din plan. Ta bara när det verkligen hjälper.

@@ -1,0 +1,329 @@
+# Agricola
+## Farmers of the Moor
+**Förberedelser**
+- Varje spelare drar ett startkort och täcker sin gård med **3 myrar och 5 skogar**. Inget bränsle från början.
+- Lägg till de 14 nya stora förbättringarna. Rundkortet "stor eller liten förbättring" måste vara kortet för runda 1.
+- Lägg fram specialhandlingskort: 2 med 2–3 spelare, 3 med 4, 4 med 5.
+**Specialhandlingar**
+- På din tur får du göra en specialhandling **i stället för att placera en person**. Du måste ha en person kvar att placera.
+- Ta ett uppvänt kort och använd en av dess handlingar. Kortet ligger kvar framför dig, uppvänt.
+- Du får ta ett uppvänt kort från en annan spelare för **2 mat**. Då vänds det ner för resten av rundan.
+- Använd varje kort högst en gång per runda. Alla lämnas tillbaka i slutet av rundan.
+| Handling | Effekt
+| Cut peat | Ta bort 1 myr: 3 bränsle
+| Fell trees | Ta bort 1 skog: 2 trä
+| Slash and burn | Gör 1 skog till åker. Åkrar måste fortfarande hänga ihop
+| Horse coper | Ta 1 häst. Betala 1 mat med 2 eller 5 spelare
+| Hiring fair | 1 mat, eller 2 med 3 spelare
+| Black market | Betala 1 bränsle, spela en liten förbättring mot dess kostnad
+| Clandestine work | Betala 1 bränsle och 1 mat, ta en stor eller liten förbättring mot dess kostnad
+Du får inte bygga, sätta staket eller plöja på en myr eller skog.
+**Uppvärmning vid varje skörd**
+- Trähus: 1 bränsle per rum. Lerhus: totalt 1 mindre. Stenhus: totalt 2 mindre.
+- 1 trä kan alltid användas som 1 bränsle.
+- Varje bränsle som saknas ger en person en **sängmarkör**. Nästa runda kan den bara gå till sjukstugan, för 1 mat.
+- Efter sista skörden ger sängliggande personer 1 poäng i stället för 3.
+**Poäng**
+- Hästar: 1 poäng styck, ingen gräns. Inga hästar: −1.
+- Rutor med myr och skog räknas som använda.
+## Extra kortlekar
+- Lekar med nya yrken och små förbättringar ändrar inga regler. Blanda in dem, eller spela med en lek i taget.
+- Bra sätt att dela ut: draft. Ta 7 av varje sort, behåll ett, skicka resten åt vänster, upprepa.
+- Vissa korttexter hänvisar till andra expansioner. Byt kort du inte kan använda.
+## Through the Seasons
+En liten expansion där rundorna följer årstiderna och ändrar vad vissa handlingar ger. Använd texten på dess egna delar. Jag har inga kontrollerade regler för den här.
+
+# Ark Nova
+## Marine Worlds
+- Blanda in de nya zookorten, slutpoängskorten och bonusbrickorna. Byt ut de grundkort som finns i ny version.
+- Använd den nya tavlan för Association.
+- **Handlingskort:** det finns fyra alternativa versioner av varje. Spelarna draftar i början och byter ut **två** av sina vanliga handlingskort.
+- **Havsdjur** bor i akvarier, ett nytt specialhägn som måste byggas intill vatten.
+- **Revdjur** har en korallsymbol. När du spelar ett utlöser du förmågan hos **alla** revdjur i din park, i valfri ordning.
+- **Fjärde universitetet:** välj ett av sex särskilda, med en forskningssymbol och en djursymbol.
+Kostnaden för akvarier, vågsymbolen och varje alternativt handlingskort förklaras i expansionens häfte.
+## Kartpaket
+Nya kartor med egna bonusar och varsin särskild förmåga. Inga andra regler ändras. Dela ut två kartor var och behåll en, eller låt alla välja.
+
+# Brass: Birmingham
+## Introduktionsspel
+Jag hittade ingen officiell expansion till Brass: Birmingham. Det här är den kortare varianten från regelboken.
+- Spela **bara kanalepoken** och räkna poäng som vanligt.
+- Lägg sedan till 1 poäng per £4 du har, högst 15.
+- Lägg till poäng lika med din inkomstnivå. Negativ inkomst dras av.
+- Industribrickor av nivå 2 och högre ger poäng en gång till.
+
+# Carcassonne
+## Floden
+- Använd flodbrickorna i stället för startbrickan. Lägg källan först, turas sedan om tills floden är klar, med sjön sist.
+- Du får inte ställa en meeple på själva floden. Allt annat på brickan går bra.
+- Två svängar i rad får inte svänga åt samma håll.
+## Abboten
+- Varje spelare får 1 abbot. Den kan stå på ett kloster eller i en **trädgård**. Vanliga meeplar kan inte använda trädgårdar.
+- Trädgårdar ger poäng som kloster: 9 när de är omringade.
+- På en tur då du inte placerar någon meeple får du ta tillbaka abboten och **räkna den direkt** för brickorna runt den hittills.
+## 1. Inns & Cathedrals
+- Lägger till en sjätte spelare och en **stor meeple** var. Den räknas som 2.
+| Del | Färdig | Ofärdig vid slutet
+| Väg med värdshus | 2 per bricka | **0**
+| Stad med katedral | 3 per bricka och per sköld | **0**
+## 2. Traders & Builders
+- **Varor:** den som gör klart en stad tar dess varumarkörer, även utan meeple där. Slutet: flest vin, säd och tyg ger **10 var**. Alla som delar får poängen.
+- **Byggmästare:** ställ den på en väg eller i en stad där du redan har en meeple. När du senare bygger ut den delen får du **en extra tur**. Aldrig mer än en extra.
+- **Gris:** ställ den på ett fält med din bonde. Vinner du fältet får du **4 per stad** i stället för 3. Den räknas inte för majoriteten.
+## 3. Princess & Dragon
+- **Vulkan:** draken flyttas dit. Du får inte ställa en meeple på brickan.
+- **Drakbricka:** draken går **6 steg**, spelarna turas om att flytta den en bricka. Den besöker aldrig samma bricka igen och stannar i en återvändsgränd. Meeplar den når går hem.
+- **Fe:** på en tur då du inte placerar någon meeple får du flytta den till en av dina. Draken kan inte gå in där. Du får **1 poäng** i början av din tur när den står där, och **3** när den meeplen räknas.
+- **Magisk portal:** ställ din meeple på **vilken** tidigare bricka som helst där det vore tillåtet.
+- **Prinsessa:** bygger du ut en stad med riddare får du skicka hem en i stället för att placera en meeple.
+## 4. The Tower
+- I stället för en meeple lägger du en torndel på en grund eller ett befintligt torn.
+- Sedan får du **fånga** en meeple på den brickan eller i rak linje, så många brickor bort som tornet är högt.
+- Har två spelare varandras meeplar byter de tillbaka dem direkt.
+- **Lösen:** på din tur betalar du fångaren **3 poäng** för att få tillbaka en. Du får använda den direkt.
+- En meeple som ställs högst upp stänger tornet.
+## 5. Abbey & Mayor
+- **Kloster (Abbey)** (ett var): lägg det i stället för att dra en bricka, i ett hål med brickor på **alla fyra sidor**. Kanterna behöver inte stämma. Ger poäng som ett kloster.
+- **Borgmästare (Mayor):** bara i städer. Dess styrka är antalet sköldar i staden, alltså 0 utan sköldar.
+- **Vagn (Wagon):** inte på fält. Efter poängräkningen får den rulla till en ofärdig, ledig del intill.
+- **Lada (Barn):** ställ den där fyra fälthörn möts, en per fält. Bönder där ger 3 per stad direkt och går hem. Bönder som kommer till senare ger bara 1 per stad. I slutet ger ladan **4 per färdig stad**.
+## 6. Count, King & Robber
+- **Kung (King):** går till den som gjort klart den största staden hittills. Slutet: 1 poäng per färdig stad på brädet.
+- **Rövare (Robber):** samma för den längsta vägen. 1 poäng per färdig väg.
+- **Greve (Count):** ger din bricka poäng till andra men inte till dig får du ställa en meeple i staden Carcassonne. Därifrån kan den gå med i en del när den räknas, om inte greven är i det kvarteret.
+## 7. The Catapult
+Marknadsbrickor startar en runda där ni kastar trämarkörer på bordet: slå omkull meeplar, byt en, eller få **5 poäng** för bäst sikte eller en bra lyra. Reglerna för varje markör finns i lådan.
+## 8. Bridges, Castles & Bazaars
+- **Bro:** för en väg över ett fält, så att en bricka kan passa där den annars inte gör det.
+- **Slott:** en färdig stad på två brickor kan bli ett slott i stället för att ge poäng. Det får sedan samma poäng som nästa del som blir färdig i närheten.
+- **Basar:** dra en bricka per spelare och auktionera ut dem för poäng.
+De exakta talen finns på expansionens blad.
+## 9. Hills & Sheep
+- **Kulle:** lägg en nedvänd bricka under den. En meeple på en kulle **vinner vid lika**.
+- **Herde:** ställ den på ett fält och dra en fårmarkör. När du bygger ut fältet drar du en till eller räknar flocken: **1 poäng per får**. En **varg** tar hela flocken.
+- **Vingård:** ett färdigt kloster får **3 poäng till** för varje vingård runt det. Inget om det är ofärdigt.
+## 10. Under the Big Top
+- **Cirkus:** lägg en dold djurmarkör under tältet. När nästa cirkusbricka kommer visas den. Varje meeple på den brickan eller de 8 runt den ger dess värde, **1 till 7**. Den sista räknas i slutet.
+- **Akrobater:** en pyramid rymmer 3 meeplar, som ställs på eller intill en akrobatbricka. Använd ditt meeplesteg för att räkna en full: **5 poäng var**.
+- **Cirkusdirektör:** fungerar som en vanlig meeple. När dess del blir färdig får du **2 poäng** per cirkus- eller akrobatbricka den står på eller intill.
+## Miniexpansioner
+- **Flying Machines:** slå tärningen och flyg din meeple 1–3 brickor i pilens riktning till en ofärdig del. Inga fält.
+- **Messengers:** landa på 0 eller en multipel av 5 för att dra ett meddelande. Gör det eller ta 2 poäng.
+- **Ferries:** koppla ihop två vägar på en sjöbricka. Du får flytta färjor i närheten när du bygger ut en väg.
+- **Gold Mines:** lägg 1 guldtacka på brickan och 1 på en granne. Den som räknar delen tar dem.
+- **Mage & Witch:** magikern ger +1 per bricka. Häxan halverar poängen, avrundat uppåt.
+- **Robbers:** sitt bredvid en rival på poängspåret och ta hälften av deras nästa poäng, avrundat uppåt.
+- **Crop Circles:** alla lägger antingen till en meeple bredvid en egen av den sort som visas, eller tar tillbaka en.
+
+# Conan
+## Nordheim, Stygia, Khitai
+- Lådor med egna bräden, hjältar, fiender och scenarier. Turer, hållningar och strid fungerar som i grundspelet.
+- Läs scenariots specialregler först. De går före grundreglerna.
+- Läs färdighetssymbolerna på nya hjältar och enheter innan ni börjar.
+- Regelböckerna är gratis att ladda ner från Monoliths Conan-sida.
+## Enhetspaket
+Till exempel Yogah of Yag, Crossbowmen och Kushite Witch Hunters.
+- De ger figurer och brickor, inte regler. Ni behöver ett scenario som använder dem.
+- I egna scenarier: byt ut en enhet med liknande styrka och håll förstärkningskostnaden på samma nivå.
+## Extra från King Pledge
+- Fler hjältar, monster och scenarier med grundreglerna.
+- Senare officiella böcker har också regler för ensamspel och samarbete.
+
+# Concordia
+## Salsa: salt
+- **Salt ersätter valfri vara.** Du kan inte köpa eller sälja det.
+- Byt en stadsbricka av varje bokstav mot motsvarande saltstad.
+- Hus i en saltstad: 1 verktyg, 1 vin och **5 mynt × antal hus** där.
+- **Poäng:** räknas för Jupiter och Saturnus. Ingen varusort för Mercurius. För varje Minerva-kort räknas den som en stad av den sorten.
+## Salsa: forum
+- Varje spelare börjar med 1 blått kort (patricier). Det gäller hela spelet. Gröna kort (medborgare) används en gång.
+- När du spelar **Tribune** tar du 1 av de 4 som ligger framme, gratis. Hur många du får välja bland beror på hur många kort du tar tillbaka, Tribune inräknad.
+| Kort | Välj bland
+| 4–5 | Bara det första
+| 6–7 | De två första
+| 8–9 | De tre första
+| 10+ | Alla fyra
+Använd hur många forumkort du vill på en tur. Du får inte använda ett mitt i ett bygge.
+**Kartor:** börja i Byzantium på Byzantium, och i Saguntum på Hispania.
+## Venus
+- **Venus-kort,** ensam: 2 poäng per provins där du har **2 eller fler hus**, högst 14 per kort.
+- **Magister:** upprepa ditt eget senast spelade kort, men inte en Senator.
+- **Dubbelkort** visar två handlingar: välj en.
+**Lagspel, 4 eller 6 spelare i par**
+- En partner spelar ett kort och **båda** gör det. Med ett dubbelkort gör partnern den andra halvan.
+- Skilda varor och kort. Pengar får tas från partnern vid behov.
+- Du får inte kopiera din partners kort med Diplomat.
+- Venus: 1 poäng per provins där **båda** har hus.
+- Räkna ihop bådas poäng.
+## Fiskmarknad
+- Går med alla kartor. Lägg 1 fisk på varje ruta för bonusmarkör. Du får fisk när du **producerar med en Prefect**.
+- Fisk tar lagerplats, men två 1-fiskar kan bli en 2-fisk.
+- I **början** av din tur, före kortet, får du gå uppåt på marknaden: betala fiskkostnaden och använd ståndet. Hoppa över en ruta genom att lägga 1 mynt på den.
+- Stånden ger en vara, mynt, ett kortköp, en flytt och ett bygge, eller handel.
+- Slutet: varje fisk räknas som 3 sestertier. Fisk ersätter aldrig salt.
+## Kartor: Britannia / Germania
+**Britannia**
+- Ta bort stadsbrickorna "A". Börja med en landkolonist i Londinium och en sjökolonist i Portus Itius. Nya börjar också där.
+**Germania**
+- Börja med en landkolonist i Basilia och en sjökolonist i Colonia Agrippina. Nya börjar också där.
+- Sjökolonister följer **floder**, ger **2 steg** styck och får dela linje.
+- **Borgar:** lägg 10 bonusmarkörer på dem. Med Tribune tar en landkolonist intill 1 markör och 1 av den varan. Inga hus på borgar.
+## Kartor: Gallia / Corsica
+**Gallia**
+- Ta bort stadsbrickorna "D". Börja med en landkolonist i Lutetia. Nya börjar också där.
+- Sjökolonisten väntar i Medelhavet. Den kommer in när du bygger i någon av de 6 ankarstäderna, i den staden.
+- Seine är en sjölinje. Den streckade linjen till Londinium kostar 1 steg och du kan inte stanna på den.
+**Corsica:** jag hittade inga regler på engelska. Använd bladet i lådan.
+## Kartor: Aegyptus / Creta
+**Aegyptus**
+- Ta bort brickorna "B". Börja i Memphis.
+- **Nilen:** en matmarkör börjar i Kush. Den som producerar i dess provins får 1 mat till, sedan flyttas den en provins nedströms.
+- En sjökolonist på rutan för rökelse eller guld är värd **7 poäng** i slutet. Med rökelse får du också 5 mynt när någon producerar i Sinai, Arabia eller Litus.
+**Creta**
+- Ta bort brickorna "C". Börja i Knossos.
+- **Gavdos:** att producera där ger en valfri bonusvara.
+- Att ta in mynt ger 2 till.
+## Kartor: Balearica / Cyprus
+**Balearica**
+- Ta bort brickorna "B". Ingen huvudstad. Börja med **2 sjökolonister** mellan öarna och 4 hemma.
+- Landkolonister korsar havet på dina egna skepp, 1 steg för varje. De får inte stanna där.
+**Cyprus:** börja i Antiochia. Nya kolonister börjar också där.
+## Kartor: Roma / Sicilia
+- **Roma:** lägger till ett skeppsspår med bonusar.
+- **Sicilia:** Etna kan få utbrott, vilket påverkar produktion och byggen i de tre provinserna runt om. En vulkanbricka dras när en Tribune spelas.
+Jag kunde inte öppna hela regelboken, så använd den i lådan.
+## Solitaria
+Ensam eller två mot den automatiska spelaren Contrarius. Han har egna kort och tärningar och fyra nivåer. Han bygger först i nya provinser och tomma städer. Hela hans tur finns i häftet.
+
+# Dune: Imperium
+## Rise of Ix
+**Förberedelser**
+- Lägg ut överlägget och Ix-brädet. Gör 3 högar med 6 teknikbrickor, översta uppvänd.
+- Varje spelare får 2 dreadnoughts och en fraktare längst ner på fraktspåret. Blanda in de nya korten.
+| Ny ruta | Kostnad | Effekt
+| Smuggling | – | 1 solari, flytta fraktaren
+| Interstellar Shipping | 2 inflytande hos Guild | Flytta fraktaren två gånger
+| Dreadnought | 3 solari | Bygg en dreadnought och/eller köp teknik
+| Tech Negotiation | – | Köp teknik för 1 mindre, eller skicka en förhandlare. 1 övertalning när du avslöjar
+**Teknik**
+- Du behöver symbolen "köp teknik". Betala med **krydda**. Ingen gräns för hur många du har.
+- En förhandlare är en av dina trupper som väntar på Ix. Varje du tar tillbaka gör en bricka 1 billigare.
+- Rabatter från två symboler läggs inte ihop, men förhandlare läggs till en av dem.
+- Brickor med vändsymbol fungerar en gång per runda.
+**Fraktare**
+- Varje symbol: gå upp 1, **eller** gå tillbaka längst ner och ta belöningen för din nivå och alla under.
+- Belöningar nerifrån: 2 krydda i rabatt på en teknikbricka. 2 trupper och 1 valfritt inflytande. Sedan 5 solari (varje motståndare får 1) eller 2 krydda.
+**Dreadnoughts**
+- Styrka **3**, högst 2 var. De kan strida utan trupper.
+- Förlorar du går den hem till garnisonen. Vinner du får en ta **kontroll** över Arrakeen, Imperial Basin eller Carthag till slutet av nästa strid.
+**Symboler**
+- **Unload:** du får effekten när kortet slängs, skrotas eller avslöjas.
+- **Infiltrate:** agenten får gå till en upptagen ruta, men inte där du redan har en.
+## Episkt läge (kräver Rise of Ix)
+- Spela till **12 poäng**.
+- Conflict-lek: 5 Conflict II ovanpå 5 Conflict III. Ingen Conflict I.
+- Byt en Dune, the Desert Planet mot Control the Spice.
+- Börja med **5 trupper** och 1 intrigkort.
+- Med Immortality: byt inte. Lägg Control the Spice i din slänghög i stället.
+## Immortality
+**Förberedelser**
+- Lägg fram Bene Tleilax-brädet, med 2 krydda på fjärde rutan på Tleilaxu-spåret. Täck Research Station med överlägget.
+- Byt dina två Dune, the Desert Planet mot två **Experimentation**.
+- Två Tleilaxu-kort uppvända bredvid Reclaimed Forces. Alla får en Family Atomics-markör.
+**Specimens (prover)**
+- Varje symbol: lägg 1 trupp från förrådet i tankarna. De betalar för **Tleilaxu-kort**. Övertalning gör det inte.
+- Reclaimed Forces: 2 trupper eller 1 steg på Tleilaxu-spåret. Kortet ligger kvar.
+**Forskningsspåret**
+- Varje symbol: 1 steg åt höger, välj mellan två vägar. Ta det rutan ger.
+- Efter första markeringen får Tleilaxu-kort du köper läggas **överst i leken**. Efter den andra drar forskning ett kort i stället.
+**Tleilaxu-spåret**
+- Varje symbol: 1 steg, och ta bonusen. Vissa rutor ger 1 poäng. Den första till fjärde rutan tar också de 2 kryddorna.
+**Graft**
+- Ett graft-kort måste spelas **ihop med ett annat kort**. Använd en symbol från något av dem och få bådas effekter.
+**Family Atomics**
+- En gång per spel, på din tur: byt ut hela Imperium Row.
+**Research Station** kostar nu 2 vatten: dra 2 kort och forska.
+## Bloodlines
+**Förberedelser**
+- Blanda in de nya korten. Lägg fram 4 av de 14 befälhavarfärdigheterna uppvända.
+- Ställ en befälhavare på Conspire, Wealth, Foldspace, High Council och Rally Troops. Med 4 spelare även Hall of Oratory.
+- Ta bort de två färdigheterna "Fierce", de nya Conflict-korten, allt för kontrakt, och ledarna Fenring, Mohiam och Kynes. Regelboken listar övriga kort som ska bort.
+**Sardaukar-befälhavare**
+- Skicka en agent till en ruta med en befälhavare och betala **2 solari** för att ta den. Välj 1 av de 4 färdigheterna, inte en du redan har.
+- Den går till garnisonen, eller direkt till striden från en stridsruta.
+- Den räknas som en trupp, styrka **2**. Efter striden går den tillbaka till förrådet.
+- En gång per tur får du betala 2 solari för att hämta en från förrådet. Då får du ingen ny färdighet.
+- Dina färdigheter gäller när du har en befälhavare i striden, var och en en gång per runda.
+## Bloodlines: teknik
+- 18 teknikbrickor i 3 högar med 6, översta uppvänd. Du behöver symbolen "köp teknik" och betalar med krydda.
+- En plats i High Council gör brickor **1 billigare**. En rabattsymbol drar av 1 till.
+- Brickor med vändsymbol fungerar en gång per runda.
+- Ta bort Advanced Data Analysis, CHOAM Transports, Forbidden Weapons, Ornithopter Fleet, Panopticon och Spy Drones.
+## Conspiracy (2026)
+**Mål**
+- **11 poäng** med upp till 3 spelare. Med 4 spelare börjar ni på 0 och spelar till 10.
+- Med Till 11 också: 12, eller 11 med fyra spelare.
+**Förberedelser**
+- Varje spelare: en rädtavla, 2 startmarker och en Imperial Keep-markör. Vänd upp 1 rädmarkör av varje sort.
+- **Draft:** dra 5 konspirationskort, behåll 1, skicka resten. Upprepa tills du har **4**. Med 2 spelare: behåll 2 av 5, skicka 3, behåll sedan 2 av dem.
+**Används alltid med det här grundspelet**
+- **Spioner:** 7 markörer i banken. En spionsymbol ger dig en, eller ett intrigkort om de är slut. På en agenttur lämnar du in en med samma symbol som du använde för att gå in på en upptagen ruta, eller för att dra ett kort.
+- **Swordmaster:** 8 solari för första spelaren, 6 för alla efter.
+**Konspirationskort**
+- Blå: betala **kryddan** som visas, ta effekten, släng.
+- Varaktiga: lämna in så många **vända marker** som visas. Kortet ligger kvar vid din ledare.
+**Marker**
+- Vänd en genom att betala 1 vatten, 1 krydda eller 2 solari. På en avslöjandetur även 2 svärd eller 2 övertalning.
+- Vissa har egen kostnad. Varje startmarker ger 2 nya: en kostar 1 svärd, den andra kräver att du köper 2 kort på en tur.
+**Imperial Keep**
+- En gång per spel, på en tur då du skickar en agent till Arrakeen: dra 3 konspirationskort och behåll 1.
+**Räder**
+- På din avslöjandetur betalar du svärden som visas på en rädmarkör. Ta belöningen och lägg den på din tavla, från vänster till höger. Högst **fem**.
+- Vissa rutor kostar dig 1 inflytande. Andra låter dig upprepa en tidigare räd, var och en bara en gång.
+**Stoneburner** (valfritt): en gång per spel byter du ut Imperium Row, båda rädmarkörerna eller allt.
+## Conspiracy: kejserliga edikt
+- Lek: 3 Edict I ovanpå de 16 Edict II.
+- Vänd upp ett varje runda, efter Conflict-kortet och när händerna är dragna. Det gäller **alla**.
+- **Omedelbara** sker direkt. **Löpande** gäller rundan. **Uppdrag** ligger kvar tills någon klarar dem, för 1 poäng i slutet.
+Spela Conspiracy en gång utan dem först.
+## Conspiracy: Overthrow
+- En spelare är **kejsar Paul**, mot 2 eller 3 konspiratörer som delar poäng. Först till **11 poäng**.
+- Kejsaren börjar med 3 agenter och 2 Stoneburner. Edikten måste användas.
+- Konspiratörer som är lika i strid får dela på belöningarna.
+- Med 4 spelare måste två konspiratörer nå 2 inflytande för lagets poäng.
+Hela uppställningen finns i regelboken.
+## Till 11
+Ett lite längre spel: spela till **11 poäng**. Med 4 spelare börjar ni på 0 och spelar till 10.
+
+# Dune: Imperium – Uprising
+## CHOAM-kontrakt
+- Blanda de 20 kontrakten. Lägg 2 uppvända på brädet. Lägg till de 4 intrigkorten och 4 Imperium-korten för modulen.
+- En kontraktsymbol: ta ett uppvänt kontrakt och ersätt det. Finns inga kvar tar du 2 solari.
+- **Slutför** det genom att skicka en agent till platsen som visas, eller göra det som står. Ta belöningen och vänd det.
+- Med Rise of Ix finns 10 kontrakt till. Dela ut 2 till varje spelare och behåll 1.
+## Sex spelare: två lag
+- **3 mot 3.** Varje lag har en befälhavare, Muad'Dib eller Shaddam, och två allierade. Turerna växlar mellan lagen.
+- Använd brädets andra sida och CHOAM-kontrakten. Conflict-lek: 5 Conflict II ovanpå 4 Conflict III.
+- Befälhavare börjar på **4 poäng**, allierade på 1.
+- **Befälhavare har inga trupper.** På varje tur aktiverar befälhavaren en allierad, som får trupperna, inflytandet och svärden.
+- En befälhavares inflytande är samma som för den allierade som ligger högst där. De egna tavlorna har två egna fraktioner.
+- Slutar som vanligt vid 10 poäng. Laget med **högst sammanlagd poäng** vinner.
+## =
+- Förlorar du går den hem till garnisonen. Vinner du får en ta **kontroll** över Arrakeen, Imperial Basin eller Spice Refinery till slutet av nästa strid.
+**Med Uprising:** ta inte med dess Conflict-kort.
+## =
+- Med Uprising: lägg till Economic Supremacy som ett extra Conflict III-kort.
+## =
+## =
+- Ställ en befälhavare på Sardaukar, Dutiful Service, Deliver Supplies, High Council och Gather Support. Med 4 spelare även Assembly Hall. En till väntar i banken.
+## =
+- Utan kontrakt tar du bort CHOAM Transports.
+- Med sex spelare har befälhavarna särskilda regler. Se regelboken.
+## =
+Med sex spelare börjar befälhavare på 3 poäng och allierade på 0. Spela till 10.
+## =
+## =
+## Kort från det första spelet
+- Ni kan blanda in nästan alla dess kort. Ta inte med Conflict-korten, och ta bort intrigkortet Calculated Hire.
+- För ledaren Ilesa Ecaz behöver ni även Foldspace-korten.

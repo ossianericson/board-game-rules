@@ -3,3 +3,7 @@
 Condensed rules for board games, card games, backgammon and mahjong, with selectable expansions and variants. In English and Swedish. Includes tools for every game: who starts, turn timer, score counter, round helper and dice. Works offline after the first visit.
 
 Site: https://ossianericson.github.io/board-game-rules/
+
+Games to play in the app: Klondike, FreeCell, Yatzy, chess, Reversi, backgammon, Find pairs and six-card Golf.
+
+The page is generated from `src/`. See `CLAUDE.md`.

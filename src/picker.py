@@ -1,0 +1,168 @@
+import re,json
+R=lambda s:s.split()
+PAL={'Agricola':'red blue green purple wood','Ark Nova':'red blue yellow black','Brass: Birmingham':'red yellow white purple','Carcassonne':'red blue green yellow black','Concordia':'red blue green yellow black','Dune: Imperium':'red blue green yellow','Dune: Imperium – Uprising':'red blue green yellow','Hansa Teutonica: Big Box':'red blue green yellow purple','Power Grid':'red blue green yellow black purple','The Quacks of Quedlinburg':'red blue green yellow black','Robo Rally: 30th Anniversary':'twonky hulk hammer smash zoom spin twitch trundle','Terraforming Mars':'red blue green yellow black','Wingspan':'red blue green yellow purple','Backgammon':'white black'}
+DEAL=['Lotta vem som ger. Spelaren till vänster om givaren börjar.','Draw who deals. The player left of the dealer starts.']
+D1=['Lotta vem som ger först.','Draw who deals first.']
+# game: (verb, sv note, en note)
+NOTE={'Brass: Birmingham':('s','Turordningen lottas inför första rundan. Tryck på Lotta turordning.','Turn order is random in the first round. Tap Draw turn order.'),
+'Power Grid':('s','Turordningen lottas inför första rundan. Tryck på Lotta turordning.','Turn order is random in the first round. Tap Draw turn order.'),
+'Pandemic':('s','Enligt reglerna börjar den som senast var sjuk.','By the rules, whoever was ill most recently starts.'),
+'Robo Rally: 30th Anniversary':('s','Enligt reglerna får den yngsta prioritetsmarkören.','By the rules, the youngest player takes the priority token.'),
+'Dune: Imperium – Uprising':('s','Enligt reglerna visar uppdragskorten vem som börjar.','By the rules, the objective cards show who starts.'),
+'Conan':('s','Scenariot bestämmer vilken sida som börjar. Lotta gärna vem som är Overlord.','The scenario sets which side starts. You can draw who plays the Overlord.'),
+'Backgammon':('s','Enligt reglerna slår båda en tärning. Högst börjar och spelar båda tärningarna.','By the rules, each player rolls one die. The higher number starts and plays both dice.'),
+'Mahjong for two':('e','Lotta vem som är öst.','Draw who is East.'),
+'Hearts':('d','Lotta vem som ger. Den som har klöver 2 spelar ut först.','Draw who deals. Whoever has the 2 of clubs leads.'),
+'Gin rummy':('d','Lotta vem som ger. Den andra börjar.','Draw who deals. The other player starts.'),
+'Uno':('d','Enligt reglerna drar alla ett kort och högsta siffran ger. Spelaren till vänster börjar.','By the rules, everyone draws a card and the highest number deals. The player on the left starts.')}
+for g in ('Vändtia','Skitgubbe','Vändåtta','Whist'): NOTE[g]=('d',*DEAL)
+for g in ('Canasta','Chicago','Kasino','Plump',"Poker: Texas hold'em"): NOTE[g]=('d',*D1)
+SK={'Klondike (Harpan)'}
+Q={'':'''senast åt glass|most recently ate ice cream
+är yngst|is youngest
+har längst hår|has the longest hair
+gick upp tidigast i dag|got up earliest today
+har flest knappar på sig|is wearing the most buttons
+senast åkte tåg|most recently took a train
+senast klappade ett djur|most recently petted an animal
+har mest blått på sig|is wearing the most blue
+senast diskade|most recently did the dishes
+bor närmast|lives closest
+har lägst batteri på telefonen|has the least phone battery left
+kan hålla andan längst|can hold their breath longest''',
+'Agricola':'''senast åt något från en egen odling|most recently ate something home-grown
+kan låta mest som ett får|can sound most like a sheep
+senast plockade upp potatis eller morötter|most recently dug up potatoes or carrots''',
+'Ark Nova':'''senast var på en djurpark|most recently visited a zoo
+kan namnge flest apor på tio sekunder|can name the most monkeys in ten seconds
+gör bästa elefantljudet|does the best elephant sound''',
+'Brass: Birmingham':'''senast drack öl eller läsk|most recently drank a beer or a soda
+senast var i England|was most recently in England
+har mest svart på sig|is wearing the most black''',
+'Carcassonne':'''senast besökte ett slott|most recently visited a castle
+senast lade ett pussel|most recently did a jigsaw puzzle
+har varit längst söderut i Frankrike|has been furthest south in France''',
+'Conan':'''har starkast nävar|has the strongest grip
+gör bästa stridsvrålet|does the best battle cry
+senast gick till gymmet|most recently went to the gym''',
+'Concordia':'''senast var i Italien|was most recently in Italy
+kan räkna längst på latin|can count furthest in Latin
+senast åt pasta|most recently ate pasta''',
+'Dune: Imperium':'''senast gick på sand|most recently walked on sand
+är törstigast|is thirstiest
+senast åt något riktigt kryddigt|most recently ate something really spicy''',
+'Dune: Imperium – Uprising':'''senast såg en mask|most recently saw a worm
+är bäst på att hålla en hemlighet|is best at keeping a secret
+har blåast ögon|has the bluest eyes''',
+'Hansa Teutonica: Big Box':'''senast var i Tyskland|was most recently in Germany
+har flest nycklar på sig|is carrying the most keys
+senast sålde något|most recently sold something''',
+'Pandemic':'''senast nös|most recently sneezed
+senast tvättade händerna|most recently washed their hands
+har varit i flest länder|has been to the most countries''',
+'Power Grid':'''senast bytte en lampa|most recently changed a light bulb
+har flest laddare hemma|has the most chargers at home
+senast betalade en elräkning|most recently paid an electricity bill''',
+'Puerto Rico':'''senast drack kaffe|most recently drank coffee
+senast åkte båt|most recently went on a boat
+är mest solbränd|has the best tan''',
+'The Quacks of Quedlinburg':'''senast kokade soppa|most recently cooked soup
+gör bästa häxskrattet|does the best witch laugh
+senast brände vid något i köket|most recently burned something in the kitchen''',
+'Robo Rally: 30th Anniversary':'''gör bästa robotdansen|does the best robot dance
+senast gick in i något|most recently bumped into something
+senast programmerade något|most recently programmed something''',
+'Terraforming Mars':'''senast tittade på stjärnorna|most recently looked at the stars
+kan namnge flest planeter snabbast|can name the planets fastest
+har mest rött på sig|is wearing the most red''',
+'Wingspan':'''senast såg en fågel|most recently saw a bird
+har störst vingspann, mätt från hand till hand|has the widest arm span
+härmar en fågel bäst|does the best bird call''',
+'Backgammon':'''förlorade förra partiet|lost the last game
+senast slog en sexa|most recently rolled a six
+har varmast händer|has the warmest hands''',
+'Mahjong for two':'''sitter längst österut|is sitting furthest east
+senast drack te|most recently drank tea
+senast åt med pinnar|most recently ate with chopsticks''',
+'cards':'''blandar kort snyggast|shuffles the most stylishly
+förlorade förra gången|lost last time
+har bäst pokeransikte|has the best poker face
+senast lade patiens|most recently played solitaire
+kan ett korttrick|can do a card trick'''}
+TS={'Agricola':[90,'turn'],'Ark Nova':[120,'turn'],'Brass: Birmingham':[120,'turn'],'Carcassonne':[45,'turn'],'Conan':[120,'turn'],'Concordia':[60,'turn'],'Dune: Imperium':[60,'turn'],'Dune: Imperium – Uprising':[60,'turn'],'Hansa Teutonica: Big Box':[60,'turn'],'Pandemic':[120,'all'],'Power Grid':[60,'turn'],'Puerto Rico':[60,'turn'],'The Quacks of Quedlinburg':[90,'all'],'Robo Rally: 30th Anniversary':[90,'all'],'Terraforming Mars':[90,'turn'],'Wingspan':[60,'turn'],'Backgammon':[45,'turn'],'Mahjong for two':[30,'turn'],"Poker: Texas hold'em":[30,'turn']}
+TN={'Pandemic':['You plan together here, so a timer is rarely needed.','Här planerar ni tillsammans, så en timer behövs sällan.'],
+'Robo Rally: 30th Anniversary':['Everyone programs at once, so one shared timer works best.','Alla programmerar samtidigt, så en gemensam timer passar bäst.'],
+'The Quacks of Quedlinburg':['Everyone draws at once, so one shared timer works best.','Alla drar samtidigt, så en gemensam timer passar bäst.'],
+'Conan':['The heroes act together, so their turns can need more time.','Hjältarna agerar tillsammans, så deras turer kan behöva mer tid.']}
+def data(games):
+    o={'':{'v':'s','q':Q[''].split('\n'),'d':4}}
+    for g in games:
+        t=g['t']
+        if t in SK: continue
+        n=[int(x) for x in re.findall(r'\d+',g['m'].split('·')[0].split(' best')[0])]
+        v,sv,en=NOTE.get(t,('s','',''))
+        q=Q.get(t) or Q['cards'];assert g['k']=='Card games' or t in Q,t
+        o[t]={'v':v,'n':[en,sv],'q':q.split('\n'),'m':max(n)}
+        if t in PAL:o[t]['p']=PAL[t].split()
+        if t in TS:o[t]['ts']=TS[t]
+        elif g['k']=='Card games':o[t]['ts']=[20,'turn']
+        if t in TN:o[t]['tn']=TN[t]
+    assert set(PAL)|set(NOTE)|set(Q)-{'','cards'}<=set(o)
+    return json.dumps(o,ensure_ascii=False,separators=(',',':'))
+CSS='''.w>summary small{display:block;line-height:1.25;font-weight:400;font-size:14px;color:var(--mut)}.w[open]>summary small{display:none}
+.lr{position:absolute;opacity:0;width:1px;height:1px;overflow:hidden}
+.mt{display:flex;border-bottom:1px solid var(--ln);margin-bottom:14px}#pk .mt button{flex:1 1 auto;white-space:nowrap;min-height:46px;padding:4px;background:none;border:0;border-bottom:3px solid transparent;font-size:15px;color:var(--mut)}#pk .mt [aria-pressed=true]{border-color:var(--ink);color:var(--ink);font-weight:600}
+#tmb{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:46vh;border:2px solid var(--mut)!important;border-radius:4px;padding:0 12px 18px;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#tms{align-self:stretch;margin:0 -12px auto;min-height:40px;padding:8px;font-weight:600;box-sizing:border-box}#tms.st1{background:#fff3c4;color:#4a3500}#tms.st2{background:#fff;color:#a31212;border-bottom:3px solid #a31212}
+#tmn{font:700 30px/1.15 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}#tmt{font:700 76px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}#tmh{margin-bottom:auto}
+.two{display:flex;gap:8px;margin-top:8px}#tpl{margin-bottom:10px}#tpl button{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:4px 10px;background:none;border:1px solid var(--ln);border-top-width:0;text-align:left}#tpl button:first-child{border-top-width:1px}#tpl [aria-current=true]{background:var(--th);font-weight:600}#pk em{font-style:normal;margin-left:auto;font-variant-numeric:tabular-nums;white-space:nowrap}#tpl span:not(.dot){overflow-wrap:anywhere}
+.big{display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 6px}.big output{min-width:112px;text-align:center;font:700 32px/1.2 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif}#pk .big button{width:54px;height:54px;font-size:26px;border:1px solid var(--mut);border-radius:4px;background:none}.cen{text-align:center}
+#pk .mv button{margin-left:auto;width:44px;height:44px;border:1px solid var(--mut);border-radius:4px;background:none}
+.ck{display:flex;align-items:center;gap:12px;min-height:48px;margin-bottom:8px}.ck input,.fr input[type=checkbox]{flex:none;width:28px;height:28px;margin:0;accent-color:var(--ink)}
+#tbar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;align-items:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg)}#tbar.st2{background:#a31212;color:#fff}#tbar #bn{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#tbar b{font-size:22px;font-variant-numeric:tabular-nums}#tbar button{font:inherit;color:inherit;background:none;border:1px solid currentColor;border-radius:4px;min-height:44px;padding:0 12px}
+.fr{display:flex;align-items:center;gap:10px;min-height:56px;padding:5px 0;border-bottom:1px solid var(--ln)}.fr .fl{flex:1;min-width:0;line-height:1.3}.fl small,.gh small{display:block;color:var(--mut);font-size:14px}.fr.col{flex-direction:column;align-items:stretch}.op{margin:0!important}
+.stp{display:flex;flex:none}#pk .stp button{width:44px;height:46px;border:1px solid var(--mut);background:none;font-size:20px;padding:0}.stp button:first-child{border-radius:4px 0 0 4px;border-right:0!important}.stp button:last-child{border-radius:0 4px 4px 0;border-left:0!important}
+.stp input{width:46px;height:46px;font:inherit;text-align:center;border:1px solid var(--mut);border-radius:0;background:var(--pg);color:var(--ink);padding:0}.wide .stp input{width:92px;border-radius:4px}.wide .stp button+input{border-radius:0 4px 4px 0}
+.gr{border-bottom:1px solid var(--ln);padding:10px 0 4px}.gr .fr{border:0;min-height:50px}.gh{display:flex;margin:0}.gh small{margin-left:auto}.gr .pn{margin:2px 0}
+.li{padding:8px 0;border-bottom:1px solid var(--ln)}.li .fr,.li .gr{border:0;padding:4px 0}.lh{display:flex;align-items:center;gap:10px;margin:0}.lh small{margin-left:auto;font-size:15px}.lh b{overflow-wrap:anywhere}.li .fr{min-height:0}.li>.fr .stp{margin-left:auto}.li.one{display:flex;align-items:center;gap:12px}.li.one .lh{flex:1;min-width:0;flex-wrap:wrap}.li.one .lh small{margin-left:0;width:100%;padding-left:34px;margin-top:-8px}.pr{display:flex;gap:10px}.pr .fr{flex:1;flex-direction:column;align-items:stretch;gap:2px}
+.pcs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}#pk .pcs button{display:grid;grid-template-columns:24px auto;column-gap:8px;align-items:center;min-height:52px;padding:4px 12px 4px 8px;border:1px solid var(--mut);border-radius:4px;background:none;text-align:left;line-height:1.2;max-width:100%}.pcs .dot{grid-row:span 2}.pcs small{color:inherit;font-size:14px;opacity:.85}.pcs span:not(.dot){overflow-wrap:anywhere}#pk .pcs [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#dg{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-content:center;min-height:120px;margin:12px 0 0}#dg .pn{align-self:center;margin:0}
+:is(#pk,#pv) .die{display:flex;flex-direction:column;align-items:center;justify-content:center;width:92px;height:92px;padding:6px;border:2px solid #7d8783;border-radius:14px;font-size:14px;line-height:1.15;text-align:center;font-weight:600;overflow-wrap:anywhere}:is(#pk,#pv) .die.sm{width:66px;height:66px;font-size:12px;border-radius:10px;padding:3px}.die .em{font-size:24px;line-height:1.1;letter-spacing:-2px}.sm .em{font-size:16px}.die .ax{font-size:26px}.sm .ax{font-size:19px}.die .nu{font-size:38px}.sm .nu{font-size:26px}
+:is(#pk,#pv) .pip{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);padding:12px;place-items:center}:is(#pk,#pv) .pip.sm{padding:8px}.pip i{width:15px;height:15px;border-radius:50%;background:currentColor}.sm i{width:10px;height:10px}.pip .no{visibility:hidden}
+:is(#pk,#pv) .mk{outline:4px solid #4c8dff;outline-offset:2px}:is(#pk,#pv) .tk{opacity:.28}#dg.rl .die{animation:rl .18s linear infinite}@keyframes rl{0%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}@media(prefers-reduced-motion:reduce){#dg.rl .die{animation:none}}
+.stp output{width:46px;height:46px;display:flex;align-items:center;justify-content:center;border:1px solid var(--mut);font-weight:600}.fl .dot{display:inline-block;vertical-align:-6px;margin-right:6px}
+.cub{display:flex;align-items:center;gap:14px}.cub b{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border:2px solid #7d8783;border-radius:10px;background:#fbfaf5;color:#1d2422;font-size:26px}#pk [disabled]{opacity:.4;cursor:default}#dt button{padding:0;font-size:14px!important}
+#ck{min-height:22px;margin:8px 0}#ng{color:#b3261e!important}@media(prefers-color-scheme:dark){#ng{color:#ff9d94!important}}#pk .tw .dot{display:inline-block;width:18px;height:18px}
+.rh{margin:0 0 10px}.rh b{display:block;font:700 26px/1.2 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif}
+.stl{list-style:none;margin:0 0 12px;padding:0}#pk .stl button{display:flex;gap:12px;width:100%;min-height:44px;padding:8px 10px;border:0;border-left:4px solid var(--ln);background:none;text-align:left;color:var(--mut)}#pk .stl b{font-weight:400}#pk .stl .nw button{border-color:var(--ink);background:var(--th);color:var(--ink)}#pk .stl .nw b{font-weight:700;font-size:19px}.stl i{flex:none;width:18px;font-style:normal}.stl span span{display:block;margin-top:2px}
+.w{display:none}.js .w{display:block}
+.w>summary{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;border:1.5px solid var(--c,var(--ink));border-radius:4px;font-weight:600}
+.w>summary:before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:conic-gradient(#c62f2f 0 25%,#2563b8 0 50%,#f0c22e 0 75%,#2f7d3a 0)}
+.w>summary:after{content:"+";margin-left:auto;font-size:22px;line-height:1;color:var(--mut)}.w[open]>summary:after{content:"−"}
+.in>.w{margin:4px 0 14px}.top{margin-bottom:18px}.top[open]{background:var(--pg);border-radius:4px}.w.top>#pk{padding:14px}
+.in #pk{padding-top:14px}#pk button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#pk :focus-visible{outline:3px solid #4c8dff;outline-offset:2px}
+.tabs{display:flex;margin-bottom:14px}.tabs button{flex:1;min-height:44px;padding:4px;background:none;border:1px solid var(--mut);border-left-width:0;font-size:15px!important}
+.tabs button:first-child{border-left-width:1px;border-radius:4px 0 0 4px}.tabs button:last-child{border-radius:0 4px 4px 0}
+.tabs [aria-pressed=true]{background:var(--ink);color:var(--bg)!important;font-weight:600!important}
+.pn{margin:0 0 12px;color:var(--mut);font-size:15px}.ph2{margin:0 0 8px;font-weight:600}
+.sws{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.sws button{position:relative;width:46px;height:46px;padding:0;border-radius:50%;border:2px solid var(--mut)}.sws button[aria-pressed=false]{opacity:.32}
+.sws.bots button{width:auto;border-radius:23px;padding:0 14px;font-size:15px}
+.sws .more{width:auto;border-radius:23px;padding:0 14px;background:none;opacity:1!important;font-size:15px}
+#pk .go{display:block;width:100%;min-height:50px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);font-weight:600;margin-bottom:8px}
+#pk .go2{display:block;width:100%;min-height:48px;border:1px solid var(--mut);border-radius:4px;background:none;margin-bottom:14px}
+.res{min-height:40px;margin:8px 0;text-align:center;font:700 26px/1.3 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;overflow-wrap:anywhere}
+.ord{list-style:none;margin:0 0 12px;padding:0}.ord li,.nm{display:flex;align-items:center;gap:10px;min-height:44px;overflow-wrap:anywhere}.ord b{width:22px}
+.dot{flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--mut)}
+.nm{margin-bottom:8px}.nm input{flex:1;min-width:0;font:inherit;min-height:44px;padding:6px 12px;border:1px solid var(--mut);border-radius:4px;background:var(--pg);color:var(--ink)}
+#pad{position:relative;height:320px;border:1px solid var(--mut);border-radius:4px;background:var(--th);overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#pad p{position:absolute;inset:0;margin:0;padding:24px;display:flex;align-items:center;justify-content:center;text-align:center;pointer-events:none;color:var(--mut)}
+#pad i{position:absolute;width:92px;height:92px;border-radius:50%;border:2px solid var(--mut);transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;font:700 34px/1 sans-serif;pointer-events:none;transition:width .25s,height .25s}
+#pad .win{width:136px;height:136px;font-size:56px;border-width:5px}
+#pad.done p{display:none}
+.qc{min-height:120px;display:flex;align-items:center;justify-content:center;text-align:center;padding:18px;margin-bottom:10px;border:1px solid var(--ln);border-radius:4px;background:var(--th);font-size:20px;line-height:1.4}
+'''
+JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t4_round.js','t6_dice.js','t7_logic.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t5_play.js'))
+CSS+=open('play.css',encoding='utf8').read()
+PLAY=[('klondike','#1d6a4f','Klondike','Harpan','1 player','1 spelare','solitaire patiens'),('freecell','#275f80','FreeCell','FreeCell','1 player, all cards open','1 spelare, öppna kort','solitaire patiens'),('yatzy','#8a5a12','Yatzy','Yatzy','1–6 players','1–6 spelare','dice tärningar yahtzee'),('chess','#44525d','Chess','Schack','2 players','2 spelare',''),('reversi','#2c6e47','Reversi','Reversi','like Othello, 1–2 players','som Othello, 1–2 spelare','othello'),('backgammon','#6b2d3c','Backgammon','Backgammon','1–2 players','1–2 spelare',''),('pairs','#61468a','Find pairs','Hitta par','1–4 players, for kids too','1–4 spelare, även barn','memory'),('golf','#1f6f73','Golf (cards)','Golf (kort)','1–4 players','1–4 spelare','')]

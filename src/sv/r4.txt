@@ -1,0 +1,427 @@
+# Vändtia|2–4 spelare · 10 min
+## I korthet
+Bli av med alla dina kort. Den som sist har kort kvar förlorar. **2** och **10** går att lägga på allt.
+Husregler skiljer sig mycket. De vanligaste kan bockas i ovan.
+## Förberedelser
+1. Varje spelare får **3 kort med framsidan ner** på rad.
+2. Sedan **3 uppvända**, ett på varje.
+3. Sedan **3 på handen**. Resten är talongen.
+4. Innan ni börjar får du byta fritt mellan handen och dina uppvända kort. Lägg dina **bästa** kort uppvända.
+5. Spelaren till vänster om givaren börjar. Många låter lägsta kortet börja i stället.
+Ess är högst. Färgen spelar ingen roll.
+## Din tur
+- Lägg ett kort, eller flera av **samma valör**. De måste vara **lika med eller högre** än det översta kortet.
+- Dra sedan upp till 3 kort på handen, så länge talongen räcker.
+- Kan eller vill du inte lägga? **Ta upp hela högen.** Nästa spelare börjar en ny.
+- Med fler än 3 kort på handen drar du inte.
+## Specialkort
+| Kort | Effekt
+| 2 | Går på allt. Nästa spelare får lägga vad som helst på den
+| 10 | Går på allt. **Vänder högen**, och du spelar igen
+| Fyra lika | Fyra lika kort överst vänder högen, som en 10. Du spelar igen
+## De sista korten
+1. När talongen och handen är slut spelar du från dina **uppvända** kort.
+2. Sedan dina **nedvända**, ett i taget utan att titta.
+3. Går ett kort inte att lägga tar du upp högen. Du måste tömma handen igen innan du fortsätter med bordskorten.
+Inga kort kvar? Då är du säker. Den sista som har kort förlorar.
+## Bestäm innan ni börjar
+- Är 7 genomskinlig?
+- Får man chansa med ett kort från talongen innan man tar upp?
+- Får man gå ut på 2, 10 eller ess?
+- Vänds ett nedvänt kort upp direkt när kortet ovanpå spelas, eller först i slutet? Båda är vanliga.
+## Planera
+- Lägg 10:or, 2:or och ess på bordet till slutet. Du behöver dem när du inte kan välja.
+- Bli av med låga kort medan talongen räcker.
+- Att ta upp en liten hög tidigt är ibland bra: det kan ge dig fyra lika.
+
+# Canasta|4 spelare i par, eller 2 · 60–90 min
+## I korthet
+Samla kort av samma valör med din partner. Sju lika är en **canasta**, och ni behöver en för att gå ut. Första sidan till **5 000** vinner.
+## Förberedelser
+- Två lekar med 4 jokrar, 108 kort. Partner sitter mitt emot varandra.
+- Dela ut **11 kort** var. Vänd upp ett kort som början på slänghögen.
+- Lägg röda treor uppvända framför dig direkt och dra nya kort.
+## Din tur
+1. **Dra** översta kortet i talongen, eller ta **hela** slänghögen.
+2. **Lägg ut** om du vill.
+3. **Släng** ett kort.
+## Utlägg
+- 3 eller fler av samma valör. Färgen spelar ingen roll. Inga stegar.
+- **Jokrar och 2:or är vilda.** Minst 2 äkta kort och högst 3 vilda i ett utlägg.
+- Du och din partner delar utlägg.
+- 7 kort är en canasta: **äkta** utan vilda kort, **blandad** med.
+## Er sidas första utlägg
+Korten ni lägger ut måste tillsammans vara värda minst:
+| Er poäng | Minst
+| Under 0 | 15
+| 0–1 495 | 50
+| 1 500–2 995 | 90
+| 3 000+ | 120
+## Slänghögen
+- För att ta den måste du använda översta kortet direkt i ett utlägg.
+- Den är **fryst** om den har ett vilt kort, och för en sida som inte lagt ut än. Då behöver du 2 äkta kort av samma valör på handen.
+- En **svart trea** överst hindrar nästa spelare från att ta den.
+## Gå ut
+- Er sida behöver minst en canasta.
+- Bli av med de sista korten genom att lägga ut, eller lägga ut och slänga ett.
+- Given slutar också när talongen är slut.
+## Poäng
+| Kort | Poäng
+| Joker | 50
+| Ess, 2 | 20
+| Kung till 8 | 10
+| 7 till 4, svart 3 | 5
+Bonusar:
+| Bonus | Poäng
+| Äkta canasta | 500
+| Blandad canasta | 300
+| Gå ut | 100
+| Gå ut dolt, allt på en tur | 200
+| Varje röd trea | 100, eller −100 om ni inte lagt ut
+| Alla fyra röda treor | 400 till
+Räkna ihop korten ni lagt ut. Dra av dem som är kvar på handen.
+## Planera
+- Slänghögen avgör. Se vad motståndarna samlar på och mata dem inte.
+- Gå inte ut för snabbt om ni ligger långt före på bordet.
+
+# Chicago|2–4 spelare · 30–45 min
+## I korthet
+Pokerhänder och stick i samma spel. Först till **52 poäng** vinner.
+## En giv
+Varje spelare får 5 kort. Given går åt vänster.
+1. **Byt** så många kort du vill. Sedan får bästa pokerhanden poäng.
+2. **Byt** igen. Bästa handen får poäng igen.
+3. **Byt** en sista gång. Spela **5 stick**. Sista sticket ger **5 poäng**. Sedan får bästa handen poäng en gång till.
+## Säga händer
+- Från givarens vänstra sida säger ni vad ni har eller passar. Du måste ha lika bra som eller bättre än det bästa hittills.
+- Har två samma sorts hand jämför ni valörer tills en är bättre. Exakt lika händer ger inget.
+- Bara den bästa handen ger poäng.
+| Hand | Poäng
+| Par | 1
+| Två par | 2
+| Triss | 3
+| Stege | 4
+| Färg | 5
+| Kåk | 6
+| Fyrtal | 7
+| Färgstege | 8
+| Royal straight flush | 52
+Bryter du en hand som gett poäng visar du den först.
+## Sticken
+- Spelaren till vänster om givaren börjar. **Bekänn färg** om du kan. Ingen trumf.
+- Högsta kortet i utspelad färg vinner och spelar ut nästa.
+- Behåll dina kort framför dig, för de räknas som pokerhand efteråt.
+## Chicago
+- Före första sticket får du säga **Chicago**: du ska vinna alla fem stick. Du behöver minst 15 poäng.
+- Klarar du det: **+15**. Förlorar du ett stick: **−15**, och given slutar direkt.
+## Slut
+- Med **46 poäng eller mer** får du inte byta kort längre (köpstopp).
+- Spelet slutar efter given då någon når 52. Högst poäng vinner.
+## Bestäm innan ni börjar
+- Nollar ett fyrtal de andra i stället för att ge 7?
+- Är köpstoppet vid 46 eller 42?
+- Måste man ha klarat en Chicago för att vinna?
+## Planera
+- I sista bytet är ett högt kort i en färg du kan hålla värt mer än ett litet par: 5 poäng för sista sticket.
+
+# Finns i sjön|2–5 spelare · 15 min
+## I korthet
+Fråga de andra efter kort och samla **fyra lika**. Flest fyrtal vinner. Heter Go Fish på engelska.
+## Förberedelser
+- Dela ut 7 kort var med 2–3 spelare, 5 kort med 4 eller fler.
+- Sprid ut resten med framsidan ner: sjön.
+## Din tur
+1. Fråga **en** spelare efter en valör, till exempel "Har du några sjuor?" Du måste ha minst en själv.
+2. Har hen några får du **alla**, och du fortsätter.
+3. Annars säger hen **"Finns i sjön"**. Ta ett kort ur sjön. Din tur är slut, om du inte drog valören du frågade efter. Då fortsätter du.
+- Lägg fyra lika på bordet direkt.
+- Slut på kort? Ta ett ur sjön.
+## Slut
+När alla 13 fyrtal ligger på bordet vinner den som har flest.
+## Planera
+- Kom ihåg vem som frågat efter vad. De har minst ett av det.
+
+# Gin rummy|2 spelare · 20–30 min
+## I korthet
+Samla tretal och stegar på handen. Avsluta given när dina lösa kort är värda **10 eller mindre**. Först till **100** vinner.
+## Förberedelser
+- 10 kort var. Vänd upp nästa kort som början på slänghögen.
+- Den som inte gav får ta det. Annars får givaren ta det. Vill ingen drar den som inte gav från talongen.
+## Din tur
+1. Dra från talongen eller ta det översta slängda kortet.
+2. Släng ett kort, men inte det du just tog från högen.
+## Tretal och stegar
+- **Tretal:** 3 eller 4 av samma valör.
+- **Stege:** 3 eller fler i följd i samma färg. Ess är lågt.
+- Ett kort kan bara ingå i en av dem.
+- **Lösa kort:** ess 1, sifferkort sitt värde, klädda kort 10.
+## Knacka
+- Med lösa kort värda 10 eller mindre slänger du nedvänt och visar handen.
+- Motståndaren visar sin och får **lägga till** lösa kort till dina tretal och stegar.
+- **Gin:** inga lösa kort alls. Då får inget läggas till.
+- Är bara 2 kort kvar i talongen räknas inte given.
+## Poäng
+| Resultat | Poäng
+| Du knackar och har mindre | Skillnaden
+| Motståndaren har lika eller mindre | **Hen** får skillnaden + 10
+| Gin | Motståndarens lösa kort + 20
+När spelet är slut:
+| Spelets slut | Poäng
+| Först till 100 | 100 till, 200 om den andra har noll
+| Varje vunnen giv | 20
+Många spelar med 25 för gin och 20 eller 25 när den som knackar förlorar. Bestäm först.
+## Planera
+- Knacka tidigt. I början har motståndaren många lösa kort.
+- Släng höga kort som inte passar snart.
+
+# Hearts|4 spelare, 3–5 går · 30–45 min
+## I korthet
+Undvik att ta hjärter och **spader dam**. Lägst poäng vinner.
+## Förberedelser
+- Dela ut alla 52 kort, 13 var. Med 3 spelare tar ni bort ruter 2.
+- **Skicka 3 kort:** åt vänster i första given, höger i andra, tvärs över i tredje. Inget skickas i fjärde. Börja om.
+## Spelet
+- Den som har **klöver 2** spelar ut den.
+- Bekänn färg om du kan. Annars lägger du vad som helst. Ingen trumf.
+- Högsta kortet i utspelad färg vinner och spelar ut nästa. Ess är högst.
+- I **första sticket** får du inte lägga hjärter eller spader dam.
+- Du får inte **spela ut** hjärter förrän någon har lagts, om du inte bara har hjärter.
+## Poäng
+| Kort | Poäng
+| Varje hjärter | 1
+| Spader dam | 13
+- **Ta alla:** får du alla 26 poäng får alla andra 26 och du 0.
+- Spelet slutar när någon når **100**. Lägst vinner.
+## Planera
+- Skicka iväg höga spader om du inte har flera låga som skyddar dem.
+- Blir du av med en hel färg kan du slänga dåliga kort.
+- Tar en spelare alla hjärter, ta en själv för att stoppa det.
+
+# Kasino|2–4 spelare · 20–30 min
+## I korthet
+Ta kort på bordet med kort från handen. Det här är den vanliga svenska versionen, utan byggen.
+## Förberedelser
+- 4 kort var och 4 uppvända på bordet.
+- När händerna är tomma delar ni ut 4 nya. Bordet får inga fler.
+## Värden
+| Kort | Ess | 2–10 | Knekt | Dam | Kung
+| Värde | 1 eller 14 | Sitt värde | 11 | 12 | 13
+Samma värden på hand och bord. Många spelar med att **spader 2 är 15** och **ruter 10 är 16** på handen.
+## Din tur
+Spela ett kort:
+- **Ta** kort med samma värde, grupper som **blir** det värdet tillsammans, eller båda på en gång. Behåll dem nedvända.
+- Eller lämna det på bordet. Du måste inte ta.
+En 9:a tar en 9:a, och även 3 + 6, på samma tur.
+**Tabbe:** töm hela bordet för 1 poäng. Låt kortet du tog med ligga uppvänt så att ni minns det.
+## När leken är slut
+Den som **sist** tog något får det som ligger kvar på bordet.
+## Poäng
+| Sak | Poäng
+| Flest spader | 2
+| Flest kort | 1
+| Varje ess | 1
+| Ruter 10, storan | 2
+| Spader 2, lillan | 1
+| Sista taget, sistan | 1
+| Varje tabbe | 1
+Lika om flest kort eller spader ger inget. Spela till **16**, eller vad ni bestämmer.
+## Planera
+- Lämna inte en summa på bordet som ett enda kort kan tömma.
+- Räkna spader. De är värda mer än man tror.
+
+# Klondike (Harpan)|1 spelare · 10 min
+## I korthet
+Den mest kända patiensen. Bygg alla fyra färger från ess till kung.
+## Förberedelser
+- Lägg **7 kolumner** med 1, 2, 3 … 7 kort. Bara det sista i varje är uppvänt.
+- De andra 24 korten är talongen.
+## Spelet
+- I kolumnerna bygger du **nedåt** i **växlande färg**, till exempel röd 6 på svart 7.
+- Du får flytta en hel uppvänd följd.
+- Vänd upp ett nedvänt kort när det blir fritt.
+- Bara en **kung** får läggas i en tom kolumn.
+- Lägg ess ovanför kolumnerna och bygg **uppåt** i samma färg till kung.
+- Vänd kort från talongen 1 i taget, eller 3 i taget för ett svårare spel. Bara det översta får användas.
+- När talongen är slut vänder du högen och börjar om.
+## Slut
+Du vinner när alla fyra färger är klara.
+## Planera
+- Vänd upp nedvända kort innan du använder talongen.
+- Töm inte en kolumn utan att ha en kung redo.
+
+# Plump|3–5 spelare, 2 eller fler går · 45 min
+## I korthet
+Gissa **exakt** hur många stick du tar. Rätt ger poäng. Fel ger en plump.
+## Förberedelser
+- Första rundan: **10 kort** var. Sedan 9, 8 … ner till 1, och upp till 10 igen.
+- Med fler än 5 spelare börjar ni med färre.
+## En runda
+1. **Bjud** i tur och ordning, givaren sist. Från 0 till antalet kort.
+2. Buden får **inte** bli lika många som sticken tillsammans. Givaren måste välja något annat.
+3. Den som **bjudit högst** spelar ut. Vid lika den första av dem efter givaren.
+4. **Bekänn färg** om du kan. Ingen trumf. Högsta kortet i utspelad färg vinner och spelar ut nästa.
+## Poäng
+| Resultat | Poäng
+| Rätt | 10 + antal stick
+| Rätt med 0 | 5
+| Fel | 0, en plump
+Flest poäng efter alla rundor vinner.
+## Bestäm innan ni börjar
+- Trumf eller inte?
+- Är en rätt nolla, 0, värd 5 eller 10?
+- Spelas rundorna med ett kort med kortet i pannan, så att bara de andra ser det?
+## Planera
+- Titta på buden hittills. Blir de fler än sticken kommer alla att slåss om dem.
+- Mellankorten är farligast. Släng dem när du inte kan bekänna färg.
+
+# Poker: Texas hold'em|2–10 spelare
+## I korthet
+Gör den bästa femkortshanden av dina **2** kort och **5** gemensamma. Eller få alla andra att lägga sig.
+## Händer, bäst först
+| Hand | Exempel
+| Royal flush | A-K-Q-J-10 i samma färg
+| Färgstege | 5 i följd i samma färg
+| Fyrtal | 9-9-9-9
+| Kåk | 8-8-8-K-K
+| Färg | 5 i samma färg
+| Stege | 5 i följd, ess högt eller lågt
+| Triss | 7-7-7
+| Två par | J-J-4-4
+| Par | Q-Q
+| Högt kort | Inget av detta
+Samma hand? Jämför valörerna, sedan övriga kort. Färgen avgör aldrig. Lika händer delar potten.
+## En giv
+1. Dealerknappen flyttas åt vänster varje giv. De två följande spelarna lägger **lilla** och **stora mörken**.
+2. Alla får 2 kort. Första satsningsrundan börjar till vänster om stora mörken.
+3. **Flop:** 3 gemensamma kort. Satsa, med början till vänster om dealern.
+4. **Turn:** 1 kort. Satsa.
+5. **River:** 1 kort. Satsa.
+6. **Visning:** bästa fem av de sju korten vinner.
+Med 2 spelare har dealern lilla mörken och agerar först före floppen, sist efter den.
+## Satsa
+- **Checka:** avstå, om ingen har satsat.
+- **Satsa / höja:** en höjning måste vara minst lika stor som den senaste satsningen eller höjningen.
+- **Syna:** lägg lika mycket. **Lägga sig:** ge upp.
+- Rundan är slut när alla har lagt lika mycket.
+- **All-in:** du kan bara vinna så mycket från varje spelare som du själv lagt in. Resten går till en sidopott.
+- Före flop, turn och river lägger dealern bort ett kort med framsidan ner.
+## Planera
+- Spela få händer, och fler när du agerar sent.
+- Skulle du inte höja med handen, tänk en gång till innan du synar.
+
+# Skitgubbe|bäst med 3 spelare, 2–4 går · 20 min
+## I korthet
+Två spel i ett. Först **samlar** du bra kort, sedan ska du **bli av** med dem. Den som sist har kort är skitgubbe.
+I delar av Sverige kallas även Vändtia för Skitgubbe. Det här är det andra spelet.
+## Fas 1: samla
+- 3 kort var. Resten är talongen. Spelaren till vänster om givaren börjar.
+- Stick spelas mellan **två spelare**: du och den till vänster. Färgen spelar ingen roll.
+- Dra upp till 3 igen efter varje kort.
+- Högst kort vinner båda och spelar ut igen.
+- **Lika kort** ligger kvar på bordet. Samma två spelar igen, och vinnaren tar allt.
+- I stället för att spela från handen får du vända upp talongens översta kort. Då måste du spela det.
+- Talongens **sista kort** bestämmer trumf. Den som drar det håller det hemligt tills fas 1 är slut.
+- Fas 1 slutar när någon inte har kort att spela. Alla behåller det de har på handen.
+## Fas 2: bli av med dem
+- Ta upp allt du vunnit. Den som har trumfkortet börjar.
+- **Slå** det översta kortet med ett högre i samma färg, eller valfri trumf.
+- Kan eller vill du inte **tar du upp det översta kortet**. Nästa spelare måste slå det under.
+- När högen har lika många kort som det finns spelare läggs den undan. Den som spelade sist börjar nästa.
+- Har hela högen tagits upp börjar nästa spelare.
+- Inga kort kvar? Då är du säker.
+## Planera
+- I fas 1 är det höga kort och trumf som räknas, inte antalet kort.
+- Att med flit förlora ett stick med två låga kort är ofta rätt.
+
+# Uno|2–10 spelare · 15–30 min
+## I korthet
+Följ färg, siffra eller symbol och bli först av med dina kort. Säg **"Uno"** när du har ett kort kvar. Först till **500 poäng** vinner, eller spela bara enstaka rundor.
+## Förberedelser
+- Alla drar ett kort. Högsta siffran delar ut. Symbolkort räknas som 0.
+- Dela ut **7 kort** var. Resten är draghögen. Vänd upp det översta kortet som början på slänghögen.
+- Spelaren till vänster om givaren börjar, och spelet går åt vänster.
+Om första kortet är speciellt:
+| Första kortet | Vad händer
+| +2 | Första spelaren drar 2 och förlorar turen
+| Vändkort | Givaren börjar, och spelet går åt höger
+| Stopp | Första spelaren hoppas över
+| Joker | Första spelaren väljer färg
+| Joker +4 | Lägg tillbaka det och vänd upp ett nytt
+## Din tur
+- Lägg **ett** kort med samma färg, siffra eller symbol som det översta. Eller lägg en joker.
+- Kan du inte lägga? Dra **1 kort**. Passar det får du lägga det direkt. Annars är din tur slut.
+- Du får låta bli att lägga även om du kan. Då drar du 1, och får bara lägga det kortet.
+- Tar draghögen slut blandar ni slänghögen och fortsätter.
+## Specialkort
+| Kort | Effekt
+| +2 (Draw Two) | Nästa spelare drar 2 och förlorar turen
+| Vändkort (Reverse) | Spelet byter riktning
+| Stopp (Skip) | Nästa spelare förlorar turen
+| Joker (Wild) | Lägg den när som helst och välj färg
+| Joker +4 | Välj färg. Nästa spelare drar 4 och förlorar turen
+## Syna en Joker +4
+Du får bara lägga den om du **inte har något kort i den aktuella färgen**. Att ha samma siffra eller symbol är okej.
+- Den som ska dra får syna. Den andra visar då sin hand.
+- **Otillåten:** den som lade den drar de 4 korten i stället.
+- **Tillåten:** den som synade drar **6**.
+## Säga Uno
+- Säg "Uno" när du lägger ditt näst sista kort.
+- Kommer någon på dig innan nästa spelares tur börjar drar du **2 kort**.
+- Du får gå ut på ett specialkort. Är det +2 eller Joker +4 drar nästa spelare ändå korten.
+## Poäng
+Den som går ut får poäng för korten som är kvar på allas händer.
+| Kort | Poäng
+| Sifferkort | Sin siffra
+| +2, vändkort, stopp | 20
+| Joker, Joker +4 | 50
+- Först till **500** vinner.
+- Eller så får var och en poängen på sin egen hand. När någon når 500 vinner den med **lägst** summa.
+## Bestäm innan ni börjar
+- Får man stapla +2 och +4? Det officiella svaret är **nej**.
+- Drar man 1 kort, eller drar man tills man kan lägga?
+- Byter 7 och 0 händer?
+Bocka i dem ni använder ovan.
+## Planera
+- Spara en joker till slutet. Den passar alltid.
+- Byt till färgen du har mest av.
+- Håll koll på spelare med få kort och spara en +2 eller ett stopp till dem.
+
+# Vändåtta|2–5 spelare · 15 min
+## I korthet
+Följ färg eller valör och bli först av med dina kort. **Åttor** byter färg. Heter Crazy Eights på engelska.
+## Förberedelser
+- 7 kort var. Vänd upp ett kort. Är det en 8:a, lägg tillbaka det och vänd ett nytt.
+- Är det ett ess drar alla 1 kort.
+- Spelaren till vänster om givaren börjar.
+## Din tur
+- Lägg ett kort av samma **färg** eller **valör**.
+- Du får lägga flera av samma valör på en gång. Det sista bestämmer färgen.
+- Kan du inte lägga? Dra upp till **3 kort**, ett i taget. Fortfarande inget: passa.
+## Specialkort
+| Kort | Effekt
+| 8 | Lägg på valfritt vanligt kort och välj färg
+| Ess | Måste följa färgen, eller ett annat ess. Alla andra drar 1, och du spelar igen
+Du får inte lägga en 8:a på ett ess, eller en 8:a eller ett ess direkt på en 8:a.
+## Gå ut
+- Med ett kort kvar säger du **"lappen"**. Glömmer du det drar du 3.
+- Du får inte gå ut på en 8:a eller ett ess.
+- Om ni räknar poäng: varje 8:a på handen är 10, ess 5, övriga 1. Lägst vinner.
+## Planera
+- Spara en 8:a till när du sitter fast, men behåll den inte till slutet.
+
+# Whist|4 spelare i par · 30 min
+## I korthet
+Bridgens enkla föregångare. Ta fler stick än det andra paret.
+## Förberedelser
+- Partner sitter mitt emot varandra. 13 kort var.
+- Det sista kortet i given vänds upp och bestämmer **trumf**. Givaren tar sedan upp det på handen.
+## Spelet
+- Spelaren till vänster om givaren spelar ut.
+- **Bekänn färg** om du kan. Annars lägger du vad som helst, även trumf.
+- Högsta trumf vinner, annars högsta kortet i utspelad färg. Vinnaren spelar ut nästa.
+## Poäng
+- 1 poäng för varje stick över **6**. Första paret till **5** vinner. Många spelar till 7.
+- Svensk whist har budgivning och spelas oftast utan trumf. Bestäm vilken ni spelar.
+## Planera
+- Spela ut din längsta färg.
+- Andra hand lågt, tredje hand högt.

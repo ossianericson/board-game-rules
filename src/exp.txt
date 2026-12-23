@@ -1,0 +1,829 @@
+# Agricola
+## Farmers of the Moor
+**Setup**
+- Each player draws a start card and covers their farm with **3 moor and 5 forest** tiles. No fuel at the start.
+- Add the 14 new major improvements. The "major or minor improvement" round card must be the round 1 card.
+- Put out special action cards: 2 with 2–3 players, 3 with 4, 4 with 5.
+**Special actions**
+- On your turn you may do a special action **instead of placing a person**. You must still have a person left to place.
+- Take a face-up card and use one of its actions. The card stays in front of you, face up.
+- You may take a face-up card from another player for **2 food**. Then it is turned face down for the round.
+- Use each card at most once per round. All go back at the end of the round.
+| Action | Effect
+| Cut peat | Remove 1 moor: 3 fuel
+| Fell trees | Remove 1 forest: 2 wood
+| Slash and burn | Turn 1 forest into a field. Fields must still connect
+| Horse coper | Take 1 horse. Pay 1 food with 2 or 5 players
+| Hiring fair | 1 food, or 2 with 3 players
+| Black market | Pay 1 fuel, play a minor improvement at its cost
+| Clandestine work | Pay 1 fuel and 1 food, take a major or minor improvement at its cost
+You cannot build, fence or plow on a moor or forest tile.
+**Heating at each harvest**
+- Wooden hut: 1 fuel per room. Clay hut: 1 less in total. Stone house: 2 less in total.
+- 1 wood can always be used as 1 fuel.
+- Each missing fuel gives one person a **bed marker**. Next round that person can only go to the infirmary, for 1 food.
+- After the final harvest, people in bed score 1 point instead of 3.
+**Scoring**
+- Horses: 1 point each, no limit. No horses: −1.
+- Moor and forest spaces count as used.
+## Extra card decks~
+- Decks with new occupations and minor improvements change no rules. Mix them in, or play with one deck at a time.
+- Good way to deal: draft. Take 7 of each type, keep one, pass the rest left, repeat.
+- Some card texts refer to other expansions. Swap any card you cannot use.
+## Through the Seasons~
+A small expansion where rounds follow the seasons and change what some actions give. Use the text on its own components; I have no checked rules for it here.
+
+# Ark Nova
+## Marine Worlds~
+- Shuffle in the new zoo cards, final scoring cards and bonus tiles. Swap the base cards that have an updated version.
+- Use the new association board.
+- **Action cards:** there are four alternative versions of each. Players draft at the start and replace **two** of their standard action cards.
+- **Sea animals** live in aquariums, a new special enclosure that must be built next to water.
+- **Reef dwellers** carry a coral icon. When you play one, trigger the ability of **every** reef dweller in your zoo, in the order you like.
+- **Fourth university:** choose one of six special ones, with a research icon and one animal icon.
+Aquarium costs, the wave icon and each alternative action card are explained in the expansion booklet.
+## Zoo map packs~
+New maps with their own bonuses and one special ability each. No other rules change. Deal two maps each and keep one, or let everyone choose.
+
+# Brass: Birmingham
+## Introductory game
+I found no official expansion for Brass: Birmingham. This is the shorter variant from the rulebook.
+- Play the **canal era only**, then score it as usual.
+- Then add 1 point per £4 you hold, up to 15.
+- Add points equal to your income level. Negative income subtracts.
+- Industry tiles of level 2 and above score a second time.
+
+# Carcassonne
+## The River
+- Use the river tiles instead of the start tile. Place the spring first, then take turns until the river is finished, with the lake last.
+- You cannot place a meeple on the river itself. Everything else on the tile is allowed.
+- Two bends in a row may not turn the same way.
+## The Abbot
+- Each player gets 1 abbot. It can stand on a monastery or a **garden**. Normal meeples cannot use gardens.
+- Gardens score like monasteries: 9 when surrounded.
+- On a turn when you place no meeple, you may take your abbot back and **score it at once** for the tiles around it so far.
+## 1. Inns & Cathedrals
+- Adds a sixth player and one **large meeple** each. It counts as 2.
+| Feature | Completed | Unfinished at the end
+| Road with inn | 2 per tile | **0**
+| City with cathedral | 3 per tile and per shield | **0**
+## 2. Traders & Builders
+- **Goods:** whoever completes a city takes its goods tokens, even without a meeple there. End: most wine, grain and cloth score **10 each**. Ties all score.
+- **Builder:** place it on a road or city where you already have a meeple. When you later extend that feature, take **one extra turn**. Never more than one extra.
+- **Pig:** place it in a field with your farmer. If you win that field, you get **4 per city** instead of 3. It does not count for the majority.
+## 3. Princess & Dragon
+- **Volcano:** the dragon goes there. You cannot place a meeple on that tile.
+- **Dragon tile:** the dragon moves **6 steps**, players taking turns to move it one tile. It never revisits a tile and stops at a dead end. Meeples it reaches go home.
+- **Fairy:** on a turn when you place no meeple, you may move it next to one of yours. The dragon cannot enter. You get **1 point** at the start of your turn while it is there, and **3** when that meeple is scored.
+- **Magic portal:** place your meeple on **any** earlier tile where it would be legal.
+- **Princess:** if you extend a city with knights, you may send one home instead of placing a meeple.
+## 4. The Tower
+- Instead of a meeple, put a tower piece on a foundation or an existing tower.
+- You may then **capture** one meeple on that tile or in a straight line, up to as many tiles away as the tower is high.
+- If two players hold each other's meeples, swap them back at once.
+- **Ransom:** on your turn, pay the captor **3 points** to get one back. You may use it straight away.
+- A meeple placed on top closes the tower.
+## 5. Abbey & Mayor
+- **Abbey** (one each): place it instead of drawing a tile, in a hole with tiles on **all four sides**. Edges need not match. Scores like a monastery.
+- **Mayor:** for cities only. Its strength is the number of shields in the city, so 0 without any.
+- **Wagon:** not in fields. After scoring it may roll to a neighbouring unfinished, unoccupied feature.
+- **Barn:** place it where four field corners meet, one per field. Farmers there score 3 per city at once and go home. Farmers joining later score only 1 per city. At the end the barn scores **4 per completed city**.
+## 6. Count, King & Robber
+- **King:** goes to whoever completes the largest city so far. End: 1 point per completed city on the board.
+- **Robber:** the same for the longest road. 1 point per completed road.
+- **Count:** if your tile scores points for others but none for you, you may put a meeple in the city of Carcassonne. From there it can join a feature when that is scored, unless the count is in that quarter.
+## 7. The Catapult~
+Fair tiles start a round of throwing wooden tokens at the table: knock meeples off, swap one, or score **5 points** for the best aim or a good catch. Each token's rule is in the box.
+## 8. Bridges, Castles & Bazaars~
+- **Bridge:** carries a road over a field, so a tile can fit where it otherwise would not.
+- **Castle:** a finished two-tile city can become a castle instead of scoring. It then scores the same points as the next feature completed close by.
+- **Bazaar:** draw one tile per player and auction them for points.
+The exact numbers are on the expansion sheet.
+## 9. Hills & Sheep
+- **Hill:** put a face-down tile under it. A meeple on a hill **wins ties**.
+- **Shepherd:** place in a field, then draw a sheep token. When you extend that field, draw another or score the flock: **1 point per sheep**. A **wolf** loses the flock.
+- **Vineyard:** a completed monastery gets **3 more points** for each vineyard around it. Nothing if unfinished.
+## 10. Under the Big Top
+- **Circus:** put a hidden animal token under the big top. When the next circus tile appears, reveal it. Each meeple on that tile or the 8 around it scores its value, **1 to 7**. The last one scores at the end.
+- **Acrobats:** a pyramid holds 3 meeples, placed on or next to an acrobat tile. Use your meeple step to score a full one: **5 points each**.
+- **Ringmaster:** works like a normal meeple. When its feature is completed, you get **2 points** per circus or acrobat tile it is on or next to.
+## Mini expansions
+- **Flying Machines:** roll the die and fly your meeple 1–3 tiles in the arrow's direction onto an unfinished feature. No fields.
+- **Messengers:** land on 0 or a multiple of 5 to draw a message. Do it or take 2 points.
+- **Ferries:** connect two roads on a lake tile. You may move nearby ferries as you extend a road.
+- **Gold Mines:** put 1 gold bar on the tile and 1 on a neighbour. Whoever scores the feature takes them.
+- **Mage & Witch:** mage gives +1 per tile. Witch halves the points, rounded up.
+- **Robbers:** sit next to a rival on the score track and take half of their next points, rounded up.
+- **Crop Circles:** everyone either adds a meeple beside one of their own of the type shown, or takes one back.
+
+# Conan
+## Nordheim, Stygia, Khitai~
+- Boxed sets with their own boards, heroes, enemies and scenarios. Turns, stances and combat work as in the base game.
+- Check the special rules of the scenario first. They win over the base rules.
+- Read the skill icons on any new hero or unit before you start.
+- The rulebooks are free to download on Monolith's Conan page.
+## Unit packs~
+Such as Yogah of Yag, Crossbowmen and Kushite Witch Hunters.
+- They add figures and tiles, not rules. You need a scenario that uses them.
+- In your own scenarios, replace a unit of similar strength and keep the reinforcement cost in line.
+## King Pledge extras~
+- More heroes, monsters and stretch goal scenarios with base rules.
+- Later official books also give solo and co-operative rules.
+
+# Concordia
+## Salsa: salt
+- **Salt replaces any one good.** You cannot buy or sell it.
+- Swap one city token of each letter for the matching salt city.
+- House in a salt city: 1 tool, 1 wine and **5 coins × houses** there.
+- **Scoring:** counts for Jupiter and Saturnus. Not a kind of good for Mercurius. For each Minerva card it counts as one city of that kind.
+## Salsa: forum
+- Each player starts with 1 blue card (patrician). It works all game. Green cards (citizens) are used once.
+- When you play the **Tribune**, take 1 of the 4 on display, free. How many you may choose from depends on the cards you take back, Tribune included.
+| Cards | Choose from
+| 4–5 | First only
+| 6–7 | First two
+| 8–9 | First three
+| 10+ | All four
+Use as many forum cards as you like in a turn. You cannot use one in the middle of building.
+**Maps:** start in Byzantium on Byzantium, and in Saguntum on Hispania.
+## Venus
+- **Venus cards,** alone: 2 points per province where you have **2 or more houses**, up to 14 per card.
+- **Magister:** repeat your own last played card, but not a Senator.
+- **Double cards** show two actions: choose one.
+**Team play, 4 or 6 players in pairs**
+- One partner plays a card and **both** do it. With a double card, the partner does the other half.
+- Separate goods and cards. Money can be taken from your partner when needed.
+- You cannot copy your partner's card with a Diplomat.
+- Venus: 1 point per province where **both** partners have a house.
+- Add both partners' points together.
+## Fish market
+- Works with any map. Put 1 fish on each bonus marker space. You get fish when you **produce with a Prefect**.
+- Fish take storage, but two 1-fish can become one 2-fish.
+- At the **start** of your turn, before your card, you may move up the market: pay the fish cost and use the stall. Skip a space by putting 1 coin on it.
+- Stalls give a good, coins, a card purchase, a move and build, or a trade.
+- End: each fish counts as 3 sestertii. Fish never replace salt.
+## Maps: Britannia / Germania
+**Britannia**
+- Remove the "A" city tokens. Start with a land colonist in Londinium and a sea colonist in Portus Itius. New ones go there too.
+**Germania**
+- Start with a land colonist in Basilia and a sea colonist in Colonia Agrippina. New ones go there too.
+- Sea colonists follow **rivers**, give **2 steps** each and may share a line.
+- **Castles:** put 10 bonus markers on them. With a Tribune, a land colonist beside one takes 1 marker and 1 of that good. No houses on castles.
+## Maps: Gallia / Corsica~
+**Gallia**
+- Remove the "D" city tokens. Start with a land colonist in Lutetia. New ones go there too.
+- The sea colonist waits in the Mediterranean. It enters when you build in one of the 6 anchor cities, in that city.
+- The Seine is a sea line. The dashed line to Londinium costs 1 step and you cannot stop on it.
+**Corsica:** I found no English rules for it. Use the sheet in the box.
+## Maps: Aegyptus / Creta
+**Aegyptus**
+- Remove the "B" tokens. Start in Memphis.
+- **Nile:** a food marker starts in Kush. Whoever produces in its province gets 1 more food, then it moves one province downstream.
+- A sea colonist on the frankincense or gold space is worth **7 points** at the end. With frankincense you also get 5 coins whenever anyone produces in Sinai, Arabia or Litus.
+**Creta**
+- Remove the "C" tokens. Start in Knossos.
+- **Gavdos:** producing there gives a bonus good of your choice.
+- Collecting coins gives 2 more.
+## Maps: Balearica / Cyprus
+**Balearica**
+- Remove the "B" tokens. No capital. Start with **2 sea colonists** between the islands and 4 at home.
+- Land colonists cross the sea on your own ships, 1 step for each. They cannot stop there.
+**Cyprus:** start in Antiochia. New colonists go there too.
+## Maps: Roma / Sicilia~
+- **Roma:** adds a ship track with bonuses.
+- **Sicilia:** Mount Etna can erupt, which affects producing and building in the three provinces around it. A volcano tile is drawn when a Tribune is played.
+I could not open the full rulebook, so use the one in the box.
+## Solitaria~
+Solo or two against the automatic player Contrarius. He uses his own cards and dice and has four levels. He builds in new provinces and empty cities first. His full turn is in the booklet.
+
+# Dune: Imperium
+## Rise of Ix
+**Setup**
+- Put the overlay and the Ix board in place. Make 3 stacks of 6 tech tiles, top one face up.
+- Each player gets 2 dreadnoughts and a freighter at the bottom of the shipping track. Mix in the new cards.
+| New space | Cost | Effect
+| Smuggling | – | 1 solari, move freighter
+| Interstellar Shipping | 2 Guild influence | Move freighter twice
+| Dreadnought | 3 solari | Build a dreadnought and/or buy tech
+| Tech Negotiation | – | Buy tech for 1 less, or send a negotiator. 1 persuasion when you reveal
+**Tech**
+- You need a "buy tech" icon. Pay in **spice**. No limit on how many you own.
+- A negotiator is one of your troops waiting on Ix. Each one you take back makes a tile 1 cheaper.
+- Discounts from two icons do not add up, but negotiators add to one of them.
+- Tiles with a flip icon work once per round.
+**Freighter**
+- Each icon: move up 1, **or** return to the bottom and take the reward of your level and all below.
+- Rewards from the bottom: 2 spice off a tech tile. 2 troops and 1 influence of your choice. Then 5 solari (each opponent gets 1) or 2 spice.
+**Dreadnoughts**
+- Strength **3**, at most 2 each. They can fight without troops.
+- Lose, and it goes home to your garrison. Win, and one may take **control** of Arrakeen, Imperial Basin or Carthag until the end of the next combat.
+**Icons**
+- **Unload:** you get the effect when the card is discarded, trashed or revealed.
+- **Infiltrate:** the agent may go to a taken space, but not where you already have one.
+## Epic mode (needs Rise of Ix)
+- Play to **12 points**.
+- Conflict deck: 5 Conflict II on top of 5 Conflict III. No Conflict I.
+- Swap one Dune, the Desert Planet for Control the Spice.
+- Start with **5 troops** and 1 intrigue card.
+- With Immortality: do not swap. Put Control the Spice in your discard pile instead.
+## Immortality
+**Setup**
+- Put out the Bene Tleilax board, with 2 spice on the fourth space of the Tleilaxu track. Cover Research Station with the overlay.
+- Swap your two Dune, the Desert Planet for two **Experimentation**.
+- Two Tleilaxu cards face up next to Reclaimed Forces. Everyone gets a Family Atomics token.
+**Specimens**
+- Each icon: put 1 troop from supply in the tanks. They pay for **Tleilaxu cards**. Persuasion cannot.
+- Reclaimed Forces: 2 troops or 1 step on the Tleilaxu track. The card stays.
+**Research track**
+- Each icon: 1 step right, choosing between two paths. Take what the space gives.
+- After the first marker, Tleilaxu cards you buy may go on **top of your deck**. After the second, research draws a card instead.
+**Tleilaxu track**
+- Each icon: 1 step, and take the bonus. Some spaces are 1 point. The first to the fourth space also takes the 2 spice.
+**Graft**
+- A graft card must be played **with another card**. Use an icon from either, and get both effects.
+**Family Atomics**
+- Once per game, on your turn: replace the whole Imperium Row.
+**Research Station** now costs 2 water: draw 2 cards and research.
+## Bloodlines
+**Setup**
+- Shuffle in the new cards. Deal 4 of the 14 commander skills face up.
+- Put a commander on Conspire, Wealth, Foldspace, High Council and Rally Troops. With 4 players, also Hall of Oratory.
+- Leave out the two "Fierce" skills, the new Conflict cards, everything for contracts, and the leaders Fenring, Mohiam and Kynes. The rulebook lists the other cards to remove.
+**Sardaukar commanders**
+- Send an agent to a space with a commander and pay **2 solari** to take it. Choose 1 of the 4 skills, not one you already have.
+- It goes to your garrison, or straight to the Conflict from a combat space.
+- It counts as a troop, strength **2**. After combat it returns to your supply.
+- Once per turn, pay 2 solari to bring one back from supply. No new skill then.
+- Your skills work while a commander of yours is in the Conflict, each once per round.
+## Bloodlines: tech
+- 18 tech tiles in 3 stacks of 6, top one face up. You need a "buy tech" icon and pay in spice.
+- A High Council seat makes tiles **1 cheaper**. A discount icon takes off 1 more.
+- Tiles with a flip icon work once per round.
+- Leave out Advanced Data Analysis, CHOAM Transports, Forbidden Weapons, Ornithopter Fleet, Panopticon and Spy Drones.
+## Conspiracy (2026)
+**Goal**
+- **11 points** with up to 3 players. With 4 players, start at 0 and play to 10.
+- With Go to 11 as well: 12, or 11 with four players.
+**Setup**
+- Each player: a raid board, 2 starting chips and an Imperial Keep token. Turn up 1 raid token of each type.
+- **Draft:** draw 5 conspiracy cards, keep 1, pass the rest. Repeat until you have **4**. With 2 players: keep 2 of 5, pass 3, then keep 2 of those.
+**Always used with this base game**
+- **Spies:** 7 tokens in the bank. A spy icon gives you one, or an intrigue card if none are left. On an agent turn, spend one with the icon you used to enter a taken space, or to draw a card.
+- **Swordmaster:** 8 solari for the first player, 6 for everyone after.
+**Conspiracy cards**
+- Blue: pay the **spice** shown, take the effect, discard.
+- Lasting: return as many **flipped chips** as shown. The card stays by your leader.
+**Chips**
+- Flip one by paying 1 water, 1 spice or 2 solari. In a reveal turn also 2 swords or 2 persuasion.
+- Some have their own cost. Each starting chip gives 2 new ones: one costs 1 sword, the other needs you to buy 2 cards in a turn.
+**Imperial Keep**
+- Once per game, on a turn when you send an agent to Arrakeen: draw 3 conspiracy cards and keep 1.
+**Raids**
+- In your reveal turn, spend the swords shown on a raid token. Take the reward and put it on your board, left to right. **Five** at most.
+- Some spaces cost you 1 influence. Others let you repeat an earlier raid, each only once.
+**Stoneburner** (optional): once per game, replace the Imperium Row, both raid tokens, or both.
+## Conspiracy: imperial edicts
+- Deck: 3 Edict I on top of the 16 Edict II.
+- Turn up one each round, after the Conflict card and drawing hands. It applies to **everyone**.
+- **Immediate** ones happen at once. **Ongoing** ones last the round. **Missions** stay on offer until someone completes them, for 1 point at the end.
+Play Conspiracy once without them first.
+## Conspiracy: Overthrow~
+- One player is **Emperor Paul**, against 2 or 3 conspirators who share one score. First to **11 points**.
+- The Emperor starts with 3 agents and 2 Stoneburners. The edicts must be used.
+- Conspirators tied in combat may split the rewards.
+- With 4 players, two conspirators must reach 2 influence for the team's point.
+The full setup is in the rulebook.
+## Go to 11
+A slightly longer game: play to **11 points**. With 4 players, start at 0 and play to 10.
+
+# Dune: Imperium – Uprising
+## CHOAM contracts
+- Shuffle the 20 contracts. Put 2 face up on the board. Add the 4 intrigue and 4 Imperium cards for the module.
+- A contract icon: take a face-up contract and replace it. With none left, take 2 solari.
+- **Complete** it by sending an agent to the place shown, or doing what it says. Take the reward and turn it over.
+- With Rise of Ix there are 10 more contracts. Deal 2 to each player and keep 1.
+## Six players: two teams
+- **3 against 3.** Each team has a commander, Muad'Dib or Shaddam, and two allies. Turns alternate between the teams.
+- Use the other side of the board and the CHOAM contracts. Conflict deck: 5 Conflict II on top of 4 Conflict III.
+- Commanders start at **4 points**, allies at 1.
+- **Commanders have no troops.** On each turn a commander activates one ally, who gets the troops, influence and swords.
+- A commander's influence is that of the ally who is highest there. Personal boards have two factions of their own.
+- Ends as usual at 10 points. The team with the **highest total** wins.
+## Rise of Ix
+**Setup**
+- Put the overlay and the Ix board in place. Make 3 stacks of 6 tech tiles, top one face up.
+- Each player gets 2 dreadnoughts and a freighter at the bottom of the shipping track. Mix in the new cards.
+| New space | Cost | Effect
+| Smuggling | – | 1 solari, move freighter
+| Interstellar Shipping | 2 Guild influence | Move freighter twice
+| Dreadnought | 3 solari | Build a dreadnought and/or buy tech
+| Tech Negotiation | – | Buy tech for 1 less, or send a negotiator. 1 persuasion when you reveal
+**Tech**
+- You need a "buy tech" icon. Pay in **spice**. No limit on how many you own.
+- A negotiator is one of your troops waiting on Ix. Each one you take back makes a tile 1 cheaper.
+- Discounts from two icons do not add up, but negotiators add to one of them.
+- Tiles with a flip icon work once per round.
+**Freighter**
+- Each icon: move up 1, **or** return to the bottom and take the reward of your level and all below.
+- Rewards from the bottom: 2 spice off a tech tile. 2 troops and 1 influence of your choice. Then 5 solari (each opponent gets 1) or 2 spice.
+**Dreadnoughts**
+- Strength **3**, at most 2 each. They can fight without troops.
+- Lose, and it goes home to your garrison. Win, and one may take **control** of Arrakeen, Imperial Basin or Spice Refinery until the end of the next combat.
+**Icons**
+- **Unload:** you get the effect when the card is discarded, trashed or revealed.
+- **Infiltrate:** the agent may go to a taken space, but not where you already have one.
+**With Uprising:** leave out its Conflict cards.
+## Epic mode (needs Rise of Ix)
+- Play to **12 points**.
+- Conflict deck: 5 Conflict II on top of 5 Conflict III. No Conflict I.
+- Swap one Dune, the Desert Planet for Control the Spice.
+- Start with **5 troops** and 1 intrigue card.
+- With Immortality: do not swap. Put Control the Spice in your discard pile instead.
+- With Uprising: add Economic Supremacy as an extra Conflict III card.
+## Immortality
+**Setup**
+- Put out the Bene Tleilax board, with 2 spice on the fourth space of the Tleilaxu track. Cover Research Station with the overlay.
+- Swap your two Dune, the Desert Planet for two **Experimentation**.
+- Two Tleilaxu cards face up next to Reclaimed Forces. Everyone gets a Family Atomics token.
+**Specimens**
+- Each icon: put 1 troop from supply in the tanks. They pay for **Tleilaxu cards**. Persuasion cannot.
+- Reclaimed Forces: 2 troops or 1 step on the Tleilaxu track. The card stays.
+**Research track**
+- Each icon: 1 step right, choosing between two paths. Take what the space gives.
+- After the first marker, Tleilaxu cards you buy may go on **top of your deck**. After the second, research draws a card instead.
+**Tleilaxu track**
+- Each icon: 1 step, and take the bonus. Some spaces are 1 point. The first to the fourth space also takes the 2 spice.
+**Graft**
+- A graft card must be played **with another card**. Use an icon from either, and get both effects.
+**Family Atomics**
+- Once per game, on your turn: replace the whole Imperium Row.
+**Research Station** now costs 2 water: draw 2 cards and research.
+## Bloodlines
+**Setup**
+- Shuffle in the new cards. Deal 4 of the 14 commander skills face up.
+- Put a commander on Sardaukar, Dutiful Service, Deliver Supplies, High Council and Gather Support. With 4 players, also Assembly Hall. One more waits in the bank.
+**Sardaukar commanders**
+- Send an agent to a space with a commander and pay **2 solari** to take it. Choose 1 of the 4 skills, not one you already have.
+- It goes to your garrison, or straight to the Conflict from a combat space.
+- It counts as a troop, strength **2**. After combat it returns to your supply.
+- Once per turn, pay 2 solari to bring one back from supply. No new skill then.
+- Your skills work while a commander of yours is in the Conflict, each once per round.
+## Bloodlines: tech
+- 18 tech tiles in 3 stacks of 6, top one face up. You need a "buy tech" icon and pay in spice.
+- A High Council seat makes tiles **1 cheaper**. A discount icon takes off 1 more.
+- Tiles with a flip icon work once per round.
+- Without contracts, leave out CHOAM Transports.
+- With six players the commanders have special rules. See the rulebook.
+## Conspiracy (2026)
+**Goal**
+- **11 points** with up to 3 players. With 4 players, start at 0 and play to 10.
+- With Go to 11 as well: 12, or 11 with four players.
+**Setup**
+- Each player: a raid board, 2 starting chips and an Imperial Keep token. Turn up 1 raid token of each type.
+- **Draft:** draw 5 conspiracy cards, keep 1, pass the rest. Repeat until you have **4**. With 2 players: keep 2 of 5, pass 3, then keep 2 of those.
+With six players, commanders start at 3 points and allies at 0. Play to 10.
+**Conspiracy cards**
+- Blue: pay the **spice** shown, take the effect, discard.
+- Lasting: return as many **flipped chips** as shown. The card stays by your leader.
+**Chips**
+- Flip one by paying 1 water, 1 spice or 2 solari. In a reveal turn also 2 swords or 2 persuasion.
+- Some have their own cost. Each starting chip gives 2 new ones: one costs 1 sword, the other needs you to buy 2 cards in a turn.
+**Imperial Keep**
+- Once per game, on a turn when you send an agent to Arrakeen: draw 3 conspiracy cards and keep 1.
+**Raids**
+- In your reveal turn, spend the swords shown on a raid token. Take the reward and put it on your board, left to right. **Five** at most.
+- Some spaces cost you 1 influence. Others let you repeat an earlier raid, each only once.
+**Stoneburner** (optional): once per game, replace the Imperium Row, both raid tokens, or both.
+## Conspiracy: imperial edicts
+- Deck: 3 Edict I on top of the 16 Edict II.
+- Turn up one each round, after the Conflict card and drawing hands. It applies to **everyone**.
+- **Immediate** ones happen at once. **Ongoing** ones last the round. **Missions** stay on offer until someone completes them, for 1 point at the end.
+Play Conspiracy once without them first.
+## Conspiracy: Overthrow~
+- One player is **Emperor Paul**, against 2 or 3 conspirators who share one score. First to **11 points**.
+- The Emperor starts with 3 agents and 2 Stoneburners. The edicts must be used.
+- Conspirators tied in combat may split the rewards.
+- With 4 players, two conspirators must reach 2 influence for the team's point.
+The full setup is in the rulebook.
+## Cards from the first game
+- You can mix in almost all its cards. Leave out its Conflict cards, and take out the Calculated Hire intrigue card.
+- For the leader Ilesa Ecaz you also need the Foldspace cards.
+
+# Hansa Teutonica: Big Box
+## East map
+For 3–5 players. Setup is the same.
+- East–west link: **Lübeck to Danzig**. Merchants for end points go to Königsberg.
+- **Waren:** three routes lead there. Claiming one lets you improve Actions or Money, or open an office.
+- **Belgard, Waren and Dresden** (yellow and green): no normal offices. You need a permanent marker from a sea route or an extra office marker. One piece fills the city.
+- **Sea routes** need 1 or 2 merchants. Claiming one gives its permanent bonus at once. No normal markers go there.
+- Permanent bonuses: move any 2 pieces; improve Privilege; open an office in a yellow or green city; or place 2 pieces from the route on free spaces.
+- Permanent markers score nothing at the end.
+## Britannia map
+The 3-player side has England and Wales. The 4–5 player side adds Scotland.
+- East–west link: **Oxford to York**. End points at Plymouth.
+- The game ends when **8 cities** are full, not 10.
+- **England:** no limits.
+- **Wales and Scotland:** you need permission to place or displace, once per turn for each city that gives it.
+| City where you hold the furthest-right office | Permission for
+| Cardiff | Wales
+| Carlisle | Scotland (4–5 players)
+| London | Wales or Scotland
+- Displaced pieces stay in their country or go to England. So do moved pieces; pieces in England stay there.
+- Claiming routes needs no permission.
+- End: most cities controlled in Wales scores **7 / 4 / 2**. Scotland is scored the same way with 4–5 players. Tie: most offices there.
+## Mission cards
+- Deal 1 secret card to each player.
+- End: 1 point per listed city where you have an office.
+- 5 more if you have the most offices in all three. Maximum 8.
+## Emperor's favour
+- Lay out one tile per player.
+- To take one, give up **all your actions** at the start of your turn and flip 2 unused bonus markers. They still score. One tile per turn.
+- Permanent effects: displaced pieces go anywhere free; +1 action; take 1 trader when others take income; or 2 traders instead of 1 when displaced.
+- End effects: 4 points instead of 2 per controlled city, or 7 instead of 4 per finished skill.
+
+# Pandemic
+## Which expansions fit a first edition?
+- **On the Brink** from 2009 matches your box.
+- The 2013 printings have **different card backs**. Newer expansions need the 2013 base game, or the old compatibility packs, which are no longer made.
+- Check your card backs before you buy or mix.
+## On the Brink: roles and 5 players
+- Up to **5 players**. Deal 2 cards each with five.
+- **Legendary** level: 7 epidemics.
+| Role | Power
+| Archivist | Hand limit 8. Once per turn, take the card of your city from the discard pile
+| Containment Specialist | On entering a city with 2+ cubes of a color, remove 1 of it
+| Epidemiologist | Once per turn, take **any** card from a player in your city, if they agree
+| Field Operative | Once per turn, keep a cube from your city. Cure with 3 cards + 3 cubes of the color
+| Generalist | 5 actions
+| Operations Expert (new) | Build without a card. Once per turn, fly from a station to any city by discarding any city card
+| Troubleshooter | Look at the coming infection cards at the start of your turn. Direct flight by only showing the card
+The eight new events explain themselves. Your rulebook says how many events to use.
+## On the Brink: Virulent Strain
+- Use the virulent strain epidemics instead of the normal ones, 4 to 7 of them.
+- After the first epidemic's infect step, the disease with **most cubes on the board** becomes the strain. Tie: choose at random.
+- Each epidemic then adds a nasty effect for that disease, as its card says. Some last all game.
+## On the Brink: Mutation
+- Adds a **purple** disease with only **12 cubes**.
+- After dealing hands, shuffle the 3 mutation events into the player deck. After the first infections, put the 2 Mutation! cards in the infection discard pile.
+- **Mutation! card:** draw the bottom infection card and put 1 purple cube there.
+- A city that already has purple gets **both** its own color and a purple cube when drawn.
+- **Purple cure:** 5 cards of any colors, at least one from a city with purple cubes.
+- **Win:** cure all 5, or cure the 4 normal ones with no purple cubes on the board.
+- You also lose if you run out of purple cubes.
+## On the Brink: Bio-Terrorist
+One player plays **against** the others, with purple cubes and hidden movement.
+- He starts with 2 infection cards and writes down where he is. He plays after **every** other player's turn: **2 actions + 1 free drive**.
+- Always: move, fly with infection cards, or draw an infection card (limit 7).
+- While hidden, each once per turn: add a purple cube where he is; discard a card to add one in that city; or destroy a research station with the matching card.
+- Sharing a city with a pawn reveals him. Flying must be announced as a sighting.
+- **Capture:** 1 action when he is visible in your city. He loses his hand and must discard an infection card to escape.
+- **He wins** if the others lose while purple is on the board.
+- Do not combine with Mutation.
+## In the Lab
+- **Lab challenge:** cures are made on a separate board. Samples from treated cubes go through the lab, one action per step, at a research station.
+| Step | What it does
+| Characterize | Play a city card to set which color this cure is for
+| Process | Move cubes one step along the lab
+| Test | Play a card of the cure color
+| Cure | Discard **3** cards of the color when the line is complete
+- The Scientist needs 2 here. Leave out the Field Operative.
+- **Worldwide Panic:** a harder Mutation with 24 purple cubes. Each mutation card adds 2.
+- **Team game:** 4 or 6 players in teams of two, who compete while still having to save the world.
+- **Solo game:** you and the CDC, which takes 1 action after each of your turns.
+- Needs On the Brink for some parts.
+## State of Emergency
+- **Quarantines:** for 1 action, put a marker where you are. It blocks the next **2** times cubes would be added. 4 markers.
+- **Hinterlands:** before infecting, roll the die. A color adds 1 cube to that animal area, and it spreads when it would pass 3.
+- **Emergency events:** as many as you have epidemics. Bad news that is resolved when drawn, before any epidemic.
+- **Superbug:** a purple disease you **cannot treat**. Cure it, build vaccine factories, and carry doses out. One dose clears one city. Win by curing all 5 and removing every purple cube. Requires Quarantines.
+
+# Power Grid
+## Map: France / Italy~
+- **France:** nuclear starts earlier and there is more uranium. Paris is one large, cheap area. In the version I found, plant 11 is removed and plant 13 starts in the market.
+- **Italy:** more garbage, less coal and oil. Fuel can run out.
+Use the refill table printed for the map.
+## Map: Benelux / Central Europe~
+- **Benelux:** more eco plants and oil, less coal. Plants turn over faster and Step 3 comes sooner.
+- **Central Europe:** plenty of coal and limits on nuclear plants. Vienna gives a garbage discount.
+## Map: China / Korea~
+- **China:** most plants come up in number order, so you can plan ahead.
+- **Korea:** two fuel markets, north and south. Buy from only **one per turn**. The north has no uranium.
+## Map: Brazil / Spain & Portugal~
+- **Brazil:** garbage counts as biogas and is common. Other fuel is scarce.
+- **Spain & Portugal:** fuel supply shifts between steps.
+## Map: Russia / Japan~
+- **Russia:** expensive connections and fewer plants to bid on.
+- **Japan:** you may start two separate networks, with rules on where.
+## Map: Quebec / Baden-Württemberg~
+- **Quebec:** eco plants are favoured.
+- **Baden-Württemberg:** turn order is set after the auction, before buying fuel.
+## Map: N. Europe / UK & Ireland~
+- **Northern Europe:** swaps in its own plant cards.
+- **UK & Ireland:** no link between the islands, so you may pay to start a second network. Nuclear plants are limited.
+## Map: Australia / India~
+- **Australia:** build without a connected network, for a fixed high cost to enter a new area. Nuclear plants become mines that sell uranium.
+- **India:** the fuel you can buy is limited in Steps 1 and 2. If everyone builds too fast, the grid fails and income drops.
+## New power plant decks~
+Replaces or joins the original deck. Several maps then need certain plants removed or placed, so check the sheet for your map.
+## The Robots / Stock Companies~
+- **Robots:** an automatic player built from random tiles, one for each phase. Follow the tile for that phase. Good for 2 players.
+- **Stock Companies:** players invest in shares of the power companies instead of owning one. It has its own rulebook.
+
+# Puerto Rico
+## New Buildings
+- Before the game, choose which violet buildings to use at each cost, from base and expansion together. Keep the usual number.
+| Building | Cost | Effect
+| Aqueduct | 1 | +1 indigo and/or +1 sugar from the **large** plants when you produce them
+| Forest house | 2 | In the settler phase, place a forest instead of a plantation. Each 2 forests: 1 off any building
+| Black market | 2 | When building, cover up to 3 of the price with 1 colonist, 1 good and 1 point
+| Storehouse | 3 | Keep 3 extra single barrels
+| Guest house | 4 | Its 2 colonists can move to empty circles at any time
+| Trading post | 5 | Sell to your own post instead of the trading house
+| Church | 5 | 1 point for a column 2–3 building, 2 for a column 4 building
+| Small wharf | 6 | Ship any mix of goods, 1 point per 2 barrels
+| Lighthouse | 7 | 1 doubloon each time you load, 1 more as captain
+| Specialty factory | 8 | Doubloons for your most produced good: barrels − 1
+| Library | 8 | Doubles your role privilege
+| Union hall | 9 | Before shipping, 1 point per 2 barrels of the same kind
+| Statue | 10 | 8 points. Never manned
+| Cloister | 10 | 1 / 3 / 6 / 10 points for 1 / 2 / 3 / 4 sets of three matching island tiles
+Costs from 3 upward are from my own knowledge. The number on the tile decides.
+## The Nobles
+- Put 20 nobles in supply. The colonist ship always gets **1 noble in place of a colonist** while any are left.
+- A noble works anywhere a colonist does and is worth **1 point** at the end.
+| Building | With a colonist | With a noble
+| Land office | Buy a face-down plantation for 1 | Discard a plantation for 1 doubloon
+| Chapel | 1 doubloon per craftsman phase | 1 point instead
+| Hunting lodge | May discard an island tile | 2 points if you have the most empty island spaces
+| Zoning office | Small buildings cost 1 less | Large buildings cost 2 less
+| Royal supplier | Deliver goods for 1 point each | Same, see tile
+| Villa | Take a noble from supply as mayor phase begins | Same
+| Jeweler | 1 doubloon per noble you own, in the craftsman phase | Same
+| Royal garden | 2 points per noble at the end instead of 1 | Same
+## Two players
+- 3 doubloons each. First player gets indigo, second corn.
+- Remove 3 of each plantation and quarry, and 2 of each good.
+- One of each violet building, two of each production building.
+- 65 points, 40 colonists, 2 on the ship. Cargo ships 4 and 6.
+- 7 roles. Take turns until each has **3**. Put 1 doubloon on the last one.
+
+# The Quacks of Quedlinburg
+## The Herb Witches
+- Adds a **5th player**, books for sets 5 and 6, a new orange book with 6 chips, and locoweed.
+**Overflow bowl**
+- Put it next to your pot. After you reach 33, more chips go in the bowl. Their effects do not work, but whites still count towards exploding.
+- You get the 15 points and 35 coins, plus **half the total value** in the bowl as points, rounded down.
+**Locoweed**
+- Not white. How it moves depends on the book in use. One version moves 1 + your rat tails, up to 4. The other copies your last colored chip.
+**Witches**
+- Turn up 1 of each of the 3 types. Everyone gets 1 witch penny of each color.
+- Hand in a penny to use that witch. Once each per game. An unused penny is worth **2 points**.
+| When | What the twelve witches can do
+| Drawing | Put back the chip that made you explode (needs a full flask)
+| Drawing | Draw 6 and place any of them, in any order
+| Drawing | Put back your last 1 or 2 whites
+| Scoring | Take both points and shopping after exploding
+| Scoring | 1 point per color in your pot
+| Scoring | Rubies equal to the points on your ruby space
+| Shopping | Double your coins
+| Shopping | 2 more coins for each ruby you have
+| Shopping | One more copy of a chip you just bought
+| Shopping | Upgrade your last 2 chips, or 1 anywhere, by one level
+| Shopping | 2 points for each 2, 4 or 6 chip, purple and locoweed left in the bag
+| Rubies | Pay 1 instead of 2, as often as you like
+## The Alchemists
+**Setup**
+- Draw 3 of the 8 patients. Each player picks one, and several may pick the same. Put its essence card on your flask board, marker on 0.
+- Lay out one locoweed book.
+**Essence phase,** after drawing and before scoring, even if you exploded. Move your marker:
+1. 1 step for each **color** in your pot, not white.
+2. 1 more if your whites total **exactly 7**.
+3. 1 more for each neighbor who exploded. With 2 players, at most 1.
+4. 1 more for each locoweed.
+- Follow the tube and take what it shows: points, a rat step for next round, or your patient's bonus. You may stop lower if you prefer.
+- Essence actions are used in the **next** round's drawing.
+- **Round 9:** no bonuses. Score 1 point for each step instead.
+Each patient's own power is on its card. Start without the Herb Witches, then combine them.
+## Both expansions together
+- Use only fortune teller cards for the expansions you play with: witch hat for Herb Witches, flask for Alchemists.
+- Order: draw, essence phase, then scoring A to F.
+- Use **one** locoweed book, from either box.
+
+# Robo Rally: 30th Anniversary
+## Chaos & Carnage~
+Three double-sided boards and 5 upgrades.
+- **Crushers:** dangerous only in the registers shown on them.
+- **Teleporters:** move a robot past obstacles to another space.
+- **Randomizers:** make your next move a matter of luck.
+Add the 5 upgrades to the deck. The exact timing is on the expansion sheet.
+## Wet & Wild~
+Three double-sided boards and 5 upgrades with a water theme. Water changes how robots move through it. See the expansion sheet.
+## Thrills & Spills~
+Three double-sided boards and 5 upgrades. New: **flamers, oil slicks and portals**. See the expansion sheet for each.
+## Turn & Burn~
+New: **chop shops, repulsor fields and trap doors**, and 5 upgrades. See the expansion sheet for each.
+## Contamination~
+New: **radiation, radioactive waste and one-way walls**, and 5 upgrades. See the expansion sheet for each.
+## Master Builder~
+Small 6×6 boards and single-space floor tokens to design your own course. No change to how you play a round. Agree before the start whether a course can be finished.
+
+# Terraforming Mars
+## Order after production (all expansions)
+Tick this if you use Venus, Colonies or Turmoil. After production:
+1. Check for the end of the game.
+2. **Venus:** world government raises one parameter.
+3. **Colonies:** move markers up and take ships home.
+4. **Turmoil:** the turmoil phase.
+If the game ends in step 1, skip the rest.
+## Prelude
+- Deal **4 prelude cards** to each player along with the starting hand. Keep **2**.
+- After revealing corporations, play both in player order, before the first generation starts.
+- If you cannot carry one out, discard it and gain 15 M€.
+- Solo: you have **12 generations** instead of 14.
+## Prelude 2
+- Needs Prelude. Shuffle in 25 preludes, 5 corporations and 24 project cards.
+- Most cards need Venus Next, Colonies or Turmoil. Leave out those for expansions you are not using.
+- No new rules.
+## Venus Next
+- A fourth track: Venus, **0 to 30%** in 2% steps. Each step gives +1 TR.
+- Bonuses: **8%** draw a card, **16%** +1 more TR.
+- Venus does **not** have to be complete for the game to end.
+- New standard project: **15 M€** to raise Venus one step.
+- **World government:** after each production, the first player raises any one parameter. Nobody gets TR or bonuses.
+- Floaters are a new resource kept on cards.
+- Extra milestone, Hoverlord: 7 floaters. Extra award, Venuphile: most Venus tags. The limit of three is unchanged.
+## Colonies
+- Lay out **players + 2** colony tiles, or 5 with 2 players. Each player has 1 trade fleet.
+- **Trade** (action): pay 9 M€, 3 energy or 3 titanium and send a free fleet to a tile with no ship. Take what the marker shows. Everyone with a colony there gets the colony bonus.
+- Then move the marker down as far as the colonies allow.
+- **Build a colony** (standard project): 17 M€. Take the bonus shown. Up to 3 colonies per tile, one per player.
+- After production, move every marker up 1 and take fleets home.
+- Tiles for floaters, microbes or animals open only when someone has a card that can hold them.
+## Turmoil
+**Delegates**
+- Each player has 7: 1 in the lobby, 6 in reserve. Greens rule at the start.
+- **Lobbying** (action, any number of times): place a delegate in a party. Free from the lobby, **5 M€** from reserve.
+- Most delegates in a party makes you its leader. The largest party is dominant.
+**Influence, 0 to 3**
+1 for being chairman, 1 for leading the dominant party, 1 for another delegate in the dominant party.
+**Turmoil phase**
+1. Everyone loses **1 TR**.
+2. Resolve the current global event. Things it counts are capped at 5, then adjusted by influence.
+3. The dominant party takes power. Everyone gets its ruling bonus. Its leader becomes chairman and gains 1 TR. Other delegates go home. Refill the lobby.
+4. Move events along: distant → coming → current. Add the neutral delegates shown.
+| Party | Ruling bonus | Policy while ruling
+| Mars First | 1 M€ per building tag | 1 steel per tile placed on Mars
+| Scientists | 1 M€ per science tag | Once: 10 M€ for 3 cards
+| Unity | 1 M€ per Venus, Earth, Jovian tag | Titanium worth 1 more
+| Greens | 1 M€ per plant, microbe, animal tag | 4 M€ per greenery placed
+| Reds | Lowest TR gains 1 TR | Pay 3 M€ per TR step you gain
+| Kelvinists | 1 M€ per heat production | 10 M€: +1 energy and +1 heat production
+- Final scoring: 1 point for each party you lead and for being chairman. No turmoil phase in the last generation.
+- On the original map, the Terraformer milestone needs only **TR 26**.
+## Map: Hellas
+- South pole space: pay **6 M€** extra to use it. It also places an ocean.
+| Milestone | You need
+| Diversifier | 8 different tags
+| Tactician | 5 cards with requirements
+| Polar explorer | 3 tiles on the two bottom rows
+| Energizer | 6 energy production
+| Rim settler | 3 Jovian tags
+| Award | Most
+| Cultivator | Greeneries
+| Magnate | Green cards
+| Space baron | Space tags
+| Excentric | Resources on cards
+| Contractor | Building tags
+## Map: Elysium
+| Milestone | You need
+| Generalist | All 6 productions raised by 1
+| Specialist | 10 production of one resource
+| Ecologist | 4 plant, microbe or animal tags
+| Tycoon | 15 blue and green cards
+| Legend | 5 events
+| Award | Most
+| Celebrity | Cards costing 20 or more, no events
+| Industrialist | Steel + energy
+| Desert settler | Tiles on the four bottom rows
+| Estate dealer | Tiles next to oceans
+| Benefactor | TR
+## Other maps and add-ons~
+- **Utopia & Cimmeria, Amazonis & Vastitas:** new maps with their own milestones and awards, printed on the board. Base rules.
+- **Milestones & Awards:** draw random milestone and award tiles instead of using the ones on the map.
+- **Automa:** an automatic opponent for solo games, with its own rulebook.
+
+# Wingspan
+## European Expansion
+- Shuffle in the birds, bonus cards and goals.
+- **Teal powers** happen at the end of the round, before you score the goal. They work every round.
+- Nothing else changes.
+## Oceania Expansion
+- Use the new mats, dice and **nectar**. Each player also starts with 1 nectar.
+- Nectar stands in for **1 of any food**. Real nectar costs must be paid with nectar, or 2 other foods.
+- **Spent nectar** stays on your mat, in the habitat you spent it for.
+- **Unused nectar is lost** at the end of each round.
+- End of game, for each habitat: most spent nectar scores **5**, second **2**. For ties, add and split, rounded down.
+- The new mats let you pay to **reset** the birdfeeder or the bird tray before you take from it.
+- **Yellow powers** happen once, at the end of the game.
+- A "no goal" tile leaves that round without a goal.
+- Playing without nectar? Use the old dice and take out the 17 birds that need it.
+## Asia: Duet mode (2 players)
+- Replaces the normal goals with the duet map and its own goals.
+- Each time you play a bird, place **1 token** on a matching map space: right habitat, plus another trait of the bird. Take any bonus shown.
+- One token per player on each space. The reset box has no limit.
+- End: your largest connected group scores **1 point per token**.
+- You can use birds from any set.
+## Asia: Flock mode (6–7 players)
+- Split into two groups, each with its own birdfeeder and tray.
+- **Two players act at once**, one from each group. The dial shows whose turn it is.
+- Goals are scored across the whole table on the special goal board.
+## Americas Expansion~
+- Adds 111 birds, plus **hummingbirds** in a shared garden.
+- Put the overlay on the left of your mat. Using a habitat can then trigger hummingbirds.
+- Each hummingbird type moves you up its own track. Higher is worth more at the end, and each type can have a round goal.
+- **Nectar** is a wild food. Without Oceania it is not lost at the end of the round, and goes back to supply when spent. With Oceania, use the Oceania rules.
+- With Asia's duet map, hummingbirds do not place tokens.
+The points per track are on the expansion's own board.
+
+# Backgammon
+## Nackgammon
+Backgammon has no expansions, but these variants change the game. Same rules, but take 1 checker from your 13 point and 1 from your 6 point and place both on your **23 point**. Longer and more positional.
+## Hypergammon
+- Only **3 checkers** each, on your 24, 23 and 22 points.
+- All other rules are the same. Fast and full of hits.
+## Acey-deucey
+- Start with all 15 checkers **off the board** and enter them like from the bar.
+- A roll of **1-2**: play it, then play any double you choose, then roll again.
+- House rules vary a lot. Agree on them first.
+## Chouette (3+ players)
+- One player, the box, plays against all the others. The captain moves for the team.
+- If the box wins, the captain goes to the back of the line and the next player leads.
+- If the captain wins, they become the box.
+- Each team member may take or drop a double for themselves.
+
+# Mahjong for two
+## One suit, faster
+- Use only **one suit plus winds and dragons**, 64 tiles.
+- Build two walls, 16 stacks each. Deal 14 and 13 as usual.
+- You **may** claim discards for chows.
+- Leave out the one-suit bonuses when you score. Every hand would get them.
+## Siamese: two hands each
+- Each player builds **two hands** at the same time and must finish **both** to win.
+- Deal each player twice as many tiles: 28 to East, 27 to the other.
+- Sort them as you like and move hidden tiles between your hands.
+- A finished hand is laid down and cannot be changed after that.
+- Take 1 tile and discard 1, as usual. Agree first whether you may claim chows.
+Details differ between groups, so agree on them before you start.
+## With flowers and seasons
+- Add the 8 bonus tiles and build walls of 18 stacks.
+- When you get one, put it face up and take a new tile from the other end of the wall.
+- They never form sets. In one common system, your own flower or season is 1 fan, and having none at all is also 1 fan.
+
+# Vändtia
+## 7 is see-through
+Play a 7 on anything. The next player must beat the card **under** it.
+## Try a card from the stock
+If you cannot play, draw 1 card. If it fits, you may play it. If not, pick up the pile as well. Some allow 2 tries.
+## No finishing on 2, 10 or ace
+Your very last card may not be one of these. If it is, pick up the pile.
+## Lowest card starts
+Whoever has the lowest card in hand, usually a 3, starts and must play it. If tied: spades, hearts, diamonds, clubs.
+## More players
+5 players can use one deck. From 6 players, shuffle two decks together.
+
+# Canasta
+## Two players
+- **15 cards** each. Draw **2** from the stock each turn, but discard only 1.
+- You need **two canastas** to go out.
+
+# Kasino
+## Building (Byggkasino)
+- Play a card from your hand on table cards to make a **build** with their total, which you plan to capture next turn. You must hold the card that takes it.
+- Say the value out loud. The others may capture it too.
+- Rules for changing a build differ, so agree first.
+## Krypkasino
+Turned around: take as **few** points as possible. A tabbe costs you 5 penalty points, and the player before you gets −5.
+
+# Gin rummy
+## Oklahoma
+The first card turned up sets the **knock limit**: 10 for face cards, otherwise its value. Often played to 150.
+
+# Uno
+## Two players
+- **Reverse works like Skip:** you play again at once.
+- After a Skip, +2 or Wild +4 it is also your turn again.
+## Stacking +2 and +4
+- If you are hit by a +2, you may play your own +2 instead of drawing. The next player then faces 4 cards, and so on.
+- Whoever cannot add one draws **everything** and loses the turn.
+- Many also allow +4 on +4. Agree on whether +4 may go on +2.
+## 7-0: swapping hands
+- **7:** the one who played it swaps hands with a player of their choice.
+- **0:** everyone passes their hand on in the direction of play.
+## Jump-in
+If you have **exactly** the same card as the top one, both color and number, you may play it out of turn. Play goes on from you.
+## Draw until you can play
+If you cannot play, keep drawing until you get a card that fits. Hands get bigger and rounds longer.
+## Swap Hands and blank cards
+Only in some boxes. All are wild, so you also choose the color.
+- **Wild Swap Hands:** swap your whole hand with a player of your choice.
+- **Customizable cards:** write your own rule in pencil. Agree before you start on how many to use, 1 to 3. They score 50 in recent official rules.

@@ -1,0 +1,388 @@
+# Dune: Imperium|1–4 spelare · 60–120 min
+## I korthet
+Skicka agenter med dina kort och använd sedan resten av handen för att köpa bättre kort och strida. Först till **10 segerpoäng** avslutar spelet.
+Spelar ni fristående Uprising? Det har ett eget kapitel direkt under.
+## Förberedelser
+- **Conflict-lek,** 10 kort: 1 Conflict I överst, sedan 5 Conflict II, sedan 4 Conflict III.
+- 5 kort uppvända i Imperium Row. Lägg de tre reservhögarna bredvid.
+- Alliansmarkörer på de fyra fraktionerna. Mentat på sin ruta.
+- Varje spelare: en ledare, en lek på 10 kort, **2 agenter** (den tredje väntar bredvid brädet), 3 trupper i garnisonen, 1 vatten och en kub längst ner på varje fraktionsspår.
+- Poängen börjar på 0, eller **1 med fyra spelare**.
+## En runda
+1. **Start:** vänd upp ett Conflict-kort. Alla drar 5 kort.
+2. **Spelarnas turer:** gå runt bordet, en tur var, tills alla har avslöjat sin hand.
+3. **Strid.**
+4. **Makers:** varje maker-ruta utan agent får 1 bonuskrydda.
+5. **Återkalla:** kolla om spelet är slut. Ta hem agenterna och skicka startspelarmarkören åt vänster.
+## Agenttur
+1. Spela ett kort och skicka en agent till en **ledig** ruta med någon av kortets symboler.
+2. Betala kostnaden först. Ta sedan effekterna från kortets agentruta och från rutan, i valfri ordning.
+3. På en **stridsruta** får du skicka trupper till striden: alla du rekryterat den här turen, plus upp till **2 från garnisonen**.
+Kort utan agentsymbol kan bara avslöjas.
+## Avslöjandetur (Reveal)
+Gör detta när du inte har agenter kvar, eller inte vill använda dem.
+1. Visa resten av handen och ta effekterna i avslöjanderutorna.
+2. **Köp kort** med övertalning (persuasion), från raden eller reserven. De läggs i din slänghög. Det du inte använder går förlorat.
+3. **Räkna styrka:** 2 per trupp i striden + 1 per svärd. Utan trupper där är den 0.
+4. Släng allt du spelat eller visat. Du är klar för rundan.
+## Strid
+- Spelare med trupper där turas om att spela stridsintriger eller passa, tills alla passat i följd.
+- Högst styrka tar första belöningen, näst högst den andra. Den **tredje** gäller bara med 4 spelare.
+- Styrka 0 får inget.
+- **Lika om första:** ingen vinner. Alla som delar tar den andra belöningen. Med 4 spelare och 2 som delar tävlar de andra om den tredje.
+- **Lika om andra:** alla som delar tar den tredje belöningen. Lika om tredje: inget.
+- Trupper i striden går tillbaka till ditt förråd.
+## Fraktioner
+| Inflytande | Du får
+| 2 | 1 poäng. Förloras om du går under 2
+| 4 | Bonusen på spåret. Behålls
+| Först till 4 | Alliansmarkören, 1 poäng
+Passera innehavaren på spåret för att ta över alliansen och dess poäng.
+## Kontrollera en plats
+- Vissa strider ger dig kontroll över Arrakeen, Carthag eller Imperial Basin.
+- När någon skickar en agent dit får du 1 solari, eller 1 krydda vid Imperial Basin.
+- När en strid om den platsen kommer upp får du lägga till 1 trupp från förrådet.
+## Intrigkort
+- **Plot:** på någon av dina turer. **Combat:** under strid. **Endgame:** i slutet.
+## Rutor: städer och krydda
+★ = stridsruta.
+| Ruta | Kostnad | Effekt
+| Arrakeen ★ | – | 1 trupp, dra ett kort
+| Carthag ★ | – | 1 trupp, 1 intrig
+| Research Station ★ | 2 vatten | Dra 3 kort
+| Sietch Tabr ★ | 2 inflytande hos Fremen | 1 trupp, 1 vatten
+| Imperial Basin ★ | – | 1 krydda + bonus
+| Hagga Basin ★ | 1 vatten | 2 krydda + bonus
+| The Great Flat ★ | 2 vatten | 3 krydda + bonus
+| Sell Melange | 2–5 krydda | Solari enligt rutan
+| Secure Contract | – | 3 solari
+## Rutor: Landsraad
+| Ruta | Kostnad | Effekt
+| High Council | 5 solari | 2 övertalning varje avslöjandetur. En gång per spel
+| Swordmaster | 8 solari | Din tredje agent, för gott. En gång per spel
+| Mentat | 2 solari | Dra ett kort. Extra agent den här rundan om den är ledig
+| Rally Troops | 4 solari | 4 trupper
+| Hall of Oratory | – | 1 trupp. 1 övertalning när du avslöjar
+## Rutor: fraktioner
+Var och en ger också 1 inflytande hos fraktionen.
+| Ruta | Kostnad | Effekt
+| Emperor: Wealth | – | 2 solari
+| Emperor: Conspire | 4 krydda | 5 solari, 2 trupper, 1 intrig
+| Guild: Foldspace | – | Ett Foldspace-kort
+| Guild: Heighliner ★ | 6 krydda | 5 trupper, 2 vatten
+| Bene Gesserit: Secrets | – | 1 intrig. Ta 1 slumpvis från alla som har 4+
+| Bene Gesserit: Selective Breeding | 2 krydda | Skrota ett kort, dra 2
+| Fremen: Stillsuits ★ | – | 1 vatten
+| Fremen: Hardy Warriors ★ | 1 vatten | 2 trupper
+## Slut
+- Vid återkallandet, om någon har **10+ poäng** eller Conflict-leken är slut. Spela slutintriger. Flest poäng vinner.
+- Lika: mest krydda, sedan solari, sedan vatten, sedan trupper i garnisonen.
+## Två spelare
+- Lägg till **House Hagal**, en låtsasrival. Den placerar agenter och strider men får aldrig poäng.
+- Efter varje agenttur för startspelaren vänder ni upp ett Hagal-kort och skickar en agent dit. Är rutan upptagen vänder ni upp ett nytt.
+- Den betalar inget och får bara det som kortet visar.
+- I strid vänder ni upp ett kort och lägger till svärden till dess styrka.
+- Den kan ta allianser men aldrig kontrollera en plats.
+Ensamspel har två rivaler som får poäng. Se Hagal-bladet i lådan.
+## Planera
+- En tredje agent är värd mycket. Försök få Swordmaster runt runda 4.
+- Två inflytande hos varje fraktion är 4 poäng. Det är nästan halva spelet.
+- Strid inte varje runda. Spara trupper till en du kan vinna.
+- Skrota startkort så fort du får chansen.
+
+# Dune: Imperium – Uprising|1–4 eller 6 spelare · 60–120 min · fristående
+## I korthet
+Samma spel som Dune: Imperium, med **spioner**, **sandmaskar** och kontrakt. Först till **10 segerpoäng** avslutar spelet.
+## Nytt om du kan det första spelet
+- Ingen Mentat och inga Foldspace-kort.
+- Spioner låter dig använda upptagna rutor eller dra kort.
+- Sandmaskar dubblar dina belöningar.
+- Matchande stridssymboler ger poäng.
+- Brädet har andra rutor. Swordmaster blir billigare när någon har den.
+## Förberedelser
+- **Conflict-lek,** 10 kort: 1 Conflict I överst, sedan 5 Conflict II, sedan 4 Conflict III.
+- 5 kort uppvända i Imperium Row. **Shield Wall**-markören på brädet. Alliansmarkörer på fraktionerna.
+- Varje spelare: en ledare, en lek på 10 kort, **2 agenter** (den tredje väntar), 3 trupper i garnisonen, **3 spioner**, 1 vatten och en kub på varje fraktionsspår.
+- Dela ut 1 **uppdrag** (objective) var, uppvänt. Det visar också vem som börjar.
+- Poängen börjar på 0, eller **1 med fyra spelare**.
+## En runda
+1. **Start:** vänd upp ett Conflict-kort. Alla drar 5 kort.
+2. **Spelarnas turer:** en tur var, tills alla har avslöjat sin hand.
+3. **Strid.**
+4. **Makers:** Deep Desert, Hagga Basin och Imperial Basin får 1 bonuskrydda om ingen agent står där.
+5. **Återkalla:** kolla om spelet är slut. Ta hem agenterna och skicka startspelarmarkören åt vänster.
+## Agenttur
+1. Spela ett kort och skicka en agent till en **ledig** ruta med någon av dess symboler.
+2. Uppfyll kravet och betala kostnaden. Ta sedan effekterna från kortet och rutan.
+3. På en **stridsruta** får du skicka enheter till striden: alla du rekryterat den här turen, plus upp till **2 från garnisonen**.
+## Spioner
+- En spionsymbol: ställ en spion på en ledig observationspost. Är alla 3 ute får du ta tillbaka en först.
+- En post är kopplad till en eller flera rutor. Ta tillbaka en kopplad spion för att göra **en** av dessa:
+- **Infiltrera:** skicka din agent till en ruta som någon annan har tagit.
+- **Samla information:** dra 1 kort när du har ställt din agent där.
+Du får göra båda bara med två olika spioner.
+## Sandmaskar
+- Du behöver en **maker hooks**-markör, från Sietch Tabr.
+- Kalla på dem vid Hagga Basin (1) eller Deep Desert (2) i stället för att ta kryddan. De går direkt till striden.
+- En sandmask har styrka **3**. Efteråt går den tillbaka till banken.
+- Med minst en där **dubblas** dina stridsbelöningar, men inte kontroll eller stridssymboler.
+- **Shield Wall:** så länge den står kan inga sandmaskar gå till strider vid Arrakeen, Spice Refinery eller Imperial Basin. En effekt som spränger den tar bort den för gott.
+## Avslöjandetur (Reveal)
+1. Visa resten av handen och ta avslöjandeeffekterna.
+2. **Köp kort** med övertalning (persuasion). De läggs i din slänghög. Det du inte använder går förlorat.
+3. **Styrka:** 2 per trupp + 3 per sandmask + 1 per svärd. Utan enheter där är den 0.
+4. Släng allt du spelat eller visat. Du är klar för rundan.
+## Strid
+- Turas om att spela stridsintriger eller passa, tills alla passat i följd.
+- Högst styrka tar första belöningen, näst högst den andra. Den **tredje** gäller bara med 4 eller 6 spelare.
+- **Lika om första:** ingen vinner kortet. Alla som delar tar den andra belöningen. Med 4 eller 6 spelare och exakt 2 som delar tävlar de andra om den tredje.
+- **Lika om andra:** alla som delar tar den tredje belöningen. Lika om tredje: inget.
+- **Stridssymboler:** vinnaren tar Conflict-kortet. Matchar symbolen ett annat uppvänt kort du har, även uppdraget, vänder du ner båda för **1 poäng**.
+## Fraktioner
+| Inflytande | Du får
+| 2 | 1 poäng. Förloras om du går under 2
+| 4 | Bonusen på spåret. Behålls
+| Först till 4 | Alliansmarkören, 1 poäng
+Passera innehavaren på spåret för att ta över alliansen och dess poäng.
+## Rutor: städer och krydda
+★ = stridsruta.
+| Ruta | Kostnad | Effekt
+| Arrakeen ★ | – | 1 trupp, dra ett kort
+| Spice Refinery ★ | 0 eller 1 krydda | 2 eller 4 solari
+| Research Station ★ | 2 vatten | 2 trupper, dra 2 kort
+| Sietch Tabr ★ | 2 inflytande hos Fremen | Maker hooks, 1 trupp och 1 vatten. Eller 1 vatten och ta bort Shield Wall
+| Imperial Basin ★ | – | 1 krydda + bonus
+| Hagga Basin ★ | 1 vatten | Bonus + 2 krydda eller 1 sandmask
+| Deep Desert ★ | 3 vatten | Bonus + 4 krydda eller 2 sandmaskar
+| Accept Contract | – | Dra ett kort, 2 solari (eller ett kontrakt)
+| Shipping | 3 krydda, 2 inflytande hos Guild | 5 solari, 1 inflytande var som helst
+Kontrollerar du Arrakeen eller Spice Refinery får du 1 solari när någon går dit. Imperial Basin ger 1 krydda.
+## Rutor: Landsraad
+| Ruta | Kostnad | Effekt
+| High Council | 5 solari | Första besöket: 2 övertalning varje avslöjandetur. Senare: 2 krydda, 1 intrig, 3 trupper
+| Swordmaster | 8 solari, 6 när någon redan har den | Din tredje agent, för gott
+| Imperial Privilege | 3 solari, 2 inflytande hos Emperor | Du får byta ett intrigkort. Ta tillbaka en agent, dra ett kort
+| Assembly Hall | – | 1 intrig. 1 övertalning när du avslöjar
+| Gather Support | 0 eller 2 solari | 2 trupper. Om du betalade, 1 vatten
+## Rutor: fraktioner
+Var och en ger också 1 inflytande hos fraktionen.
+| Ruta | Kostnad | Effekt
+| Emperor: Dutiful Service | – | 2 solari (eller ett kontrakt)
+| Emperor: Sardaukar | 4 krydda | 4 trupper, 1 intrig
+| Guild: Deliver Supplies | – | 1 vatten
+| Guild: Heighliner ★ | 5 krydda | 5 trupper
+| Bene Gesserit: Secrets | – | 1 intrig. Ta 1 slumpvis från alla som har 4+
+| Bene Gesserit: Espionage | 1 krydda | Dra ett kort, placera en spion
+| Fremen: Fremkit ★ | – | Dra ett kort
+| Fremen: Desert Tactics ★ | 1 vatten | 1 trupp, skrota ett kort
+## Slut
+- Vid återkallandet, om någon har **10+ poäng** eller Conflict-leken är slut. Spela slutintriger. Flest poäng vinner.
+- Lika: mest krydda, sedan solari, sedan vatten, sedan trupper i garnisonen.
+## Två spelare
+Lägg till en **rival**. Ett kort avgör vart den går varje tur. Den betalar inga kostnader och tar bara det kortet visar. Den gör aldrig någon avslöjandetur. Regeltillägget i lådan har alla steg.
+## Planera
+- Skaffa maker hooks tidigt om du vill vinna strider. En sandmask i en rik strid kan vända spelet.
+- Titta på ditt uppdrag och strid om Conflict-kort med samma symbol.
+- Ställ spioner vid rutorna som alla vill ha.
+
+# Hansa Teutonica: Big Box|2–5 spelare · 45–90 min
+## I korthet
+Fyll handelsvägar med dina pjäser och ta sedan vägen för att öppna kontor, förbättra färdigheter eller få poäng. Spelet kan ta slut plötsligt.
+## Förberedelser
+- Välj brädets sida efter ert spelarantal.
+- Lägg de 3 guldfärgade startbonusarna på värdshusen. Blanda resten med framsidan ner.
+- Täck alla färdighetsrutor utom den längst till vänster på varje spår.
+- Startspelarens förråd: **5 handlare (traders) och 1 köpman (merchant)**. Varje följande spelare får en handlare till. Resten är ditt lager (stock).
+- Handlare är kuber, köpmän är skivor. Du **betalar från förrådet**. Lagret måste hämtas in först.
+## Din tur
+Gör så många handlingar som din färdighet Actions tillåter, från början **2**. Valfri blandning och ordning.
+1. **Inkomst:** flytta pjäser från lagret till förrådet, upp till din nivå i Money.
+2. **Placera** en pjäs från förrådet på en ledig vägruta.
+3. **Tränga undan** en motståndares pjäs med en av dina.
+4. **Flytta** egna pjäser mellan vägrutor, upp till din nivå i Book.
+5. **Ta en väg** som du fyllt helt.
+## Tränga undan
+| Du tar bort | Du betalar också till lagret | Ägaren placerar
+| Handlare | 1 pjäs | Den handlaren + 1 från lagret
+| Köpman | 2 pjäser | Den köpmannen + 2 från lagret
+- Ägaren placerar dem på lediga rutor på angränsande vägar, eller de närmaste med plats.
+- Att bli undanträngd är ofta bra för dig.
+## Ta en väg
+1. För varje stad i ändarna får den som **kontrollerar staden 1 poäng**. Tomma städer ger inget.
+2. Ta bonusmarkören om det finns en. Dra en ny som du lägger ut i slutet av din tur.
+3. Välj **en**: öppna ett kontor, förbättra en färdighet eller använd en specialruta som Coellen. Eller inget.
+4. Alla andra pjäser på vägen går tillbaka till **lagret**.
+## Kontor
+- Ta den lediga ruta som är längst till vänster i någon av städerna, med rätt pjäs: fyrkant för handlare, cirkel för köpman.
+- Du behöver rätt privilegiefärg: vit, orange, rosa, svart.
+- Kontroll: flest kontor. Vid lika vinner den som sitter längst till höger.
+- Första spelaren som binder ihop **Arnheim och Stendal** med kontor får **7** poäng, andra 4, tredje 2.
+## Färdigheter
+| Färdighet | Nivåer | Förbättras i
+| Town keys (nycklar) | 1, 2, 2, 3, 4 | Groningen
+| Actions (handlingar) | 2, 3, 3, 4, 4, 5 | Göttingen
+| Privilege (privilegium) | vit, orange, rosa, svart | Stade
+| Book (bok) | 2, 3, 4, 5 | Halle
+| Money (pengar) | 3, 5, 7, alla | Lübeck
+Pjäsen du tar bort går till ditt förråd. En ruta i Book ger en köpman.
+## Bonusmarkörer
+- Extra kontor, byt plats på två kontor bredvid varandra, +3 eller +4 handlingar, förbättra en färdighet, ta bort 3 pjäser.
+- Används på din tur, gratis, en gång var. Spara använda med framsidan ner till poängräkningen.
+- En ny markör läggs på en tom väg utan markör, intill en stad med ett ledigt kontor.
+## Slut
+Slutar **direkt efter handlingen** när något av detta händer:
+- Någon når **20 poäng**.
+- En bonusmarkör ska dras och det finns ingen kvar.
+- **10 städer** är fulla.
+## Slutpoäng
+- 4 poäng för varje fullt utbyggd färdighet, **inte town keys**.
+- 2 poäng per stad du kontrollerar.
+- Största nätverket: antal kontor × din nivå i town keys.
+- Köpmän i Coellen: **7 / 8 / 9 / 11**.
+- Bonusmarkörer, använda eller inte:
+| Markörer | 1 | 2–3 | 4–5 | 6–7 | 8–9 | 10+
+| Poäng | 1 | 3 | 6 | 10 | 15 | 21
+Vid lika delar man på segern.
+## Två spelare
+En pjäs begränsar var du får agera. Placera, tränga undan och ta vägar får du bara göra på vägar intill dess provins. Flytta den 1–2 provinser gratis varje tur, eller vart som helst för en handling.
+## Extra i Big Box
+Lådan har också fler kartor, uppdragskort och kejsarens gunst (Emperor's favour). De ändrar delar av reglerna, så använd deras blad.
+## Planera
+- Förbättra Actions tidigt. Alla vill till Göttingen, så räkna med strid.
+- Ställ pjäser där andra måste förbi och få betalt när de tränger undan dig.
+- Se upp för en rusning mot 20 poäng.
+
+# Pandemic|2–4 spelare · 45 min · samarbete · första utgåvan
+## I korthet
+Ni spelar tillsammans mot fyra sjukdomar. Hitta alla **fyra botemedel** så vinner alla direkt. Det finns tre sätt att förlora.
+Det här är reglerna för Z-Mans originalutgåva från 2008 med **fem roller**. Utgåvan från 2013 lade till två roller och gav Operations Expert en extra förflyttning.
+## Förberedelser
+1. Ställ 1 forskningsstation i Atlanta. Utbrottsmarkören på 0, smitthastigheten på första 2:an.
+2. Varje spelare får en slumpad roll och ställer sin pjäs i Atlanta.
+3. Ta undan epidemikorten. Blanda övriga spelarkort och dela ut händer.
+4. Dra 3 smittkort: **3 kuber** på varje stad. Sedan 3 till med **2 kuber**, sedan 3 till med **1 kub**. Släng alla 9.
+5. Dela resten av spelarkorten i lika många högar som ni har epidemier. Blanda in en epidemi i varje hög och lägg dem på varandra.
+6. Den som senast var sjuk börjar.
+| Spelare | 2 | 3 | 4
+| Kort var | 4 | 3 | 2
+Välj hur många epidemier ni använder:
+| Nivå | Epidemier
+| Introduktion | 4
+| Normal | 5
+| Heroisk | 6
+## Din tur
+1. Gör upp till **4 handlingar**.
+2. Dra **2 spelarkort**. Utför en epidemi direkt. Handgränsen är 7.
+3. **Smitta:** dra lika många smittkort som smitthastigheten. Lägg 1 kub på varje stad.
+## Förflyttning (1 handling styck)
+| Handling | Hur
+| Bil / färja | Till en ansluten stad
+| Direktflyg | Släng ett kort, åk till **den** staden
+| Charterflyg | Släng kortet för staden **du är i**, åk vart som helst
+| Pendelflyg | Från en forskningsstation till en annan
+Du får också passa.
+## Andra handlingar (1 styck)
+- **Bygg en forskningsstation:** släng kortet för staden du är i. Det finns 6. Är alla ute flyttar du en.
+- **Behandla sjukdom:** ta bort 1 kub. Finns botemedlet tar du bort **alla** i den färgen i staden.
+- **Dela kunskap:** ge eller ta ett kort från en spelare i samma stad. Det måste vara kortet för **den staden**.
+- **Hitta botemedel:** på valfri forskningsstation, släng **5 kort i samma färg**.
+## De fem rollerna
+| Roll | Förmåga
+| Dispatcher | Flytta andras pjäser som om de vore dina, om spelaren går med på det. Eller flytta för 1 handling en pjäs till en stad där en annan pjäs står
+| Medic | Behandling tar bort alla kuber i en färg. Kuber av botade sjukdomar försvinner gratis där Medic är
+| Operations Expert | Bygg en forskningsstation där du är, utan kort
+| Researcher | Ge **vilket** kort som helst när ni delar i samma stad. Bara när hen ger, på någon av de tvås tur
+| Scientist | Behöver bara **4** kort för ett botemedel
+## Händelsekort
+Spelas när som helst, på vems tur som helst. De kostar ingen handling men räknas mot handgränsen.
+| Kort | Effekt
+| Airlift | Flytta valfri pjäs till valfri stad, med tillåtelse
+| Forecast | Titta på de 6 översta smittkorten och lägg tillbaka dem i valfri ordning
+| Government grant | Lägg till en forskningsstation i valfri stad, inget kort behövs
+| One quiet night | Hoppa över nästa smittsteg
+| Resilient population | Ta bort ett kort i smitthögen för slängda kort ur spelet
+## Epidemier
+1. **Öka:** flytta markören för smitthastighet ett steg.
+2. **Smitta:** dra det **understa** smittkortet. Lägg 3 kuber på den staden och släng kortet.
+3. **Förvärra:** blanda de **slängda smittkorten** och lägg dem överst på leken.
+Hastigheten går 2, 2, 2, 3, 3, 4, 4. Ta epidemikortet ur spelet.
+En sammanfattning av reglerna från 2008 har blandningen före det understa kortet. Gör epidemikortet i din låda likadant, följ kortet.
+## Utbrott
+- En stad har högst 3 kuber i en färg. Skulle en 4:e läggas dit blir det **utbrott** i stället.
+- Flytta utbrottsmarkören 1 steg och lägg 1 kub i den färgen på varje ansluten stad.
+- Det kan utlösa fler utbrott. Varje stad får utbrott bara **en gång per kedja**.
+- Vid en epidemi fylls en stad som redan har kuber till 3 och får ett utbrott.
+## Botad och utrotad
+- En botad sjukdom sprids fortfarande. Den är bara lättare att behandla.
+- Botad och inga kuber kvar på brädet: **utrotad**. Dess smittkort gör då inget.
+- Ni behöver inte utrota något för att vinna.
+## Ni förlorar om
+- Det **8:e utbrottet** sker.
+- Ni behöver en kub i en färg och det inte finns någon kvar.
+- Någon ska dra spelarkort och de inte räcker.
+## Prat vid bordet
+Diskutera allt. I normalt och heroiskt spel får ni **säga** vilka kort ni har men inte visa dem. I introduktionsspelet spelar ni med öppna händer. Alla får titta igenom slänghögarna.
+## Planera
+- Ni förlorar oftare mot klockan än mot kuberna. Bestäm tidigt vem som samlar vilken färg.
+- Efter en epidemi kommer samma städer tillbaka. Behandla dem med 3 kuber **före** nästa.
+- Två eller tre välplacerade forskningsstationer sparar många handlingar.
+- Spara Forecast eller One quiet night till direkt efter en epidemi.
+
+# Power Grid|2–6 spelare · 120 min
+## I korthet
+Köp kraftverk, skaffa bränsle och koppla in städer. Vinner gör den som **försörjer** flest städer i sista rundan, inte den som kopplat in flest.
+## Förberedelser
+- Välj regioner som hänger ihop. Varje spelare börjar med **50 Elektro**.
+- Marknad: kraftverk 03–06 överst (nuvarande), 07–10 under (framtida).
+- Lägg undan kraftverk 13 och kortet Step 3. Blanda resten och ta bort några enligt tabellen. Lägg 13 överst och Step 3 underst.
+- Bränsle: kol fyller priserna 1–8, olja 3–8, sopor 7–8, uran 14 och 16.
+| Spelare | 2 | 3 | 4 | 5 | 6
+| Regioner | 3 | 3 | 4 | 5 | 5
+| Kraftverk som tas bort | 8 | 8 | 4 | 0 | 0
+| Max kraftverk var | 4 | 3 | 3 | 3 | 3
+| Steg 2 vid antal städer | 10 | 7 | 7 | 7 | 6
+| Slut vid antal städer | 21 | 17 | 17 | 15 | 14
+## Rundans ordning
+1. **Turordning:** flest städer först. Lika: högst numrerade kraftverk.
+2. **Auktion av kraftverk:** ledaren först.
+3. **Köp bränsle:** sista spelaren först.
+4. **Bygg:** sista spelaren först.
+5. **Byråkrati.**
+## 1–2. Turordning och auktion
+- Bjud ut ett kraftverk från nuvarande marknad för minst dess nummer, eller passa och var ute för rundan.
+- De andra höjer eller hoppar av. Vinnaren betalar och får inte köpa mer den här rundan. Förlorar du din egen auktion får du bjuda ut ett nytt.
+- Fyll på och sortera om marknaden efter varje försäljning.
+- Över gränsen? Släng ett gammalt kraftverk och flytta bränslet om det får plats.
+- Köper ingen något tas det lägsta kraftverket bort och ersätts.
+- **Runda 1:** alla måste köpa. Bestäm sedan turordningen på nytt efter kraftverkens nummer.
+## 3. Bränsle
+- Köp billigast först. Varje kraftverk lagrar upp till **dubbelt** så mycket som det förbrukar.
+- Hybridverk tar kol och olja i valfri blandning.
+## 4. Bygga
+- Kostnad i en stad: **10** för första huset, **15** för andra, **20** för tredje.
+- Lägg till den billigaste anslutningen från ditt nätverk. Din allra första stad har ingen.
+- Ett hus per spelare och stad. Du får gå genom städer du inte har.
+- Är ett kraftverks nummer på marknaden lika med eller lägre än flest städer någon har, ta bort det och ersätt det.
+## 5. Byråkrati
+1. Förbruka bränsle, försörj städer och få betalt.
+2. Fyll på bränslemarknaden, dyraste rutorna först.
+3. Steg 1–2: lägg det högsta framtida kraftverket **underst i leken** och dra ett nytt. Steg 3: ta bort det lägsta kraftverket och dra.
+| Städer | Betalt | Städer | Betalt | Städer | Betalt
+~7
+## Påfyllning av bränsle
+Kol / olja / sopor / uran.
+| Spelare | Steg 1 | Steg 2 | Steg 3
+~5
+Vissa utgåvor och kartor har andra tal. Skiljer sig tabellen i din låda, använd den.
+## De tre stegen
+- **Steg 1:** ett hus per stad.
+- **Steg 2:** börjar efter byggfasen då någon når antalet i tabellen. Två hus per stad. Ta bort det lägsta kraftverket en gång.
+- **Steg 3:** börjar när kortet dras. Tre hus per stad. Marknaden krymper till 6 kraftverk, alla till salu.
+- Dyker kortet Step 3 upp under auktionen räknas det som det högsta kraftverket. Steg 3 börjar efter auktionsfasen.
+## Slut
+- Spelet slutar efter byggfasen då någon når slutantalet.
+- Alla försörjer så många de kan. Flest försörjda städer vinner. Lika: mest pengar. Ingen sista utbetalning.
+## Planera
+- Att agera sent är en fördel: billigare bränsle och först till städerna. Ligg inte i ledning utan anledning.
+- Räkna allas kapacitet före slutet. Det avgörs ofta på en stad.
+- Blockera hellre med en billig stad än med ett dyrt kraftverk.

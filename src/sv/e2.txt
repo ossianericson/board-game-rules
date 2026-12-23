@@ -1,0 +1,418 @@
+# Hansa Teutonica: Big Box
+## Östkartan
+För 3–5 spelare. Samma förberedelser.
+- Förbindelse öst–väst: **Lübeck till Danzig**. Köpmän för slutpoäng går till Königsberg.
+- **Waren:** tre vägar leder dit. När du tar en får du förbättra Actions eller Money, eller öppna ett kontor.
+- **Belgard, Waren och Dresden** (gula och gröna): inga vanliga kontor. Du behöver en permanent markör från en sjöväg eller en markör för extra kontor. En pjäs fyller staden.
+- **Sjövägar** kräver 1 eller 2 köpmän. Tar du en får du dess permanenta bonus direkt. Inga vanliga markörer läggs där.
+- Permanenta bonusar: flytta 2 valfria pjäser; förbättra Privilege; öppna ett kontor i en gul eller grön stad; eller lägg 2 pjäser från vägen på lediga rutor.
+- Permanenta markörer ger inga poäng i slutet.
+## Britannia-kartan
+Sidan för 3 spelare har England och Wales. Sidan för 4–5 spelare har även Skottland.
+- Förbindelse öst–väst: **Oxford till York**. Slutpoäng i Plymouth.
+- Spelet slutar när **8 städer** är fulla, inte 10.
+- **England:** inga begränsningar.
+- **Wales och Skottland:** du behöver tillstånd för att placera eller tränga undan, en gång per tur för varje stad som ger det.
+| Stad där du har kontoret längst till höger | Tillstånd för
+| Cardiff | Wales
+| Carlisle | Skottland (4–5 spelare)
+| London | Wales eller Skottland
+- Undanträngda pjäser stannar i sitt land eller går till England. Detsamma gäller flyttade pjäser. Pjäser i England stannar där.
+- Att ta vägar kräver inget tillstånd.
+- Slutet: flest kontrollerade städer i Wales ger **7 / 4 / 2**. Skottland räknas på samma sätt med 4–5 spelare. Lika: flest kontor där.
+## Uppdragskort
+- Dela ut 1 hemligt kort till varje spelare.
+- Slutet: 1 poäng per stad på kortet där du har kontor.
+- 5 till om du har flest kontor i alla tre. Högst 8.
+## Kejsarens gunst (Emperor's favour)
+- Lägg fram en bricka per spelare.
+- För att ta en ger du upp **alla dina handlingar** i början av din tur och vänder 2 oanvända bonusmarkörer. De ger ändå poäng. En bricka per tur.
+- Permanenta effekter: undanträngda pjäser går vart som helst gratis; +1 handling; ta 1 handlare när andra tar inkomst; eller 2 handlare i stället för 1 när du trängs undan.
+- Effekter i slutet: 4 poäng i stället för 2 per kontrollerad stad, eller 7 i stället för 4 per färdig färdighet.
+
+# Pandemic
+## Vilka expansioner passar en första utgåva?
+- **On the Brink** från 2009 passar din låda.
+- Tryckningarna från 2013 har **andra kortbaksidor**. Nyare expansioner kräver grundspelet från 2013, eller de gamla kompatibilitetspaketen som inte längre tillverkas.
+- Kolla kortens baksidor innan ni köper eller blandar.
+## On the Brink: roller och 5 spelare
+- Upp till **5 spelare**. Dela ut 2 kort var med fem.
+- Nivån **Legendary**: 7 epidemier.
+| Roll | Förmåga
+| Archivist | Handgräns 8. En gång per tur, ta kortet för staden du är i från slänghögen
+| Containment Specialist | När du kommer till en stad med 2+ kuber i en färg, ta bort 1 av dem
+| Epidemiologist | En gång per tur, ta **vilket** kort som helst från en spelare i din stad, om hen går med på det
+| Field Operative | En gång per tur, spara en kub från staden. Bota med 3 kort + 3 kuber i färgen
+| Generalist | 5 handlingar
+| Operations Expert (ny) | Bygg utan kort. En gång per tur, flyg från en station till valfri stad genom att slänga valfritt stadskort
+| Troubleshooter | Titta på kommande smittkort i början av din tur. Direktflyg genom att bara visa kortet
+De åtta nya händelserna förklarar sig själva. Regelboken säger hur många händelser ni använder.
+## On the Brink: Virulent Strain
+- Använd epidemikorten för virulent strain i stället för de vanliga, 4 till 7 av dem.
+- Efter första epidemins smittsteg blir sjukdomen med **flest kuber på brädet** den elakartade. Lika: välj slumpvis.
+- Varje epidemi ger sedan en otäck effekt för den sjukdomen, enligt kortet. Vissa gäller hela spelet.
+## On the Brink: Mutation
+- Lägger till en **lila** sjukdom med bara **12 kuber**.
+- När händerna är utdelade blandar ni in de 3 mutationshändelserna i spelarleken. Efter de första smittorna läggs de 2 Mutation!-korten i slänghögen för smittkort.
+- **Mutation!-kort:** dra det understa smittkortet och lägg 1 lila kub där.
+- En stad som redan har lila får **både** sin egen färg och en lila kub när den dras.
+- **Lila botemedel:** 5 kort i valfria färger, minst ett från en stad med lila kuber.
+- **Vinst:** bota alla 5, eller bota de 4 vanliga utan lila kuber på brädet.
+- Ni förlorar också om de lila kuberna tar slut.
+## On the Brink: Bio-Terrorist
+En spelare spelar **mot** de andra, med lila kuber och dold förflyttning.
+- Hen börjar med 2 smittkort och skriver ner var hen är. Hen spelar efter **varje** annan spelares tur: **2 handlingar + 1 gratis bilresa**.
+- Alltid: flytta, flyga med smittkort eller dra ett smittkort (gräns 7).
+- Dold, var och en en gång per tur: lägg en lila kub där hen är; släng ett kort för att lägga en i den staden; eller förstör en forskningsstation med rätt kort.
+- Att vara i samma stad som en pjäs avslöjar hen. Flygresor måste meddelas.
+- **Gripa:** 1 handling när hen är synlig i din stad. Hen förlorar sin hand och måste slänga ett smittkort för att fly.
+- **Hen vinner** om de andra förlorar medan lila finns på brädet.
+- Kombinera inte med Mutation.
+## In the Lab
+- **Labbutmaning:** botemedel görs på ett eget bräde. Prover från behandlade kuber går genom labbet, en handling per steg, på en forskningsstation.
+| Steg | Vad det gör
+| Characterize | Spela ett stadskort som bestämmer vilken färg botemedlet gäller
+| Process | Flytta kuber ett steg i labbet
+| Test | Spela ett kort i botemedlets färg
+| Cure | Släng **3** kort i färgen när kedjan är klar
+- Scientist behöver 2 här. Ta bort Field Operative.
+- **Worldwide Panic:** en svårare Mutation med 24 lila kuber. Varje mutationskort lägger till 2.
+- **Lagspel:** 4 eller 6 spelare i lag om två, som tävlar men ändå måste rädda världen.
+- **Ensamspel:** du och CDC, som gör 1 handling efter varje tur du har.
+- Kräver On the Brink för vissa delar.
+## State of Emergency
+- **Karantän:** för 1 handling lägger du en markör där du är. Den stoppar de **2** nästa gångerna kuber skulle läggas dit. 4 markörer.
+- **Hinterlands:** slå tärningen före smittan. En färg lägger 1 kub i det djurområdet, och den sprids när det skulle bli fler än 3.
+- **Nödhändelser:** lika många som ni har epidemier. Dåliga nyheter som utförs när de dras, före en epidemi.
+- **Superbug:** en lila sjukdom som ni **inte kan behandla**. Hitta botemedlet, bygg vaccinfabriker och kör ut doser. En dos rensar en stad. Vinn genom att bota alla 5 och ta bort varje lila kub. Kräver Quarantines.
+
+# Power Grid
+## Karta: Frankrike / Italien
+- **Frankrike:** kärnkraft kommer tidigare och det finns mer uran. Paris är ett stort, billigt område. I versionen jag hittade tas kraftverk 11 bort och kraftverk 13 börjar på marknaden.
+- **Italien:** mer sopor, mindre kol och olja. Bränslet kan ta slut.
+Använd påfyllningstabellen som hör till kartan.
+## Karta: Benelux / Centraleuropa
+- **Benelux:** fler ekoverk och mer olja, mindre kol. Kraftverken byts ut snabbare och steg 3 kommer tidigare.
+- **Centraleuropa:** gott om kol och begränsad kärnkraft. Wien ger rabatt på sopor.
+## Karta: Kina / Korea
+- **Kina:** de flesta kraftverk kommer i nummerordning, så du kan planera.
+- **Korea:** två bränslemarknader, nord och syd. Köp bara från **en per tur**. Nord har inget uran.
+## Karta: Brasilien / Spanien & Portugal
+- **Brasilien:** sopor räknas som biogas och är vanligt. Annat bränsle är ont om.
+- **Spanien & Portugal:** tillgången på bränsle ändras mellan stegen.
+## Karta: Ryssland / Japan
+- **Ryssland:** dyra anslutningar och färre kraftverk att bjuda på.
+- **Japan:** du får starta två skilda nätverk, med regler för var.
+## Karta: Quebec / Baden-Württemberg
+- **Quebec:** ekoverk gynnas.
+- **Baden-Württemberg:** turordningen bestäms efter auktionen, före bränsleköpen.
+## Karta: Nordeuropa / Storbritannien & Irland
+- **Nordeuropa:** byter in egna kraftverkskort.
+- **Storbritannien & Irland:** ingen förbindelse mellan öarna, så du får betala för att starta ett andra nätverk. Kärnkraft är begränsad.
+## Karta: Australien / Indien
+- **Australien:** bygg utan sammanhängande nätverk, mot en fast hög kostnad för att gå in i ett nytt område. Kärnkraftverk blir gruvor som säljer uran.
+- **Indien:** hur mycket bränsle du får köpa är begränsat i steg 1 och 2. Bygger alla för snabbt kollapsar nätet och inkomsten sjunker.
+## Nya kraftverkslekar
+Ersätter eller läggs till originalleken. Flera kartor kräver då att vissa kraftverk tas bort eller placeras, så läs kartans blad.
+## The Robots / Stock Companies
+- **Robots:** en automatisk spelare byggd av slumpade brickor, en för varje fas. Följ brickan för fasen. Bra för 2 spelare.
+- **Stock Companies:** spelarna köper aktier i elbolagen i stället för att äga ett. Har en egen regelbok.
+
+# Puerto Rico
+## Nya byggnader
+- Före spelet väljer ni vilka violetta byggnader ni använder för varje kostnad, från grundspel och expansion tillsammans. Behåll det vanliga antalet.
+| Byggnad | Kostnad | Effekt
+| Aqueduct | 1 | +1 indigo och/eller +1 socker från de **stora** anläggningarna när du producerar dem
+| Forest house | 2 | I nybyggarfasen får du lägga en skog i stället för en plantage. Varje 2 skogar: 1 mindre för alla byggnader
+| Black market | 2 | När du bygger får du betala upp till 3 av priset med 1 kolonist, 1 vara och 1 poäng
+| Storehouse | 3 | Behåll 3 extra enstaka tunnor
+| Guest house | 4 | Dess 2 kolonister får flytta till tomma cirklar när som helst
+| Trading post | 5 | Sälj till din egen handelsplats i stället för handelshuset
+| Church | 5 | 1 poäng för en byggnad i kolumn 2–3, 2 för kolumn 4
+| Small wharf | 6 | Skeppa valfri blandning av varor, 1 poäng per 2 tunnor
+| Lighthouse | 7 | 1 dublon varje gång du lastar, 1 till som kapten
+| Specialty factory | 8 | Dubloner för din mest producerade vara: tunnor − 1
+| Library | 8 | Dubblar ditt rollprivilegium
+| Union hall | 9 | Före skeppning, 1 poäng per 2 tunnor av samma sort
+| Statue | 10 | 8 poäng. Bemannas aldrig
+| Cloister | 10 | 1 / 3 / 6 / 10 poäng för 1 / 2 / 3 / 4 grupper om tre lika ö-brickor
+Kostnader från 3 och uppåt är ur min egen kunskap. Talet på brickan gäller.
+## Adelsmännen (Nobles)
+- Lägg 20 adelsmän i förrådet. Kolonistskeppet får alltid **1 adelsman i stället för en kolonist** så länge det finns några.
+- En adelsman arbetar överallt där en kolonist gör det och är värd **1 poäng** i slutet.
+| Byggnad | Med en kolonist | Med en adelsman
+| Land office | Köp en nedvänd plantage för 1 | Släng en plantage för 1 dublon
+| Chapel | 1 dublon per hantverkarfas | 1 poäng i stället
+| Hunting lodge | Får slänga en ö-bricka | 2 poäng om du har flest tomma ö-rutor
+| Zoning office | Små byggnader kostar 1 mindre | Stora byggnader kostar 2 mindre
+| Royal supplier | Leverera varor för 1 poäng styck | Samma, se brickan
+| Villa | Ta en adelsman från förrådet när borgmästarfasen börjar | Samma
+| Jeweler | 1 dublon per adelsman du har, i hantverkarfasen | Samma
+| Royal garden | 2 poäng per adelsman i slutet i stället för 1 | Samma
+## Två spelare
+- 3 dubloner var. Första spelaren får indigo, andra majs.
+- Ta bort 3 av varje plantage och stenbrott, och 2 av varje vara.
+- En av varje violett byggnad, två av varje produktionsbyggnad.
+- 65 poäng, 40 kolonister, 2 på skeppet. Lastfartyg 4 och 6.
+- 7 roller. Turas om tills båda har **3**. Lägg 1 dublon på den sista.
+
+# The Quacks of Quedlinburg
+## The Herb Witches
+- Lägger till en **5:e spelare**, böcker för set 5 och 6, en ny orange bok med 6-marker, och galenört (locoweed).
+**Spillskål**
+- Ställ den bredvid kitteln. När du har nått 33 läggs fler marker i skålen. Deras effekter gäller inte, men vita räknas fortfarande mot explosion.
+- Du får de 15 poängen och 35 mynten, plus **halva totala värdet** i skålen som poäng, avrundat nedåt.
+**Galenört (locoweed)**
+- Inte vit. Hur den går beror på boken ni använder. En version går 1 + dina råttsvansar, högst 4. Den andra kopierar din senaste färgade marker.
+**Häxor**
+- Vänd upp 1 av var och en av de 3 sorterna. Alla får 1 häxpenning i varje färg.
+- Lämna in en penning för att använda den häxan. En gång var per spel. En oanvänd penning är värd **2 poäng**.
+| När | Vad de tolv häxorna kan göra
+| Dragning | Lägg tillbaka markern som fick dig att explodera (kräver full flaska)
+| Dragning | Dra 6 och lägg valfria av dem, i valfri ordning
+| Dragning | Lägg tillbaka dina senaste 1 eller 2 vita
+| Poäng | Ta både poäng och köp efter en explosion
+| Poäng | 1 poäng per färg i kitteln
+| Poäng | Rubiner lika med poängen på din rubinruta
+| Köp | Dubbla dina mynt
+| Köp | 2 mynt till för varje rubin du har
+| Köp | Ett exemplar till av en marker du just köpt
+| Köp | Uppgradera dina senaste 2 marker, eller 1 var som helst, en nivå
+| Köp | 2 poäng för varje 2-, 4- eller 6-marker, lila och galenört kvar i påsen
+| Rubiner | Betala 1 i stället för 2, så ofta du vill
+## The Alchemists
+**Förberedelser**
+- Dra 3 av de 8 patienterna. Varje spelare väljer en, och flera får välja samma. Lägg dess essenskort på din flasktavla, markören på 0.
+- Lägg fram en bok för galenört.
+**Essensfas,** efter dragningen och före poängen, även om du exploderat. Flytta markören:
+1. 1 steg för varje **färg** i kitteln, inte vit.
+2. 1 till om dina vita är **exakt 7**.
+3. 1 till för varje granne som exploderat. Med 2 spelare högst 1.
+4. 1 till för varje galenört.
+- Följ röret och ta det som visas: poäng, ett råttsteg till nästa runda, eller patientens bonus. Du får stanna lägre om du vill.
+- Essenshandlingar används i **nästa** rundas dragning.
+- **Runda 9:** inga bonusar. Få 1 poäng för varje steg i stället.
+Varje patients egen förmåga står på dess kort. Börja utan Herb Witches och kombinera sedan.
+## Båda expansionerna ihop
+- Använd bara spåkort för de expansioner ni spelar med: häxhatt för Herb Witches, flaska för Alchemists.
+- Ordning: dragning, essensfas, sedan poäng A till F.
+- Använd **en** bok för galenört, från någon av lådorna.
+
+# Robo Rally: 30th Anniversary
+## Chaos & Carnage
+Tre dubbelsidiga banor och 5 uppgraderingar.
+- **Krossar:** farliga bara i de register som visas på dem.
+- **Teleportörer:** flyttar en robot förbi hinder till en annan ruta.
+- **Slumpgivare:** gör ditt nästa drag till en fråga om tur.
+Lägg de 5 uppgraderingarna i leken. Exakt när allt händer står på expansionens blad.
+## Wet & Wild
+Tre dubbelsidiga banor och 5 uppgraderingar med vattentema. Vatten ändrar hur robotar rör sig. Se expansionens blad.
+## Thrills & Spills
+Tre dubbelsidiga banor och 5 uppgraderingar. Nytt: **eldkastare, oljefläckar och portaler**. Se expansionens blad för var och en.
+## Turn & Burn
+Nytt: **chop shops, repulsorfält och falluckor**, och 5 uppgraderingar. Se expansionens blad för var och en.
+## Contamination
+Nytt: **strålning, radioaktivt avfall och enkelriktade väggar**, och 5 uppgraderingar. Se expansionens blad för var och en.
+## Master Builder
+Små banor på 6×6 rutor och lösa golvrutor för att bygga en egen bana. Ingen ändring i hur en runda spelas. Bestäm före start om banan går att klara.
+
+# Terraforming Mars
+## Ordning efter produktionen (alla expansioner)
+Bocka i den här om ni använder Venus, Colonies eller Turmoil. Efter produktionen:
+1. Kolla om spelet är slut.
+2. **Venus:** världsregeringen höjer en parameter.
+3. **Colonies:** flytta upp markörerna och ta hem skeppen.
+4. **Turmoil:** turmoil-fasen.
+Slutar spelet i steg 1 hoppar ni över resten.
+## Prelude
+- Dela ut **4 prelude-kort** till varje spelare med starthanden. Behåll **2**.
+- När bolagen har visats spelar ni båda i turordning, innan första generationen börjar.
+- Kan du inte genomföra ett slänger du det och får 15 M€.
+- Ensam: du har **12 generationer** i stället för 14.
+## Prelude 2
+- Kräver Prelude. Blanda in 25 preludes, 5 bolag och 24 projektkort.
+- De flesta korten kräver Venus Next, Colonies eller Turmoil. Ta bort dem för expansioner ni inte använder.
+- Inga nya regler.
+## Venus Next
+- Ett fjärde spår: Venus, **0 till 30 %** i steg om 2 %. Varje steg ger +1 TR.
+- Bonusar: **8 %** dra ett kort, **16 %** +1 TR till.
+- Venus behöver **inte** vara klar för att spelet ska sluta.
+- Nytt standardprojekt: **15 M€** för att höja Venus ett steg.
+- **Världsregering:** efter varje produktion höjer startspelaren en valfri parameter ett steg. Ingen får TR eller bonusar.
+- Floaters är en ny resurs som ligger på kort.
+- Extra milstolpe, Hoverlord: 7 floaters. Extra utmärkelse, Venuphile: flest Venusmärken. Gränsen på tre är oförändrad.
+## Colonies
+- Lägg ut **antal spelare + 2** kolonibrickor, eller 5 med 2 spelare. Varje spelare har 1 handelsflotta.
+- **Handla** (handling): betala 9 M€, 3 energi eller 3 titan och skicka en ledig flotta till en bricka utan skepp. Ta det som markören visar. Alla med koloni där får kolonibonusen.
+- Flytta sedan ner markören så långt som kolonierna tillåter.
+- **Bygg en koloni** (standardprojekt): 17 M€. Ta bonusen som visas. Högst 3 kolonier per bricka, en per spelare.
+- Efter produktionen flyttas varje markör upp 1 och flottorna tas hem.
+- Brickor för floaters, mikrober eller djur öppnar först när någon har ett kort som kan ha dem.
+## Turmoil
+**Delegater**
+- Varje spelare har 7: 1 i lobbyn, 6 i reserven. Greens styr från början.
+- **Lobba** (handling, hur många gånger som helst): placera en delegat i ett parti. Gratis från lobbyn, **5 M€** från reserven.
+- Flest delegater i ett parti gör dig till dess ledare. Det största partiet är dominerande.
+**Inflytande, 0 till 3**
+1 för att vara ordförande, 1 för att leda det dominerande partiet, 1 för en annan delegat i det dominerande partiet.
+**Turmoil-fasen**
+1. Alla förlorar **1 TR**.
+2. Utför den aktuella globala händelsen. Det den räknar har ett tak på 5 och justeras sedan med inflytande.
+3. Det dominerande partiet tar makten. Alla får dess bonus. Ledaren blir ordförande och får 1 TR. Övriga delegater går hem. Fyll på lobbyn.
+4. Flytta händelserna: avlägsen → kommande → aktuell. Lägg till de neutrala delegater som visas.
+| Parti | Bonus vid makten | Medan det styr
+| Mars First | 1 M€ per märke: byggnad | 1 stål per bricka som läggs på Mars
+| Scientists | 1 M€ per märke: vetenskap | En gång: 10 M€ för 3 kort
+| Unity | 1 M€ per märke: Venus, jord, Jupiter | Titan är värt 1 mer
+| Greens | 1 M€ per märke: växt, mikrob, djur | 4 M€ per grönyta som läggs
+| Reds | Lägst TR får 1 TR | Betala 3 M€ per TR-steg du får
+| Kelvinists | 1 M€ per värme i produktion | 10 M€: +1 energi och +1 värme i produktion
+- Slutpoäng: 1 poäng för varje parti du leder och för att vara ordförande. Ingen turmoil-fas i sista generationen.
+- På originalkartan kräver milstolpen Terraformer bara **TR 26**.
+## Karta: Hellas
+- Sydpolsrutan: betala **6 M€** extra för att använda den. Den lägger också ett hav.
+| Milstolpe | Du behöver
+| Diversifier | 8 olika märken
+| Tactician | 5 kort med krav
+| Polar explorer | 3 brickor på de två nedersta raderna
+| Energizer | 6 energiproduktion
+| Rim settler | 3 Jupitermärken
+| Award (utmärkelse) | Flest / mest
+| Cultivator | Grönytor
+| Magnate | Gröna kort
+| Space baron | Rymdmärken
+| Excentric | Resurser på kort
+| Contractor | Byggnadsmärken
+## Karta: Elysium
+| Milstolpe | Du behöver
+| Generalist | Alla 6 produktioner höjda med 1
+| Specialist | 10 produktion av en resurs
+| Ecologist | 4 växt-, mikrob- eller djurmärken
+| Tycoon | 15 blå och gröna kort
+| Legend | 5 händelser
+| Award (utmärkelse) | Flest / mest
+| Celebrity | Kort som kostar 20 eller mer, inga händelser
+| Industrialist | Stål + energi
+| Desert settler | Brickor på de fyra nedersta raderna
+| Estate dealer | Brickor intill hav
+| Benefactor | TR
+## Andra kartor och tillägg
+- **Utopia & Cimmeria, Amazonis & Vastitas:** nya kartor med egna milstolpar och utmärkelser, tryckta på brädet. Grundregler.
+- **Milestones & Awards:** dra slumpade brickor för milstolpar och utmärkelser i stället för dem på kartan.
+- **Automa:** en automatisk motståndare för ensamspel, med egen regelbok.
+
+# Wingspan
+## European Expansion
+- Blanda in fåglarna, bonuskorten och målen.
+- **Turkosa förmågor** sker i slutet av rundan, innan ni räknar målet. De gäller varje runda.
+- Inget annat ändras.
+## Oceania Expansion
+- Använd de nya spelplanerna, tärningarna och **nektar**. Varje spelare börjar också med 1 nektar.
+- Nektar ersätter **1 av valfri mat**. Kostar något just nektar måste det betalas med nektar, eller 2 annan mat.
+- **Använd nektar** ligger kvar på din spelplan, i miljön du använde den för.
+- **Oanvänd nektar går förlorad** i slutet av varje runda.
+- Spelets slut, för varje miljö: mest använd nektar ger **5**, näst mest **2**. Vid lika slår ni ihop och delar, avrundat nedåt.
+- På de nya spelplanerna får du betala för att **återställa** mataren eller de uppvända fåglarna innan du tar.
+- **Gula förmågor** sker en gång, i slutet av spelet.
+- En bricka för "inget mål" lämnar rundan utan mål.
+- Spelar ni utan nektar? Använd de gamla tärningarna och ta bort de 17 fåglar som behöver den.
+## Asia: Duet (2 spelare)
+- Ersätter de vanliga målen med duettkartan och dess egna mål.
+- Varje gång du spelar en fågel lägger du **1 markör** på en passande kartruta: rätt miljö, plus en annan egenskap hos fågeln. Ta bonusen om det finns en.
+- En markör per spelare på varje ruta. Rutan för återställning har ingen gräns.
+- Slutet: din största sammanhängande grupp ger **1 poäng per markör**.
+- Ni kan använda fåglar från vilken låda som helst.
+## Asia: Flock (6–7 spelare)
+- Dela er i två grupper, var och en med egen matare och egna uppvända fåglar.
+- **Två spelare agerar samtidigt**, en från varje grupp. Visaren visar vems tur det är.
+- Målen räknas över hela bordet på den särskilda måltavlan.
+## Americas Expansion
+- Lägger till 111 fåglar, plus **kolibrier** i en gemensam trädgård.
+- Lägg överlägget till vänster på din spelplan. När du använder en miljö kan det utlösa kolibrier.
+- Varje kolibrisort flyttar dig uppåt på sitt eget spår. Högre är värt mer i slutet, och varje sort kan ha ett rundmål.
+- **Nektar** är en joker för mat. Utan Oceania går den inte förlorad i slutet av rundan, och den går tillbaka till förrådet när den används. Med Oceania gäller Oceanias regler.
+- Med duettkartan från Asia lägger kolibrier inga markörer.
+Poängen per spår står på expansionens egen tavla.
+
+# Backgammon
+## Nackgammon
+Backgammon har inga expansioner, men de här varianterna ändrar spelet. Samma regler, men ta 1 bricka från din punkt 13 och 1 från din punkt 6 och lägg båda på din **punkt 23**. Längre och mer taktiskt.
+## Hypergammon
+- Bara **3 brickor** var, på dina punkter 24, 23 och 22.
+- Alla andra regler är samma. Snabbt och fullt av slag.
+## Acey-deucey
+- Börja med alla 15 brickor **utanför brädet** och ta in dem som från baren.
+- Slår du **1-2**: spela det, spela sedan valfri dubbel, och slå igen.
+- Husreglerna skiljer sig mycket. Kom överens först.
+## Chouette (3+ spelare)
+- En spelare, boxen, spelar mot alla andra. Kaptenen flyttar för laget.
+- Vinner boxen går kaptenen sist i kön och nästa spelare leder.
+- Vinner kaptenen blir hen boxen.
+- Varje lagmedlem får själv anta eller lägga sig vid en dubbling.
+
+# Mahjong for two
+## En färg, snabbare
+- Använd bara **en färg plus vindar och drakar**, 64 brickor.
+- Bygg två murar, 16 staplar var. Dela ut 14 och 13 som vanligt.
+- Du **får** ta slängda brickor till chow.
+- Hoppa över bonusarna för en färg när ni räknar. Alla händer skulle få dem.
+## Siamesisk: två händer var
+- Varje spelare bygger **två händer** samtidigt och måste göra klart **båda** för att vinna.
+- Dela ut dubbelt så många brickor: 28 till öst, 27 till den andra.
+- Sortera dem som du vill och flytta dolda brickor mellan händerna.
+- En färdig hand läggs ner och får inte ändras efter det.
+- Ta 1 bricka och släng 1, som vanligt. Bestäm först om ni får ta slängda till chow.
+Detaljerna skiljer sig mellan grupper, så kom överens innan ni börjar.
+## Med blommor och årstider
+- Lägg till de 8 bonusbrickorna och bygg murar med 18 staplar.
+- När du får en lägger du den uppvänd och tar en ny bricka från murens andra ände.
+- De bildar aldrig set. I ett vanligt system ger din egen blomma eller årstid 1 fan, och att inte ha någon alls ger också 1 fan.
+
+# Vändtia
+## 7 är genomskinlig
+Lägg en 7:a på vad som helst. Nästa spelare måste slå kortet **under** den.
+## Chansa från talongen
+Kan du inte lägga drar du 1 kort. Passar det får du lägga det. Annars tar du upp högen också. Vissa tillåter 2 försök.
+## Inte gå ut på 2, 10 eller ess
+Ditt allra sista kort får inte vara något av dessa. Är det så tar du upp högen.
+## Lägsta kortet börjar
+Den som har lägsta kortet på handen, oftast en 3:a, börjar och måste lägga det. Vid lika: spader, hjärter, ruter, klöver.
+## Fler spelare
+5 spelare kan använda en lek. Från 6 spelare blandar ni ihop två lekar.
+
+# Canasta
+## Två spelare
+- **15 kort** var. Dra **2** från talongen varje tur, men släng bara 1.
+- Du behöver **två canastor** för att gå ut.
+
+# Kasino
+## Byggen (Byggkasino)
+- Lägg ett kort från handen på bordskort och gör ett **bygge** med summan, som du tänker ta nästa tur. Du måste ha kortet som tar det.
+- Säg värdet högt. De andra får också ta det.
+- Reglerna för att ändra ett bygge skiljer sig, så kom överens först.
+## Krypkasino
+Tvärtom: ta så **få** poäng som möjligt. En tabbe kostar dig 5 straffpoäng, och spelaren före dig får −5.
+
+# Gin rummy
+## Oklahoma
+Det första uppvända kortet bestämmer **knackgränsen**: 10 för klädda kort, annars dess värde. Spelas ofta till 150.
+
+# Uno
+## Två spelare
+- **Vändkort fungerar som stopp:** du spelar igen direkt.
+- Efter ett stopp, +2 eller Joker +4 är det också din tur igen.
+## Stapla +2 och +4
+- Får du en +2 får du lägga en egen +2 i stället för att dra. Nästa spelare hotas då av 4 kort, och så vidare.
+- Den som inte kan lägga till en drar **allt** och förlorar turen.
+- Många tillåter även +4 på +4. Bestäm om +4 får läggas på +2.
+## 7-0: byta händer
+- **7:** den som lade den byter hand med en valfri spelare.
+- **0:** alla skickar sin hand vidare i spelets riktning.
+## Hoppa in (Jump-in)
+Har du **exakt** samma kort som det översta, både färg och siffra, får du lägga det fast det inte är din tur. Spelet fortsätter från dig.
+## Dra tills du kan lägga
+Kan du inte lägga fortsätter du dra tills du får ett kort som passar. Händerna blir större och rundorna längre.
+## Byt hand och tomma kort
+Finns bara i vissa lådor. Alla är jokrar, så du väljer också färg.
+- **Byt hand (Wild Swap Hands):** byt hela din hand med en valfri spelare.
+- **Egna kort (Customizable):** skriv en egen regel med blyerts. Bestäm före start hur många ni använder, 1 till 3. De ger 50 i nyare officiella regler.
