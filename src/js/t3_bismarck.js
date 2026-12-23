@@ -1,0 +1,51 @@
+/* Bismarck: score sheet. Saved in ST.Bismarck.bis = {go started, o colors by seat, fc color of the first dealer, a seat that dealt first, v variants, g deals, d {k,t,q} being filled in, e deal being changed} */
+var BISK={s:['Spades','Spader','Spades are trumps','Spader är trumf'],u:['Turned-up trumps','Vänd trumf','The first open card sets trumps','Första öppna kortet bestämmer trumf'],f:['Own trumps','Trumf','Forehand names the suit','Förhand väljer färg'],n:['No trumps','Sang','Highest in the suit wins','Ingen trumf'],p:['Pass','Pass','Avoid tricks, no trumps','Undvik stick, ingen trumf']};
+function bisk(k,x){return BISK[k][(x||0)+L()]}
+function bisv(){return bisset(on('Nine deals, one trump game'),on('Turned-up trumps instead of spades'),on('Fixed order'))}
+function drawBis(b){var s=(ST[key]||{}).bis||{g:[],d:{t:[],q:[]}},v,N,old=oldNote();
+function st(){ens().bis=s;put()}function num(n){return n>0?'+'+n:String(n).replace('-','−')}
+if(P.length<3&&!s.go){while(P.length<3)P.push({n:'',c:STD.filter(function(c){return !P.some(function(p){return p.c===c})})[0]})}
+if(P.length!==3){b.innerHTML=old+'<p class="pn">'+X('Bismarck is for exactly three players. Now there are ','Bismarck spelas av exakt tre. Nu är ni ')+P.length+'.</p><button type="button" class="go" id="bis3">'+(P.length>3?X('Keep three players','Behåll tre spelare'):X('Add a player','Lägg till en spelare'))+'</button>';
+$('#bis3').onclick=function(){var o=s.o||[];if(P.length>3)P=P.map(function(p,i){return[o.indexOf(p.c)>-1?0:1,i,p]}).sort(function(a,z){return a[0]-z[0]||a[1]-z[1]}).slice(0,3).map(function(x){return x[2]});
+while(P.length<3)P.push({n:'',c:o.concat(STD).filter(function(c){return !P.some(function(p){return p.c===c})})[0]});keep();draw()};newOn();return}
+/* before the first deal */
+if(!s.go){var w=(ORD[key]||[])[0],fc=[s.fc,w,P[0].c].filter(function(c){return P.some(function(p){return p.c===c})})[0];
+b.innerHTML=old+'<p class="ph2">'+X('Players, clockwise around the table','Spelare, medurs runt bordet')+'</p><div id="bisr"></div><button type="button" class="go2" id="bisw">'+X('Swap the last two','Byt plats på de två sista')+'</button><p class="ph2">'+X('Who deals first?','Vem ger först?')+'</p>'+seg('bisd',P.map(function(p){return[p.c,esc(nm(p))]}),fc)+'<p class="pn">'+(function(z){return bisn(z)+X(' deals. ',' givar. ')+X('Variants ticked above change the sheet: ','Varianter som är ibockade ovan ändrar protokollet: ')+z.k.map(function(k){return bisk(k)}).join(', ')+(z.f?X(', in that order.',', i den ordningen.'):'.')})(bisv())+'</p><button type="button" class="go" id="bisg">'+X('Start','Börja')+'</button>';
+P.forEach(function(p){var l=d.createElement('label'),i=d.createElement('input');l.className='nm';l.innerHTML=dot(p.c);i.type='text';i.maxLength=24;i.autocomplete='off';i.value=p.n;i.placeholder=cn(p.c);i.setAttribute('aria-label',X('Name for ','Namn på ')+cn(p.c));i.oninput=function(){p.n=i.value;keep();var x=$('#bisd [data-v="'+p.c+'"]');if(x)x.textContent=nm(p)};l.appendChild(i);$('#bisr').appendChild(l)});
+segOn('bisd',function(c){s.fc=c;st();draw();refocus('#bisd [data-v="'+c+'"]')});
+$('#bisw').onclick=function(){P=[P[0],P[2],P[1]];keep();draw();refocus('#bisw')};
+$('#bisg').onclick=function(){s={go:1,o:P.map(function(p){return p.c}),a:P.findIndex(function(p){return p.c===fc}),fc:fc,v:bisv(),g:[],d:{t:[],q:[]}};keep();st();draw();$('#pk .bish').scrollIntoView({block:'nearest'})};newOn();return}
+/* a player who changed color keeps the seat */
+var free=P.filter(function(p){return s.o.indexOf(p.c)<0}).map(function(p){return p.c});s.o=s.o.map(function(c){return P.some(function(p){return p.c===c})?c:free.shift()});
+var S=s.o.map(function(c){return P.filter(function(p){return p.c===c})[0]}),A=s.a,D=s.d,ed=s.e!=null&&s.g[s.e]?s.e:null;v=s.v;N=bisn(v);
+var i=ed==null?s.g.length:ed,fin=i>=N,z=bisdeal(v,A,i),used=bisused(v,A,s.g,z.f,i),left=v.k.filter(function(k){return used[k]==null}),K=z.k||(ed!=null?D.k:left.length===1?left[0]:left.indexOf(D.k)>-1?D.k:null)||null,T=bissum(v,A,s.g),top=Math.max.apply(null,T),win=S.filter(function(p,j){return T[j]===top}).map(nm),dl=X('Deal ','Giv ');
+var diff=JSON.stringify(bisv())!==JSON.stringify(v);
+function rows(){return S.map(function(p,j){var id='bist'+j;return '<div class="fr bisl"><label class="fl" for="'+id+'">'+dot(p.c)+'<span><b>'+esc(nm(p))+'</b><small id="bisp'+j+'"></small></span></label><span class="stp"><button type="button" data-j="'+j+'" data-d="-1" aria-label="'+X('Less','Mindre')+'">−</button><input id="'+id+'" type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" data-j="'+j+'"><button type="button" data-j="'+j+'" data-d="1" aria-label="'+X('More','Mer')+'">+</button></span></div>'}).join('')}
+b.innerHTML=old+'<div class="biss">'+S.map(function(p,j){return '<div'+(s.g.length&&T[j]===top?' class="on"':'')+'>'+dot(p.c)+'<span>'+esc(nm(p))+'</span><b data-t="'+p.c+'">'+num(T[j])+'</b></div>'}).join('')+'</div>'+
+(fin?'<p class="res bish">'+esc(win.join(X(' and ',' och ')))+(win.length>1?X(' share the win!',' delar segern!'):X(' wins!',' vinner!'))+'</p>':
+'<p class="rh bish"><b>'+(ed!=null?X('Changing deal ','Ändrar giv '):dl)+(i+1)+(ed!=null?'':X(' of ',' av ')+N)+'</b><span>'+esc(nm(S[z.d]))+X(' deals. ',' ger. ')+esc(nm(S[z.f]))+X(' is forehand, chooses the game and leads.',' är förhand, väljer spel och spelar ut.')+'</span></p>'+
+'<p class="ph2">'+X('Game','Spel')+'</p><div class="bisk">'+v.k.map(function(k){var u=used[k],lock=z.k?k!==K:ed==null&&u!=null;return '<button type="button" data-k="'+k+'" aria-pressed="'+(k===K)+'"'+(lock?' disabled':'')+'><b>'+bisk(k)+'</b><small>'+(u!=null?X('played in deal ','spelat i giv ')+(u+1):bisk(k,2))+'</small></button>'}).join('')+'</div>'+
+'<p class="ph2">'+X('Tricks taken','Tagna stick')+'</p><p class="pn">'+X('Fill in two players. The app works out the third.','Fyll i två spelare. Appen räknar ut den tredje.')+'</p>'+rows()+
+'<p class="pn" id="ck" aria-live="polite"></p><button type="button" class="go" id="biso">'+(ed!=null?X('Save the change','Spara ändringen'):X('Save deal ','Spara giv ')+(i+1))+'</button>'+(ed!=null?'<button type="button" class="go2" id="bisc">'+X('Cancel','Avbryt')+'</button>':''))+
+(diff?'<p class="pn">'+X('The ticked variants do not match this game. They apply from the next new game.','De ibockade varianterna stämmer inte med det här partiet. De gäller från nästa nya parti.')+'</p>':'')+
+(s.g.length?'<p class="ph2">'+X('Deals. Tap one to correct it.','Givar. Tryck på en för att rätta.')+'</p><div class="tw"><table class="num bistb"><tr><th></th>'+S.map(function(p){return '<th>'+dot(p.c)+'</th>'}).join('')+'</tr>'+s.g.map(function(x,n){var y=bisdeal(v,A,n),q=bispts(x.k,y.f,x.t);return '<tr'+(n===ed?' class="on"':'')+'><td><button type="button" data-e="'+n+'" aria-label="'+X('Change deal ','Ändra giv ')+(n+1)+'"><b>'+(n+1)+'</b> '+bisk(x.k)+' ✎</button></td>'+q.map(function(o,j){return '<td>'+(j===y.f?'<b>'+num(o)+'</b>':num(o))+'<small>'+x.t[j]+X(x.t[j]===1?' trick':' tricks',' stick')+'</small></td>'}).join('')+'</tr>'}).join('')+'</table></div><p class="pn">'+X('Bold: forehand.','Fet stil: förhand.')+'</p>'+
+(ed==null?'<button type="button" class="go2" id="bisu">'+X('Undo last deal','Ångra senaste giv')+'</button>':''):'')+
+(!fin&&!v.f&&s.g.length?'<p class="ph2">'+X('Games left','Spel kvar')+'</p>'+S.map(function(p,j){var u=bisused(v,A,s.g,j);return '<p class="bisq">'+dot(p.c)+'<span><b>'+esc(nm(p))+':</b> '+(v.k.filter(function(k){return u[k]==null}).map(function(k){return bisk(k)}).join(', ')||'–')+'</span></p>'}).join(''):'')+
+(!s.g.length?'<button type="button" class="go2" id="bisb">'+X('Change players or dealer','Ändra spelare eller givare')+'</button>':'')+(old?'':newBtn());
+function show(){$('.bish').scrollIntoView({block:'nearest'})}
+function up(){var r=bisfill(D.t,D.q),u=D.q.slice(-2);S.forEach(function(p,j){var e=$('#bist'+j),h=j===z.f;if(e!==d.activeElement||D.q.indexOf(j)>-1&&+e.value!==r[j])e.value=r[j]==null?'':r[j];e.classList.toggle('bisa',u.length===2&&u.indexOf(j)<0);
+$('#bisp'+j).textContent=(h?X('Forehand','Förhand')+(K?', ':''):'')+(K?(K==='p'?X('at most ','högst '):X('goal ','mål '))+bisgoal(K,h)+(r[j]==null?'':' · '+num(bispts(K,z.f,r.map(function(x){return x||0}))[j])+X(' pts',' p')):'')});
+$('#ck').textContent=u.length===2&&!bisok(r)?bad(r):ed!=null&&K&&used[K]!=null?X('Deal ','Giv ')+(used[K]+1)+X(' becomes ',' blir ')+bisk(s.g[ed].k)+X(' instead, since each game is played once per player.',' i stället, eftersom varje spel spelas en gång per spelare.'):'';return r}
+function bad(r){return !K?X('Choose the game first.','Välj spel först.'):D.q.length<2?X('Fill in tricks for two players.','Fyll i stick för två spelare.'):X('There are only 16 tricks in a deal.','Det finns bara 16 stick i en giv.')}
+function touch(j,n){D.q=D.q.filter(function(x){return x!==j});if(n==null)D.t[j]=null;else{D.t[j]=Math.max(0,Math.min(16,n));D.q.push(j)}st();return up()}
+if(!fin){up();
+$$('.bisk button').forEach(function(x){x.onclick=function(){D.k=x.getAttribute('data-k');st();draw();refocus('.bisk [data-k="'+D.k+'"]')}});
+$$('.bisl input').forEach(function(e){var j=+e.getAttribute('data-j');e.oninput=function(){var t=e.value.replace(/\D/g,'').slice(0,2);touch(j,t===''?null:+t);e.value=t===''?'':Math.min(16,+t)};e.onfocus=function(){e.select()};e.onblur=function(){up()}});
+$$('.bisl button').forEach(function(x){x.onclick=function(){var j=+x.getAttribute('data-j'),r=bisfill(D.t,D.q)[j];touch(j,r==null?(K?bisgoal(K,j===z.f):4):r+ +x.getAttribute('data-d'))}});
+$('#biso').onclick=function(){var r=bisfill(D.t,D.q);if(!K||!bisok(r)){$('#ck').textContent=bad(r);return}s.g=bisput(v,A,s.g,i,K,r);s.d=s.h||{t:[],q:[]};delete s.h;delete s.e;st();draw();show()}}
+if($('#bisc'))$('#bisc').onclick=function(){s.d=s.h||{t:[],q:[]};delete s.h;delete s.e;st();draw();show()};
+function lift(n){var x=s.g[n];return{k:x.k,t:x.t.slice(),q:[0,1,2]}}
+$$('[data-e]').forEach(function(x){x.onclick=function(){var n=+x.getAttribute('data-e');if(s.e==null)s.h=s.d;s.e=n;s.d=lift(n);st();draw();show()}});
+if($('#bisu'))$('#bisu').onclick=function(){s.d=lift(s.g.length-1);s.g.pop();st();draw();show()};
+if($('#bisb'))$('#bisb').onclick=function(){P=S.slice();s={g:[],d:{t:[],q:[]},fc:s.o[A]};st();draw()};
+newOn()}

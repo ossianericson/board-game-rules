@@ -34,6 +34,64 @@ Inga kort kvar? Då är du säker. Den sista som har kort förlorar.
 - Bli av med låga kort medan talongen räcker.
 - Att ta upp en liten hög tidigt är ibland bra: det kan ge dig fyra lika.
 
+# Bismarck|3 spelare · cirka 60 min
+## I korthet
+Whist för exakt **tre**, alla mot alla. En kortlek med 52 kort, inga jokrar, ess högst. Under **12 givar** väljer varje spelare vart och ett av fyra spel en gång. Ta fler stick än ditt mål, eller färre i pass. Högst summa vinner.
+Det finns ingen budgivning. Spelaren till vänster om givaren, **förhand**, väljer helt enkelt spel.
+## Given
+1. Lägg **4 kort öppna** på bordet.
+2. Dela ut resten ett i taget, **16 kort** var.
+3. Låt korten ligga nedvända tills förhand har valt.
+Given går åt vänster varje gång, så alla är förhand 4 gånger.
+## Välja spel
+1. Förhand tittar på de 4 öppna korten, **inte på sin egen hand**, och väljer ett spel hen inte har spelat förut. I trumf säger hen också vilken färg.
+2. Alla tar upp sina kort. Förhand tar även de 4 öppna korten och har 20.
+3. Förhand lägger bort valfria **4 kort** med framsidan ner. De är ute ur given och räknas inte för någon.
+| Spel | Trumf | Mål
+| Spader | Spader | Ta stick
+| Trumf | Färgen förhand valt | Ta stick
+| Sang (spel) | Ingen | Ta stick
+| Pass (noll) | Ingen | Undvik stick
+## Spelet
+- Förhand spelar alltid ut till första sticket. Spelet går medurs.
+- **Bekänn färg** om du kan. Annars lägger du vad som helst. Du måste aldrig trumfa.
+- Högsta trumf vinner, annars högsta kortet i utspelad färg. Vinnaren spelar ut nästa.
+- Alla 16 stick spelas.
+## Poäng
+| Spel | Mål, förhand | Mål, övriga | Poäng
+| Spader, trumf, sang | 8 | 4 var | +1 för varje stick över, −1 för varje under
+| Pass | 4 | 6 var | +1 för varje stick under, −1 för varje över
+De tre poängen i en giv blir alltid **0** tillsammans. Blir de inte det räknar ni sticken igen.
+## Slut
+Efter **12 givar** vinner den som har högst summa. Vid lika delar ni på segern.
+## Exempel på en giv
+Clara ger, så Anna är förhand. Efter Anna kommer Bo och Clara.
+1. De öppna korten är ♥A, ♥D, ♣7 och ♦3. Två höga hjärter, så Anna säger **trumf, hjärter**.
+2. Hon tar upp handen och de 4 korten och lägger bort fyra låga klöver och ruter. Nu har hon ingen klöver.
+3. Senare spelar Bo ut ♣K. Clara bekänner med ♣4. Anna har ingen klöver, lägger ♥6 som är trumf och vinner sticket.
+| Spelare | Stick | Mål | Poäng
+| Anna, förhand | 10 | 8 | +2
+| Bo | 3 | 4 | −1
+| Clara | 3 | 4 | −1
+Sedan ger Anna och Bo är förhand. Han väljer **pass** och tar 5 stick, Clara 4 och Anna 7. Bo: 4 − 5 = −1. Clara: 6 − 4 = +2. Anna: 6 − 7 = −1. Ställningen är nu Anna +1, Clara +1 och Bo −2.
+## Vanliga misstag
+- Att titta på handen innan spelet är valt.
+- Att glömma lägga bort 4 kort. Alla ska ha 16 när spelet börjar.
+- Att räkna samma mål för alla. Förhand har ett annat mål än de övriga, och pass har egna mål.
+- Att välja ett spel man redan har spelat.
+- Att trumfa fast man har kvar den utspelade färgen.
+## Fusklapp
+- 3 spelare, 16 kort var, 4 öppna.
+- Förhand: välj, ta upp 4, lägg bort 4, spela ut.
+- Ta stick: mål **8 – 4 – 4**. Pass: högst **4 – 6 – 6**.
+- 1 poäng per stick från målet. Summan är 0.
+- 12 givar.
+## Planera
+- Flera öppna kort i samma färg, några av dem höga, passar för trumf. Ess och kungar i olika färger passar för sang. Låga kort passar för pass.
+- Spara inte pass till sist utan anledning. Du vill ha fyra låga öppna kort till det.
+- Töm en färg när du lägger bort kort, så kan du trumfa den, eller i pass slänga höga kort på den.
+- De två andra tjänar på att hjälpas åt mot förhand, men var och en räknar ändå sina egna poäng.
+
 # Blackjack|2–8 spelare, en av dem är bank
 ## I korthet
 Slå banken, inte varandra. Kom närmare **21** än banken utan att gå över. Spela med marker som inte är värda något.

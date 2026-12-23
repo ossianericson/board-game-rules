@@ -388,6 +388,18 @@ Den som har lägsta kortet på handen, oftast en 3:a, börjar och måste lägga 
 ## Fler spelare
 5 spelare kan använda en lek. Från 6 spelare blandar ni ihop två lekar.
 
+# Bismarck
+## Nio givar, ett trumfspel
+Hoppa över spader. Varje spelare väljer trumf, sang och pass en gång var, så partiet blir **9 givar**. Målen är desamma. Bockar ni även i vänd trumf är det ert enda trumfspel.
+## Vänd trumf i stället för spader
+Spelet spader byts ut: färgen på det **första** öppna kortet på bordet är trumf.
+## Fast ordning
+Ingen väljer. Alla tre spelar samma spel innan ni går vidare till nästa: spader, trumf, sang, pass.
+## Titta på handen först
+Förhand får se sina egna 16 kort innan valet. Det blir lättare att hitta ett bra spel, och turen betyder mindre.
+## Trumftvång
+En äldre regel för trumfspelen: kan du inte bekänna färg måste du lägga trumf om du har någon.
+
 # Canasta
 ## Två spelare
 - **15 kort** var. Dra **2** från talongen varje tur, men släng bara 1.

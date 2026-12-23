@@ -3,4 +3,5 @@
 cd "$(dirname "$0")/tests" || exit 1
 node test_logic.js || exit 1
 node test_holdem.js || exit 1
-for t in app start score fyrman timer dice solo blackjack roulette chinese kalaha holdem boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done
+node test_bismarck.js || exit 1
+for t in app start score fyrman bismarck timer dice solo blackjack roulette chinese kalaha holdem boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done

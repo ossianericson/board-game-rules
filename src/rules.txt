@@ -1400,6 +1400,64 @@ Out of cards? You are safe. The last one left loses.
 - Get rid of low cards while the stock lasts.
 - Picking up a small pile early is sometimes good: it can give you four of a kind.
 
+# Bismarck|classic|#4f5b2a|3 players · about 60 min|https://kortspel.lyckans-talisman.se/Spelbeskrivningar-html/Bismarck.html
+## At a glance
+Whist for exactly **three**, everyone for themselves. One deck of 52 cards, no jokers, ace high. Over **12 deals** each player picks each of four games once. Take more tricks than your goal, or fewer in pass. Highest total wins.
+There is no bidding. The player left of the dealer, called **forehand**, simply chooses the game.
+## The deal
+1. Put **4 cards face up** on the table.
+2. Deal the rest one at a time, **16 cards** each.
+3. Leave your cards face down until forehand has chosen.
+The deal passes to the left each time, so everyone is forehand 4 times.
+## Choosing the game
+1. Forehand looks at the 4 open cards, **not at their own hand**, and names a game they have not played before. In own trumps they also name the suit.
+2. Everyone picks up their cards. Forehand takes the 4 open cards too and has 20.
+3. Forehand puts any **4 cards** aside, face down. They are out of this deal and count for nobody.
+| Game | Trumps | Aim
+| Spades | Spades | Take tricks
+| Own trumps | Forehand's suit | Take tricks
+| No trumps (sang) | None | Take tricks
+| Pass (noll) | None | Avoid tricks
+## Play
+- Forehand always leads to the first trick. Play goes clockwise.
+- **Follow suit** if you can. Otherwise play anything. You never have to trump.
+- The highest trump wins, or else the highest card of the suit led. The winner leads next.
+- All 16 tricks are played.
+## Scoring
+| Game | Goal, forehand | Goal, others | Points
+| Spades, own trumps, no trumps | 8 | 4 each | +1 for each trick over, −1 for each under
+| Pass | 4 | 6 each | +1 for each trick under, −1 for each over
+The three scores in a deal always add up to **0**. If they do not, count the tricks again.
+## End
+After **12 deals** the highest total wins. If tied, share the win.
+## Example deal
+Clara deals, so Anna is forehand. After Anna come Bo and Clara.
+1. The open cards are ♥A, ♥Q, ♣7 and ♦3. Two high hearts, so Anna says **own trumps, hearts**.
+2. She picks up her hand and the 4 cards, then puts away four low clubs and diamonds. Now she has no clubs.
+3. Later Bo leads ♣K. Clara follows with ♣4. Anna has no clubs and plays ♥6, a trump, and wins the trick.
+| Player | Tricks | Goal | Points
+| Anna, forehand | 10 | 8 | +2
+| Bo | 3 | 4 | −1
+| Clara | 3 | 4 | −1
+Next Anna deals and Bo is forehand. He picks **pass** and takes 5 tricks, Clara 4 and Anna 7. Bo: 4 − 5 = −1. Clara: 6 − 4 = +2. Anna: 6 − 7 = −1. The total is now Anna +1, Clara +1 and Bo −2.
+## Common mistakes
+- Looking at your hand before the game is chosen.
+- Forgetting to put 4 cards aside. Everyone must have 16 when play starts.
+- Using the same goal for all. Forehand has another goal than the others, and pass has its own.
+- Choosing a game you have already played.
+- Trumping while you still have the suit led.
+## Cheat sheet
+- 3 players, 16 cards each, 4 open.
+- Forehand: choose, pick up 4, put 4 away, lead.
+- Take tricks: goal **8 – 4 – 4**. Pass: at most **4 – 6 – 6**.
+- 1 point per trick from the goal. The sum is 0.
+- 12 deals.
+## Plan ahead
+- Several open cards in one suit, some of them high, suit own trumps. Aces and kings in different suits suit no trumps. Low cards suit pass.
+- Do not save pass for last without a reason. You want four low open cards for it.
+- Empty a suit when you put cards away, so you can trump it, or in pass throw high cards on it.
+- The other two gain by working together against forehand, but each still scores alone.
+
 # Blackjack|classic|#1e5945|2–8 players, one of them is the dealer|https://bicyclecards.com/how-to-play/blackjack/
 ## At a glance
 Beat the dealer, not each other. Get closer to **21** than the dealer without going over. Play with chips that are worth nothing.

@@ -799,6 +799,18 @@ Whoever has the lowest card in hand, usually a 3, starts and must play it. If ti
 ## More players
 5 players can use one deck. From 6 players, shuffle two decks together.
 
+# Bismarck
+## Nine deals, one trump game
+Leave out spades. Each player picks own trumps, no trumps and pass once each, so the game is **9 deals**. The goals stay the same. If you also tick turned-up trumps, that is your only trump game.
+## Turned-up trumps instead of spades
+The game spades is replaced: the suit of the **first** open card on the table is trumps.
+## Fixed order
+Nobody chooses. All three play the same game before you go on to the next: spades, own trumps, no trumps, pass.
+## Look at your hand first
+Forehand may see their own 16 cards before choosing. Good games become easier to find, and luck counts for less.
+## You must trump
+An older rule for the trump games: if you cannot follow suit, you must play a trump if you have one.
+
 # Canasta
 ## Two players
 - **15 cards** each. Draw **2** from the stock each turn, but discard only 1.

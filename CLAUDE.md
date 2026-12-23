@@ -29,11 +29,13 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t2_timer.js` | Turn timer, time bank, shared timer, the bar at the bottom |
 | `src/js/t3_score.js` | Score sheets per game (`SC`) |
 | `src/js/t3_fyrman.js` | Score sheet for Fyrmanswhist, with its own screen |
+| `src/js/t3_bismarck.js` | Score sheet for Bismarck. A game with its own sheet has `draw` in `SC` |
 | `src/js/t4_round.js` | Round helper per game (`RD`) |
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
 | `src/js/t7_holdem.js` | Pure logic for Texas hold'em, tested by `test_holdem.js` |
+| `src/js/t7_bismarck.js` | Pure scoring for Bismarck, tested by `test_bismarck.js` |
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
 
 ## Rules for the content
@@ -70,10 +72,12 @@ Most games use the fields in `SC`. A game that needs more gives `SC` a `draw` fu
 
 Fyrmanswhist: logic is `fw...` in `t7_logic.js`, the screen is `t3_fyrman.js`. Four seats clockwise, seats 1+3 against 2+4 (`four:1` in `SC` fills up to four players). Each deal is entered as play or nolo, who showed red, and tricks for pair 1. The app shows who deals and who leads. Tap an old deal to change or delete it. Undo steps back through additions, changes and deletions. The four variants are the chips in `exp.txt` and change the score sheet directly. Standard rules: right of the red card leads in play, left of the dealer in nolo, double when the red pair loses, first to 13. Tests: `test_logic.js`, `test_fyrman.py`.
 
+Bismarck: logic is `bis...` in `t7_bismarck.js`, the screen is `t3_bismarck.js`, saved in `ST.Bismarck.bis` (fields listed at the top of the file). Always three seats, clockwise. Only kinds and tricks are saved per deal; points, dealer and forehand are worked out. Fill in two players and the third is 16 minus the rest. A deal can be corrected at any time; choosing a kind that the same forehand played in another deal makes the two trade kinds. Variants (the ticks in `exp.txt`) are frozen when the game starts. `test_bismarck.py` tests the screen.
+
 ## Traps
 
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
@@ -95,8 +99,9 @@ Fyrmanswhist: logic is `fw...` in `t7_logic.js`, the screen is `t3_fyrman.js`. F
 - Texas hold'em: blind levels (`NLHB`), start chips, how often blinds rise, that all hands are shown at showdown, and the strength of the computer are choices by Claude.
 - Kalaha, chosen by Claude because the Swedish rulebooks do not say: if the bowl opposite is empty you still take your last ball, and a full lap (13+ balls) also puts a ball in the bowl you emptied. Who starts is drawn, then alternates.
 - Fyrmanswhist: the sources agree except on who leads in play. Swedish sources (kortspel.se, spelguru.com, kortspel.lyckans-talisman.se) say right of the red card, English Wikipedia says left of the dealer, which is offered as a variant. Assumed: 30–45 minutes, the shown card goes back to the hand, and the tips and common mistakes.
+- Bismarck: sources differ. Chosen as standard: 12 deals, forehand chooses after seeing the 4 open cards but not the hand (Wikibooks, Lyckans talisman, spelregler.org), goals 8-4-4 and 4-6-6, no duty to trump. Own trumps may be spades (Lyckans talisman; Wikibooks says no). Chosen by Claude because no source says: a tie is shared, and in Fixed order all three play one game before the next. About 60 minutes is an estimate.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
 
-1. **Rules and score sheets, one game per chat:** Bismarck (three players, required tricks), Canasta (better score sheet: pairs or single, red threes, first meld), Bridge (for beginners, score from contract, zone, doubling and tricks).
+1. **Rules and score sheets, one game per chat:** Canasta (better score sheet: pairs or single, red threes, first meld), Bridge (for beginners, score from contract, zone, doubling and tricks).
