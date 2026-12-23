@@ -61,6 +61,20 @@ function jnext(s){while(s.t<s.H.length&&s.H[s.t].x)s.t++;if(s.t>=s.H.length)s.f=
 function jbank(s){var live=s.H.some(function(h){return jsum(h.c).t<22&&(h.sp||!jbj(h.c))});if(live&&jsum(s.D).t<17){s.D.push(s.sh.pop());return true}return false}
 function jback(h,D){var t=jsum(h.c).t,d=jsum(D).t,b=jbj(h.c)&&!h.sp,k=jbj(D);if(t>21)return 0;if(b)return k?h.b:h.b*2.5;if(k)return 0;return d>21||t>d?h.b*2:t===d?h.b:0}
 function jpay(s){s.H.forEach(function(h){h.w=jback(h,s.D);s.ch[h.p]+=h.w});s.f='done';return s}
+/* kalaha: b[0-5] bowls and b[6] store of player 0, b[7-12] and b[13] of player 1, in sowing order. The bowl opposite i is 12-i */
+function kalnew(k){return[k,k,k,k,k,k,0,k,k,k,k,k,k,0]}
+/* one move. Returns {b board, t next player, l last bowl, c balls captured (with the last ball), x extra turn, e game over, r balls left over to player w}. P collects the bowls sown, in order */
+function kalsow(b,p,i,P){var o=p?7:0,S=o+6,Z=19-S,n=b[i],j=i,q,k,r=0,s0=0,s1=0,z={t:1-p,l:0,c:0,x:false,e:false,r:0,w:-1};if(i<o||i>=S||!n)return null;b=b.slice();b[i]=0;while(n){j=j===13?0:j+1;if(j===Z)continue;b[j]++;n--;if(P)P.push(j)}z.l=j;
+if(j===S){z.x=true;z.t=p}else if(j>=o&&j<S&&b[j]===1){z.c=1+b[12-j];b[S]+=z.c;b[j]=b[12-j]=0}
+for(k=0;k<6;k++){s0+=b[k];s1+=b[k+7]}if(!s0||!s1){z.e=true;z.x=false;r=s0+s1;if(r){q=s0?1:0;z.r=r;z.w=q;for(k=0;k<6;k++)b[k]=b[k+7]=0;b[q?13:6]+=r}}z.b=b;return z}
+function kalval(z,p){var b=z.b,d=b[6]-b[13],k,m=0;if(z.e)d=d*10+(d>0?1e4:d<0?-1e4:0);else{for(k=0;k<6;k++)m+=b[k]-b[k+7];d=d*10+m*KALW}return p?-d:d}
+var KALW=1,KALN=0;
+function kalsearch(b,p,d,al,be){var o=p?7:0,k,z,v,best=-1e9;for(k=o+5;k>=o;k--){z=b[k]&&kalsow(b,p,k);if(!z)continue;KALN++;if(z.e||d<=1)v=kalval(z,p);else v=z.t===p?kalsearch(z.b,p,d-1,al,be):-kalsearch(z.b,1-p,d-1,-be,-al);if(v>best)best=v;if(v>al)al=v;if(al>=be)break}return best}
+/* levels: 0 looks at one move and is careless, 1 looks two moves ahead, 2 goes deeper until the budget of positions is used */
+function kalbest(b,p,lv,R,N){var o=p?7:0,m=[],k,d,D=lv===0?1:lv===1?2:40;for(k=o+5;k>=o;k--)if(b[k])m.push({i:k,v:0});if(lv===0&&R(5)===0)return m[R(m.length)].i;KALN=0;N=N||600000;
+for(d=lv<2?D:1;d<=D;d++){var al=-1e9,full=true;for(k=0;k<m.length;k++){if(k&&lv===2&&KALN>N){full=false;break}var z=kalsow(b,p,m[k].i),v;if(z.e||d<=1)v=kalval(z,p);else v=z.t===p?kalsearch(z.b,p,d-1,al-1,1e9):-kalsearch(z.b,1-p,d-1,-1e9,1-al);m[k].n=v+(lv===0?R(20):0);if(v>al)al=v}
+if(!full)break;m.forEach(function(x){x.v=x.n});m.sort(function(x,y){return y.v-x.v});if(KALN>N/4||m.length<2||Math.abs(m[0].v)>5e3&&lv===2&&d>30)break}
+var a=m.filter(function(x){return x.v===m[0].v});return a[R(a.length)].i}
 /* solitaire: cards 0-51, face down = -(card+1) */
 function cid(c){return c<0?-c-1:c}function crk(c){return c%13}function csu(c){return c/13|0}function crd(c){var s=csu(c);return s===1||s===2}
 function kdeal(k){var p=[],i,j,n=0;for(i=0;i<13;i++)p.push([]);for(i=0;i<7;i++)for(j=0;j<=i;j++)p[i].push(j===i?k[n++]:-(k[n++]+1));while(n<52)p[7].push(-(k[n++]+1));return p}

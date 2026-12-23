@@ -350,6 +350,14 @@ Backgammon har inga expansioner, men de här varianterna ändrar spelet. Samma r
 - Vinner kaptenen blir hen boxen.
 - Varje lagmedlem får själv anta eller lägga sig vid en dubbling.
 
+# Kalaha
+## Var och en behåller sina
+När partiet är slut går kulorna på din sida till **din egen** stora skål, inte till den som blev av med sina. Vanligt i de engelska reglerna.
+## Inget att ta, inget tas
+Är skålen mittemot tom tar du ingenting. Din sista kula ligger kvar där den hamnade.
+## Byta sida
+Det är en fördel att börja. Efter första turen får den andra spelaren **byta sida** i stället för att spela. Sedan är det den förstas tur.
+
 # Mahjong for two
 ## En färg, snabbare
 - Använd bara **en färg plus vindar och drakar**, 64 brickor.

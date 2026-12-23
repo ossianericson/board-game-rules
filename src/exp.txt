@@ -761,6 +761,14 @@ Backgammon has no expansions, but these variants change the game. Same rules, bu
 - If the captain wins, they become the box.
 - Each team member may take or drop a double for themselves.
 
+# Kalaha
+## Everyone keeps their own
+When the game ends, the balls left on your side go in **your own** store, not to the player who ran out. Common in the English rules.
+## No capture without a victim
+If the bowl opposite is empty, you take nothing. Your last ball stays where it landed.
+## Swap sides
+Starting is an advantage. After the first turn, the second player may **swap sides** instead of playing. Then it is the other player's turn.
+
 # Mahjong for two
 ## One suit, faster
 - Use only **one suit plus winds and dragons**, 64 tiles.

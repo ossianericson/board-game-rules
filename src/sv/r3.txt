@@ -432,6 +432,35 @@ Från / till, med din egen numrering.
 - Dubbling: många antar med **25 %** chans eller bättre, och lägger sig under det.
 - Chansen att slå på direkt avstånd går från 11 av 36 (1 steg bort) till 17 av 36 (6 steg bort).
 
+# Kalaha|2 spelare · 10–20 min
+## I korthet
+Så kulorna runt brädet och samla så många du kan i din egen **stora skål**. Flest kulor i slutet vinner. Spelet kallas även Kalah eller Mancala.
+## Förberedelser
+- Lägg brädet mellan er. De **6 små skålarna** närmast dig är dina, och så är den stora skålen till höger om dig.
+- Lägg **6 kulor i varje liten skål**, 72 totalt. För ett kortare parti tar ni 3, 4 eller 5.
+- De stora skålarna är tomma från början. Lotta vem som börjar.
+## Din tur
+1. Ta upp **alla** kulor ur en av dina egna små skålar.
+2. Släpp dem **en i taget** i skålarna som följer, åt höger (motsols).
+3. Släpp en i **din egen stora skål** när du passerar den och fortsätt sedan i motståndarens skålar.
+4. **Hoppa över** motståndarens stora skål.
+Med 13 kulor eller fler går du hela varvet runt, och då får även skålen du tömde en kula.
+## Extra drag
+Hamnar din **sista kula** i din egen stora skål får du spela igen. Du kan få flera extra drag i rad.
+## Ta kulor
+- Hamnar din **sista kula** i en av dina egna små skålar och den var **tom**, tar du den och alla kulor i skålen mittemot. Alla läggs i din stora skål.
+- Är skålen mittemot tom tar du bara din sista kula.
+- Sedan är din tur över.
+## Slutet
+- Partiet är slut så fort ena sidan inte har några kulor i sina små skålar.
+- Den som har **tömt sin sida** får också kulorna som ligger kvar på andra sidan.
+- Flest kulor i den stora skålen vinner. Med 72 kulor räcker det med **37**. Lika många är oavgjort.
+## Planera
+- Räkna först: en skål vars kulor räcker precis fram till din stora skål ger ett extra drag. Skålen närmast behöver 1, nästa 2 och så vidare.
+- Ta det extra draget **innan** du tar kulor, för när du har tagit är turen över.
+- Titta på dina fulla skålar. Finns en tom skål mittemot som motståndaren kan nå?
+- Tänk på slutet: många kulor på din sida går till motståndaren om hen blir av med sina först.
+
 # Mahjong for two|2 spelare · 20–30 min per giv · kinesisk stil
 ## I korthet
 Ta och släng brickor tills du har **fyra set och ett par**. Mahjong är gjort för fyra, så det finns inget officiellt spel för två. Det här är en vanlig version i kinesisk stil. Bocka i en variant ovan för andra.

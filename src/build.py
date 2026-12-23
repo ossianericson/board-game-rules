@@ -76,7 +76,7 @@ P=[]
 SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0),P)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
-CAT={'Board games':'Brädspel','Backgammon and mahjong':'Backgammon och mahjong','Card games':'Kortspel','Casino games':'Casinospel'}
+CAT={'Board games':'Brädspel','Backgammon, kalaha and mahjong':'Backgammon, kalaha och mahjong','Card games':'Kortspel','Casino games':'Casinospel'}
 NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)'}
 H=[];XC=[]
 def exps(gi,g):
@@ -100,7 +100,7 @@ def wbox(t,c=''):
 def pcat():
     return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{len(picker.PLAY)}</span></summary><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in picker.PLAY)+'</div></details>'
 def pbt(t):
-    i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Chinese checkers':'chinese'}.get(t)
+    i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Chinese checkers':'chinese','Kalaha':'kalaha'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
 def render():
     H.clear()

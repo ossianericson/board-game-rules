@@ -51,7 +51,7 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers, kalaha.
 
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
@@ -61,10 +61,12 @@ Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.j
 
 Texas hold'em: logic is `nlh...` in `t7_holdem.js` (state described at the top), the screen is `t8_holdem.js`, CSS prefix `hq`. One person (seat 0) against 1–5 computer players. No limit. All amounts are in tens; an odd ten in a split goes to the first winner left of the button. An all-in smaller than a full raise does not open the betting again for those who have acted, unless several together make a full raise. The button moves to the next player still in; with two left, whoever had the big blind gets the button. Unmatched bets go back before the pots are made. A side pot can have one owner left if the others in it folded. `nlhcpu` may only use its own cards, the board and the betting; a test swaps all hidden cards and expects the same move. Normal beats Easy in the test. When the person folds, the hand can be skipped to the end.
 
+Kalaha: logic is `kal...` in `t7_logic.js` (`kalsow` plays one move, `kalbest` is the computer), the screen is `t8_kalaha.js`. Ossian's rules: 3–6 balls, extra turn, capture of the last ball and the bowl opposite, and the player whose side is empty gets the balls left on the other side (as in Swedish rulebooks; the English rules let each keep their own). This also holds when a capture empties the other player's side. The screen shows the board `v` while balls are sown one at a time, but the finished move is saved at once. `test_logic.js` checks 20,000 random games against a separate referee. `test_kalaha.py` tests the screen.
+
 ## Traps
 
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`) and fetch `main` again just before the push.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
 - CSS classes are shared by the whole page. `.big`, `.cap`, `.ok` and more are taken, so give new games their own prefix.
 - `test_boards.py` takes about ten minutes. Do not edit `test.sh` while it runs.
@@ -82,6 +84,7 @@ Texas hold'em: logic is `nlh...` in `t7_holdem.js` (state described at the top),
 - Roulette: start chips, smallest bet (10), chip values and no largest bet are choices by Claude. Rules checked against Wikipedia, except the 11:1 for 0-1-2 and 0-2-3, which is general knowledge.
 - Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
 - Texas hold'em: blind levels (`NLHB`), start chips, how often blinds rise, that all hands are shown at showdown, and the strength of the computer are choices by Claude.
+- Kalaha, chosen by Claude because the Swedish rulebooks do not say: if the bowl opposite is empty you still take your last ball, and a full lap (13+ balls) also puts a ball in the bowl you emptied. Who starts is drawn, then alternates.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet

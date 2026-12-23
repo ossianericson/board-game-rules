@@ -1,4 +1,4 @@
-const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay HXP HXN HXC HXS HXD hxnew hxmoves hxall hxwin hxin hxbest'.split(' ');
+const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay HXP HXN HXC HXS HXD hxnew hxmoves hxall hxwin hxin hxbest kalnew kalsow kalbest'.split(' ');
 const L=new Function(fs.readFileSync(__dirname+'/../js/t7_logic.js','utf8')+';return {'+N.join(',')+'}')();
 const {yz,ysum,rnew,rmoves,rplay,rcount,rbest,bnew,blegal,ball,bdo,bwin,bbest,bpip,gscore,gbest,fdrop,bn_}=L;const R=n=>Math.floor(Math.random()*n);let bad=0;const eq=(n,a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b)){bad++;console.log('FAIL',n,a,b)}};
 eq('ones',yz(0,[1,1,3,1,5]),3);eq('pair',yz(6,[3,3,5,5,1]),10);eq('2p',yz(7,[3,3,5,5,1]),16);eq('2p same',yz(7,[4,4,4,4,1]),0);eq('3',yz(8,[2,2,2,5,5]),6);eq('4',yz(9,[6,6,6,6,6]),24);eq('ls',yz(10,[5,4,3,2,1]),15);eq('ls no',yz(10,[6,4,3,2,1]),0);eq('ss',yz(11,[2,3,4,5,6]),20);eq('fh',yz(12,[6,6,6,2,2]),22);eq('fh5',yz(12,[6,6,6,6,6]),0);eq('ch',yz(13,[1,2,3,4,6]),16);eq('y',yz(14,[1,1,1,1,1]),50);eq('y no',yz(14,[1,1,1,1,2]),0);eq('bonus',ysum([3,6,9,12,15,18]).t,113);eq('no bonus',ysum([2,6,9,12,15,18]).t,62);
@@ -83,4 +83,24 @@ b=e();G.forEach(i=>b[i]=1);eq('win ten',hxwin(b,0,3),true);b[G[4]]=2;eq('win wit
 const play=(n,lv,t)=>{let b=hxnew(n),S=HXS[n],l=[],tot=b.filter(x=>x).length,mx=0,k=0;for(;k<2500;k++){const c=b.slice(),q=Date.now(),m=hxbest(b,S,t,lv[t],R,l[t]);mx=Math.max(mx,Date.now()-q);eq('board untouched',b.join()===c.join(),true);if(m){const g=(S[t]+3)%6,ok=b[m.f]===t+1&&!b[m.t]&&hxmoves(b,m.f,g).some(z=>z[0]===m.t);
 const hop=m.w.every((h,i)=>!i||HXN[m.w[i-1]].includes(h)&&m.w.length===2||HXN[m.w[i-1]].some((o,d)=>o>-1&&b[o]&&o!==m.f&&HXN[o][d]===h));if(!ok||!hop){eq('legal',m,0);return}b[m.f]=0;b[m.t]=t+1;l[t]=[m.f,m.t];if(b.filter(x=>x).length!==tot)eq('nothing captured',0,1);if(hxwin(b,t,g))return{w:t,mx,k}}t=(t+1)%n}return{w:-1,mx,k}};
 for(const n of[2,3,4,6]){let w=0,un=0,mx=0;const N=20;for(let i=0;i<N;i++){const lv=[...Array(n)].map((_,j)=>(i+j)%2),r=play(n,lv,i%n);if(r.w<0)un++;else w+=lv[r.w];mx=Math.max(mx,r.mx)}console.log('chinese checkers',n,'players: normal beats easy',w+'/'+N,'max',mx+'ms');eq('all games end',un,0);eq('normal stronger',w>=17,true)}}
+// kalaha
+{const {kalnew,kalsow,kalbest}=L,sum=b=>b.reduce((x,y)=>x+y,0),mv=(b,p,i)=>{const P=[],z=kalsow(b,p,i,P);return z&&{...z,P}};let z;
+z=mv(kalnew(6),0,0);eq('kal extra',[z.b,z.t,z.x,z.P],[[0,7,7,7,7,7,1,6,6,6,6,6,6,0],0,true,[1,2,3,4,5,6]]);
+z=mv(kalnew(6),0,5);eq('kal into other side',[z.b,z.t,z.P],[[6,6,6,6,6,0,1,7,7,7,7,7,6,0],1,[6,7,8,9,10,11]]);
+z=mv(kalnew(6),1,8);eq('kal player 2',[z.b,z.t],[[7,6,6,6,6,6,0,6,0,7,7,7,7,1],0]);
+eq('kal illegal',[kalsow(kalnew(6),0,7),kalsow(kalnew(6),0,6),kalsow([0,1,1,1,1,1,0,1,1,1,1,1,1,0],0,0)],[null,null,null]);
+z=mv([0,0,0,0,0,8,0,1,0,0,0,0,0,0],0,5);eq('kal skips other store',[z.P,z.c,z.b[13]],[[6,7,8,9,10,11,12,0],2,0]);
+z=mv([2,1,0,4,0,0,0,0,0,5,3,0,1,0],0,0);eq('kal capture',[z.c,z.b,z.t],[4,[0,2,0,4,0,0,4,0,0,5,0,0,1,0],1]);
+z=mv([2,1,0,4,0,0,0,0,0,5,0,0,1,0],0,0);eq('kal capture, opposite empty',[z.c,z.b[6],z.b[2]],[1,1,0]);
+z=mv([13,1,0,0,0,0,0,0,0,0,0,0,2,0],0,0);eq('kal full lap lands in its own bowl',[z.P.length,z.l,z.c,z.b[0],z.b[12],z.b[13]],[13,0,4,0,0,0]);
+z=mv([0,0,0,0,0,1,3,2,0,0,0,0,4,1],0,5);eq('kal last ball in store ends it',[z.e,z.x,z.r,z.w,z.b],[true,false,6,0,[0,0,0,0,0,0,10,0,0,0,0,0,0,1]]);
+z=mv([1,0,3,0,0,0,0,0,0,0,0,5,0,0],0,0);eq('kal capture empties the other side',[z.e,z.c,z.r,z.w,z.b[6],z.b[13]],[true,6,3,1,6,3]);
+z=mv([1,0,0,0,0,0,0,0,0,0,0,5,0,0],0,0);eq('kal both empty',[z.e,z.r,z.w,z.b[6]],[true,0,-1,6]);
+z=mv([0,0,0,2,0,0,0,0,0,0,0,0,1,0],1,12);eq('kal 2 ends',[z.e,z.w,z.b[13]],[true,1,3]);
+// a slow, separate referee checks 20000 random games
+const ref=(b,p,i)=>{const ring=[];for(let q=1;q<=40;q++){const j=(i+q)%14;if(j!==(p?6:13))ring.push(j)}const c=b.slice();let n=c[i];c[i]=0;const g=ring.slice(0,n);g.forEach(j=>c[j]++);const l=g[n-1],st=p?13:6,own=j=>p?j>6&&j<13:j<6;let t=l===st?p:1-p;if(own(l)&&c[l]===1){c[st]+=1+c[12-l];c[l]=0;c[12-l]=0}const A=sum(c.slice(0,6)),B=sum(c.slice(7,13));let e=false;if(!A||!B){e=true;if(!A)c[6]+=B;else c[13]+=A;for(let q=0;q<6;q++)c[q]=c[q+7]=0}return{b:c,t,e}};
+let ok=true,most=0,len=0;for(let g=0;g<20000;g++){const k=3+g%4;let b=kalnew(k),t=g>>2&1,n=0;for(;;){const m=[0,1,2,3,4,5].map(q=>q+(t?7:0)).filter(q=>b[q]),i=m[R(m.length)],x=kalsow(b,t,i),y=ref(b,t,i);if(JSON.stringify(x.b)!==JSON.stringify(y.b)||x.e!==y.e||!x.e&&x.t!==y.t||sum(x.b)!==12*k){ok=false;break}most=Math.max(most,...x.b.filter((_,q)=>q%7<6));b=x.b;t=x.t;n++;if(x.e)break}len=Math.max(len,n)}
+eq('kal referee',ok,true);console.log('kalaha: most balls in a small bowl',most,'longest game',len);
+const kg=(l1,l2)=>{let b=kalnew(3+R(4)),t=R(2),mx=0;for(;;){const lv=t?l2:l1,x=Date.now();let i;if(lv<0){const m=[0,1,2,3,4,5].map(q=>q+(t?7:0)).filter(q=>b[q]);i=m[R(m.length)]}else i=kalbest(b,t,lv,R);mx=Math.max(mx,Date.now()-x);const z=kalsow(b,t,i);if(!z)throw'kalaha illegal';b=z.b;t=z.t;if(z.e)return[Math.sign(b[6]-b[13]),mx]}};
+console.log('kalaha easy-random',tour(kg,0,-1,200),'med-easy',tour(kg,1,0,200),'hard-med',tour(kg,2,1,40))}
 console.log('fel',bad);process.exit(bad?1:0)

@@ -1195,7 +1195,7 @@ Bird points + bonus cards + goals + 1 for each egg, cached food and tucked card.
 - In round 4, laying eggs is often the best use of a turn.
 - Choose starting birds you can afford with the food you keep.
 
-@@ Backgammon and mahjong
+@@ Backgammon, kalaha and mahjong
 
 # Backgammon|classic|#6b2d3c|2 players · 5–30 min a game|
 ## At a glance
@@ -1269,6 +1269,35 @@ From / to, using your own numbering.
 - Six blocked points in a row cannot be jumped. Build towards that.
 - Doubling: many players take with a **25%** chance or better, and drop below it.
 - Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
+
+# Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
+## At a glance
+Sow the balls round the board and collect as many as you can in your own **store**, the big bowl. Most balls at the end wins. The game is also called Kalah or Mancala.
+## Setup
+- Put the board between you. The **6 small bowls** nearest you are yours, and so is the store on your right.
+- Put **6 balls in each small bowl**, 72 in all. For a shorter game use 3, 4 or 5.
+- The stores start empty. Draw who starts.
+## Your turn
+1. Pick up **all** the balls from one of your own small bowls.
+2. Drop them **one at a time** in the bowls that follow, to the right (counterclockwise).
+3. Drop one in **your own store** when you pass it, then go on into the other player's bowls.
+4. **Skip** the other player's store.
+With 13 balls or more you go all the way round, and the bowl you emptied gets a ball too.
+## Extra turn
+If your **last ball** lands in your own store, you play again. You can get several extra turns in a row.
+## Capturing
+- If your **last ball** lands in one of your own small bowls and that bowl was **empty**, you take it and every ball in the bowl opposite. They all go in your store.
+- If the bowl opposite is empty, you take just your last ball.
+- Then your turn is over.
+## The end
+- The game ends as soon as one side has no balls in its small bowls.
+- The player with the **empty side** also gets the balls left on the other side.
+- The most balls in the store wins. With 72 balls, **37** is enough. The same number is a draw.
+## Plan ahead
+- Count first: a bowl whose balls reach exactly to your store gives an extra turn. The bowl next to the store needs 1, the next one 2, and so on.
+- Take the extra turn **before** a capture, as the capture ends your turn.
+- Look at your full bowls. Is there an empty bowl opposite that the other player can reach?
+- Watch the end: many balls on your side go to the other player if they run out first.
 
 # Mahjong for two|classic|#1d5c4f|2 players · 20–30 min a hand · Chinese style|https://sloperama.com/mjfaq/mjfaq13b.html
 ## At a glance
