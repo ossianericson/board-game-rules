@@ -1,0 +1,10 @@
+// Bismarck against the computer: rules, whole games, computer players
+const T=require('./cardlib.js'),{SP,KO}=T.load('t7_bismarck.js','t7_tricks.js','t7_bismarck2.js'),G=SP.bismarck,{eq,C}=T,R=T.rng(3);
+let s=G.start({lv:1},R);const F=s.F;eq('deal',[s.h.map(h=>h.length),s.tb.length,s.t,F],[[16,16,16],4,F,(s.D+1)%3]);eq('forehand has not seen the hand',G.view(s,F).h.flat().every(c=>c===-1),true);eq('open cards are seen',G.view(s,0).tb,s.tb);eq('spades, 4 trumps, no trumps, pass',G.legal(s).length,7);
+eq('trumps need a suit',G.play(s,['k','f',-1],R),false);G.play(s,['k','f',2],R);eq('takes the four',[s.h[F].length,s.tp,G.view(s,F).h[F].length],[20,2,20]);const x=s.h[F].slice(3,7);eq('three is too few',G.play(s,['b',x.slice(1)],R),false);G.play(s,['b',x],R);eq('puts four aside and leads',[s.h[F].length,s.ut,s.t],[16,x,F]);eq('hidden from the others',[G.view(s,(F+1)%3).ut,G.view(s,F).ut],[[-1,-1,-1,-1],x]);
+KO.NS=2;while(s.ph==='spel')G.play(s,s.t<0?['go']:G.cpu(G.view(s,s.t),1,R),R);eq('sixteen tricks, points add up to nothing',[s.tn.reduce((a,b)=>a+b),s.gp.reduce((a,b)=>a+b)],[16,0]);eq('goal 8 and 4',s.gp,s.tn.map((t,i)=>t-(i===F?8:4)));
+{const seen=[{},{},{}];s=G.start({lv:1},R);let n=0;while(s.ph!=='slut'){if(s.ph==='spel'&&s.sg==='b')seen[s.F][s.kd]=(seen[s.F][s.kd]||0)+1;if(s.ph==='klar')n++;G.play(s,s.ph!=='spel'||s.t<0?G.legal(s)[0]:G.cpu(G.view(s,s.t),1,R),R)}eq('twelve deals, everyone plays each game once',[s.g.length,n,seen.map(o=>Object.keys(o).sort().join('')+Object.values(o).join(''))],[12,11,Array(3).fill('fnps1111')])}
+T.games('Bismarck',G,KO,{games:1000,opt:g=>({lv:1,nine:g%4===0}),rand:15,cap:3000,keep:s=>s.to.reduce((a,b)=>a+b)?'sum':0});
+KO.NS=80;{const t=Date.now();let n=0,m=0;s=G.start({lv:1},R);while(s.ph==='spel'){const q=Date.now();if(s.t>=0)n++;G.play(s,s.t<0?['go']:G.cpu(G.view(s,s.t),1,R),R);m=Math.max(m,Date.now()-q)}console.log('time per move',((Date.now()-t)/n).toFixed(1),'ms, longest',m)}
+KO.NS=12;T.strength('Bismarck',G,{games:100,opt:()=>({lv:1}),won:T.high,fair:1/3});
+T.done('Bismarck');

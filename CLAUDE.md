@@ -106,7 +106,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 6. Hearts (`hearts`): klart
 7. Plump (`plump`): klart
 8. Fyrmanswhist (`fyrman`): klart
-9. Bismarck
+9. Bismarck (`bismarck`): klart
 10. Chicago
 11. Kasino
 12. Gin rummy
@@ -126,6 +126,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Hearts:** checked against pagat.com, which lists the ban on points in the first trick as a variant; Ossian's page has it, so it holds here. The queen of spades does not open hearts. 3 or 4 players, ends at 50 or 100. With 3 the passing is left, right, none (from pagat). The computer defends against the moon but seldom shoots it.
 - **Plump:** checked against the linked rules from SPF Seniorerna, which agree with Ossian's page. 3 to 5 players, first round with 5, 7 or 10 cards. Chosen by Claude: with trumps ticked the next card is turned up and sets them. Not built: the one-card round with the card on the forehead.
 - **Fyrmanswhist:** standard rules as in the score sheet, with the same functions `fwpts` and `fwlead`. To 13 points or four deals; the other three variants are only in the score sheet. Files `t7_fyrman.js`, `t8_fyrman4.js` and `test_fyrman4.*`, because `t3_fyrman.js` and `test_fyrman.py` belong to the score sheet. The computer shows red a little more often than most people would: nolo comes in about one deal of ten.
+- **Bismarck:** standard rules as in the score sheet, counted with the same functions (`bis...`). 12 deals, or 9 without spades. Files `t7_bismarck2.js`, `t8_bismarck2.js`, `test_bismarck2.*`. While forehand chooses, not even their own hand is in the view. The four open cards are remembered by Normal. `AV` is the average of each game in simulation, measured by Claude, so that a game is chosen when the open cards suit it better than usual.
 
 ## Score sheets with their own screen
 
