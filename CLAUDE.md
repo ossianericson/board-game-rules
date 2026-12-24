@@ -171,7 +171,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Card lookup
 
-"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations), and Ark Nova, base game (235 cards). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
+"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations), and Ark Nova, base game (235 cards) and Marine Worlds (79 cards). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
 
 - Two files with the same lines, `<game>_en.txt` and `<game>_sv.txt`. The build stops if lines, names, numbers in the texts, `{notes}` or empty fields differ. No text may contain `|`.
 - `# Name` as in `rules.txt`. `@hint text` is shown under the empty box. `@none text` (optional) is what a card without tags says, instead of "no tags / inga märken".
@@ -191,10 +191,17 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 **Ark Nova:** base game, 001–011 final scoring, 101–132 projects, 201–264 sponsors, 401–528 animals. Facts from `src/data` in the GitHub repo Ender-Wiggin2019/Next-Ark-Nova-Cards, commit 6f67a11 (no license file: only facts were used, all texts are our own). All 235 cards were compared with the card pictures on ssimeonoff.github.io/ark-nova: the 128 animals field by field with a script against what was read from the pictures, the rest by reading. Abilities and special cases from Feuerland's rulebook, FAQ V2 and the glossary (gamers-hq.de/media/pdf/9f/22/af/Ark-Nova-Glossary.pdf), read as summaries, not word for word. Our words follow the rules page: attraktion, naturvård, rykte, symboler, hägn. Ability names stay in English.
 - **The sources differ, and the card picture is used:** 129 Geological needs 5/3/2 rock icons (the repo says 5/4/2). 482 Anaconda is next to water (missing in the repo).
 - Missing in the repo, read from the pictures: 251 next to water, 256 gives 4 appeal, 261 gives 1 conservation point and 1 appeal, 113–122 give 1 reputation, the reputation needed for 227, 228, 243, 244, 245 and 263, the sizes of the unique buildings, and many of the effects when a sponsor is played and at the end of the game.
-- 001, 003, 005, 008, 010 and 011 exist in a newer version with other numbers. The base game's numbers are used and the card says so. That the newer ones came with Marine Worlds is assumed, so the app does not say it.
+- 001, 003, 005, 008, 010 and 011 have the old numbers in the base game. The newer versions are the ones in Marine Worlds, confirmed by its rulebook.
 - Names as on the cards (Lama, not Llama), except "National Park" in two words on 115–117. The glossary calls 009, 215 and 246 something else.
 - Iconic Animal counts icons in all zoos, at most 8 (on the card). Board Game Arena's help says your own zoo.
 - Assumed by Claude: 0 in the reptile house means that the animal takes no room there, and "size 4 or larger" is how a bigger enclosure is described. "Easily missed" is Claude's selection.
+
+**Ark Nova: Marine Worlds** (set `mw`, 79 cards: 61 new and 18 that replace one in the base game). A card with the same number and name in a later set replaces the older one: `t8_lookup.js` works that out itself, shows both cards with a line that says so, and lists the numbers under the empty box. Facts in `facts_ark_mw.txt`, the 18 in `facts_ark_replaced.txt`, checks in `cards_ark_mw.py`. Read and compared by one helper, checked again by another with fresh eyes.
+- Sources: the same repo and pictures as the base game, the expansion's rulebook (rulespal.com/ark-nova-marine-worlds/rulebook, for the list of the 18) and its printed glossary, read as summaries. Projects 133–139 are missing in the repo and are read from the pictures.
+- The picture is used where the repo differs: 265 gives no appeal, 278 gives 4 appeal, 2 conservation points and 1 reputation, 275 and 278 need 6 reputation.
+- **Only one source** (a player's article): the new 131 (3, 2 and 1 large animals) and 250 (sea animal icon, 2 water spaces). **Not found:** what differs on 227, and the card says so. **Assumed:** that the numbers are unchanged on 009, 101, 102, 207, 208, 225, 226, 261 and 262, where only an icon was changed. Ossian should look at the real cards.
+- 134–139: the magnifier is read as "turn up cards until one has the icon, the rest go under the deck". Whether bear or petting zoo may be chosen on 014 is not known.
+- The rulebook lists 7 special universities, a shop text says 6, so the rules page gives no number.
 
 ## Traps
 
@@ -241,7 +248,7 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: klart
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: klart
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: klart
-6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: not started
+6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: klart
 7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: not started
 8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): not started
 9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): not started

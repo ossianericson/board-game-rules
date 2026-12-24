@@ -1,0 +1,84 @@
+# Ark Nova, Marine Worlds. Facts read by script from Ender-Wiggin2019/Next-Ark-Nova-Cards (6f67a11), compared with the card pictures on ssimeonoff.github.io/ark-nova.
+# Corrected here: 265 gives no appeal, 278 gives 4 appeal, 2 conservation points and 1 reputation (pictures and printed glossary), 279 is placed on 2 water spaces.
+# 261 gives 1 appeal and 1 conservation point (as already corrected for the base game).
+# 131 and 250 are the new versions as described on note.com/fond_marten1324 (the source has the old ones). Not in the source, read from the pictures: 133-139 and the numbers of sponsors that are shown as icons only.
+# number|name|type|cost or level|icons|set|requirement|points|abilities ("reef" = with the coral icon), or for sponsors the numbers on the card: effect / end of game
+001|Large Animal Zoo|f|||mw||1:1 2:2 3:3 4:4|
+003|Research Zoo|f|||mw||3:1 4:2 5:3 7:4|
+005|Conservation Zoo|f|||mw||2:1 3:2 4:3 5:4|
+008|Sponsored Zoo|f|||mw||3:1 5:2 7:3 9:4|
+009|Diverse Species Zoo|f|||mw||1 4|
+010|Climbing Park|f|||mw||1:1 3:2 5:3 6:4|
+011|Aquatic Park|f|||mw||2:1 4:2 6:3 7:4|
+012|Designer Zoo|f|||mw||4:1 6:2 7:3 8:4|
+013|Specialized Habitat Zoo|f|||mw||3:1 4:2 5:3 6:4|
+014|Specialized Species Zoo|f|||mw||3:1 4:2 5:3 6:4|
+015|Catered Picnic Areas|f|||mw||2:1 3:2 4:3 5:4|
+016|Accessible Zoo|f|||mw||4:1 7:2 10:3 12:4|
+017|International Zoo|f|||mw||1 4|
+101|Species Diversity|b|||mw||5:5 4:3 3:2|
+102|Habitat Diversity|b|||mw||5:5 4:3 3:2|
+131|Large Animals|k|||mw||3:4 2:3 1:2|
+133|Sea Animals|b||sea|mw||5:5 4:4 2:2|
+134|Predator Management Plan|k||predator|mw|predator:2|2 2+1+2 2+1|
+135|Bird Management Plan|k||bird|mw|bird:2|2+1 2+1+2 2+1 1|
+136|Reptile Management Plan|k||reptile|mw|reptile:2|2+2 2+1+2 2+1 2|
+137|Herbivore Management Plan|k||herbivore|mw|herbivore:2|2+2 2+1+2 2+1 2|
+138|Sea Animal Management Plan|k||sea|mw|sea:2|2 2+1+2 2+1 1|
+139|Primate Management Plan|k||primate|mw|primate:2|2 2+1+2 2+1|
+207|Basic Research|s|4|science|mw|sponsors2,max:25||2 1 / 
+208|Science Library|s|4|science|mw|||1 2 / 5 1
+225|Quarantine Lab|s|3|science|mw|||1 / 5 1
+226|Foreign Institute|s|6|science|mw||rep:2| / 5 1
+227|WAZA Special Assignment|s|6||mw|rep:6||2 4 / 
+250|Sea Turtle Tank|s|5|sea reptile|mw|by-water:2||4 2 4 / 
+261|Guided School Tours|s|3||mw||appeal:1,cons:1| / 5 1
+262|Explorer|s|5||mw|sponsors2||2 1 2 / 
+265|Franchise Business|s|4||mw|kiosk:1||1 1 / 5 1
+266|Marine Biologist|s|4|sea|mw|||3 / 
+267|Farm Cat|s|5|predator|mw|max:25||1 1 3 4 5 7 / 1 3 3
+268|Conference on Europe|s|5|europe|mw|||2 1 5 3 10 5 1 / 3 1
+269|Conference on Australia|s|5|australia|mw|||1 1 2 / 1 5
+270|Marine Research Expedition|s|5|science sea|mw|||1 1 3 1 / 
+271|Excavation Site|s|5|science|mw|||5 / 1
+272|Expansion Area|s|5||mw|sponsors2||3 3 1 5 / 1
+273|Publications|s|4|science|mw|science:1||1 1 / 
+274|Mascot Statue|s|3||mw||appeal:1|1 1 / 2
+275|Horse Whisperer|s|3|pet|mw|rep:6||1 2 / 
+276|Landscape Gardener|s|6||mw|||1 1 1 1 / 
+277|Field Research Type D Orcas|s|3|science|mw|science:2,sea:1|rep:3| / 
+278|Amazon House|s|6|sea herbivore primate|mw|sponsors2,americas:1,rep:6,by-rock:1,by-water:1|appeal:4,cons:2,rep:1|5 / 
+279|Underwater Tunnel|s|4||mw|sponsors2,on-water:2|appeal:2|2 2 / 1 3 2 5
+280|Reconstruction|s|3||mw|||3 1 1 / 5
+529|Magnificent Sea Anemone|a|6|sea australia|mw|size:1,aquarium:1|appeal:3|reef mark
+530|Orange Clownfish|a|10|sea australia|mw|size:1,aquarium:1|appeal:3|reef appeal:2
+531|Palette Surgeonfish|a|9|sea asia|mw|size:1,aquarium:1|appeal:4|reef trade
+532|Zooplankton|a|4|sea|mw|size:1,aquarium:0|appeal:1|sea animal magnet
+533|Blackside Hawkfish|a|11|sea australia|mw|size:2,aquarium:1|appeal:4|reef posturing 1
+534|Southern Blue-Ringed Octopus|a|12|sea australia|mw|size:2,aquarium:1|appeal:4|venom 1, reef money:3
+535|Sharknose Goby|a|7|sea americas|mw|size:1,aquarium:1|appeal:2|symbiosis, reef helpful
+536|Longhorn Cowfish|a|9|sea africa|mw|size:2,aquarium:1|appeal:4|reef boost(sponsors)
+537|Blackbar Triggerfish|a|14|sea africa|mw|size:2,aquarium:1,university:1|appeal:5|constriction, reef card
+538|Devil Firefish|a|16|sea asia|mw|size:2,aquarium:1,science:1|appeal:6|venom 1, reef inventive
+539|American Whitespotted Filefish|a|12|sea americas|mw|size:1,aquarium:1|appeal:5|reef clever
+540|Guineafowl Puffer|a|15|sea asia|mw|size:2,aquarium:2|appeal:5|venom 1, reef rep:1
+541|Bluespotted Ribbontail Ray|a|16|sea asia|mw|size:2,aquarium:1|appeal:7|reef digging 1
+542|Humphead Wrasse|a|22|sea africa|mw|size:3,aquarium:2,university:1|appeal:6,cons:1|reef extra shift
+543|Coastal Manta Ray|a|23|sea asia|mw|size:5,aquarium:4,animals2|appeal:8,rep:1|glide 3, reef cons:1
+544|Caribbean Reef Shark|a|20|sea predator americas|mw|size:4,aquarium:3|appeal:5,rep:1|reef shark attack 1
+545|Longcomb Sawfish|a|21|sea sea africa|mw|size:4,aquarium:3,sea:1|appeal:9,cons:1|cut down
+546|Sand Tiger Shark|a|32|sea predator australia|mw|size:5,aquarium:4,by-rock:1,animals2|appeal:8,cons:1|shark attack 2
+547|Mediterranean Rainbow|a|8|sea europe|mw|size:1,aquarium:0,by-rock:1|appeal:3|symbiosis
+548|Lined Seahorse|a|7|sea europe|mw|size:1,aquarium:1,by-rock:1|appeal:2|camouflage, pouch 1
+549|Common Octopus|a|9|sea europe|mw|size:3,aquarium:2,by-rock:1,science:1|appeal:5|camouflage
+550|Compass Jellyfish|a|10|sea europe|mw|size:3,aquarium:2,rep:3|appeal:6|glide 2
+551|Loggerhead Sea Turtle|a|23|sea reptile europe|mw|size:4,aquarium:3,reptile-house:3|appeal:8|scuba dive, marketing
+552|Green Sea Turtle|a|17|sea reptile americas|mw|size:3,aquarium:2,reptile-house:2|appeal:6|scuba dive
+553|Tambaqui|a|15|sea herbivore americas|mw|size:1,aquarium:1|appeal:5|adapt 1
+554|African Penguin|a|18|sea bird africa|mw|size:3,aquarium:2,by-rock:1,by-water:1,animals2|appeal:6,rep:1|adapt 2
+555|Golden Snub-Nosed Monkey|a|18|primate asia|mw|size:3,by-rock:1,science:1|appeal:6,cons:1|pilfering 1
+556|Wolverine|a|15|bear predator europe|mw|size:3,by-rock:1|appeal:5,rep:1|boost(association)
+557|Vietnamese Pot-Bellied Pig|a|7|pet|mw|petting-zoo:1|appeal:0|petting zoo animal
+558|Northern Muriqui|a|16|primate americas|mw|size:4,by-rock:1,university:1|appeal:6,cons:1|monkey gang
+559|Coquerel's Sifaka|a|17|primate africa|mw|size:3,by-rock:1|appeal:7|monkey gang, jumping 2
+560|Brahminy Kite|a|12|bird australia|mw|size:3,aviary:1,by-rock:1,by-water:1|appeal:6|hunter 2

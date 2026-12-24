@@ -1,0 +1,20 @@
+# Cards in the base game that Marine Worlds replaces (18, from the rulebook), and what differs. Checked by test_cards_ark.py
+# old number|old name|new number|new name|what differs EN|what differs SV
+001|Large Animal Zoo|001|Large Animal Zoo|Needs 1, 2, 3 and 4 large animals, not 1, 2, 4 and 5|Kräver 1, 2, 3 och 4 stora djur, inte 1, 2, 4 och 5
+003|Research Zoo|003|Research Zoo|Needs 3, 4, 5 and 7 research icons, not 3, 4, 5 and 6|Kräver 3, 4, 5 och 7 forskningssymboler, inte 3, 4, 5 och 6
+005|Conservation Zoo|005|Conservation Zoo|Needs 2, 3, 4 and 5 supported projects, not 3, 4, 5 and 6|Kräver 2, 3, 4 och 5 stödda projekt, inte 3, 4, 5 och 6
+008|Sponsored Zoo|008|Sponsored Zoo|Needs 3, 5, 7 and 9 sponsor cards, not 3, 6, 8 and 10|Kräver 3, 5, 7 och 9 sponsorkort, inte 3, 6, 8 och 10
+009|Diverse Species Zoo|009|Diverse Species Zoo|Sea animals are now a category too|Havsdjur är nu också en kategori
+010|Climbing Park|010|Climbing Park|Needs 1, 3, 5 and 6 rock icons, not 1, 3, 5 and 7|Kräver 1, 3, 5 och 6 stensymboler, inte 1, 3, 5 och 7
+011|Aquatic Park|011|Aquatic Park|Needs 2, 4, 6 and 7 water icons, not 2, 4, 6 and 8|Kräver 2, 4, 6 och 7 vattensymboler, inte 2, 4, 6 och 8
+101|Species Diversity|101|Species Diversity|Sea animals are now a category too|Havsdjur är nu också en kategori
+102|Habitat Diversity|102|Habitat Diversity|Only the icon for the continents looks different|Bara symbolen för världsdelarna ser annorlunda ut
+131|Large Animals|131|Large Animals|Needs 3, 2 and 1 large animals for 4, 3 and 2 points, not 4, 3 and 2|Kräver 3, 2 och 1 stora djur för 4, 3 och 2 poäng, inte 4, 3 och 2
+207|Basic Research|207|Basic Research|Sea animals are now a category too|Havsdjur är nu också en kategori
+208|Science Library|208|Science Library|Sea animals are now a category too|Havsdjur är nu också en kategori
+225|Quarantine Lab|225|Quarantine Lab|Only the icon for the continents looks different|Bara symbolen för världsdelarna ser annorlunda ut
+226|Foreign Institute|226|Foreign Institute|Only the icon for the continents looks different|Bara symbolen för världsdelarna ser annorlunda ut
+227|WAZA Special Assignment|227|WAZA Special Assignment|Not confirmed what differs, perhaps that the other cards you turned up go under the deck and are not discarded|Inte bekräftat vad som skiljer, kanske att de andra korten du vände upp läggs underst i leken och inte slängs
+250|Sea Turtle Tank|250|Sea Turtle Tank|Has a sea animal icon too, and needs 2 water spaces next to it, not 1|Har också en havsdjurssymbol, och kräver 2 vattenrutor intill, inte 1
+261|Guided School Tours|261|Guided School Tours|Sea animals are now a category too|Havsdjur är nu också en kategori
+262|Explorer|262|Explorer|Sea animals are now a category too|Havsdjur är nu också en kategori

@@ -10,12 +10,12 @@ def ck(n,a,w=True):
     if a!=w: fail+=1
     print(n,'ok' if a==w else ['FAIL',a if not isinstance(a,list) else a[:8],'want',w if not isinstance(w,list) else w[:8]])
 def rows(f): return [l.rstrip('\n').split('|') for l in open(os.path.join(H,f),encoding='utf8') if l.strip() and l[0] not in '#@']
-facts=rows('facts_ark.txt');en=rows('../cards/ark_en.txt');sv=rows('../cards/ark_sv.txt')
+facts=rows('facts_ark.txt');EN=rows('../cards/ark_en.txt');SV=rows('../cards/ark_sv.txt');en,sv=[r for r in EN if r[5]=='base'],[s for r,s in zip(EN,SV) if r[5]=='base']
 W=['%03d'%i for i in [*range(1,12),*range(101,133),*range(201,265),*range(401,529)]]
 ck('235 numbers',len(W),235)
 for l,x in(('en',en),('sv',sv),('facts',facts)): ck('all numbers in order, '+l,[r[0] for r in x],W)
 ck('number, name, type, cost, icons and set as in the source',[r[:6] for r in en],[r[:6] for r in facts])
-ck('nothing left in English',[r[0] for r,s in zip(en,sv) for a,b in zip(r[6:],s[2:]) if a and a==b and not re.fullmatch(r'(\{\w+\} ?)+',a)],[])
+ck('nothing left in English',[r[0] for r,s in zip(EN,SV) for a,b in zip(r[6:],s[2:]) if a and a==b and not re.fullmatch(r'(\{\w+\} ?)+',a)],[])
 # --- the texts read back to the code form of the facts, in each language
 IC={'predator':'rovdjurs','herbivore':'växtätar','primate':'primat','reptile':'reptil','bird':'fågel','bear':'björn','africa':'afrika','asia':'asien','americas':'amerika','europe':'europa','australia':'australien','science':'research|forsknings','water':'vatten','rock':'sten'}
 def need(t):
@@ -62,14 +62,17 @@ for l,x,a in(('en',en,6),('sv',sv,2)):
     cmp('32 projects: levels',[(f[0],lv(f,t[1]),f[7]) for f,t in pr if lv(f,t[1])!=f[7]]+[len(pr)][32==len(pr):])
     cmp('projects: the right icon',[f[0] for f,t in pr if f[4] and not re.search(f[4]+'|'+IC[f[4]]+({'bird':'|fågel','primate':'|primat'}.get(f[4],'')),t[0],re.I) and not re.search({'predator':'rovdjur','herbivore':'växtätare'}.get(f[4],'§'),t[0])])
     cmp('11 final scoring cards',[(f[0],t[1]) for f,t in fi if (' '.join(map(str,re.findall(r'\d+',t[1]))) if f[0] in('004','009') else steps(t[1]))!=f[7]]+[len(fi)][11==len(fi):])
-K=cards.load()['Ark Nova'];ck('numbers, notes and lines alike in both languages',len(K['c']),235)
+import cards_ark_mw
+cards_ark_mw.run([r for r in EN if r[5]=='mw'],[s for r,s in zip(EN,SV) if r[5]=='mw'],rows('facts_ark_mw.txt'),en,rows,ck)
+RPL=[q[0] for q in rows('facts_ark_replaced.txt')]
+K=cards.load()['Ark Nova'];ck('numbers, notes and lines alike in both languages',len(K['c']),314)
 # --- the search box
 g='Ark Nova'
 def go(pg,l,u=U,g=g):
     pg.goto(u);pg.locator(f'[for={l}]').click();pg.locator(f'.{l} .g[data-n="{g}"]>summary').click();return pg.locator(f'.{l} .g[data-n="{g}"] .kx')
 def shown(k): return [' '.join(t.split()) for t in k.locator('.kx-c h4').all_inner_texts()]
 WIDE="k=>[document.documentElement.scrollWidth-innerWidth,[...k.querySelectorAll('*')].filter(e=>e.getBoundingClientRect().right>k.getBoundingClientRect().right+.5||e.tagName!=='INPUT'&&e.scrollWidth>e.clientWidth+1&&getComputedStyle(e).display!=='inline').map(e=>e.className+':'+e.textContent.slice(0,40))]"
-SPLIT="k=>{const b=k.querySelector('.kx-c h4 b'),v=b.offsetHeight;b.style.overflowWrap='normal';const r=b.scrollWidth>b.clientWidth;b.style.overflowWrap='';return r}"
+SPLIT="k=>[...k.querySelectorAll('.kx-c h4 b')].some(b=>{b.style.overflowWrap='normal';const r=b.scrollWidth>b.clientWidth;b.style.overflowWrap='';return r})"
 def head(r,l): return ' '.join(filter(None,[r[0],r[1],r[3] and {'a':f'{r[3]} '+('pengar' if l=='sv' else 'money'),'s':('Nivå ' if l=='sv' else 'Level ')+r[3]}[r[2]]]))
 def full(r,l,x): # the whole text of the card, notes written out
     a=x[2:] if l=='sv' else x[6:];return [' '.join(re.sub(r'\{(\w+)\}',lambda m:K['note'][m[1]][l=='sv'],s).replace(' // ',' ').split()) for s in a if s]
@@ -79,21 +82,24 @@ with sync_playwright() as p:
         c=b.new_context(viewport={'width':w,'height':h},has_touch=True,is_mobile=True);pg=c.new_page();pg.on('pageerror',lambda e:er.append(str(e)))
         for l in('en','sv'):
             k=go(pg,l);i=k.locator('input');wrong=[];wide=[];split=[];ck(f'{w} {l}: digit keypad',i.get_attribute('inputmode'),'numeric')
-            for r,s in zip(en,sv):
-                i.fill(r[0]);q=shown(k);t=' '.join(k.locator('.kx-b').inner_text().split())
-                if q!=[head(r,l)] or '{' in t or 'undefined' in t: wrong.append((r[0],q))
-                for f in full(r,l,s if l=='sv' else r):
-                    if f not in t: wrong.append((r[0],f))
-                if pg.evaluate(SPLIT,k.element_handle()): split.append(r[1])
+            for n in sorted({r[0] for r in EN}):
+                i.fill(n);q=shown(k);t=' '.join(k.locator('.kx-r').inner_text().split());G=[(r,s) for r,s in zip(EN,SV) if r[0]==n]
+                if q!=[head(r,l) for r,s in G] or '{' in t or 'undefined' in t: wrong.append((n,q))
+                for r,s in G:
+                    for f in full(r,l,s if l=='sv' else r):
+                        if f not in t: wrong.append((n,f))
+                b2=[' '.join(x.split()) for x in k.locator('.kx-q').all_inner_texts()]
+                if b2!=(([ 'Byts ut mot ett nytt kort i Marine Worlds','Ersätter kortet i grundspelet'] if l=='sv' else ['Replaced by a new card in Marine Worlds','Replaces the card in the base game']) if n in RPL else []): wrong.append((n,b2))
+                if pg.evaluate(SPLIT,k.element_handle()): split.append(G[-1][0][1])
                 z=pg.evaluate(WIDE,k.element_handle())
-                if z!=[0,[]]: wide.append((r[0],z))
-                if r[0] in('009','113','227','401','469','483'): k.screenshot(path=f'/tmp/ark_{w}_{l}_{r[0]}.png')
-            ck(f'{w} {l}: all 235 numbers give the right card and the whole text',wrong,[]);ck(f'{w} {l}: nothing sticks out',wide[:3],[]);ck(f'{w} {l}: no name is split inside a word',split,[])
+                if z!=[0,[]]: wide.append((n,z))
+                if n in('009','113','227','401','469','483','137','543','552'): k.screenshot(path=f'/tmp/ark_{w}_{l}_{n}.png')
+            ck(f'{w} {l}: all numbers give the right cards, the whole text and what is replaced',wrong,[]);ck(f'{w} {l}: nothing sticks out',wide[:3],[]);ck(f'{w} {l}: no name is split inside a word',split,[])
         c.close()
     c=b.new_context(viewport={'width':390,'height':664});pg=c.new_page();pg.on('pageerror',lambda e:er.append(str(e)));k=go(pg,'sv');i=k.locator('input')
-    ck('hint','001–011' in k.inner_text() and '401–528' in k.inner_text())
-    for v in('1','01','001'): i.fill(v);ck(v+' is 001',shown(k),['001 Large Animal Zoo'])
-    for v in('12','133','265','400','529'): i.fill(v);ck(v+' is unknown',k.locator('.kx-no').inner_text(),f'Inget kort har nummer {v}. Här finns 001–011, 101–132, 201–264, 401–528.')
+    ck('hint','001–017' in k.inner_text() and '401–560' in k.inner_text());ck('list of replaced cards',k.locator('.kx-rl').inner_text(),'Marine Worlds byter ut 18 kort i grundspelet: '+', '.join(RPL)+'.');k.screenshot(path='/tmp/ark_hint.png')
+    for v in('1','01','001'): i.fill(v);ck(v+' is 001, old and new',shown(k),['001 Large Animal Zoo']*2)
+    for v in('18','140','281','400','561'): i.fill(v);ck(v+' is unknown',k.locator('.kx-no').inner_text(),f'Inget kort har nummer {v}. Här finns 001–017, 101–139, 201–280, 401–560.')
     i.fill('482');k2=pg.locator(f'.en .g[data-n="{g}"] .kx');ck('Swedish','vattenruta' in k.inner_text())
     pg.locator('[for=en]').click();ck('language switch keeps the card',[k2.is_visible(),k2.locator('input').input_value(),shown(k2),'water space' in k2.inner_text()],[True,'482',['482 Anaconda 13 money'],True])
     pg.locator('[for=sv]').click();ck('and back',[shown(k),'vattenruta' in k.inner_text()],[['482 Anaconda 13 pengar'],True]);pg.locator('[for=en]').click()
@@ -106,9 +112,9 @@ with sync_playwright() as p:
         c=b.new_context(viewport={'width':390,'height':664});pg=c.new_page();pg.on('pageerror',lambda e:er.append(str(e)));pg.goto('http://127.0.0.1:8131/');pg.evaluate("navigator.serviceWorker.ready.then(()=>1)");pg.wait_for_timeout(500);srv.terminate();srv.wait()
         for l,x in(('sv',sv),('en',en)):
             k=go(pg,l,'http://127.0.0.1:8131/');bad=[]
-            for r in en[::9]:
+            for r in EN[::9]:
                 k.locator('input').fill(r[0])
-                if shown(k)!=[head(r,l)]: bad.append(r[0])
+                if head(r,l) not in shown(k): bad.append(r[0])
             ck('offline '+l,bad,[])
     finally: srv.poll() is None and srv.terminate()
     ck('no script errors',er,[])

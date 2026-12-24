@@ -60,4 +60,8 @@ for n,tap in(('Conan',1),('Wingspan',1),('The Quacks of Quedlinburg',0),('Carcas
 for u in(4,8,10,12,20):
     r=run(390,844,[(OPEN+"let g=document.querySelector('.sv .g[data-n=\"Uno\"]');g.open=true;g.querySelector('.w').open=true;return 1",0,None),("document.querySelector('.mt [data-v=dice]').click();document.querySelector('#dt [data-v=\"%d\"]').click();document.querySelector('#dr').click();document.querySelector('#dw').scrollIntoView({block:'center'});return 1"%u,300,None),(FLY%'#pk',400,None),(pk,1600,'t_D%d'%u),("return document.querySelector('#pk .res').textContent",0,None)])
     ok('D%d'%u,r[2]==True and r[3]==[1,1] and r[4].startswith('Summa '),r[2:])
+# card lookup: a number with an old and a new card
+for w,h in((390,664),(320,568)):
+    r=run(w,h,[(OPEN+"let g=document.querySelector('.sv .g[data-n=\"Ark Nova\"]');g.open=true;let i=g.querySelector('.kx input');i.value='009';i.dispatchEvent(new Event('input'));i.scrollIntoView();return 1",0,None),("let k=document.querySelector('.sv .g[data-n=\"Ark Nova\"] .kx');return [k.querySelectorAll('.kx-c').length,[...k.querySelectorAll('.kx-q')].map(e=>e.textContent),[...k.querySelectorAll('.kx-c *')].filter(e=>e.getBoundingClientRect().right>innerWidth).length]",300,'k%d'%w)])
+    ok('card lookup %d'%w,r[1]==[2,['Byts ut mot ett nytt kort i Marine Worlds','Ersätter kortet i grundspelet'],0],r)
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)

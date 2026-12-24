@@ -239,15 +239,15 @@ Slutar spelet i steg 1 hoppar ni över resten.
 - Venus behöver **inte** vara klar för att spelet ska sluta.
 - Nytt standardprojekt: **15 M€** för att höja Venus ett steg.
 - **Världsregering:** efter varje produktion höjer startspelaren en valfri parameter ett steg. Ingen får TR eller bonusar.
-- Floaters är en ny resurs som ligger på kort.
-- Extra milstolpe, Hoverlord: 7 floaters. Extra utmärkelse, Venuphile: flest Venusmärken. Gränsen på tre är oförändrad.
+- Svävare (floaters) är en ny resurs som ligger på kort.
+- Extra milstolpe, Hoverlord: 7 svävare. Extra utmärkelse, Venuphile: flest Venusmärken. Gränsen på tre är oförändrad.
 ## Colonies
 - Lägg ut **antal spelare + 2** kolonibrickor, eller 5 med 2 spelare. Varje spelare har 1 handelsflotta.
 - **Handla** (handling): betala 9 M€, 3 energi eller 3 titan och skicka en ledig flotta till en bricka utan skepp. Ta det som markören visar. Alla med koloni där får kolonibonusen.
 - Flytta sedan ner markören så långt som kolonierna tillåter.
 - **Bygg en koloni** (standardprojekt): 17 M€. Ta bonusen som visas. Högst 3 kolonier per bricka, en per spelare.
 - Efter produktionen flyttas varje markör upp 1 och flottorna tas hem.
-- Brickor för floaters, mikrober eller djur öppnar först när någon har ett kort som kan ha dem.
+- Brickor för svävare, mikrober eller djur öppnar först när någon har ett kort som kan ha dem.
 ## Turmoil
 **Delegater**
 - Varje spelare har 7: 1 i lobbyn, 6 i reserven. Greens styr från början.
