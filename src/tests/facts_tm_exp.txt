@@ -101,3 +101,57 @@ P42|Space Hotels|g|12|space earth|pr|tag:earth,count:2|
 -|Manutech|c|35|building|vn||
 -|Morning Star Inc.|c|50|venus|vn||
 -|Viron|c|48|microbe|vn||
+C01|Airliners|g|11||co|floaters:3|1
+C02|Air Raid|r|0||co||
+C03|Atmo Collectors|b|15||co||
+C04|Community Services|g|13||co||1
+C05|Conscription|r|5|earth|co|tag:earth,count:2|-1
+C06|Corona Extractor|g|10|space power|co|tag:science,count:4|
+C07|Cryo-Sleep|b|10|science|co||1
+C08|Earth Elevator|g|43|space earth|co||4
+C09|Ecology Research|g|21|science plant animal microbe|co||1
+C10|Floater Leasing|g|3||co||
+C11|Floater Prototypes|r|2|science|co||
+C12|Floater Technology|b|7|science|co||
+C13|Galilean Waystation|g|15|space|co||1
+C14|Heavy Taxation|g|3|earth|co|tag:earth,count:2|-1
+C15|Ice Moon Colony|g|23|space|co||
+C16|Impactor Swarm|r|11|space|co|tag:jovian,count:2|
+C17|Interplanetary Colony Ship|r|12|space earth|co||
+C18|Jovian Lanterns|b|20|jovian|co|tag:jovian|{resourceshere:{},per:2}
+C19|Jupiter Floating Station|b|9|jovian|co|tag:science,count:3|1
+C20|Luna Governor|g|4|earth earth|co|tag:earth,count:3|
+C21|Lunar Exports|g|19|earth space|co||
+C22|Lunar Mining|g|11|earth|co||
+C23|Market Manipulation|r|1|earth|co||
+C24|Martian Zoo|b|12|animal building|co|cities:2,all|1
+C25|Mining Colony|g|20|space|co||
+C26|Minority Refuge|g|5|space|co||
+C27|Molecular Printing|g|11|science|co||1
+C28|Nitrogen from Titan|g|25|jovian space|co||1
+C29|Pioneer Settlement|g|13|space|co|colonies:1,max|2
+C30|Productive Outpost|g|0||co||
+C31|Quantum Communications|g|8||co|tag:science,count:4|1
+C32|Red Spot Observatory|b|17|jovian science|co|tag:science,count:3|2
+C33|Refugee Camps|b|10|earth|co||{resourceshere:{}}
+C34|Research Colony|g|20|space science|co||
+C35|Rim Freighters|b|4|space|co||
+C36|Sky Docks|b|18|space earth|co|tag:earth,count:2|2
+C37|Solar Probe|r|9|space science|co||1
+C38|Solar Reflectors|g|23|space|co||
+C39|Space Port|g|22|city building|co|colonies:1|
+C40|Space Port Colony|g|27|space|co|colonies:1|{colonies:{colonies:{}},all:true,per:2}
+C41|Spin-off Department|b|10|building|co||
+C42|Sub-zero Salt Fish|b|5|animal|co|temperature:-6|{resourceshere:{},per:2}
+C43|Titan Air-scrapping|b|21|jovian|co||2
+C44|Titan Floating Launch-pad|b|18|jovian|co||1
+C45|Titan Shuttles|b|23|jovian space|co||1
+C46|Trade Envoys|b|6||co||
+C47|Trading Colony|b|18|space|co||
+C48|Urban Decomposers|g|6|microbe|co|colonies:1,cities:1|
+C49|Warp Drive|b|14|science|co|tag:science,count:5|2
+-|Aridor|c|40||co||
+-|Arklight|c|45|animal|co||{resourceshere:{},per:2}
+-|Polyphemos|c|50||co||
+-|Poseidon|c|45||co||
+-|Stormcraft Incorporated|c|48|jovian|co||

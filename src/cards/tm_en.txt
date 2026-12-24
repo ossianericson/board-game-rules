@@ -1,5 +1,5 @@
 # Terraforming Mars
-@hint Type the number on the card, 001–261. For P numbers the digits are enough. Corporations are found by name.
+@hint Type the number on the card, 001–261. For P and C numbers the digits are enough. Corporations are found by name.
 @type g|#2f7d3a|Green|{} M€
 @type b|#2563b8|Blue|{} M€
 @type r|#b3282d|Red, event|{} M€
@@ -21,6 +21,7 @@
 @set ce|Corporate Era
 @set pr|Prelude
 @set vn|Venus Next
+@set co|Colonies
 @note any|The decrease must be made, in full and on one player. If no opponent has enough you must lower your own, otherwise the card cannot be played.
 @note rm|Removing is optional, so you never have to hurt yourself.
 @note en|You must have the energy production to give up.
@@ -41,6 +42,9 @@
 @note wild|Each time you take an action the wild tag stands in for one tag you choose, for example to meet a requirement or claim a milestone. It triggers no effects when it is played and is no tag at all in the final scoring.
 @note vcard|It must be one of your cards with a Venus tag, and one that collects that resource.
 @note trio|A wild tag can only stand in for one of the tags.
+@note col|You take the bonus of the spot you build on. A colony tile holds one colony per player and 3 in all, and if there is no room anywhere the card cannot be played.
+@note fleet|With one more trade fleet you can trade one more time each generation. You pay for every trade, and a colony tile only has room for one fleet at a time.
+@note jcard|It must be one of your cards with a Jovian tag, and one that collects floaters.
 @note venr|With Venus Next this goes for Venus requirements too.
 001|Colonizer Training Camp|g|8|jovian building|base|Oxygen at most 5%|2|No effect when played, only points.|{early}
 002|Asteroid Mining Consortium|g|13|jovian|ce|Titanium production of your own|1|Lower any player's titanium production by 1 and raise your own by 1.|{any}
@@ -364,3 +368,57 @@ P42|Space Hotels|g|12|space earth|pr|At least 2 Earth tags||+4 M€ production.|
 -|Manutech|c|35|building|vn|||+1 steel production. // Effect: for each step you raise a production, also gain 1 of that resource.|It counts for the corporation's own production, so you begin with 1 steel. M€ production counts too.
 -|Morning Star Inc.|c|50|venus|vn|||Your first action in the game: turn over cards from the deck until 3 with a Venus tag have come up. Keep those and discard the rest. // Effect: requirements for Venus may be off by up to 2 steps either way.|{first} On the Venus track 2 steps are 4%.
 -|Viron|c|48|microbe|vn|||Action: use an action on one of your blue cards once more, although it has already been used this generation.|The card must be your own, and you pay what the action costs again.
+C01|Airliners|g|11||co|At least 3 floaters|1|Put 2 floaters on any card. +2 M€ production.|You keep the 3 floaters, they only have to be there.
+C02|Air Raid|r|0||co|||Remove 1 floater from one of your cards. Steal 5 M€ from one player.|Without a floater you cannot play the card, and someone else must have at least 5 M€ to take.
+C03|Atmo Collectors|b|15||co|||Put 2 floaters on any card. // Action: add 1 floater here, or remove 1 floater from here and gain 2 titanium, 3 energy or 4 heat.|{oneof} The first 2 floaters may go here, so the card can pay off straight away.
+C04|Community Services|g|13||co||1|+1 M€ production for each of your cards without tags, this one included.|Corporations and preludes without tags count, but played events do not.
+C05|Conscription|r|5|earth|co|At least 2 Earth tags|−1|Your next card this generation is 16 M€ cheaper.|Only the very next card, and only this generation. A cost never goes below 0. {own} {evp}
+C06|Corona Extractor|g|10|space power|co|At least 4 science tags||+4 energy production.|
+C07|Cryo-Sleep|b|10|science|co||1|Effect: trading costs you 1 resource less.|A trade is then 8 M€, 2 energy or 2 titanium. It adds up with Rim Freighters.
+C08|Earth Elevator|g|43|space earth|co||4|+3 titanium production.|
+C09|Ecology Research|g|21|science plant animal microbe|co||1|Each colony of yours gives +1 plant production. Put 2 microbes on one card and 1 animal on one card.|You get everything, not one of them. This card cannot hold them itself. {nocard}
+C10|Floater Leasing|g|3||co|||+1 M€ production for every 3 floaters you have.|Floaters on all your cards count together, and you keep them. Round down.
+C11|Floater Prototypes|r|2|science|co|||Add 2 floaters to another card.|{nocard}
+C12|Floater Technology|b|7|science|co|||Action: put 1 floater on some other card.|This card cannot hold floaters itself.
+C13|Galilean Waystation|g|15|space|co||1|+1 M€ production for each Jovian tag in play, all players' tags included.|Counted once, when you play the card. Tags on played events do not count.
+C14|Heavy Taxation|g|3|earth|co|At least 2 Earth tags|−1|+2 M€ production. Gain 4 M€.|{own}
+C15|Ice Moon Colony|g|23|space|co|||Place a colony. Place an ocean.|{col}
+C16|Impactor Swarm|r|11|space|co|At least 2 Jovian tags||Remove up to 2 plants from one player. Gain 12 heat.|{rm}
+C17|Interplanetary Colony Ship|r|12|space earth|co|||Place a colony.|{col}
+C18|Jovian Lanterns|b|20|jovian|co|At least 1 Jovian tag|1 per 2 floaters here|Put 2 floaters on any card. +1 TR. // Action: pay 1 titanium for 2 floaters here.|{own}
+C19|Jupiter Floating Station|b|9|jovian|co|At least 3 science tags|1|Action: gain 1 M€ per floater here, at most 4 M€, or put 1 floater on a Jovian card, this one included.|The floaters stay when you take the money. {oneof} {jcard}
+C20|Luna Governor|g|4|earth earth|co|At least 3 Earth tags||+2 M€ production.|It has two Earth tags, so effects that react to Earth tags happen twice. {own}
+C21|Lunar Exports|g|19|earth space|co|||Choose one: +2 plant production or +5 M€ production.|
+C22|Lunar Mining|g|11|earth|co|||Count your Earth tags, this one included: every 2 of them give +1 titanium production.|A single tag left over gives nothing. Earth tags on played events do not count.
+C23|Market Manipulation|r|1|earth|co|||Move the marker up 1 step on one colony tile and down 1 step on another.|You must do both. The marker cannot go below the colonies already built there.
+C24|Martian Zoo|b|12|animal building|co|At least 2 cities in play, any player's|1|Effect: each Earth tag you play adds 1 animal here. // Action: gain 1 M€ per animal here.|The animals stay when you take the money, but give no points. Earth tags on events count when they are played.
+C25|Mining Colony|g|20|space|co|||+1 titanium production. Place a colony.|{col}
+C26|Minority Refuge|g|5|space|co|||−2 M€ production. Place a colony.|{neg} {col}
+C27|Molecular Printing|g|11|science|co||1|Gain 1 M€ per city in play and 1 M€ per colony in play.|All players' cities and colonies count.
+C28|Nitrogen from Titan|g|25|jovian space|co||1|Put 2 floaters on one Jovian card. +2 TR.|{jcard} {nocard}
+C29|Pioneer Settlement|g|13|space|co|At most 1 colony of your own|2|−2 M€ production. Place a colony.|{early} {neg} {col}
+C30|Productive Outpost|g|0||co|||Gain the colony bonus of every colony you have.|It is the bonus owners get when someone trades there, not the one for building. Two colonies on the same tile give it twice.
+C31|Quantum Communications|g|8||co|At least 4 science tags|1|+1 M€ production for each colony in play.|All players' colonies count.
+C32|Red Spot Observatory|b|17|jovian science|co|At least 3 science tags|2|Draw 2 cards. // Action: add 1 floater here, or remove 1 floater from here and draw a card.|{own} {oneof} {free}
+C33|Refugee Camps|b|10|earth|co||1 per camp here|Action: −1 M€ production, and add 1 camp here.|{neg}
+C34|Research Colony|g|20|space science|co|||Place a colony, even on a tile where you already have one. Draw 2 cards.|There is still room for only 3 colonies on a tile. {free}
+C35|Rim Freighters|b|4|space|co|||Effect: trading costs you 1 resource less.|A trade is then 8 M€, 2 energy or 2 titanium. It adds up with Cryo-Sleep.
+C36|Sky Docks|b|18|space earth|co|At least 2 Earth tags|2|Gain 1 trade fleet. // Effect: every card you play costs 1 M€ less.|{own} {fleet} {disc}
+C37|Solar Probe|r|9|space science|co||1|Count your science tags, this one included, and draw 1 card per full group of 3.|{evp} {free}
+C38|Solar Reflectors|g|23|space|co|||+5 heat production.|
+C39|Space Port|g|22|city building|co|A colony of your own||−1 energy production, +4 M€ production. Place a city. Gain 1 trade fleet.|{en} {fleet}
+C40|Space Port Colony|g|27|space|co|A colony of your own|1 per 2 colonies in play, any player's|Place a colony, even on a tile where you already have one. Gain 1 trade fleet.|There is still room for only 3 colonies on a tile. {fleet}
+C41|Spin-off Department|b|10|building|co|||+2 M€ production. // Effect: when you play a card with a printed cost of 20 M€ or more, draw 1 card.|The printed cost counts, even if a discount or steel made it cheaper. {free}
+C42|Sub-zero Salt Fish|b|5|animal|co|Temperature at least −6 °C|1 per 2 animals here|−1 plant production for any player. // Action: add 1 animal here.|{any}
+C43|Titan Air-scrapping|b|21|jovian|co||2|Action: pay 1 titanium and add 2 floaters here, or remove 2 floaters from here for +1 TR.|{oneof}
+C44|Titan Floating Launch-pad|b|18|jovian|co||1|Put 2 floaters on a Jovian card, this one included. // Action: put 1 floater on a Jovian card, this one included, or remove 1 floater from here and trade for free.|You still need an unused trade fleet to trade. {oneof} {jcard}
+C45|Titan Shuttles|b|23|jovian space|co||1|Action: put 2 floaters on a Jovian card, this one included, or swap any number of floaters here for just as many titanium.|{oneof} {jcard}
+C46|Trade Envoys|b|6||co|||Effect: before each trade you may move the marker on the tile you trade with up 1 step.|It adds up with Trading Colony.
+C47|Trading Colony|b|18|space|co|||Place a colony. // Effect: before each trade you may move the marker on the tile you trade with up 1 step.|It adds up with Trade Envoys. {col}
+C48|Urban Decomposers|g|6|microbe|co|A colony and a city of your own||+1 plant production. Add 2 microbes to another card.|{nocard}
+C49|Warp Drive|b|14|science|co|At least 5 science tags|2|Effect: space cards cost you 4 M€ less.|{own} {disc}
+-|Aridor|c|40||co|||Your first action in the game: choose one more colony tile and put it into play. // Effect: when you play a kind of tag you did not have before, +1 M€ production.|{first} Each kind gives this only once. Tags on events and wild tags do not count.
+-|Arklight|c|45|animal|co||1 per 2 animals here|+2 M€ production. // Effect: each animal or plant tag you play, this one included, adds 1 animal here.|The corporation starts with 1 animal, from its own tag. A card with both tags gives 2.
+-|Polyphemos|c|50||co|||+5 M€ production. Gain 5 titanium. // Effect: every card you buy to your hand costs you 5 M€ instead of 3.|This includes the cards you choose at the start. Cards that you draw without buying are still free.
+-|Poseidon|c|45||co|||Your first action in the game: place a colony for free. // Effect: when any colony is placed, +1 M€ production.|{first} Your first colony counts, and so do other players' colonies.
+-|Stormcraft Incorporated|c|48|jovian|co|||Effect: each floater here can be used as 2 heat. // Action: put 1 floater on any card.|Only the floaters on the corporation card can be used as heat.

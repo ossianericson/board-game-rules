@@ -1,5 +1,5 @@
 # Terraforming Mars
-@hint Skriv numret på kortet, 001–261. För P-nummer räcker siffrorna. Bolagen söker du på namn.
+@hint Skriv numret på kortet, 001–261. För P- och C-nummer räcker siffrorna. Bolagen söker du på namn.
 @type g|Grönt|{} M€
 @type b|Blått|{} M€
 @type r|Rött, händelse|{} M€
@@ -21,6 +21,7 @@
 @set ce|Corporate Era
 @set pr|Prelude
 @set vn|Venus Next
+@set co|Colonies
 @note any|Minskningen måste göras, helt och på en spelare. Har ingen motståndare tillräckligt måste du sänka din egen, annars går kortet inte att spela.
 @note rm|Du får låta bli att ta bort, så du behöver aldrig drabba dig själv.
 @note en|Du måste ha energiproduktionen som försvinner.
@@ -41,6 +42,9 @@
 @note wild|Varje gång du gör en handling ersätter jokern ett märke som du väljer, till exempel för att klara ett krav eller ta en milstolpe. Den utlöser inga effekter när den spelas och är inget märke alls i sluträkningen.
 @note vcard|Det måste vara ett av dina kort med Venusmärke, och ett som samlar den resursen.
 @note trio|En joker kan bara ersätta ett av märkena.
+@note col|Du får bonusen på platsen där du bygger. En kolonibricka rymmer en koloni per spelare och 3 totalt, och finns det ingen plats någonstans går kortet inte att spela.
+@note fleet|Med en handelsflotta till kan du handla en gång till varje generation. Du betalar för varje handel, och en kolonibricka har bara plats för en flotta åt gången.
+@note jcard|Det måste vara ett av dina kort med Jupitermärke, och ett som samlar svävare.
 @note venr|Med Venus Next gäller det även krav på Venus.
 001|Colonizer Training Camp|Syre högst 5 %|2|Ingen effekt när det spelas, bara poäng.|{early}
 002|Asteroid Mining Consortium|Egen titanproduktion|1|Sänk valfri spelares titanproduktion med 1 och höj din egen med 1.|{any}
@@ -364,3 +368,57 @@ P42|Space Hotels|Minst 2 jordmärken||+4 M€-produktion.|{own}
 -|Manutech|||+1 stålproduktion. // Effekt: för varje steg du höjer en produktion får du även 1 av den resursen.|Det gäller även bolagets egen produktion, så du börjar med 1 stål. M€-produktion räknas också.
 -|Morning Star Inc.|||Din första handling i spelet: vänd upp kort från leken tills 3 med Venusmärke har kommit. Behåll dem och släng resten. // Effekt: krav på Venus får slå fel med upp till 2 steg åt valfritt håll.|{first} På Venusspåret är 2 steg 4 %.
 -|Viron|||Handling: använd en handling på ett av dina blå kort en gång till, trots att den redan har använts den här generationen.|Kortet måste vara ditt eget, och du betalar det handlingen kostar igen.
+C01|Airliners|Minst 3 svävare|1|Lägg 2 svävare på valfritt kort. +2 M€-produktion.|Du behåller de 3 svävarna, de måste bara finnas.
+C02|Air Raid|||Ta bort 1 svävare från ett av dina kort. Stjäl 5 M€ från en spelare.|Utan en svävare går kortet inte att spela, och någon annan måste ha minst 5 M€ att ta.
+C03|Atmo Collectors|||Lägg 2 svävare på valfritt kort. // Handling: lägg 1 svävare här, eller ta bort 1 svävare härifrån och få 2 titan, 3 energi eller 4 värme.|{oneof} De första 2 svävarna får läggas här, så kortet kan ge utdelning direkt.
+C04|Community Services||1|+1 M€-produktion för varje kort du har utan märken, det här inräknat.|Bolag och preludier utan märken räknas, men inte spelade händelser.
+C05|Conscription|Minst 2 jordmärken|−1|Ditt nästa kort den här generationen blir 16 M€ billigare.|Bara det allra nästa kortet, och bara den här generationen. Kostnaden blir aldrig under 0. {own} {evp}
+C06|Corona Extractor|Minst 4 vetenskapsmärken||+4 energiproduktion.|
+C07|Cryo-Sleep||1|Effekt: att handla kostar dig 1 resurs mindre.|En handel kostar då 8 M€, 2 energi eller 2 titan. Det läggs ihop med Rim Freighters.
+C08|Earth Elevator||4|+3 titanproduktion.|
+C09|Ecology Research||1|Varje koloni du har ger +1 växtproduktion. Lägg 2 mikrober på ett kort och 1 djur på ett kort.|Du får allt, inte bara en av sakerna. Det här kortet kan inte samla dem självt. {nocard}
+C10|Floater Leasing|||+1 M€-produktion per 3 svävare du har.|Svävare på alla dina kort räknas ihop, och du behåller dem. Avrunda nedåt.
+C11|Floater Prototypes|||Lägg 2 svävare på ett annat kort.|{nocard}
+C12|Floater Technology|||Handling: lägg 1 svävare på något annat kort.|Det här kortet kan inte samla svävare självt.
+C13|Galilean Waystation||1|+1 M€-produktion för varje Jupitermärke i spel, alla spelares inräknade.|Räknas en gång, när du spelar kortet. Märken på spelade händelser räknas inte.
+C14|Heavy Taxation|Minst 2 jordmärken|−1|+2 M€-produktion. Få 4 M€.|{own}
+C15|Ice Moon Colony|||Lägg en koloni. Lägg ett hav.|{col}
+C16|Impactor Swarm|Minst 2 Jupitermärken||Ta bort upp till 2 växter från en spelare. Få 12 värme.|{rm}
+C17|Interplanetary Colony Ship|||Lägg en koloni.|{col}
+C18|Jovian Lanterns|Minst 1 Jupitermärke|1 per 2 svävare här|Lägg 2 svävare på valfritt kort. +1 TR. // Handling: betala 1 titan för 2 svävare här.|{own}
+C19|Jupiter Floating Station|Minst 3 vetenskapsmärken|1|Handling: få 1 M€ per svävare här, högst 4 M€, eller lägg 1 svävare på ett Jupiterkort, det här inräknat.|Svävarna ligger kvar när du tar pengarna. {oneof} {jcard}
+C20|Luna Governor|Minst 3 jordmärken||+2 M€-produktion.|Det har två jordmärken, så effekter som reagerar på jordmärken sker två gånger. {own}
+C21|Lunar Exports|||Välj ett: +2 växtproduktion eller +5 M€-produktion.|
+C22|Lunar Mining|||Räkna dina jordmärken, det här inräknat: varje grupp om 2 ger +1 titanproduktion.|Ett ensamt märke som blir över ger inget. Jordmärken på spelade händelser räknas inte.
+C23|Market Manipulation|||Flytta markören upp 1 steg på en kolonibricka och ner 1 steg på en annan.|Du måste göra båda. Markören kan inte gå under de kolonier som redan är byggda där.
+C24|Martian Zoo|Minst 2 städer i spel, vems som helst|1|Effekt: varje jordmärke du spelar ger 1 djur här. // Handling: få 1 M€ per djur här.|Djuren ligger kvar när du tar pengarna, men ger inga poäng. Jordmärken på händelser räknas när de spelas.
+C25|Mining Colony|||+1 titanproduktion. Lägg en koloni.|{col}
+C26|Minority Refuge|||−2 M€-produktion. Lägg en koloni.|{neg} {col}
+C27|Molecular Printing||1|Få 1 M€ per stad i spel och 1 M€ per koloni i spel.|Alla spelares städer och kolonier räknas.
+C28|Nitrogen from Titan||1|Lägg 2 svävare på ett Jupiterkort. +2 TR.|{jcard} {nocard}
+C29|Pioneer Settlement|Högst 1 egen koloni|2|−2 M€-produktion. Lägg en koloni.|{early} {neg} {col}
+C30|Productive Outpost|||Få kolonibonusen för varje koloni du har.|Det är bonusen som ägarna får när någon handlar där, inte den för att bygga. Två kolonier på samma bricka ger den två gånger.
+C31|Quantum Communications|Minst 4 vetenskapsmärken|1|+1 M€-produktion för varje koloni i spel.|Alla spelares kolonier räknas.
+C32|Red Spot Observatory|Minst 3 vetenskapsmärken|2|Dra 2 kort. // Handling: lägg 1 svävare här, eller ta bort 1 svävare härifrån och dra ett kort.|{own} {oneof} {free}
+C33|Refugee Camps||1 per läger här|Handling: −1 M€-produktion, och lägg 1 läger här.|{neg}
+C34|Research Colony|||Lägg en koloni, även på en bricka där du redan har en. Dra 2 kort.|Det ryms ändå bara 3 kolonier på en bricka. {free}
+C35|Rim Freighters|||Effekt: att handla kostar dig 1 resurs mindre.|En handel kostar då 8 M€, 2 energi eller 2 titan. Det läggs ihop med Cryo-Sleep.
+C36|Sky Docks|Minst 2 jordmärken|2|Få 1 handelsflotta. // Effekt: varje kort du spelar kostar 1 M€ mindre.|{own} {fleet} {disc}
+C37|Solar Probe||1|Räkna dina vetenskapsmärken, det här inräknat, och dra 1 kort per hel grupp om 3.|{evp} {free}
+C38|Solar Reflectors|||+5 värmeproduktion.|
+C39|Space Port|En egen koloni||−1 energiproduktion, +4 M€-produktion. Lägg en stad. Få 1 handelsflotta.|{en} {fleet}
+C40|Space Port Colony|En egen koloni|1 per 2 kolonier i spel, vems som helst|Lägg en koloni, även på en bricka där du redan har en. Få 1 handelsflotta.|Det ryms ändå bara 3 kolonier på en bricka. {fleet}
+C41|Spin-off Department|||+2 M€-produktion. // Effekt: när du spelar ett kort med en tryckt kostnad på 20 M€ eller mer drar du 1 kort.|Den tryckta kostnaden gäller, även om en rabatt eller stål gjorde det billigare. {free}
+C42|Sub-zero Salt Fish|Temperatur minst −6 °C|1 per 2 djur här|−1 växtproduktion för valfri spelare. // Handling: lägg 1 djur här.|{any}
+C43|Titan Air-scrapping||2|Handling: betala 1 titan och lägg 2 svävare här, eller ta bort 2 svävare härifrån för +1 TR.|{oneof}
+C44|Titan Floating Launch-pad||1|Lägg 2 svävare på ett Jupiterkort, det här inräknat. // Handling: lägg 1 svävare på ett Jupiterkort, det här inräknat, eller ta bort 1 svävare härifrån och handla gratis.|Du behöver ändå en ledig handelsflotta för att handla. {oneof} {jcard}
+C45|Titan Shuttles||1|Handling: lägg 2 svävare på ett Jupiterkort, det här inräknat, eller byt valfritt antal svävare här mot lika många titan.|{oneof} {jcard}
+C46|Trade Envoys|||Effekt: före varje handel får du flytta upp markören 1 steg på brickan du handlar med.|Det läggs ihop med Trading Colony.
+C47|Trading Colony|||Lägg en koloni. // Effekt: före varje handel får du flytta upp markören 1 steg på brickan du handlar med.|Det läggs ihop med Trade Envoys. {col}
+C48|Urban Decomposers|En egen koloni och en egen stad||+1 växtproduktion. Lägg 2 mikrober på ett annat kort.|{nocard}
+C49|Warp Drive|Minst 5 vetenskapsmärken|2|Effekt: rymdkort kostar dig 4 M€ mindre.|{own} {disc}
+-|Aridor|||Din första handling i spelet: välj en kolonibricka till och sätt den i spel. // Effekt: när du spelar en sorts märke som du inte hade förut får du +1 M€-produktion.|{first} Varje sort ger det bara en gång. Märken på händelser och jokrar räknas inte.
+-|Arklight||1 per 2 djur här|+2 M€-produktion. // Effekt: varje djur- eller växtmärke du spelar, det här inräknat, ger 1 djur här.|Bolaget börjar med 1 djur, från sitt eget märke. Ett kort med båda märkena ger 2.
+-|Polyphemos|||+5 M€-produktion. Få 5 titan. // Effekt: varje kort du köper till handen kostar dig 5 M€ i stället för 3.|Det gäller även korten du väljer från början. Kort som du drar utan att köpa är fortfarande gratis.
+-|Poseidon|||Din första handling i spelet: lägg en koloni gratis. // Effekt: när en koloni läggs får du +1 M€-produktion.|{first} Din första koloni räknas, och det gör andras kolonier också.
+-|Stormcraft Incorporated|||Effekt: varje svävare här kan användas som 2 värme. // Handling: lägg 1 svävare på valfritt kort.|Bara svävarna på bolagskortet kan användas som värme.
