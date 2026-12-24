@@ -29,7 +29,7 @@ def run(w,h,steps):
     v.connect('load-changed',lambda o,e:e==WebKit2.LoadEvent.FINISHED and GLib.timeout_add(400,step,0) and None)
     v.load_uri(U);GLib.timeout_add(60000,loop.quit);loop.run();win.destroy();return out
 # 1 for every die element with a die drawn in its middle, .3 if faded
-AT="""let c=document.querySelector('%s .d3'),r=c.getBoundingClientRect(),g=c.getContext('2d'),k=c.width/r.width;return [...document.querySelectorAll('%s .die.c3 .bx')].map(e=>{let b=e.getBoundingClientRect(),n=0,m=0;if(!b.width)return 0;for(let x=.25;x<.8;x+=.1)for(let y=.25;y<.8;y+=.1){let a=g.getImageData((b.left+b.width*x-r.left)*k,(b.top+b.height*y-r.top)*k,1,1).data[3];n+=a>250;m+=a>60&&a<100}return n>30?1:m>30?.3:0})"""
+AT="""let c=document.querySelector('%s .d3'),r=c.getBoundingClientRect(),g=c.getContext('2d'),k=c.width/r.width;return [...document.querySelectorAll('%s .die.c3 .bx')].map(e=>{let b=e.getBoundingClientRect(),n=0,m=0;if(!b.width)return 0;for(let x=.25;x<.8;x+=.1)for(let y=.25;y<.8;y+=.1){let a=g.getImageData((b.left+b.width*x-r.left)*k,(b.top+b.height*y-r.top)*k,1,1).data[3];n+=a>250;m+=a>60&&a<100}return n>20?1:m>20?.3:0})"""
 pv,pk=AT%('#pv','#pv'),AT%('#pk','#pk');Q="document.querySelector('%s')";OPEN="localStorage.clear();document.querySelector('[for=sv]').click();document.querySelectorAll('.cat').forEach(c=>c.open=true);"
 FLY="let c=document.querySelector('%s .d3'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data,n=0;for(let i=3;i<d.length;i+=4)n+=d[i]>250;return n>2000"
 bad=[]
@@ -54,4 +54,7 @@ for n,tap in(('Conan',1),('Wingspan',1),('The Quacks of Quedlinburg',0),('Carcas
     r=run(390,844,[(OPEN+"let g=document.querySelector('.sv .g[data-n=\"%s\"]');g.open=true;g.querySelector('.w').open=true;return 1"%n,0,None),("document.querySelector('.mt [data-v=dice]').click();document.querySelector('#dr').click();document.querySelector('#dw').scrollIntoView({block:'center'});return 1",300,None),
      (FLY%'#pk',400,'t_%s1'%n[:3]),(pk,1500,None),("let b=document.querySelector('#dg button');if(b)b.click();return !!b",0,None),(pk,150,'t_'+n[:3])])
     e=[.3 if n=='Wingspan' else 1]+[1]*(len(r[3])-1);ok('dice tool '+n,r[2]==True and len(r[3])>0 and set(r[3])=={1} and r[5]==e,r[2:])
+for u in(4,8,10,12,20):
+    r=run(390,844,[(OPEN+"let g=document.querySelector('.sv .g[data-n=\"Uno\"]');g.open=true;g.querySelector('.w').open=true;return 1",0,None),("document.querySelector('.mt [data-v=dice]').click();document.querySelector('#dt [data-v=\"%d\"]').click();document.querySelector('#dr').click();document.querySelector('#dw').scrollIntoView({block:'center'});return 1"%u,300,None),(FLY%'#pk',400,None),(pk,1600,'t_D%d'%u),("return document.querySelector('#pk .res').textContent",0,None)])
+    ok('D%d'%u,r[2]==True and r[3]==[1,1] and r[4].startswith('Summa '),r[2:])
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)

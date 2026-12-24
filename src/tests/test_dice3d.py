@@ -7,7 +7,7 @@ def ok(n,v,*x):
     print('ok' if v else 'FAIL',n,*x)
     if not v:bad.append(n)
 # is there a die in the canvas at the middle of every die element, and how many are drawn faded
-AT="""s=>{let c=document.querySelector(s+' .d3'),r=c.getBoundingClientRect(),g=c.getContext('2d'),k=c.width/r.width;return [...document.querySelectorAll(s+' .die.c3 .bx')].map(e=>{let b=e.getBoundingClientRect(),n=0,m=0;for(let x=.25;x<.8;x+=.1)for(let y=.25;y<.8;y+=.1){let a=g.getImageData((b.left+b.width*x-r.left)*k,(b.top+b.height*y-r.top)*k,1,1).data[3];n+=a>250;m+=a>60&&a<100}return n>30?1:m>30?.3:0})}"""
+AT="""s=>{let c=document.querySelector(s+' .d3'),r=c.getBoundingClientRect(),g=c.getContext('2d'),k=c.width/r.width;return [...document.querySelectorAll(s+' .die.c3 .bx')].map(e=>{let b=e.getBoundingClientRect(),n=0,m=0;for(let x=.25;x<.8;x+=.1)for(let y=.25;y<.8;y+=.1){let a=g.getImageData((b.left+b.width*x-r.left)*k,(b.top+b.height*y-r.top)*k,1,1).data[3];n+=a>250;m+=a>60&&a<100}return n>20?1:m>20?.3:0})}"""
 FIT="""()=>{let v=document.getElementById('pb').getBoundingClientRect(),o=[];document.querySelectorAll('#pb *,#pf *').forEach(e=>{let r=e.getBoundingClientRect(),f=e.closest('#pf');if(r.width&&!e.closest('svg')&&(r.right>innerWidth+1||r.left<-1||!f&&(r.bottom>v.bottom+2||r.top<v.top-2)||f&&r.bottom>innerHeight+1))o.push(e.tagName+'.'+e.className+Math.round(r.bottom)+'>'+Math.round(v.bottom))});return o.slice(0,3)}"""
 with sync_playwright() as p:
     b=p.chromium.launch();err=[]
@@ -69,6 +69,7 @@ with sync_playwright() as p:
             ok('no result yet '+n,pg.inner_text('#pk .res')=='');pg.wait_for_function("!document.querySelector('#dg').classList.contains('rl')")
             if n in('Conan','Wingspan'):pg.click('#dg .die >> nth=1')
             a=pg.evaluate(AT,'#pk');ok(th+' '+n,all(a) and (n!='Wingspan' or a[1]==.3),a,pg.inner_text('#pk .res'));pg.locator('#pk').screenshot(path='/tmp/3_%s_%s.png'%(th,n[:3]))
-        for u in('20','6'):pg.click('#dt [data-v="%s"]'%u);pg.click('#dr');pg.wait_for_timeout(1700);ok('D'+u,pg.locator('#dg .die').count()==10 and pg.locator('#dg .c3').count()==(10 if u=='6' else 0) and (u=='6' or not pg.evaluate("()=>{let c=document.querySelector('#dw .d3');return c.getContext('2d').getImageData(0,0,c.width,c.height).data.some(x=>x)}")))
+        for u in('4','8','10','12','20','6'):pg.click('#dt [data-v="%s"]'%u);pg.click('#dr');pg.wait_for_timeout(1800);a=pg.evaluate(AT,'#pk');v=lab(pg,'#dg .die');ok('D'+u,len(a)==10 and all(a) and all(1<=x<=int(u) for x in v) and pg.inner_text('#pk .res').endswith(' %d'%sum(v)),v);pg.click('#dg .die >> nth=2');pg.wait_for_timeout(80);pg.locator('#pk').screenshot(path='/tmp/3_%s_D%s.png'%(th,u));pg.click('#dm');pg.wait_for_timeout(1800);z=lab(pg,'#dg .die');ok('D%s, one rolled again'%u,z[:2]+z[3:]==v[:2]+v[3:])
+        [pg.click('.stp [data-t=k][data-d="-1"]') for _ in range(9)];pg.click('#dt [data-v="20"]');pg.click('#dr');pg.wait_for_timeout(1800);ok('one die says its number',pg.inner_text('#pk .res')==str(lab(pg,'#dg .die')[0]));[pg.click('.stp [data-t=k][data-d="1"]') for _ in range(3)]
         pg.click('#dr');pg.wait_for_timeout(200);pg.locator('.mt button').first.click();pg.wait_for_timeout(1700);pg.locator('.mt [data-v=dice]').click();pg.wait_for_timeout(100);ok('tab change during a roll',all(pg.evaluate(AT,'#pk')));ok('no sideways scroll',pg.evaluate('document.documentElement.scrollWidth<=innerWidth'));pg.context.close()
 print('dice3d screen problems',bad,'errors',err);raise SystemExit(1 if bad or err else 0)

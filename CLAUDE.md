@@ -35,7 +35,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t3_canasta.js` | Score sheet for Canasta, with its own screen |
 | `src/js/t4_round.js` | Round helper per game (`RD`) |
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
-| `src/js/t6_dice3d.js` | Six-sided dice in 3D, used by Yatzy, backgammon and the dice tool |
+| `src/js/t6_dice3d.js` | Dice in 3D (D4, D6, D8, D10, D12, D20), used by Yatzy, backgammon and the dice tool |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
 | `src/js/t7_bgnet.js` | Backgammon: the network for level Hard, match chances and the doubling cube, tested by `test_backgammon.js` |
@@ -81,7 +81,8 @@ Game in progress: `psave(state)`. Finished: `psave(null)`.
 
 Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
 
-Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): asked for by Ossian on 24 December 2026 and chosen from a mockup. Yatzy throws the dice over the sheet (`toss`, real physics, usually 1.7 seconds, at most about 2.6). Backgammon and the dice tool roll them where they are (`hop`, about 1.3 seconds). All six-sided dice are 3D, those of Conan, Wingspan, Quacks, Carcassonne and Pandemic included; D4, D8, D10, D12 and D20 are still flat.
+Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): asked for by Ossian on 24 December 2026 and chosen from a mockup. Yatzy throws the dice over the sheet (`toss`, real physics, usually 1.7 seconds, at most about 2.6). Backgammon and the dice tool roll them where they are (`hop`, about 1.3 seconds). All six-sided dice are 3D, those of Conan, Wingspan, Quacks, Carcassonne and Pandemic included, and so are D4, D8, D10, D12 and D20 (`kin` works out the shapes, `die_` draws them).
+- On D4–D20 the number that counts turns dark and large when the die has landed and the others turn pale. A D4 has no side up: the number belongs to the corner at the top, and is drawn large on the side facing the viewer. Opposite sides add up to one more than the number of sides, 6 and 9 are underlined from D10 up, and a D10 goes from 1 to 10. Chosen by Claude.
 - The result is drawn with `rnd` and, in Yatzy and backgammon, saved **before** the dice roll. The movement is then turned so that the right side ends up on top, so it never affects chance, and leaving during a roll never gives a new throw.
 - One canvas lies over the game (`d3:1` in `PG`) or over `#dg` (`.d3w`). The elements `.die.c3` with a `.bx` inside are still the buttons and carry the `aria-label`; `D3.show` draws a die where each `.bx` is. Call it last in the drawing function, because with reduced motion the roll is done at once.
 - `test_dice3d.js` checks thousands of rolls (right side up, on the table, home again), `test_dice3d.py` the screens. The Yatzy sheet has smaller rows below 740 px of height, so that it fits an iPhone in Safari.
@@ -233,7 +234,7 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 
 1. Yatzy against the computer: Easy and Normal, 1 to 6 seats, a person or the computer in each: klart
 2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: klart
-3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: not started
+3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: klart
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: not started
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: not started
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: not started
