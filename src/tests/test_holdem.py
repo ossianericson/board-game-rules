@@ -60,6 +60,9 @@ with sync_playwright() as p:
         rig(['As Ah','Ks 7h','Qs 2h','2c 3c','4c 5c','6c 7c'],'3s 4h 8d 9c Jd',[1000]*6);pg.click('[data-a=c]');pg.wait_for_timeout(50);fits('plain six %d'%w);shot('plain%d'%w)
         rig(['As Ah','Ks 7h','Qs 2h','2c 3c','4c 5c','6c 7c'],'3s 4h 8d 9c Jd',[1000]*6);pg.click('[data-a=r]');fits('raise six %d'%w);shot('raise%d'%w)
         eq('own cards in view, raising %d'%w,pg.evaluate("()=>{let v=document.getElementById('pb').getBoundingClientRect(),y=document.querySelector('.hqy .gc').getBoundingClientRect();return y.bottom<=v.bottom+1}"),True)
+    # a computer player with the button wins a big pot at showdown: name, cards and amount fit
+    for w,h in((390,760),(375,553),(320,568)):
+        pg.set_viewport_size({'width':w,'height':h});rig(['2c 7d','Js Jh','Ks Kh','As Ah','Qs Qh','Td Tc'],'3s 4h 8d 9c 3d',[12000]*6,D=3,sb=4,bb=5,hn=41,B=160,cur=12000,mr=11000,ch=[0,0,0,0,0,0],b=[12000]*6,tot=[12000]*6,lb=[12000]*6,la=[['a',12000]]*6,f=[0]*6,rz=4,ph='deal',t=-1);done();eq('dealer wins %d'%w,S()['w'][3],72000);fits('dealer wins %d'%w,h<600);shot('dealer%d'%w)
     pg.set_viewport_size({'width':390,'height':760})
     # whole games by random taps, with short waits
     pg.add_init_script("{let f=window.setTimeout;window.setTimeout=(g,m,...a)=>f(g,(m||0)/40,...a)}")
