@@ -1,8 +1,9 @@
 # Shared screen test for the card games on the card table (t8_table.js). See test_vandatta.py for how it is used
-import os,json,subprocess,time
+import os,json,socket,subprocess,time
 from playwright.sync_api import sync_playwright
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))
 U='file://'+os.path.join(ROOT,'Board game rules.html').replace(' ','%20')
+PORT=(lambda k:(k.bind(('127.0.0.1',0)),k.getsockname()[1],k.close())[1])(socket.socket())
 SVW=['Din tur','Du ','spelar','Lägg','Dra ','Passa','Välj','Giv ','giv','talong','vinner','Poäng','Totalt','kort','stick','Utspel','färg','Nästa','Vänta','trumf','bjud','å','ä','ö']
 ENW=['Your','You ','playing','Play ','Draw','Pass ','Choose','Deal','deal','stock','wins','Points','Total','cards','trick','suit','Next','Wait','bid']
 FIT="""()=>{let W=innerWidth,t=document.getElementById('ko'),o=[...document.querySelectorAll('#ko *,#pf *,#pm')].filter(e=>{let r=e.getBoundingClientRect();if(!r.width||e.closest('.ko-t'))return false;return r.right>W+1||r.left<-1||e.closest('#pf')&&r.bottom>innerHeight+1||e.tagName==='BUTTON'&&!e.closest('.ko-h')&&e.scrollWidth>e.clientWidth+1}).slice(0,3).map(e=>e.tagName+'.'+e.className+' '+e.textContent.slice(0,40));if(t.scrollHeight>t.clientHeight+1)o.push('scrolls '+t.scrollHeight+'>'+t.clientHeight);[...document.querySelectorAll('.ko-r>span')].forEach(e=>{if(e.getBoundingClientRect().width<27)o.push('narrow card '+e.getBoundingClientRect().width)});return o}"""
@@ -20,10 +21,10 @@ class Test:
     def open(s,l='sv'):s.pg.click('.%s .pti[data-play=%s]'%(l,s.id));s.pg.wait_for_timeout(60)
     def shot(s,n):s.pg.screenshot(path='/tmp/%s_%s.png'%(s.id,n))
     def fits(s,n):s.eq('fits '+n,s.pg.evaluate(FIT),[])
-    def start(s,**k):
+    def start(_t,**k):
         for a,i in k.items():
-            if s.pg.locator('[data-c=%s] [data-i="%d"]'%(a,i)).count():s.pg.click('[data-c=%s] [data-i="%d"]'%(a,i))
-        s.pg.click('#pgo');s.pg.wait_for_timeout(50)
+            if _t.pg.locator('[data-c=%s] [data-i="%d"]'%(a,i)).count():_t.pg.click('[data-c=%s] [data-i="%d"]'%(a,i))
+        _t.pg.click('#pgo');_t.pg.wait_for_timeout(50)
     def labels(s):return s.pg.evaluate("()=>[...document.querySelectorAll('#ko [aria-label]')].map(e=>e.getAttribute('aria-label'))")
     def ctx(s,b,w=390,h=760,**k):
         c=b.new_context(viewport={'width':w,'height':h},locale='sv-SE',has_touch=True,**k);pg=c.new_page();pg.on('pageerror',lambda e:s.err.append(str(e)));return pg
@@ -45,7 +46,7 @@ class Test:
             s.open();s.shot('setup');s.eq('setup title',pg.locator('.pc h3').inner_text(),s.sv);s.start();s.eq('saved at once',bool(S0:=s.S()),True)
             # hidden cards are not in the page
             if not s.o.get('open'):
-                nm=pg.evaluate("()=>{}");lab=set(s.labels());st=s.S();s.eq('hidden cards not in the page',[c for h in st['h'][1:] for c in h if s.cname(c) in lab],[])
+                lab=set(s.labels());st=s.S();s.eq('hidden cards not in the page',[c for h in st['h'][1:]+st.get('d',[])+[st.get('st') or []] for c in h if s.cname(c) in lab],[])
             if extra:extra(s)
             # a bad save must not lock the game
             pg.evaluate("i=>localStorage.setItem('play',JSON.stringify({[i]:{ver:1,h:[1]}}))",s.id);pg.reload();s.open();s.eq('bad save',pg.locator('#pgo').count(),1);pg.click('#px')
@@ -70,7 +71,7 @@ class Test:
                     if pg.evaluate('TAP()')=='end':break
                     pg.wait_for_timeout(5)
                 if pg.locator('.pc').count():continue
-                pg.evaluate("()=>{window.setTimeout=()=>0}");a=s.S();T=pg.locator('#pv').inner_text();pg.click('#px');s.eq('closed',pg.locator('#pv').is_visible(),False);b1=s.S();s.eq('kept when closed',b1,a)
+                pg.evaluate("()=>{window.setTimeout=()=>0}");pg.wait_for_timeout(120);a=s.S();T=pg.locator('#pv').inner_text();pg.click('#px');s.eq('closed',pg.locator('#pv').is_visible(),False);b1=s.S();s.eq('kept when closed',b1,a)
                 slow=s.ctx(b,reduced_motion='reduce');slow.goto(U);slow.evaluate("([i,x])=>localStorage.setItem('play',JSON.stringify({[i]:x}))",[s.id,a]);slow.reload();old,s.pg=s.pg,slow;s.open();s.eq('same game after reload',slow.evaluate("i=>JSON.parse(localStorage.getItem('play'))[i]",s.id),a);sv=slow.locator('#pv').inner_text();slow.click('#px')
                 slow.locator('[for=en]').click();s.open('en');en=slow.locator('#pv').inner_text();s.eq('English has no Swedish',[w for w in SVW if w in en.replace(s.sv,'').replace('Du','Du')],[]);s.shot('en%d'%i);s.eq('Swedish has no English',[w for w in ENW if w in sv.replace(s.en,'')],[]);slow.click('#px');slow.locator('[for=sv]').click();s.open();s.eq('back to Swedish',slow.locator('#pv').inner_text()[:60],sv[:60]);slow.context.close();s.pg=old;pg.reload()
             # phones
@@ -80,9 +81,9 @@ class Test:
                     pg.evaluate("()=>localStorage.removeItem('play')");pg.reload();s.open();s.start(**k);s.fits('%d %d'%(w,i));s.shot('w%d_%d'%(w,i));s.eq('hand in view %d %d'%(w,i),pg.evaluate("()=>[...document.querySelectorAll('.ko-h .gc')].every(e=>e.getBoundingClientRect().bottom<=document.getElementById('pf').getBoundingClientRect().top+1)"),True);pg.click('#px')
                 pg.context.close()
             # offline: the server is stopped, then the page is loaded again and a game is played
-            srv=subprocess.Popen(['python3','-m','http.server','8124','--bind','127.0.0.1','-d',ROOT],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
+            srv=subprocess.Popen(['python3','-m','http.server',str(PORT),'--bind','127.0.0.1','-d',ROOT],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
             try:
-                s.pg=pg=s.ctx(b,reduced_motion='reduce');pg.add_init_script("{let f=window.setTimeout;window.setTimeout=(g,m,...a)=>f(g,(m||0)/60,...a)};("+DRIVE+")()");pg.goto('http://127.0.0.1:8124/');pg.evaluate("navigator.serviceWorker.ready.then(()=>1)");pg.wait_for_timeout(500);srv.terminate();srv.wait();pg.reload();s.open();s.start(**sets[0]);n=0
+                s.pg=pg=s.ctx(b,reduced_motion='reduce');pg.add_init_script("{let f=window.setTimeout;window.setTimeout=(g,m,...a)=>f(g,(m||0)/60,...a)};("+DRIVE+")()");pg.goto('http://127.0.0.1:%d/'%PORT);pg.evaluate("navigator.serviceWorker.ready.then(()=>1)");pg.wait_for_timeout(500);srv.terminate();srv.wait();pg.reload();s.open();s.start(**sets[0]);n=0
                 for _ in range(30):pg.evaluate('TAP()');pg.wait_for_timeout(5)
                 s.eq('offline',pg.locator('#ko').count(),1)
             finally:srv.poll() is None and srv.terminate()

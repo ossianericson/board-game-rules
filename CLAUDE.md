@@ -98,7 +98,7 @@ CSS prefix `ko-`, ids `ko`, `ko-o` (others), `ko-m` (middle), `ko-y` (own line),
 Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Klart" means published with all tests passing.
 
 1. Vändåtta (`vandatta`): klart
-2. Uno
+2. Uno (`uno`): klart
 3. Vändtia
 4. Finns i sjön
 5. Whist, with the trick engine that the next games use
@@ -116,6 +116,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 ### Notes per game
 
 - **Vändåtta:** rules as on pagat.com. Ossian's page says "lappen" with one card left, so that is what counts here. Chosen by Claude: "lappen" is a button to tap before the card is played, the used cards are shuffled when the stock is empty, the deal ends without a winner if nobody can play or draw, 1, 3 or 5 deals, and a card may be drawn even if one can be played (as on pagat.com). Easy forgets "lappen" now and then.
+- **Uno:** 108 cards, the older official rules on Ossian's page, checked against Wikipedia. Cards are our own design (CSS `un…`): orange, blue, green and purple, each with its own shape. Never copy Mattel's cards or logo. Chosen by Claude: "Uno" is a button to tap before the card is played, forgetting it is always noticed, going out on a wild +4 cannot be challenged, one round, 200 or 500 points, house rules as one choice (stack +2 on +2, or draw until it fits). Not built: 7-0, jump-in. Easy sometimes plays a +4 that is not allowed.
 
 ## Score sheets with their own screen
 

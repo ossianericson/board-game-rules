@@ -5,7 +5,7 @@ opt(x)                    choices -> what SP[id].start wants
 seat(v,i)                 small text beside the name, usually points
 did(v,i)                  what the player last did
 mid(v)                    the middle of the table
-hand(v)                   the cards in hand, in order. ok(v): those that can be tapped now, or null for no shading
+hand(v)                   the cards in hand, in order (handh(v): own HTML instead, or null). ok(v): those that can be tapped now, or null for no shading
 tap(c,v), foot(v), msg(v) a tapped card, the buttons, the line at the top
 end(v)                    {t: title, rows: [[seat, text, points this deal, total]], s: text below}. After a deal and after the game
 wait(v)                   pause before the next move of the table or a computer player, in ms
@@ -21,7 +21,7 @@ T.face=function(c){return o.face?o.face(c):kf(c%54)};T.cname=function(c){return 
 T.red=function(c){return !o.face&&crd(c%54)};
 T.card=function(c,k,st){return c<0?T.back(k):'<i class="gc'+(T.red(c)?' rd':'')+' '+(o.cls?o.cls(c):'')+' '+(k||'')+'" role="img" aria-label="'+T.cname(c)+'"'+(st?' style="'+st+'"':'')+'>'+T.face(c)+'</i>'};
 T.back=function(k){return '<i class="gc dn '+(k||'')+'" role="img" aria-label="'+X('face down','nedvänt')+'"></i>'};
-T.mini=function(a){return a.map(function(c){return '<span class="ko-m'+(T.red(c)?' rd':'')+'">'+(o.minic?o.minic(c):RKX(c)+SU[csu(c%54)]+'\uFE0E')+'</span>'}).join(' ')};
+T.mini=function(a){return a.map(function(c){return '<span class="ko-m'+(T.red(c)?' rd':'')+(o.minik?' '+o.minik(c):'')+'">'+(o.minic?o.minic(c):RKX(c)+SU[csu(c%54)]+'\uFE0E')+'</span>'}).join(' ')};
 function RKX(c){var r=c%54%13;return L()&&r===10?'Kn':L()&&r===11?'D':RK[r]}T.rank=RKX;
 T.suit=function(x){return '<span class="ko-m'+(x===1||x===2?' rd':'')+'">'+SU[x]+'\uFE0E</span>'};
 T.suitn=function(x){return X(['spades','hearts','diamonds','clubs'][x],['spader','hjärter','ruter','klöver'][x])};
@@ -34,7 +34,7 @@ T.draw=draw;
 function store(){psave(s.ph==='slut'?null:s)}
 function put(k,h){if(old[k]===h)return;old[k]=h;var e=pq('#ko-'+k);if(e)e.innerHTML=h}
 /* rows of cards. Never more than fit under a finger */
-function hand(v){var a=o.hand?o.hand(v):KO.sort(v.h[0]),ok=v.ph==='spel'&&v.t===0&&o.ok?o.ok(v):null,n=a.length,mx=o.per||8,r=n<=mx?1:n<=mx*2+2?2:3,q=Math.ceil(n/r),h='',i;
+function hand(v){var z=o.handh?o.handh(v):null;if(z!=null)return z;var a=o.hand?o.hand(v):KO.sort(v.h[0]),ok=v.ph==='spel'&&v.t===0&&o.ok?o.ok(v):null,n=a.length,mx=o.per||8,r=n<=mx?1:n<=mx*2+2?2:3,q=Math.ceil(n/r),h='',i;
 for(i=0;i<n;i+=q)h+='<div class="ko-r">'+a.slice(i,i+q).map(function(c){var k=T.sel.indexOf(c);return '<span><button type="button" class="gc'+(T.red(c)?' rd':'')+' '+(o.cls?o.cls(c):'')+(k>-1?' va':'')+(ok&&ok.indexOf(c)<0&&k<0?' ej':'')+(o.mark?' '+o.mark(v,c):'')+'" data-k="'+c+'" aria-label="'+T.cname(c)+'" aria-pressed="'+(k>-1)+'">'+T.face(c)+(k>-1&&o.order&&T.sel.length>1?'<u>'+(k+1)+'</u>':'')+'</button></span>'}).join('')+'</div>';
 return '<div class="ko-h r'+r+'">'+h+'</div>'}
 function seats(v){var h='',i;for(i=1;i<v.n;i++)h+='<div class="ko-p'+(v.t===i&&v.ph==='spel'?' cu':'')+(o.dim&&o.dim(v,i)?' ej':'')+'"><p class="ko-n"><b>'+T.nm(i)+'</b><span>'+(o.seat?o.seat(v,i):'')+'</span></p><p class="ko-d">'+(o.count===false?'':'<span class="ko-c" aria-label="'+v.h[i].length+X(' cards',' kort')+'"><i></i>'+v.h[i].length+'</span>')+'<span>'+(o.did(v,i)||'')+'</span></p>'+(o.under?o.under(v,i):'')+'</div>';return h}
