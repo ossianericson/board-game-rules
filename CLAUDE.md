@@ -56,19 +56,20 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 
 Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order.py` checks it.
 
-1. "Play here / Spela här": tiles in three groups, Small games, Solitaire / Patiens and Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone: Harpan and FreeCell.
-2. The rules, by `@@ Category` in `rules.txt`: Small games, Casino games, Board games, Card games. Swedish names are in `CAT` in `build.py`.
+1. "Play here / Spela här", open: tiles for every game that can be played, in four groups: Small games, Solitaire / Patiens, Card games / Kortspel, Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone: Harpan and FreeCell.
+2. "Rules / Regler", last, folded from the start: Board games, Card games, Small games, Casino games (`KO` in `build.py`; the order in `rules.txt` does not matter). Board games come first because they cannot be played in the app. Swedish names are in `CAT` in `build.py`.
 
-- **Card games for several players get no tile.** Their rules are under Card games / Kortspel, with the button "Play here in the app / Spela här i appen" at the top (`CARDS` in `picker.py`). This holds for every new card game, also when the others are computer players. A card game that can be played must therefore have a rules page.
-- Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the card games.
+- **A card game that can be played goes in three places:** a tile in `PLAY`, its rules page, and `CARDS` in `picker.py`, which gives the button "Play here in the app / Spela här i appen" in the rules.
+- Searching unfolds the groups with a hit. When the search is cleared they go back to how they were.
+- Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the rules of the card games, but not among the tiles.
 - A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
 - Do not move rules into "Play here": that part is hidden without JavaScript.
 
 ## Playable games
 
-Requirements from Ossian: no server, no hidden hands between people on the same phone, saved games, and everything easy to find: under "Play here / Spela här" at the top of the front page, or for card games by the button in their rules.
+Requirements from Ossian: no server, no hidden hands between people on the same phone, saved games, and everything easy to find: under "Play here / Spela här" at the top of the front page.
 
-Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in the right group of `PLAY`, or for a card game in `CARDS`, in `picker.py`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
+Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in the right group of `PLAY` in `picker.py`, and for a card game also in `CARDS`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
@@ -90,7 +91,7 @@ One person (seat 0) against computer players, partners included. Levels Easy and
 
 1. `t7_<game>.js`: `SP.<id>` with `start, legal, play, view, cpu, cards`. `play` refuses illegal moves and changes nothing then. The state is saved as it is, so raise `ver` when its fields change; an older save is then dropped.
 2. `t8_<game>.js`: `kbord('<id>', make)`. The screen draws only from `view(s,0)`, and the computer moves only from `view(s,seat)`, so neither can use a hidden card. Text on both languages with `X(en,sv)`.
-3. In `picker.py`: the files in `JS` and a line in `CARDS`, which gives the button in the rules. No tile. The tests go in `test.sh`.
+3. In `picker.py`: the files in `JS` and a line in `CARDS`, which gives the button in the rules, and a tile in `PLAY`. The tests go in `test.sh`.
 4. `test_<game>.js` with `games` (whole games, odd moves refused, no lost cards, swapped hidden cards give the same move) and `strength` (Normal beats Easy). `test_<game>.py` with `Test(...).run(extra)`, which plays with random taps, closes and resumes, changes language, checks four phone sizes and plays offline.
 
 CSS prefix `ko-`, ids `ko`, `ko-o` (others), `ko-m` (middle), `ko-y` (own line), `ko-h` (hand), `ko-f` (buttons). Each part is only redrawn when it changes. A tap on the middle of the table hurries the computer players. A dark card cannot be played now; tapping it says why.
@@ -151,6 +152,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Traps
 
+- Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
 - Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `KNM`, `KLV`, `kchips`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.

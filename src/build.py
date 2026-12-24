@@ -41,6 +41,8 @@ for l in open('rules.txt',encoding='utf8'):
         g=dict(zip(('t','y','c','m','u'),l[2:].split('|')));g['s']=[];g['k']=cat;games.append(g)
     elif l.startswith('## '): g['s'].append((l[3:],[]))
     else: g['s'][-1][1].append(l)
+# order of the rules on the front page
+KO=['Board games','Card games','Small games','Casino games'];games.sort(key=lambda g:KO.index(g['k']))
 X={};cur=None
 for l in open('exp.txt',encoding='utf8'):
     l=l.rstrip()
@@ -108,13 +110,13 @@ def render():
         ss=SR[g['t']] if SV else g['s'];m=SM[g['t']] if SV else g['m'];nm=NAME.get(g['t'],g['t']) if SV else g['t']
         secs=''.join(f'<details class="s"{" open" if k==0 else ""}><summary>{inl(t)}</summary><div class="b">{body(b)}</div></details>' for k,(t,b) in enumerate(ss))
         link=f'<p class="src"><a href="{g["u"]}">{T("Longer rules online","Längre regler på nätet (oftast engelska)")}</a></p>' if g['u'] else ''
-        if gi==0 or games[gi-1]['k']!=g['k']: H.append(('</details>' if gi else '')+f'<details class="cat" open><summary><h2>{CAT[g["k"]] if SV else g["k"]}</h2><span>{sum(x["k"]==g["k"] for x in games)}</span></summary>')
+        if gi==0 or games[gi-1]['k']!=g['k']: H.append(('</details>' if gi else '')+f'<details class="cat"><summary><h3>{CAT[g["k"]] if SV else g["k"]}</h3><span>{sum(x["k"]==g["k"] for x in games)}</span></summary>')
         y=T('classic','klassiker') if g['y']=='classic' else g['y']
         H.append(f'<details class="g" data-n="{html.escape(g["t"])}" style="--c:{g["c"]}"><summary><span class="t">{inl(nm)}</span><span class="y">{y}</span></summary><div class="in"><p class="m">{inl(m)}</p>{pbt(g["t"])}{wbox(g["t"])}{exps(gi,g)}{secs}{link}</div></details>')
-    return wbox('',' top')+pcat()+''.join(H)+'</details>'
+    return wbox('',' top')+pcat()+f'<div class="rl"><h2>{T("Rules","Regler")}</h2><p class="lead">{T("Tap a game, tick the expansions or variants you use, then open a section.","Tryck på ett spel, bocka i de expansioner eller varianter ni använder och öppna sedan ett avsnitt.")}</p>'+''.join(H)+'</details></div>'
 EN=render();SV=True;SVH=render();SV=False
 css=''.join(c+',' for c in XC)[:-1]+'{display:block}.x.f{display:block}'
-css='''.cat{margin-bottom:22px}.cat>summary{display:flex;align-items:baseline;gap:10px;min-height:44px;padding:8px 2px;color:var(--ink)}.cat>summary span{color:var(--mut);font-size:15px}.cat>summary:after{content:"+";margin-left:auto;font-size:24px;line-height:1;color:var(--mut)}.cat[open]>summary:after{content:"\\2212"}h2{font:700 24px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;margin:0}
+css='''.cat{margin-bottom:22px}.cat>summary{display:flex;align-items:baseline;gap:10px;min-height:44px;padding:8px 2px;color:var(--ink)}.cat>summary span{color:var(--mut);font-size:15px}.cat>summary:after{content:"+";margin-left:auto;font-size:24px;line-height:1;color:var(--mut)}.cat[open]>summary:after{content:"\\2212"}h2,.rl h3{font:700 24px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;margin:0}.rl{margin-top:30px}.rl .lead{margin:4px 0 8px;font-size:16px}.rl .cat{margin:0;border-top:1px solid var(--ln)}.rl .cat>summary{min-height:54px;align-items:center}.rl .cat>summary h3{font-size:21px}.rl .cat[open]{padding-bottom:16px}.rl .cat:last-child{border-bottom:1px solid var(--ln)}
 .x{display:none}
 .cb{position:absolute;opacity:0;width:1px;height:1px}
 .chip{display:inline-flex;align-items:center;min-height:44px;margin:0 8px 8px 0;padding:6px 13px;border:1px solid var(--mut);border-radius:4px;font-size:15px;line-height:1.25;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -133,7 +135,7 @@ css='''.cat{margin-bottom:22px}.cat>summary{display:flex;align-items:baseline;ga
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 -apple-system,"Segoe UI",Roboto,sans-serif;padding:calc(20px + env(safe-area-inset-top)) 14px 48px}
 main{max-width:680px;margin:auto}
-h1{font:700 30px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;margin:0 0 4px}
+h1{font:700 30px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif;margin:0 0 12px}
 .lead{margin:0 0 18px;color:var(--mut)}
 summary{cursor:pointer;list-style:none;-webkit-tap-highlight-color:transparent}
 summary::-webkit-details-marker{display:none}
@@ -180,19 +182,20 @@ A('.g',m).forEach(function(g){var nm=v&&g.querySelector('.t').textContent.toLowe
 A('.s',g).forEach(function(s){var h=!v||nm||s.textContent.toLowerCase().indexOf(v)>-1,x=s.classList.contains('x'),p=s.previousElementSibling;s.classList.toggle('f',!!v&&!nm&&h);s.hidden=!h;s.open=v&&!nm?h:!x&&!!p&&(p.className==='gap'||p.classList.contains('x')||p.className==='m'||p.classList.contains('w')||p.classList.contains('pbt'));if(h)hit=true});
 g.hidden=!hit;g.open=!!(v.length>1&&hit);if(hit)any=true});
 A('.pti',m).forEach(function(b){b.hidden=!!v&&(b.textContent+' '+b.getAttribute('data-w')).toLowerCase().indexOf(v)<0;if(!b.hidden)any=true});A('.pgg,.pcat',m).forEach(function(c){c.hidden=!c.querySelector('.pti:not([hidden])')});
-A('.cat:not(.pcat)',m).forEach(function(c){c.hidden=!c.querySelector('.g:not([hidden])');if(v)c.open=true});m.querySelector('.none').hidden=any}
+/* groups open while searching and go back to how they were afterwards */
+var D=A('.cat',m);if(v&&!m.was)m.was=D.map(function(c){return c.open});D.forEach(function(c,i){if(!c.classList.contains('pcat'))c.hidden=!c.querySelector('.g:not([hidden])');if(v)c.open=true;else if(m.was)c.open=m.was[i]});if(!v)m.was=null;m.querySelector('.rl').hidden=D.slice(1).every(function(c){return c.hidden});m.querySelector('.none').hidden=any}
 M.forEach(function(m){var q=m.querySelector('input[type=search]');q.addEventListener('input',function(){find(m,q.value)})});
 function title(){var s=R.sv.checked;H.lang=s?'sv':'en';d.title=s?'Spelregler':'Game rules'}
 function sw(){var n=R.sv.checked?1:0,a=M[1-n],b=M[n],qa=a.querySelector('input[type=search]'),qb=b.querySelector('input[type=search]');
-if(qa.value||qb.value){qa.value=qb.value='';find(a,'');find(b,'')}else{var y=A('details',b);A('details',a).forEach(function(x,i){y[i].open=x.open})}
+if(qa.value||qb.value){qa.value=qb.value='';find(a,'');find(b,'')}var y=A('details',b);A('details',a).forEach(function(x,i){y[i].open=x.open});
 put('lang',n?'sv':'en');title()}
 var l=get('lang')||(/^sv/i.test(navigator.language||'')?'sv':'en');R[l==='sv'?'sv':'en'].checked=true;title();R.en.addEventListener('change',sw);R.sv.addEventListener('change',sw);
 var S={};try{S=JSON.parse(get('exp')||'{}')||{}}catch(e){}
 var C=A('.cb');C.forEach(function(c){var k=c.getAttribute('data-k');c.checked=!!S[k];c.addEventListener('change',function(){S[k]=c.checked;C.forEach(function(o){if(o.getAttribute('data-k')===k)o.checked=c.checked});put('exp',JSON.stringify(S))})})})();'''
 pjs=picker.JS.replace('/*DATA*/',picker.data(games)).replace('</','<\\/')
-def page(l,h,lead,ph,none,foot,B): return f'<main class="{l}" lang="{l}"><h1>{h}</h1><p class="lead">{lead}</p><input type="search" placeholder="{ph}" aria-label="{ph}"><p class="none" hidden>{none}</p>{B}<footer>{foot}</footer></main>'
-E=page('en','Game rules','Tap a game, tick the expansions or variants you use, then open a section.','Search all rules','No rules match. Try a shorter word.','Condensed rules in plain words. For card texts, scenarios and rare cases, the rulebook in the box decides. Card games have many house rules, so agree on yours first. Expansions marked “overview” list what changes, not every rule.',EN)
-V=page('sv','Spelregler','Tryck på ett spel, bocka i de expansioner eller varianter ni använder och öppna sedan ett avsnitt.','Sök i alla regler','Inga regler matchar. Prova ett kortare ord.','Kortfattade regler med enkla ord. Namn på kort, rutor och roller står ofta på engelska, som i de engelska utgåvorna. För korttexter, scenarier och ovanliga fall gäller regelboken i lådan. Kortspel har många husregler, så kom överens om era först. Expansioner märkta ”översikt” visar vad som ändras, inte alla regler.',SVH)
+def page(l,h,ph,none,foot,B): return f'<main class="{l}" lang="{l}"><h1>{h}</h1><input type="search" placeholder="{ph}" aria-label="{ph}"><p class="none" hidden>{none}</p>{B}<footer>{foot}</footer></main>'
+E=page('en','Game rules','Search games and rules','No rules match. Try a shorter word.','Condensed rules in plain words. For card texts, scenarios and rare cases, the rulebook in the box decides. Card games have many house rules, so agree on yours first. Expansions marked “overview” list what changes, not every rule.',EN)
+V=page('sv','Spelregler','Sök spel och regler','Inga regler matchar. Prova ett kortare ord.','Kortfattade regler med enkla ord. Namn på kort, rutor och roller står ofta på engelska, som i de engelska utgåvorna. För korttexter, scenarier och ovanliga fall gäller regelboken i lådan. Kortspel har många husregler, så kom överens om era först. Expansioner märkta ”översikt” visar vad som ändras, inte alla regler.',SVH)
 DOC=f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Game rules</title><style>{css}</style></head><body><input class="lr" type="radio" name="lang" id="en" checked><input class="lr" type="radio" name="lang" id="sv"><div class="lang"><label for="en" lang="en">English</label><label for="sv" lang="sv">Svenska</label></div>{E}{V}<script>{js}
 {pjs}</script></body></html>'''
 print(len(games),sum(len(g['s']) for g in games))

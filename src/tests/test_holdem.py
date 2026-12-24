@@ -1,5 +1,5 @@
 import os,random
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 random.seed(11)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 C=lambda t:['shdc'.index(x[1])*13+'A23456789TJQK'.index(x[0]) for x in t.split()]

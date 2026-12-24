@@ -1,6 +1,6 @@
 # Score sheet for canasta: pairs and single players, red threes, first meld, wrong entries, undo, change, delete, old saves
 import os
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=0
 def eq(n,a,b):

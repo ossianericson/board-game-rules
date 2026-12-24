@@ -189,7 +189,7 @@ CSS+='''[data-q]{overflow-wrap:anywhere}.brs{grid-template-columns:repeat(5,1fr)
 #pk .car{grid-template-columns:22px 1fr}.car .cal{display:flex;gap:10px;align-items:baseline}.car .cal span{flex:1}.car .cal small{display:inline}#pk .can{margin-top:14px}.fwt small{display:block;font-size:14px;color:var(--mut)}
 '''
 CSS+=open('play.css',encoding='utf8').read()
-# Card games for several players that can be played in the app. They have no tile: their rules, under Card games, have the button "Play here in the app". Name in rules.txt: id
+# Card games for several players that can be played in the app. Each has a tile in PLAY too. Their rules, under Card games, have the button "Play here in the app". Name in rules.txt: id
 CARDS={'Bismarck':'bismarck','Bridge':'bridge','Canasta':'canasta','Chicago':'chicago','Find pairs':'pairs','Finns i sjön':'sjon','Fyrmanswhist':'fyrman','Gin rummy':'gin','Golf':'golf','Hearts':'hearts','Kasino':'kasino','Plump':'plump','Skitgubbe':'skitgubbe','Uno':'uno','Vändtia':'vandtia','Vändåtta':'vandatta','Whist':'whist'}
 # Tiles under "Play here", in groups, A-Z by the Swedish name. Tile: id, color, name en, name sv, players en, players sv, extra search words
 PLAY=[
@@ -204,6 +204,25 @@ PLAY=[
 ('Solitaire','Patiens',[
     ('freecell', '#275f80', 'FreeCell', 'FreeCell', '1 player, all cards open', '1 spelare, öppna kort', 'solitaire patiens kort cards'),
     ('klondike', '#1d6a4f', 'Klondike', 'Harpan', '1 player', '1 spelare', 'solitaire patiens kort cards'),
+]),
+('Card games','Kortspel',[
+    ('bismarck', '#4f5b2a', 'Bismarck', 'Bismarck', 'vs 2 computers', 'mot 2 datorspelare', 'cards kort kortspel'),
+    ('bridge', '#1f4e79', 'Bridge', 'Bridge', 'in pairs, vs computers', 'i par, med datorn', 'stick tricks cards kort kortspel'),
+    ('canasta', '#7a3b69', 'Canasta', 'Canasta', 'vs 1, or in pairs', 'mot 1, eller i par', 'rummy cards kort kortspel'),
+    ('chicago', '#2f5d8a', 'Chicago', 'Chicago', 'vs 1–3 computers', 'mot 1–3 datorspelare', 'poker stick tricks cards kort kortspel'),
+    ('sjon', '#1f7a8c', 'Finns i sjön', 'Finns i sjön', 'vs 1–4 computers', 'mot 1–4 datorspelare', 'go fish fyrtal cards kort kortspel'),
+    ('fyrman', '#2f5d62', 'Fyrmanswhist', 'Fyrmanswhist', 'in pairs, vs computers', 'i par, med datorn', 'stick tricks cards kort kortspel'),
+    ('gin', '#2e6b3e', 'Gin rummy', 'Gin rummy', 'vs the computer', 'mot datorn', 'oklahoma cards kort kortspel'),
+    ('golf', '#1f6f73', 'Golf', 'Golf', '1–4 players', '1–4 spelare', 'cards kort kortspel'),
+    ('hearts', '#a3263a', 'Hearts', 'Hearts', 'vs 2–3 computers', 'mot 2–3 datorspelare', 'hjärter stick tricks cards kort kortspel'),
+    ('pairs', '#61468a', 'Find pairs', 'Hitta par', '1–4 players', '1–4 spelare', 'memory minne cards kort kortspel'),
+    ('kasino', '#94601a', 'Kasino', 'Kasino', 'vs 1–3 computers', 'mot 1–3 datorspelare', 'cassino tabbe cards kort kortspel'),
+    ('plump', '#5b4a9c', 'Plump', 'Plump', 'vs 2–4 computers', 'mot 2–4 datorspelare', 'stick tricks cards kort kortspel'),
+    ('skitgubbe', '#6b4f2a', 'Skitgubbe', 'Skitgubbe', 'vs 1–3 computers', 'mot 1–3 datorspelare', 'cards kort kortspel'),
+    ('uno', '#b3202c', 'Uno', 'Uno', 'vs 1–5 computers', 'mot 1–5 datorspelare', 'cards kort kortspel'),
+    ('vandtia', '#8c2f39', 'Vändtia', 'Vändtia', 'vs 1–3 computers', 'mot 1–3 datorspelare', 'shithead cards kort kortspel'),
+    ('vandatta', '#b3541e', 'Vändåtta', 'Vändåtta', 'vs 1–4 computers', 'mot 1–4 datorspelare', 'crazy eights cards kort kortspel'),
+    ('whist', '#3d5a80', 'Whist', 'Whist', 'in pairs, vs computers', 'i par, med datorn', 'stick tricks cards kort kortspel'),
 ]),
 ('Casino games','Casinospel',[
     ('blackjack', '#1e5945', 'Blackjack', 'Blackjack', '1–4 against the dealer', '1–4 mot banken', '21 tjugoett cards kort kortspel chips marker casino kasino'),

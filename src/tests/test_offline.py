@@ -1,6 +1,6 @@
 import os
 import subprocess,time
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 s=subprocess.Popen(['python3','-m','http.server','8123','--bind','127.0.0.1','-d',os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
 try:
     with sync_playwright() as p:

@@ -1,5 +1,5 @@
 import os
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 with sync_playwright() as p:
     b=p.chromium.launch();c=b.new_context(viewport={'width':390,'height':844},locale='sv-SE');pg=c.new_page();err=[];pg.on('pageerror',lambda e:err.append(str(e)));pg.clock.install();pg.goto(U)

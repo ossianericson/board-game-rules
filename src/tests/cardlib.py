@@ -1,6 +1,6 @@
 # Shared screen test for the card games on the card table (t8_table.js). See test_vandatta.py for how it is used
 import os,json,socket,subprocess,time
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))
 U='file://'+os.path.join(ROOT,'Board game rules.html').replace(' ','%20')
 PORT=(lambda k:(k.bind(('127.0.0.1',0)),k.getsockname()[1],k.close())[1])(socket.socket())

@@ -1,11 +1,12 @@
 import os
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 with sync_playwright() as p:
     b=p.chromium.launch()
     c=b.new_context(viewport={'width':390,'height':844},java_script_enabled=False);pg=c.new_page();pg.goto(U)
     print('noJS en',pg.locator('main.en').is_visible(),pg.locator('main.sv').is_visible())
     pg.locator('[for=sv]').click();print('noJS sv',pg.locator('main.en').is_visible(),pg.locator('main.sv').is_visible());pg.screenshot(path='/tmp/s0.png')
+    for c in pg.locator('main.sv .rl .cat>summary').all():c.click()
     for i,(nm,x,secs) in enumerate([('Agricola','Farmers of the Moor',['Stora förbättringar','Poäng']),('Puerto Rico','Nya byggnader',['Violetta byggnader','Roller']),('Vändtia','7 är genomskinlig',['Din tur','Specialkort'])]):
         g=pg.locator('.sv .g',has=pg.locator('.t',has_text=nm)).first;g.locator('> summary').click();g.locator('.chip',has_text=x).first.click();g.locator('.x:visible > summary').first.click()
         for s in secs:g.locator('.s:not(.x) > summary').get_by_text(s,exact=True).first.click()

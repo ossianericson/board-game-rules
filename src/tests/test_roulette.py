@@ -1,5 +1,5 @@
 import os,random
-from playwright.sync_api import sync_playwright
+from pw import sync_playwright
 random.seed(5)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 def ck(n,a,b=True):print(n,'ok' if a==b else ['FAIL',a,'want',b])
