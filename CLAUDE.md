@@ -94,6 +94,8 @@ One person (seat 0) against computer players, partners included. Levels Easy and
 
 CSS prefix `ko-`, ids `ko`, `ko-o` (others), `ko-m` (middle), `ko-y` (own line), `ko-h` (hand), `ko-f` (buttons). Each part is only redrawn when it changes. A tap on the middle of the table hurries the computer players. A dark card cannot be played now; tapping it says why.
 
+Sizes: every card size in the CSS is multiplied by `--k`. `fitk()` in `t8_table.js` lowers it after each redraw until nothing needs scrolling, and sets the class `ti` (tight). Write new sizes as `--cw:calc(var(--k,1)*...)`. An iPhone in Safari shows only about 390×664, so `test_small.py` plays every game at four sizes and looks for things that stick out or overlap. Add new games there.
+
 ### Kö: spelbara kortspel
 
 Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Klart" means published with all tests passing.

@@ -36,7 +36,7 @@ T.draw=draw;
 function store(){psave(s.ph==='slut'?null:s)}
 function put(k,h){if(old[k]===h)return;old[k]=h;var e=pq('#ko-'+k);if(e)e.innerHTML=h}
 /* rows of cards. Never more than fit under a finger */
-function hand(v){var z=o.handh?o.handh(v):null;if(z!=null)return z;var a=o.hand?o.hand(v):KO.sort(v.h[0]),ok=v.ph==='spel'&&v.t===0&&o.ok?o.ok(v):null,n=a.length,mx=o.per||8,r=n<=mx?1:n<=mx*2+2?2:n<31?3:4,q=Math.ceil(n/r),h='',i;
+function hand(v){var z=o.handh?o.handh(v):null;if(z!=null)return z;var a=o.hand?o.hand(v):KO.sort(v.h[0]),ok=v.ph==='spel'&&v.t===0&&o.ok?o.ok(v):null,n=a.length,mx=o.per||8,r=Math.max(n<=mx?1:n<=mx*2+2?2:n<31?3:4,Math.ceil(n/Math.floor((pv.clientWidth-18)/31))),q=Math.ceil(n/r),h='',i;
 for(i=0;i<n;i+=q)h+='<div class="ko-r">'+a.slice(i,i+q).map(function(c){var k=T.sel.indexOf(c);return '<span><button type="button" class="gc'+(T.red(c)?' rd':'')+' '+(o.cls?o.cls(c):'')+(k>-1?' va':'')+(ok&&ok.indexOf(c)<0&&k<0?' ej':'')+(o.mark?' '+o.mark(v,c):'')+'" data-k="'+c+'" aria-label="'+T.cname(c)+'" aria-pressed="'+(k>-1)+'">'+T.face(c)+(k>-1&&o.order&&T.sel.length>1?'<u>'+(k+1)+'</u>':'')+'</button></span>'}).join('')+'</div>';
 return '<div class="ko-h r'+r+'">'+h+'</div>'}
 function seats(v){var h='',i;for(i=1;i<v.n;i++)h+='<div class="ko-p'+(v.t===i&&v.ph==='spel'?' cu':'')+(o.dim&&o.dim(v,i)?' ej':'')+'"><p class="ko-n"><b>'+T.nm(i)+'</b><span>'+(o.seat?o.seat(v,i):'')+'</span></p><p class="ko-d">'+(o.count===false?'':'<span class="ko-c" aria-label="'+v.h[i].length+X(' cards',' kort')+'"><i></i>'+v.h[i].length+'</span>')+'<span>'+(o.did(v,i)||'')+'</span></p>'+(o.under?o.under(v,i):'')+'</div>';return h}
@@ -45,18 +45,20 @@ function draw(){if(!pq('#ko')){old={};pq('#pb').innerHTML='<div id="ko" class="k
 vw=G.view(s,0);var v=vw,over=v.ph!=='spel';pq('#ko').className='k-'+id+' n'+(v.n-1)+(over?' over':'')+(o.nofoot?' nf':'');put('o',seats(v));put('m',over?table(v):o.mid(v));
 put('y','<span class="ko-me'+(v.t===0&&!over?' cu':'')+'"><b>'+T.nm(0)+'</b> '+(o.seat?o.seat(v,0):'')+'</span><span>'+(o.mine?o.mine(v):o.did(v,0)||'')+'</span>');put('h',over?'':hand(v));
 put('f',v.ph==='klar'?T.btn('ny',o.nextt?o.nextt():X('Next deal','Nästa giv'),function(){T.act(['ny'])},'go'):over?T.btn('slut',X('Play again','Spela igen'),again,'go'):v.t===0?o.foot(v):o.idle?o.idle(v):'');
-msg(note||(over?'':o.msg(v)))}
+msg(note||(over?'':o.msg(v)));fitk(v,over)}
+/* shrink the cards until everything fits. The size is kept during a deal, so that the table does not jump */
+var K=1,KG='';function fitk(v,over){var e=pq('#ko'),k,g=v.gv+(over?'e':'');if(g!==KG){KG=g;K=1}k=K;for(;;){e.style.setProperty('--k',k);e.classList.toggle('ti',k<.93);if(e.scrollHeight<=e.clientHeight+1||k<.52)break;k-=.06}K=k}
 function click(e){var b=e.target.closest('[data-b],[data-k]'),k;if(!b||!pq('#ko')||!pq('#ko').contains(b)&&!pq('#pf').contains(b)){/* a tap on the table hurries the computer players */if(!b&&e.target.closest&&e.target.closest('#ko')&&s&&s.ph==='spel'&&s.t!==0&&T.hurry)T.hurry();return}if(b.disabled)return;k=b.getAttribute('data-b');if(k){if(H[k])H[k]();return}if(s.ph!=='spel')return;if(s.t){T.no(X('Wait for your turn','Vänta på din tur'));return}note='';o.tap(+b.getAttribute('data-k'),vw,b)}
 function step(){var v,m;note='';if(s.t<0)m=['go'];else{v=G.view(s,s.t);m=G.cpu(v,s.lv,rnd)}if(!G.play(s,m,rnd)&&!G.play(s,G.legal(s)[0],rnd))return;store();go()}
 function go(){var k=++tk,done=false;draw();if(s.ph==='slut'){later(1500,function(){if(k===tk)finish()});return}if(s.ph!=='spel'||s.t===0)return;function f(){if(done||k!==tk)return;done=true;step()}T.hurry=f;later(o.wait?o.wait(vw):900,f)}
 function finish(){var e=o.end(vw),r=e.rank;if(!r)return;pend(e.win,'<ol class="ord">'+r.map(function(q){return '<li><b>'+q[0]+'</b><span>'+(typeof q[1]==='number'?T.nm(q[1]):q[1])+'</span><em>'+q[2]+'</em></li>'}).join('')+'</ol>'+(e.last?'<p>'+e.last+'</p>':''),'',again)}
 function again(){begin(s.o)}
-function begin(x){T.sel=[];T.x={};note='';seen='';s=G.start(o.opt(x),rnd);s.o=cp(x);store();go()}
+function begin(x){KG='';T.sel=[];T.x={};note='';seen='';s=G.start(o.opt(x),rnd);s.o=cp(x);store();go()}
 /* places 1, 2, 2, 4 from totals. low: lowest wins */
 T.rank_=function(t,low){return t.map(function(x,i){return[1+t.filter(function(y){return low?y<x:y>x}).length,i,x]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]})};
 T.winner=function(r){var w=r.filter(function(q){return q[0]===1}).map(function(q){return q[1]});return w.length>1?T.list(w.map(T.nm))+X(' share the win',' delar segern'):w[0]===0?X('You win!','Du vinner!'):T.nm(w[0])+X(' wins',' vinner')};
 /* trick games. The cards lie in front of the players: me at the bottom, then clockwise. A finished trick shows who takes it */
-var SEAT={2:[[50,68],[50,0]],3:[[50,62],[8,12],[92,12]],4:[[50,68],[10,34],[50,0],[90,34]],5:[[50,68],[8,48],[24,2],[76,2],[92,48]]};
+var SEAT={2:[[50,50],[50,0]],3:[[50,50],[8,6],[92,6]],4:[[50,50],[10,25],[50,0],[90,25]],5:[[50,50],[6,42],[20,0],[80,0],[94,42]]};
 T.trick=function(v,x){var n=v.n,w=v.tr.length===n&&n>1?KO.best_(v.tr,v.tp):-1,P=SEAT[n];return '<div class="ko-t t'+n+'">'+v.tr.map(function(c,k){var i=(v.ld+k)%n,p=P[i];return T.card(c,(k===w?'ko-w ':'')+(k===v.tr.length-1?T.once('k'+(v.gv||0)+'.'+v.pd.length+'.'+c,'ny d'+(i===0?'d':p[0]<40?'l':p[0]>60?'r':'u')):''),'left:'+p[0]+'%;top:'+p[1]+'%;transform:translateX(-'+p[0]+'%);z-index:'+(k+1))}).join('')+(x||'')+'</div>'};
 /* cards shown in front of the players instead of a trick: a = card per seat, -1 for none */
 T.shown=function(v,a,k){return '<div class="ko-t t'+v.n+'">'+a.map(function(c,i){var p=SEAT[v.n][i];return c<0?'':T.card(c,i===k?'ko-w':'','left:'+p[0]+'%;top:'+p[1]+'%;transform:translateX(-'+p[0]+'%)')}).join('')+'</div>'};
@@ -65,7 +67,7 @@ T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('Yo
 T.trickwait=function(v){return v.t<0?1500:850};
 T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is playing …','spelar …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
 T.taken=function(k){return k+(k===1?X(' trick',' stick'):X(' tricks',' stick'))};
-o=make(T);PG[id]={n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){}}}
+o=make(T);PG[id]={n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
 /* common choices */
 function kchips(a,b){return[['n',['Computer players','Datorspelare'],(function(){var r=[];for(var i=a;i<=b;i++)r.push([i,''+i]);return r})(),Math.min(b,3)],KLV]}
 var KLV=['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Normal','Normal']]],0];

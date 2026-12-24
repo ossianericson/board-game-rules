@@ -6,4 +6,4 @@ node test_holdem.js || exit 1
 node test_bismarck.js || exit 1
 node test_bridge.js || exit 1
 for g in vandatta uno vandtia sjon whist hearts plump fyrman4 bismarck2 chicago kasino gin skitgubbe canasta bridge2; do node test_$g.js || exit 1; done
-for t in app order start score fyrman bismarck bridge timer dice solo blackjack roulette chinese kalaha holdem vandatta uno vandtia sjon whist hearts plump fyrman4 bismarck2 chicago kasino gin skitgubbe canasta bridge2 boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done
+for t in app order start score fyrman bismarck bridge timer dice solo blackjack roulette chinese kalaha holdem vandatta uno vandtia sjon whist hearts plump fyrman4 bismarck2 chicago kasino gin skitgubbe canasta bridge2 small boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done

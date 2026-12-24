@@ -78,14 +78,14 @@ class Test:
                 slow=s.ctx(b,reduced_motion='reduce');slow.goto(U);slow.evaluate("([i,x])=>localStorage.setItem('play',JSON.stringify({[i]:x}))",[s.id,a]);slow.reload();old,s.pg=s.pg,slow;s.open();s.eq('same game after reload',slow.evaluate("i=>JSON.parse(localStorage.getItem('play'))[i]",s.id),a);sv=slow.locator('#pv').inner_text();slow.click('#px')
                 slow.locator('[for=en]').click();s.open('en');en=slow.locator('#pv').inner_text();s.eq('English has no Swedish',[w for w in SVW if w in en.replace(s.sv,'').replace('Du','Du')],[]);s.shot('en%d'%i);s.eq('Swedish has no English',[w for w in ENW if w in sv.replace(s.en,'')],[]);slow.click('#px');slow.locator('[for=sv]').click();s.open();s.eq('back to Swedish',slow.locator('#pv').inner_text()[:60],sv[:60]);slow.context.close();s.pg=old;pg.reload()
             # phones
-            for w,h in((390,760),(375,553),(320,568),(430,840)):
+            for w,h in((390,760),(390,664),(375,553),(320,568),(430,840)):
                 s.pg=pg=s.ctx(b,w,h,reduced_motion='reduce');pg.add_init_script("("+DRIVE+")()");pg.goto(U)
                 for i,k in enumerate(s.o.get('big',sets[-1:])):
                     pg.evaluate("()=>localStorage.removeItem('play')");pg.reload();s.open();s.start(**k)
                     for _ in range(40):
                         if pg.locator('.ko-me.cu').count():break
                         pg.evaluate("()=>document.querySelector('#ko-m').click()");pg.wait_for_timeout(5)
-                    s.fits('%d %d'%(w,i));s.shot('w%d_%d'%(w,i));s.eq('hand in view %d %d'%(w,i),pg.evaluate("()=>[...document.querySelectorAll('.ko-h .gc')].every(e=>e.getBoundingClientRect().bottom<=document.getElementById('pf').getBoundingClientRect().top+1)"),True);pg.click('#px')
+                    s.fits('%dx%d %d'%(w,h,i));s.shot('w%dx%d_%d'%(w,h,i));s.eq('hand in view %dx%d %d'%(w,h,i),pg.evaluate("()=>[...document.querySelectorAll('.ko-h .gc')].every(e=>e.getBoundingClientRect().bottom<=document.getElementById('pf').getBoundingClientRect().top+1)"),True);pg.click('#px')
                 pg.context.close()
             # offline: the server is stopped, then the page is loaded again and a game is played
             srv=subprocess.Popen(['python3','-m','http.server',str(PORT),'--bind','127.0.0.1','-d',ROOT],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);time.sleep(1)
