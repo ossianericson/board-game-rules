@@ -112,7 +112,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 12. Gin rummy (`gin`): klart
 13. Skitgubbe (`skitgubbe`): klart
 14. Canasta (`canasta`): klart
-15. Bridge
+15. Bridge (`bridge`): klart
 
 ### Notes per game
 
@@ -132,6 +132,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Gin rummy:** checked against pagat.com, with its 10 for an undercut and 20 for gin. One deal or to 100. The app always lays out both hands and lays off in the best way (`lay`, `off`), compared in the test with trying every way. From pagat, not on Ossian's page: the winner of a deal deals next. Oklahoma is not built. Normal remembers which cards were taken from the pile.
 - **Skitgubbe:** checked against pagat.com. 2 to 4 players. Only single cards are played in part 2 (sequences are a variant on pagat). Chosen by Claude: the game is over as soon as only one player has cards, and cards left in hand after part 1 are not shown to the others (pagat shows them). Normal remembers every card that has been won or picked up in the open, so it is strong in part 2: seldom last against Easy.
 - **Canasta:** classic rules, checked against pagat.com. Pairs, or two players (15 cards, draw two, two canastas to go out). A card is 0-107, jokers are 52, 53, 106 and 107 (`c % 54`), so use `G.rk`, not `crk`. Chosen by Claude: the app picks the cards when the pile is taken, and enough groups for the first time; when the stock is empty a player may take the pile or end the deal (pagat forces some to take it); asking the partner before going out is not built. "Föreslå" marks what the Normal level would lay out. On the smallest phones a table full of groups scrolls a little.
+- **Bridge:** auction and play checked against pagat.com, points and zones with the functions of the score sheet (`brg...`). 1, 4 or 8 deals. Files `t7_bridge2.js`, `t8_bridge2.js`, `test_bridge2.*`. The bidding system is a simple natural one, chosen by Claude, and is written once, in `read()`: it says what each call promises. The computer only makes calls that are true for its hand (game and slam bids excepted), guesses the hidden hands so that they agree with the calls, and the screen shows the same promises in words. No artificial calls; double is always for penalty. `t` is who decides and `pl` the hand that plays, because declarer plays dummy. When Bo is declarer the person is dummy and can skip to the end.
 
 ## Score sheets with their own screen
 
@@ -171,6 +172,7 @@ Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved
 - Fyrmanswhist: the sources agree except on who leads in play. Swedish sources (kortspel.se, spelguru.com, kortspel.lyckans-talisman.se) say right of the red card, English Wikipedia says left of the dealer, which is offered as a variant. Assumed: 30–45 minutes, the shown card goes back to the hand, and the tips and common mistakes.
 - Bismarck: sources differ. Chosen as standard: 12 deals, forehand chooses after seeing the 4 open cards but not the hand (Wikibooks, Lyckans talisman, spelregler.org), goals 8-4-4 and 4-6-6, no duty to trump. Own trumps may be spades (Lyckans talisman; Wikibooks says no). Chosen by Claude because no source says: a tie is shared, and in Fixed order all three play one game before the next. About 60 minutes is an estimate.
 - Bridge: scores checked against law 77, Wikipedia and Swedish course material, zones against law 2 and Pagat. Chosen as standard: duplicate scoring and the zone order of numbered boards, as taught by Svenska Bridgeförbundet, with 4 deals. The older order (dealer's pair in deals 2 and 3) is a variant. Sources differ on when to open (12 high card points, or 13 with distribution); the text says about 12. Assumed: about 30 minutes, 6 points to answer, a tie is shared, the tips and common mistakes. "Never vulnerable" is a simplification by Claude.
+- The card games against the computer: what Claude has chosen or assumed is in "Notes per game" above. How strong Easy and Normal are for a person is not known; the tests only show that Normal beats Easy.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
