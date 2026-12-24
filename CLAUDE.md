@@ -154,22 +154,30 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Card lookup
 
-"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
+"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations), and Ark Nova, base game (235 cards). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
 
 - Two files with the same lines, `<game>_en.txt` and `<game>_sv.txt`. The build stops if lines, names, numbers in the texts, `{notes}` or empty fields differ. No text may contain `|`.
-- `# Name` as in `rules.txt`. `@hint text` is shown under the empty box.
+- `# Name` as in `rules.txt`. `@hint text` is shown under the empty box. `@none text` (optional) is what a card without tags says, instead of "no tags / inga märken".
 - `@type key|#color|name|cost text` (Swedish: `key|name|cost text`). `{}` in the cost text is the cost. The color needs to work with white text.
 - `@tag key|name|payment`: the payment is optional ("steel can pay") and is shown under the tags of numbered cards. `@set key|name` is the base game or expansion. `@note key|text` is a text that many cards share, written `{key}` in a card.
 - English card: `number|name|type|cost|tags|set|requirement|points|effect|easily missed`. Swedish card: `number|name|requirement|points|effect|easily missed`. Cost, tags and set are only in the English file, so they cannot differ. Tags are separated by spaces. Requirement, points, cost and easily missed may be empty. ` // ` starts a new line in a text.
 - Numbers: digits with letters before or one after, such as `001`, `P01`, `C01`. `-` means no number, found by name only. The same number may be used once in each set. Typing 1 shows 001 and also P01 and C01. The digit keypad has no letters, so P01 itself is typed under "Name", which also finds numbers.
-- An expansion to a game that is there: add `@set` and its cards to the same two files, and update the counts in `test_cards.py`.
+- An expansion to a game that is there: add `@set` and its cards to the same two files, and update the counts in `test_cards.py` or `test_cards_ark.py`.
 - Card names stay in English. Cards give no hits in the search on the front page, and the box is hidden without JavaScript.
-- `test_cards.py`: `src/tests/facts_tm.txt` holds cost, tags, set, requirement and points in code form, read by script from the source. The test reads them back from the texts in both languages and compares. Make a facts file for each new game. It also types every number on two phone sizes in both languages.
+- `test_cards.py`: `src/tests/facts_tm.txt` holds cost, tags, set, requirement and points in code form, read by script from the source. The test reads them back from the texts in both languages and compares. Make a facts file for each new game. It also types every number on two phone sizes in both languages. `test_cards_ark.py` with `facts_ark.txt` does the same for Ark Nova, checks that the whole text is shown and that no name is split inside a word.
 
 **Terraforming Mars:** facts from the GitHub repo terraforming-mars/terraforming-mars (GPL code: only facts were used, all texts are our own), commit 56ae57c. Compared by script with ssimeonoff.github.io for all 208 projects: name, color, cost, tags, set, requirement, points and the numbers in the effect agree. The 12 corporations were compared by reading; the beginner corporation is only in the first source. "Easily missed" is Claude's selection, from the card texts, the game's code and the FAQ on rules.dized.com. The red-border rule: lowering a production must be done, on yourself if nobody else can; removing resources is optional. The corporation numbers in the source (R03 and so on) are left out. Chosen by Claude:
 - Colors: green, blue, red for events, brown for corporations. Cards with only points say "No effect when played, only points".
 - Mining Guild: the sources word it differently ("place a tile on" or "get as a placement bonus"); the first is used.
 - Only from the game's code, not from a rulebook: Noctis City is placed like any other city on maps without its reserved space, and a player at 0 M€ production can be hit by Hackers. General knowledge: 2 steps are 4 °C, 2 % oxygen or 2 oceans.
+
+**Ark Nova:** base game, 001–011 final scoring, 101–132 projects, 201–264 sponsors, 401–528 animals. Facts from `src/data` in the GitHub repo Ender-Wiggin2019/Next-Ark-Nova-Cards, commit 6f67a11 (no license file: only facts were used, all texts are our own). All 235 cards were compared with the card pictures on ssimeonoff.github.io/ark-nova: the 128 animals field by field with a script against what was read from the pictures, the rest by reading. Abilities and special cases from Feuerland's rulebook, FAQ V2 and the glossary (gamers-hq.de/media/pdf/9f/22/af/Ark-Nova-Glossary.pdf), read as summaries, not word for word. Our words follow the rules page: attraktion, naturvård, rykte, symboler, hägn. Ability names stay in English.
+- **The sources differ, and the card picture is used:** 129 Geological needs 5/3/2 rock icons (the repo says 5/4/2). 482 Anaconda is next to water (missing in the repo).
+- Missing in the repo, read from the pictures: 251 next to water, 256 gives 4 appeal, 261 gives 1 conservation point and 1 appeal, 113–122 give 1 reputation, the reputation needed for 227, 228, 243, 244, 245 and 263, the sizes of the unique buildings, and many of the effects when a sponsor is played and at the end of the game.
+- 001, 003, 005, 008, 010 and 011 exist in a newer version with other numbers. The base game's numbers are used and the card says so. That the newer ones came with Marine Worlds is assumed, so the app does not say it.
+- Names as on the cards (Lama, not Llama), except "National Park" in two words on 115–117. The glossary calls 009, 215 and 246 something else.
+- Iconic Animal counts icons in all zoos, at most 8 (on the card). Board Game Arena's help says your own zoo.
+- Assumed by Claude: 0 in the reptile house means that the animal takes no room there, and "size 4 or larger" is how a bigger enclosure is described. "Easily missed" is Claude's selection.
 
 ## Traps
 
@@ -207,4 +215,4 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Next, asked for by Ossian and not built yet
 
-- Card lookup for Ark Nova, base game, 235 cards: 001–011 final scoring, 101–132 conservation projects, 201–264 sponsors, 401–528 animals. Facts from `src/data` in the GitHub repo Ender-Wiggin2019/Next-Ark-Nova-Cards, abilities from Feuerland's rulebook. The search box and the format are there, see "Card lookup".
+Nothing at the moment.

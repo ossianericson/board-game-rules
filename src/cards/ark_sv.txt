@@ -1,0 +1,303 @@
+# Ark Nova
+@hint Skriv numret på kortet: 001–011 slutpoäng, 101–132 projekt, 201–264 sponsorer, 401–528 djur.
+@none inga symboler
+@type a|Djur|{} pengar
+@type s|Sponsor|Nivå {}
+@type b|Grundprojekt|
+@type k|Naturvårdsprojekt|
+@type f|Slutpoäng|
+@tag predator|Rovdjur
+@tag herbivore|Växtätare
+@tag primate|Primat
+@tag reptile|Reptil
+@tag bird|Fågel
+@tag bear|Björn
+@tag pet|Klappdjur
+@tag africa|Afrika
+@tag asia|Asien
+@tag americas|Amerika
+@tag europe|Europa
+@tag australia|Australien
+@tag science|Forskning
+@tag water|Vatten
+@tag rock|Sten
+@set base|Grundspel
+@note sup|Stöd det med handlingen Association, styrka 5: lägg en av dina markörer på en ledig nivå som du uppfyller och ta poängen där.
+@note hand|Spela det från handen med handlingen Association, styrka 5, och stöd det direkt: lägg en av dina markörer på en ledig nivå som du uppfyller och ta poängen där. Andra kan stödja det senare.
+@note rel|Spela det från handen med handlingen Association, styrka 5, och stöd det direkt: släng ett djur ur din park som passar en ledig nivå och ta poängen. Andra kan stödja det senare.
+@note relm|Storleken måste stämma med nivån. Först förlorar du attraktionen som står på djuret, men du behåller dess andra poäng. Symbolerna lämnar din park och ett hägn blir tomt.
+@note once|Du kan bara stödja varje projekt en gång. Varje nivå har plats för en markör.
+@note pic|Symbolen på själva projektet räknas inte i din park.
+@note brd|Kravet är detsamma på alla tre nivåerna, så välj den bästa som är ledig.
+@note ani|Kategorierna är rovdjur, växtätare, primat, reptil, fågel, björn och klappdjur.
+@note uni|Symboler på dina partnerzoon och universitet räknas också.
+@note own|Kortets egen symbol räknas.
+@note ri|Varje sten och vatten i kraven på dina djur och byggnader räknas som en symbol i din park.
+@note sm|Små djur har storlek 1 eller 2. Klappdjur räknas.
+@note lg|Stora djur har storlek 4 eller 5.
+@note cov|Sten och vatten behöver inte täckas.
+@note new|Det finns en nyare version av kortet med andra siffror. Följ den du håller i.
+@note x5|Du kan aldrig ha fler än 5 X-markörer.
+@note uno|Högst 1 markör per projekt, och bara för grundprojekten under Associationstavlan. 5 stödda projekt räcker till poängen, oavsett sort.
+@note patent|Alla andra får 2 pengar per poäng du tar.
+@note kio|De vanliga byggreglerna gäller: kiosker minst 3 rutor isär.
+@note aft|Det sker när handlingen Animals är klar, så kortet Animals har redan flyttats till plats 1.
+@note shift|Korten den passerar flyttas ett steg åt andra hållet.
+@note nox|Du får inte ta en X-markör i stället för handlingen.
+@note xok|Du får ta en X-markör i stället för handlingen.
+@note hun|Finns inget djur bland dem slängs alla.
+@note mul|Varje X-markör du betalar höjer bara en av de två handlingarna. En x2-markör som inte använts försvinner vid nästa paus.
+@note ful|Medarbetaren går att använda direkt. Inget händer om du redan har alla.
+@note jum|Når markören sista rutan tar du 1 X-markör, och det blir paus efter din tur.
+@note pou|Korten under har ingen funktion. Attraktionen är kvar även om djuret släpps ut.
+@note res|Innan någon har 10 naturvårdspoäng har du helt enkelt ett kort mer, och väljer vilket du slänger när någon når dit.
+@note ass|Du spelar projektet senare med handlingen Association, som vanligt.
+@note flo|En växtätare kan dela med hur många flockdjur som helst. Utan en sådan behöver djuret ett tomt hägn som vanligt.
+@note dig|Välj på nytt varje gång, när du har sett det nya kortet.
+@note rep|Ditt rykte spelar ingen roll här.
+@note ven|Markörerna läggs på plats 1 först, sedan plats 2. Den som slutar sin tur med en markör kvar, utan att ha använt ett kort med en markör, betalar 2 pengar.
+@note con|1 markör läggs på plats 5, en andra på plats 4. Nästa handling med ett sådant kort har 2 lägre styrka.
+@note hyp|Du får betala dina egna X-markörer. Kortet hamnar sedan på plats 1 hos sin ägare. Inget händer om du själv har mest attraktion.
+@note pil|Den som saknar kort måste betala, och den som har mindre än 5 pengar måste låta dig dra.
+@note tie|Det krävs minst 1 naturvårdspoäng för att ha mest.
+@note five|Bara spelare med minst 5 attraktion kan drabbas, och attraktionen från det här djuret räknas inte när ni jämför.
+@note sca|Korten dras slumpvis, så du kan inte leta fram ett.
+@note pea|Du behöver inte sida II av Build. Det får bara finnas en i varje park.
+@note pet|Det första ger 3 attraktion, det andra 6 och det tredje 9. Sedan är klapphägnet fullt. De kan inte bo i andra hägn.
+@note dbl|Partnerzoot i samma världsdel gör det 6 billigare, inte 3, eftersom symbolen finns två gånger.
+@note two|Symbolen finns två gånger, så allt som reagerar på den händer två gånger.
+001|Large Animal Zoo||1 naturvårdspoäng med 1 stort djur // 2 med 2 // 3 med 4 // 4 med 5|I slutet av spelet räknar det stora djur i din park.|{lg} {new}
+002|Small Animal Zoo||1 naturvårdspoäng med 3 små djur // 2 med 6 // 3 med 8 // 4 med 10|I slutet av spelet räknar det små djur i din park.|{sm}
+003|Research Zoo||1 naturvårdspoäng med 3 forskningssymboler // 2 med 4 // 3 med 5 // 4 med 6|I slutet av spelet räknar det forskningssymbolerna i din park.|{uni} {new}
+004|Architectural Zoo||1 naturvårdspoäng om du har byggt intill varje vattenruta // 1 om du har byggt intill varje stenruta // 1 om alla kantrutor är täckta // 1 om hela parkkartan är täckt|I slutet av spelet granskar det hur du har byggt. Varje poäng räknas för sig.|{cov}
+005|Conservation Zoo||1 naturvårdspoäng med 3 stödda projekt // 2 med 4 // 3 med 5 // 4 med 6|I slutet av spelet räknar det naturvårdsprojekten du har stött.|Räkna markörerna som saknas till vänster på din parkkarta. {new}
+006|Naturalists' Zoo||1 naturvårdspoäng med 6 tomma byggrutor // 2 med 12 // 3 med 18 // 4 med 24|I slutet av spelet räknar det rutorna på din parkkarta där inget är byggt.|Sten och vatten räknas inte.
+007|Favorite Zoo||1 naturvårdspoäng med 6 rykte // 2 med 9 // 3 med 12 // 4 med 15|I slutet av spelet räknar det ditt rykte.|
+008|Sponsored Zoo||1 naturvårdspoäng med 3 sponsorkort // 2 med 6 // 3 med 8 // 4 med 10|I slutet av spelet räknar det sponsorkorten du har spelat.|{new}
+009|Diverse Species Zoo||1 naturvårdspoäng per djurkategori där du har fler symboler än spelaren till höger om dig, högst 4|I slutet av spelet jämför det dina djursymboler med dem hos spelaren till höger om dig.|{ani} Spelar du ensam: använd det inte, dra ett annat kort.
+010|Climbing Park||1 naturvårdspoäng med 1 stensymbol // 2 med 3 // 3 med 5 // 4 med 7|I slutet av spelet räknar det stensymbolerna i din park.|{ri} {new}
+011|Aquatic Park||1 naturvårdspoäng med 2 vattensymboler // 2 med 4 // 3 med 6 // 4 med 8|I slutet av spelet räknar det vattensymbolerna i din park.|{ri} {new}
+101|Species Diversity|Olika djurkategorier i din park|5 naturvårdspoäng med 5 olika djurkategorier // 3 med 4 // 2 med 3|{sup}|{ani} {once}
+102|Habitat Diversity|Olika världsdelar i din park|5 naturvårdspoäng med 5 olika världsdelar // 3 med 4 // 2 med 3|{sup}|{uni} {once}
+103|Africa|Afrikasymboler i din park|5 naturvårdspoäng med 5 Afrikasymboler // 3 med 4 // 2 med 2|{sup}|{pic} {once}
+104|Americas|Amerikasymboler i din park|5 naturvårdspoäng med 5 Amerikasymboler // 3 med 4 // 2 med 2|{sup}|{pic} {once}
+105|Australia|Australiensymboler i din park|5 naturvårdspoäng med 5 Australiensymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+106|Asia|Asiensymboler i din park|5 naturvårdspoäng med 5 Asiensymboler // 3 med 4 // 2 med 2|{sup}|{pic} {once}
+107|Europe|Europasymboler i din park|5 naturvårdspoäng med 5 Europasymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+108|Primates|Primatsymboler i din park|5 naturvårdspoäng med 5 primatsymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+109|Reptiles|Reptilsymboler i din park|5 naturvårdspoäng med 5 reptilsymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+110|Predators|Rovdjurssymboler i din park|5 naturvårdspoäng med 5 rovdjurssymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+111|Herbivores|Växtätarsymboler i din park|5 naturvårdspoäng med 5 växtätarsymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+112|Birds|Fågelsymboler i din park|5 naturvårdspoäng med 5 fågelsymboler // 4 med 4 // 2 med 2|{sup}|{pic} {once}
+113|Bavarian Forest National Park|Ett djur med Europasymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+114|Yosemite National Park|Ett djur med Amerikasymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+115|Angthong National Park|Ett djur med Asiensymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+116|Serengeti National Park|Ett djur med Afrikasymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+117|Blue Mountains National Park|Ett djur med Australiensymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+118|Savanna|Ett djur med rovdjurssymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+119|Low Mountain Range|Ett djur med fågelsymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+120|Bamboo Forest|Ett djur med växtätarsymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+121|Sea Cave|Ett djur med reptilsymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+122|Jungle|Ett djur med primatsymbol att släppa ut|5 naturvårdspoäng för ett stort djur, storlek 4 eller 5 // 4 för storlek 3 // 3 för ett litet djur, storlek 1 eller 2 // 1 rykte när kortet spelas|{rel}|{relm}
+123|Bird Breeding Program|En fågel i din park och partnerzoot i samma världsdel|2 naturvårdspoäng och 2 rykte // 1 naturvårdspoäng och 2 rykte // 2 naturvårdspoäng|{hand}|{brd} {pic}
+124|Predator Breeding Program|Ett rovdjur i din park och partnerzoot i samma världsdel|2 naturvårdspoäng och 2 rykte // 1 naturvårdspoäng och 2 rykte // 2 naturvårdspoäng|{hand}|{brd} {pic}
+125|Reptile Breeding Program|En reptil i din park och partnerzoot i samma världsdel|2 naturvårdspoäng och 2 rykte // 1 naturvårdspoäng och 2 rykte // 2 naturvårdspoäng|{hand}|{brd} {pic}
+126|Herbivore Breeding Program|En växtätare i din park och partnerzoot i samma världsdel|2 naturvårdspoäng och 2 rykte // 1 naturvårdspoäng och 2 rykte // 2 naturvårdspoäng|{hand}|{brd} {pic}
+127|Primate Breeding Program|En primat i din park och partnerzoot i samma världsdel|2 naturvårdspoäng och 2 rykte // 1 naturvårdspoäng och 2 rykte // 2 naturvårdspoäng|{hand}|{brd} {pic}
+128|Aquatic|Vattensymboler i din park|4 naturvårdspoäng med 5 vattensymboler // 3 med 4 // 2 med 2|{hand}|{ri} {pic}
+129|Geological|Stensymboler i din park|4 naturvårdspoäng med 5 stensymboler // 3 med 3 // 2 med 2|{hand}|{ri} {pic}
+130|Small Animals|Små djur i din park|4 naturvårdspoäng med 8 små djur // 3 med 5 // 2 med 2|{hand}|{sm}
+131|Large Animals|Stora djur i din park|4 naturvårdspoäng med 4 stora djur // 3 med 3 // 2 med 2|{hand}|{lg}
+132|Research|Forskningssymboler i din park|4 naturvårdspoäng med 5 forskningssymboler // 3 med 4 // 2 med 2|{hand}|{uni} {pic}
+201|Science Lab|Ditt kort Sponsors på sida II|I slutet: 1 naturvårdspoäng med 3 forskningssymboler, 2 med 6|När det spelas och varje paus: ta 1 kort, ur leken eller ur displayen inom ditt ryktesområde.|{own} {uni}
+202|Spokesperson|1 forskningssymbol||Varje gång du spelar en forskningssymbol: 1 rykte.|{own}
+203|Veterinarian||I slutet: 1 naturvårdspoäng med 3 universitet|När det spelas: 2 pengar med 1 universitet, 5 med 2 och 10 med 3. // Från och med nu räcker styrka 4, inte 5, för att stödja ett naturvårdsprojekt.|
+204|Science Museum|4 forskningssymboler||När det spelas: 2 pengar per forskningssymbol i din park. // Varje gång du spelar en forskningssymbol: 1 naturvårdspoäng.|{own} {uni}
+205|Gorilla Field Research|3 forskningssymboler|1 naturvårdspoäng, 2 rykte|Ingen effekt när det spelas, bara poäng.|
+206|Medical Breakthrough|4 forskningssymboler||När det spelas: 2 attraktion per naturvårdsprojekt du har stött. // Varje paus: 1 naturvårdspoäng.|
+207|Basic Research|Ditt kort Sponsors på sida II // Högst 25 attraktion||När det spelas: 1 naturvårdspoäng per 2 olika världsdelar eller djurkategorier i din park.|{patent} Med 7 olika får du 3 poäng. {ani}
+208|Science Library||I slutet: 1 naturvårdspoäng med 5 olika djurkategorier|När det spelas: 1 attraktion per forskningssymbol i din park. // Varje gång någon spelar en forskningssymbol: du får 2 pengar.|{own} {ani}
+209|Technology Institute||I slutet: 1 naturvårdspoäng med 3 universitet|När det spelas och varje paus: 1 X-markör.|{x5}
+210|Expert on the Americas||I slutet: 1 naturvårdspoäng med 5 kiosker|När det spelas: 1 attraktion per Amerikasymbol i din park. // Varje gång du spelar en Amerikasymbol: du får lägga 1 kiosk gratis.|{own} {kio}
+211|Expert on Europe||I slutet: 1 naturvårdspoäng med 5 upptagna hägn med storlek 1|När det spelas: 1 attraktion per Europasymbol i din park. // Varje gång du spelar en Europasymbol: du får lägga ett hägn med storlek 1 gratis.|{own} Tomma hägn ger inga poäng i slutet.
+212|Expert on Australia|||När det spelas: 1 attraktion per Australiensymbol i din park. // Varje gång du spelar en Australiensymbol: du får lägga 1 kort från handen under det här och få 2 attraktion (Pouch 1).|{own} Korten under har ingen funktion.
+213|Expert on Asia|||När det spelas: 1 attraktion per Asiensymbol i din park. // Varje gång du spelar en Asiensymbol: du får lägga 1 paviljong gratis.|{own}
+214|Expert on Africa||I slutet: 1 attraktion per X-markör du har kvar|När det spelas: 1 attraktion per Afrikasymbol i din park. // Varje gång du spelar en Afrikasymbol: du får flytta ett valfritt av dina handlingskort till plats 1 när handlingen är klar.|{own}
+215|Breeding Cooperation|2 partnerzoon|I slutet: 1 naturvårdspoäng med 5 stödda naturvårdsprojekt|När det spelas: lägg 2 av dina markörer på kortet. // När du stödjer ett grundprojekt får du slänga 1 av dem och räkna den som valfri symbol.|{uno}
+216|Talented Communicator|Ditt kort Sponsors på sida II|I slutet: 1 naturvårdspoäng med minst 9 rykte|När det spelas: du får 1 medarbetare till (Full-throated).|{ful}
+217|Engineer||I slutet: 5 attraktion om hela parkkartan är täckt|Varje gång du bygger med handlingen Build: du får bygga 1 till av samma sort som något du just byggde, till vanligt pris.|Inte specialhägn. {cov}
+218|Breeding Program|2 forskningssymboler|I slutet: 1 naturvårdspoäng med 5 stödda naturvårdsprojekt|När det spelas: lägg 2 av dina markörer på kortet. // När du stödjer ett grundprojekt får du slänga 1 av dem och räkna den som valfri symbol.|{uno}
+219|Diversity Researcher|Ditt kort Sponsors på sida II|I slutet: 2 attraktion för varje par av 1 stensymbol och 1 vattensymbol, högst 3 par|När det spelas: 2 pengar per stensymbol och per vattensymbol i din park. // Från och med nu får du bygga på sten och vatten, och strunta i alla krav på att ligga intill dem.|{ri} Sten och vatten som du har byggt på räknas inte längre för Hydrologist, Geologist och Architectural Zoo.
+220|Federal Grants||I slutet: 1 naturvårdspoäng med minst 9 rykte|När det spelas och varje paus: 3 pengar.|
+221|Archaeologist|1 forskningssymbol|I slutet: 1 naturvårdspoäng om alla kantrutor är täckta|Varje gång du får bonusen på en kantruta: ta 1 bonus till, valfri av dem som inte är täckta på din parkkarta.|{cov}
+222|Release of Patents|Högst 25 attraktion||När det spelas: 1 naturvårdspoäng per forskningssymbol i din park, högst 3.|{patent} {uni}
+223|Science Institute|||Ingen effekt. Det du får är de 2 forskningssymbolerna.|{two}
+224|Migration Recording|1 forskningssymbol||När det spelas: 1 X-markör. // Varje gång du stödjer ett projekt där ett djur släpps ut (113 till 122): 1 naturvårdspoäng extra. Du får stödja samma flera gånger.|Bara 1 markör på samma projekt varje gång du använder handlingen Association.
+225|Quarantine Lab||I slutet: 1 naturvårdspoäng med symboler från alla 5 världsdelarna|När det spelas: 1 X-markör. // Venom, Constriction, Hypnosis och Pilfering påverkar dig inte längre.|De drabbar näste spelare i ordningen i stället. {uni}
+226|Foreign Institute||2 rykte // I slutet: 1 naturvårdspoäng med symboler från alla 5 världsdelarna|Ingen effekt när det spelas, bara poäng.|{uni}
+227|WAZA Special Assignment|Minst 6 rykte||När det spelas: välj små eller stora djur. Vänd upp kort ur leken tills det kommer ett av den sorten, ta det och släng resten. // Varje gång du spelar ett djur av sorten du valde: 2 attraktion om det är litet, 4 om det är stort. Du får inte längre spela den andra sorten.|{sm} {lg} Storlek 3 går fortfarande att spela men ger inget extra.
+228|WAZA Small Animals Program|Minst 3 rykte||När det spelas: 2 pengar per litet djur i din park. // När du bara spelar små djur i en handling Animals: du får spela 1 litet djur till från handen till vanligt pris, och sedan ta 1 litet djur ur displayen.|{sm} Du får ta det ur displayen även om du inte spelar ett extra. Ditt rykte spelar ingen roll.
+229|Expert in Small Animals|||När det spelas: 1 attraktion per litet djur i din park. // Varje litet djur du spelar kostar 3 mindre.|{sm}
+230|Expert in Large Animals|||När det spelas: 2 attraktion per stort djur i din park. // Varje stort djur du spelar kostar 4 mindre.|{lg}
+231|Sponsorship: Primates|1 primatsymbol||När det spelas: 1 attraktion per primatsymbol i din park. // Varje paus: 3 pengar med 1 primatsymbol i din park, 6 med 3 och 9 med 5.|Kortet har ingen egen symbol.
+232|Sponsorship: Reptiles|1 reptilsymbol||När det spelas: 1 attraktion per reptilsymbol i din park. // Varje paus: 3 pengar med 1 reptilsymbol i din park, 6 med 3 och 9 med 5.|Kortet har ingen egen symbol.
+233|Sponsorship: Vultures|1 fågelsymbol||När det spelas: 1 attraktion per fågelsymbol i din park. // Varje paus: 3 pengar med 1 fågelsymbol i din park, 6 med 3 och 9 med 5.|Kortet har ingen egen symbol.
+234|Sponsorship: Lions|1 rovdjurssymbol||När det spelas: 1 attraktion per rovdjurssymbol i din park. // Varje paus: 3 pengar med 1 rovdjurssymbol i din park, 6 med 3 och 9 med 5.|Kortet har ingen egen symbol.
+235|Sponsorship: Elephants|1 växtätarsymbol||När det spelas: 1 attraktion per växtätarsymbol i din park. // Varje paus: 3 pengar med 1 växtätarsymbol i din park, 6 med 3 och 9 med 5.|Kortet har ingen egen symbol.
+236|Primatologist|||Varje gång någon spelar en primatsymbol: du får 3 pengar.|{own}
+237|Herpetologist|||Varje gång någon spelar en reptilsymbol: du får 3 pengar.|{own}
+238|Ornithologist|||Varje gång någon spelar en fågelsymbol: du får 3 pengar.|{own}
+239|Expert in Predators|||Varje gång någon spelar en rovdjurssymbol: du får 3 pengar.|{own}
+240|Expert in Herbivores|||Varje gång någon spelar en växtätarsymbol: du får 3 pengar.|{own}
+241|Hydrologist||I slutet: 1 naturvårdspoäng om du har byggt intill varje vattenruta|När det spelas: 1 attraktion per vattensymbol i din park. // För varje ruta du täcker intill vatten: 1 peng.|{own} {ri}
+242|Geologist||I slutet: 1 naturvårdspoäng om du har byggt intill varje stenruta|När det spelas: 3 attraktion per 2 stensymboler i din park. // För varje ruta du täcker intill sten: 1 peng.|3 symboler ger inte mer än 2. {own} {ri}
+243|Meerkat Den|Minst 3 rykte // Lägg den intill minst 1 stenruta|I slutet: 1 naturvårdspoäng med 6 växtätarsymboler|När det spelas: lägg byggnaden, 3 rutor. // Varje gång du spelar en växtätarsymbol: 2 attraktion.|{own} {ri}
+244|Penguin Pool|Minst 3 rykte // Lägg den intill minst 1 vattenruta|I slutet: 1 naturvårdspoäng med 6 fågelsymboler|När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en fågelsymbol: 2 attraktion.|{own} {ri}
+245|Aquarium|Minst 3 rykte // Lägg den intill minst 2 vattenrutor|I slutet: 1 naturvårdspoäng med 6 vattensymboler|När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en vattensymbol: 2 attraktion.|{ri}
+246|Cable Car|Lägg den intill minst 2 stenrutor|I slutet: 1 naturvårdspoäng med 6 stensymboler|När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en stensymbol: 2 attraktion.|{ri}
+247|Baboon Rock|Lägg den intill minst 1 stenruta|I slutet: 1 naturvårdspoäng med 6 primatsymboler|När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en primatsymbol: 2 attraktion.|{own} {ri}
+248|Rhesus Monkey Park|||När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en primatsymbol: 1 X-markör.|{own} {x5}
+249|Barred Owl Hut|||När det spelas: lägg byggnaden, 3 rutor. // Varje gång du spelar en fågelsymbol: dra 2 kort ur leken, behåll 1 och släng 1 (Perception 2).|{own}
+250|Sea Turtle Tank|Lägg den intill minst 1 vattenruta||När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en reptilsymbol: du får sälja upp till 2 kort från handen för 4 pengar styck (Sunbathing 2).|{own} {ri}
+251|Polar Bear Exhibit|Lägg den intill minst 1 vattenruta|I slutet: 1 naturvårdspoäng med 3 björnsymboler, 2 med 6|När det spelas: lägg byggnaden, 4 rutor. // Varje gång någon spelar en björnsymbol: du får 2 attraktion.|{own} {ri}
+252|Spotted Hyena Compound|Lägg den intill minst 1 stenruta||När det spelas: lägg byggnaden, 4 rutor. // Varje gång du spelar en rovdjurssymbol: vänd upp lika många kort ur leken som du har rovdjurssymboler. Behåll 1 djur och släng resten (Hunter).|{own} {hun} {ri}
+253|Okapi Stable|||När det spelas: lägg byggnaden, 4 rutor. Lägg 3 av dina markörer på kortet. // Varje gång du spelar en växtätarsymbol: du får slänga 1 markör och spela ett sponsorkort från handen. Du betalar lika många pengar som dess nivå.|{own} Det går alltså högst 3 gånger per spel.
+254|Zoo School|Lägg den på minst 2 kantrutor|1 naturvårdspoäng, 1 rykte|När det spelas: lägg byggnaden, 3 rutor. Sedan får du ta 1 kort, ur leken eller ur displayen inom ditt ryktesområde.|
+255|Adventure Playground|Lägg den intill minst 1 stenruta|4 attraktion|När det spelas: lägg byggnaden, 2 rutor.|{ri}
+256|Water Playground|Lägg den intill minst 1 vattenruta|4 attraktion|När det spelas: lägg byggnaden, 2 rutor.|{ri}
+257|Side Entrance|Lägg den på 2 kantrutor|I slutet: 5 attraktion om hela parkkartan är täckt|När det spelas: lägg byggnaden, 2 rutor. Den behöver inte ligga intill dina andra byggnader. // Varje paus: 2 pengar per byggnad intill den.|Tomma vanliga hägn ger inget. {cov}
+258|Native Seabirds|Högst 25 attraktion|I slutet: 1 naturvårdspoäng per 2 vattenrutor utan något byggt intill|När det spelas: 1 attraktion per vattenruta som du har byggt intill.|Med 5 sådana rutor i slutet får du 2 poäng.
+259|Native Lizards|Högst 25 attraktion|I slutet: 1 naturvårdspoäng per 2 stenrutor utan något byggt intill|När det spelas: 1 attraktion per stenruta som du har byggt intill.|Med 3 sådana rutor i slutet får du 1 poäng.
+260|Native Farm Animals|Högst 25 attraktion|I slutet: 1 naturvårdspoäng för varje grupp av 6 tomma rutor som hänger ihop|När det spelas: 1 attraktion per tom kantruta som du har byggt intill.|Sten och vatten räknas varken som kantrutor eller som tomma. 13 tomma rutor som hänger ihop ger 2 poäng.
+261|Guided School Tours||1 naturvårdspoäng, 1 attraktion // I slutet: 1 naturvårdspoäng med 5 olika djurkategorier|Ingen effekt när det spelas, bara poäng.|{ani}
+262|Explorer|Ditt kort Sponsors på sida II||När det spelas: 2 pengar per olika världsdel och djurkategori i din park. // Varje gång du får en som inte fanns i din park: 1 attraktion och 2 pengar.|{ani}
+263|WAZA Large Animal Program|Ditt kort Sponsors på sida II // Minst 6 rykte||När det spelas: du får lägga ett hägn med storlek 5 gratis. // För varje stort djur du spelar: strunta i 1 valfritt krav.|Varje symbol är ett eget krav, så Lion kräver då 2 rovdjurssymboler och inte 3. Sten och vatten går inte att strunta i. {lg}
+264|Free-Range New World Monkeys|Högst 25 attraktion|I slutet: 1 naturvårdspoäng per 2 bonusrutor utan något byggt intill|När det spelas: 1 attraktion per otäckt bonusruta som du har byggt intill.|Med 3 sådana rutor i slutet får du 1 poäng.
+401|Cheetah|Hägn med storlek 5|6 attraktion|Sprint 3: ta de 3 översta korten i leken.|{two}
+402|Lion|Hägn med storlek 4 eller större // 3 rovdjurssymboler|9 attraktion|Pack: 1 attraktion per rovdjurssymbol i din park, dess egen inräknad.|
+403|Leopard|Hägn med storlek 3 eller större // Intill minst 1 stenruta // Partnerzoot i Afrika|7 attraktion, 1 naturvårdspoäng|Hunter 4: vänd upp de 4 översta korten i leken och behåll 1 djur. Resten slängs.|{hun} {ri}
+404|Caracal|Hägn med storlek 2 eller större|4 attraktion|Hunter 2: vänd upp de 2 översta korten i leken och behåll 1 djur. Resten slängs.|{hun}
+405|Fennec Fox|Hägn med storlek 1 eller större|3 attraktion|Clever: flytta ett valfritt av dina handlingskort till plats 1 om du vill.|{aft}
+406|Siberian Tiger|Hägn med storlek 5 // 3 Asiensymboler|10 attraktion, 2 naturvårdspoäng, 1 rykte|Ingen förmåga, bara poäng.|
+407|Sumatran Tiger|Hägn med storlek 4 eller större // Intill minst 2 vattenrutor // 2 forskningssymboler|8 attraktion, 2 naturvårdspoäng, 1 rykte|Ingen förmåga, bara poäng.|{ri}
+408|Sloth Bear|Hägn med storlek 3 eller större|6 attraktion|Boost (Association): flytta ditt kort Association till plats 1 eller plats 5 om du vill.|{aft} {shift}
+409|Sun Bear|Hägn med storlek 2 eller större // Partnerzoot i Asien|5 attraktion|Action (Association): du får göra handlingen Association också, som en extra handling.|{aft} {nox}
+410|Yellow-Throated Marten|Hägn med storlek 1 eller större|3 attraktion|Hunter 1: vänd upp det översta kortet i leken. Ett djur tar du på handen, allt annat slängs.|
+411|Grizzly Bear|Hägn med storlek 5 // 2 rovdjurssymboler, ditt kort Animals på sida II|9 attraktion|Inventive: 1 X-markör per björnsymbol i allas parker, högst 3. // Full-throated: du får 1 medarbetare till.|{x5} {ful}
+412|Jaguar|Hägn med storlek 4 eller större // 1 Amerikasymbol|8 attraktion|Hunter 4: vänd upp de 4 översta korten i leken och behåll 1 djur. Resten slängs.|{hun}
+413|Cougar|Hägn med storlek 3 eller större // Intill minst 1 stenruta|5 attraktion|Jumping 3: flytta pausmarkören 3 steg och ta 3 pengar.|{jum} {ri}
+414|South American Coati|Hägn med storlek 2 eller större // Intill minst 1 stenruta|4 attraktion|Inventive: ta 1 X-markör.|{x5} {ri}
+415|Raccoon|Hägn med storlek 1 eller större|4 attraktion|Boost (Association): flytta ditt kort Association till plats 1 eller plats 5 om du vill.|{aft} {shift}
+416|Eurasian Brown Bear|Hägn med storlek 5 // Intill minst 1 vattenruta // 1 björnsymbol, ditt kort Animals på sida II|8 attraktion|Multiplier (Association): lägg en x2-markör på ditt kort Association. Nästa gång du använder det gör du handlingen två gånger. // Full-throated: du får 1 medarbetare till.|{mul} {ful} {ri}
+417|Wolf|Hägn med storlek 4 eller större|4 attraktion|Pack: 1 attraktion per rovdjurssymbol i din park, dess egen inräknad.|
+418|Eurasian Lynx|Hägn med storlek 3 eller större // 2 Europasymboler|2 attraktion|Iconic Animal (Europe): 1 attraktion per Europasymbol i allas parker, högst 8.|{own} {uni}
+419|European Badger|Hägn med storlek 2 eller större|3 attraktion|Boost (Animals): flytta ditt kort Animals till plats 1 eller plats 5 om du vill.|{aft} {shift}
+420|Stoat|Hägn med storlek 1 eller större // 1 Europasymbol|3 attraktion|Hunter 1: vänd upp det översta kortet i leken. Ett djur tar du på handen, allt annat slängs.|
+421|New Zealand Fur Seal|Hägn med storlek 5 // Intill minst 1 stenruta och 1 vattenruta // Ditt kort Animals på sida II|8 attraktion|Full-throated: du får 1 medarbetare till.|{ful} {ri}
+422|Australian Sea Lion|Hägn med storlek 4 eller större // Intill minst 1 vattenruta // Partnerzoot i Australien|7 attraktion, 1 naturvårdspoäng|Sunbathing 3: sälj upp till 3 kort från handen för 4 pengar styck.|{ri}
+423|New Zealand Sea Lion|Hägn med storlek 3 eller större // Intill minst 1 vattenruta|6 attraktion|Pack: 1 attraktion per rovdjurssymbol i din park, dess egen inräknad.|{ri}
+424|Australian Dingo|Hägn med storlek 2 eller större|3 attraktion|Pack: 1 attraktion per rovdjurssymbol i din park, dess egen inräknad.|
+425|Tasmanian Devil|Hägn med storlek 1 eller större // 1 forskningssymbol|4 attraktion, 1 rykte|Pouch 1: lägg 1 kort från handen under djuret om du vill, för 2 attraktion.|{pou}
+426|African Bush Elephant|Hägn med storlek 5 // Ditt kort Animals på sida II|10 attraktion, 1 rykte|Resistance: dra 2 slutpoängskort och behåll 1.|{res} {dbl}
+427|White Rhinoceros|Hägn med storlek 4 eller större // Intill minst 1 stenruta // 1 forskningssymbol|9 attraktion|Assertion: titta igenom grundprojekten som inte är med i spelet och ta 1 som du väljer.|{ass} {ri}
+428|Giraffe|Hägn med storlek 3 eller större|7 attraktion|Boost (Sponsors): flytta ditt kort Sponsors till plats 1 eller plats 5 om du vill.|{aft} {shift}
+429|Grevy's Zebra|Hägn med storlek 2 eller större // 3 Afrikasymboler|6 attraktion, 1 rykte|Boost (Sponsors): flytta ditt kort Sponsors till plats 1 eller plats 5 om du vill. // Flock Animal 2: behöver inget eget hägn om du redan har en växtätare med storlek 2 eller mer. De delar.|{aft} {shift} {flo}
+430|Pygmy Hippopotamus|Hägn med storlek 2 eller större // Intill minst 1 vattenruta // Partnerzoot i Afrika|6 attraktion|Action (Sponsors): du får göra handlingen Sponsors också, som en extra handling.|{aft} {nox} {ri}
+431|Asian Elephant|Hägn med storlek 5 // Intill minst 1 vattenruta // Ditt kort Animals på sida II|8 attraktion, 1 naturvårdspoäng|Resistance: dra 2 slutpoängskort och behåll 1.|{res} {dbl} {ri}
+432|Indian Rhinoceros|Hägn med storlek 4 eller större // Ditt kort Animals på sida II|9 attraktion|Assertion: titta igenom grundprojekten som inte är med i spelet och ta 1 som du väljer.|{ass}
+433|Giant Panda|Hägn med storlek 3 eller större // 1 växtätarsymbol, 1 björnsymbol, partnerzoot i Asien|10 attraktion, 2 naturvårdspoäng, 1 rykte|Ingen förmåga, bara poäng.|
+434|Red Panda|Hägn med storlek 2 eller större // 2 forskningssymboler|6 attraktion|Multiplier (Sponsors): lägg en x2-markör på ditt kort Sponsors. Nästa gång du använder det gör du handlingen två gånger.|{mul}
+435|Malayan Tapir|Hägn med storlek 2 eller större|5 attraktion, 1 rykte|Digging 3: upp till 3 gånger: släng ett kort ur displayen och fyll på, eller byt ett kort från handen mot ett nytt ur leken.|{dig}
+436|American Bison|Hägn med storlek 5 // 3 Amerikasymboler|4 attraktion|Iconic Animal (Americas): 1 attraktion per Amerikasymbol i allas parker, högst 8.|{own} {uni} {dbl}
+437|Muskox|Hägn med storlek 4 eller större // 1 Amerikasymbol|5 attraktion|Sponsor Magnet: ta alla sponsorkort i displayen.|{rep}
+438|Reindeer|Hägn med storlek 3 eller större|5 attraktion|Flock Animal 3: behöver inget eget hägn om du redan har en växtätare med storlek 3 eller mer. De delar.|{flo}
+439|Lama|Hägn med storlek 2 eller större|4 attraktion|Flock Animal 2: behöver inget eget hägn om du redan har en växtätare med storlek 2 eller mer. De delar.|{flo}
+440|Mountain Tapir|Hägn med storlek 2 eller större // Intill minst 1 stenruta|4 attraktion, 1 naturvårdspoäng|Digging 2: upp till 2 gånger: släng ett kort ur displayen och fyll på, eller byt ett kort från handen mot ett nytt ur leken.|{dig} {ri}
+441|European Bison|Hägn med storlek 5 // Partnerzoot i Europa|6 attraktion|Sponsor Magnet: ta alla sponsorkort i displayen.|{rep} {dbl}
+442|Moose|Hägn med storlek 4 eller större // 2 växtätarsymboler|7 attraktion|Multiplier (Sponsors): lägg en x2-markör på ditt kort Sponsors. Nästa gång du använder det gör du handlingen två gånger. // Flock Animal 4: behöver inget eget hägn om du redan har en växtätare med storlek 4 eller mer. De delar.|{mul} {flo}
+443|Red Deer|Hägn med storlek 3 eller större|5 attraktion|Flock Animal 3: behöver inget eget hägn om du redan har en växtätare med storlek 3 eller mer. De delar.|{flo}
+444|Alpine Ibex|Hägn med storlek 2 eller större // Intill minst 2 stenrutor|5 attraktion|Jumping 2: flytta pausmarkören 2 steg och ta 2 pengar.|{jum} {ri}
+445|Crested Porcupine|Hägn med storlek 1 eller större|3 attraktion|Digging 2: upp till 2 gånger: släng ett kort ur displayen och fyll på, eller byt ett kort från handen mot ett nytt ur leken.|{dig}
+446|Dugong|Hägn med storlek 5 // Intill minst 2 vattenrutor // Ditt kort Animals på sida II|9 attraktion, 1 naturvårdspoäng|Digging 4: upp till 4 gånger: släng ett kort ur displayen och fyll på, eller byt ett kort från handen mot ett nytt ur leken.|{dig} {dbl} {ri}
+447|Red Kangaroo|Hägn med storlek 4 eller större|7 attraktion|Pouch 2: lägg upp till 2 kort från handen under djuret. Varje kort ger 2 attraktion. // Flock Animal 4: behöver inget eget hägn om du redan har en växtätare med storlek 4 eller mer. De delar.|{pou} {flo}
+448|Koala|Hägn med storlek 3 eller större // Intill minst 1 stenruta // 1 Australiensymbol|8 attraktion, 1 rykte|Pouch 2: lägg upp till 2 kort från handen under djuret. Varje kort ger 2 attraktion.|{pou} {ri}
+449|Platypus|Hägn med storlek 2 eller större // Intill minst 1 vattenruta|4 attraktion|Venom 1: alla med mer attraktion än du får 1 giftmarkör på sina handlingskort. // Ensam: ta 1 X-markör i stället.|{ven} {five} {ri}
+450|Common Wombat|Hägn med storlek 2 eller större|4 attraktion|Pouch 1: lägg 1 kort från handen under djuret om du vill, för 2 attraktion.|{pou}
+451|Proboscis Monkey|Hägn med storlek 5 // Intill minst 1 stenruta // 2 primatsymboler, ditt kort Animals på sida II|10 attraktion, 2 naturvårdspoäng|Dominance: ta grundprojektet Primates (108), om det inte redan är med i spelet.|{ass} {ri}
+452|Senegal Bushbaby|Hägn med storlek 1 eller större // 2 Afrikasymboler|1 attraktion|Iconic Animal (Africa): 1 attraktion per Afrikasymbol i allas parker, högst 8.|{own} {uni}
+453|Collared Mangabey|Hägn med storlek 4 eller större // 1 Afrikasymbol|8 attraktion|Action (Cards): du får göra handlingen Cards också, som en extra handling.|{aft} {nox}
+454|Ring-Tailed Lemur|Hägn med storlek 3 eller större // Intill minst 1 stenruta|6 attraktion|Sunbathing 3: sälj upp till 3 kort från handen för 4 pengar styck.|{ri}
+455|Mantled Guereza|Hägn med storlek 3 eller större|6 attraktion|Clever: flytta ett valfritt av dina handlingskort till plats 1 om du vill.|{aft}
+456|Barbary Macaque|Hägn med storlek 2 eller större // Partnerzoot i Afrika|6 attraktion|Pilfering 1: spelaren med mest attraktion väljer: du drar 1 slumpmässigt kort ur handen, eller får 5 pengar. // Ensam: ta 1 kort ur leken i stället.|{pil} {five}
+457|Mandrill|Hägn med storlek 5 // 3 primatsymboler|9 attraktion, 2 naturvårdspoäng|Multiplier (Cards): lägg en x2-markör på ditt kort Cards. Nästa gång du använder det gör du handlingen två gånger.|{mul} {two}
+458|Japanese Macaque|Hägn med storlek 3 eller större // Intill minst 1 vattenruta // 1 Asiensymbol|7 attraktion|Pilfering 2: drabbar både spelaren med mest attraktion och den med mest naturvårdspoäng. Var och en väljer: du drar 1 slumpmässigt kort ur handen, eller får 5 pengar. // Ensam: ta 2 kort ur leken i stället.|{pil} {tie} {five} {ri}
+459|Red-Shanked Douc|Hägn med storlek 4 eller större // 1 forskningssymbol|7 attraktion, 1 rykte|Inventive: 1 X-markör med 1 primatsymbol i din park, 2 med 3 och 3 med 5.|{own} {x5}
+460|Dusky Leaf Monkey|Hägn med storlek 2 eller större|5 attraktion|Clever: flytta ett valfritt av dina handlingskort till plats 1 om du vill.|{aft}
+461|Horsfield's Tarsier|Hägn med storlek 1 eller större // Partnerzoot i Asien|3 attraktion, 2 rykte|Jumping 4: flytta pausmarkören 4 steg och ta 4 pengar.|{jum}
+462|Northern Plains Gray Langur|Hägn med storlek 3 eller större // Intill minst 1 stenruta|6 attraktion|Jumping 3: flytta pausmarkören 3 steg och ta 3 pengar.|{jum} {ri}
+463|Panamanian White-Faced Capuchin|Hägn med storlek 2 eller större // Partnerzoot i Amerika|5 attraktion|Pilfering 1: spelaren med mest attraktion väljer: du drar 1 slumpmässigt kort ur handen, eller får 5 pengar. // Ensam: ta 1 kort ur leken i stället.|{pil} {five}
+464|Brown Spider Monkey|Hägn med storlek 4 eller större // 1 primatsymbol|6 attraktion, 1 naturvårdspoäng|Inventive: 1 X-markör med 1 primatsymbol i din park, 2 med 3 och 3 med 5.|{own} {x5}
+465|Golden Lion Tamarin|Hägn med storlek 1 eller större|4 attraktion|Clever: flytta ett valfritt av dina handlingskort till plats 1 om du vill.|{aft}
+466|Bolivian Red Howler|Hägn med storlek 3 eller större|6 attraktion|Boost (Cards): flytta ditt kort Cards till plats 1 eller plats 5 om du vill.|{aft} {shift}
+467|Ecuadorian Squirrel Monkey|Hägn med storlek 2 eller större|5 attraktion|Clever: flytta ett valfritt av dina handlingskort till plats 1 om du vill.|{aft}
+468|Cotton-Top Tamarin|Hägn med storlek 1 eller större // 2 forskningssymboler|4 attraktion, 1 naturvårdspoäng, 1 rykte|Ingen förmåga, bara poäng.|
+469|Nile Crocodile|Hägn med storlek 5, eller 3 platser i reptilhuset // Intill minst 1 vattenruta // 3 reptilsymboler|9 attraktion|Snapping 2: 2 gånger: ta ett valfritt kort i displayen. Du får fylla på däremellan.|{rep} {ri}
+470|Western Green Mamba|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // 1 Afrikasymbol, 1 reptilsymbol|6 attraktion|Venom 2: alla med mer attraktion än du får 2 giftmarkörer på sina handlingskort. // Ensam: ta 2 X-markörer i stället.|{ven} {five}
+471|African Spurred Tortoise|Hägn med storlek 3 eller större, eller 2 platser i reptilhuset|6 attraktion, 1 naturvårdspoäng|Sunbathing 3: sälj upp till 3 kort från handen för 4 pengar styck.|
+472|Rock Monitor|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // Intill minst 1 stenruta|5 attraktion|Sunbathing 3: sälj upp till 3 kort från handen för 4 pengar styck.|{ri}
+473|Common Agama|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset|3 attraktion|Sunbathing 2: sälj upp till 2 kort från handen för 4 pengar styck.|
+474|Indian Rock Python|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // 2 reptilsymboler|7 attraktion|Constriction: alla får 1 strypmarkör för varje spår där de ligger före dig, attraktion och naturvård. // Ensam: flytta ett valfritt av dina handlingskort till plats 1 i stället.|{con} {five}
+475|King Cobra|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // 2 forskningssymboler, ditt kort Animals på sida II|6 attraktion|Hypnosis 3: använd ett handlingskort som ligger på plats 1, 2 eller 3 hos spelaren med mest attraktion, som en extra handling. // Ensam: gör 1 handling till med dina egna kort i stället.|{hyp} {five}
+476|Komodo Dragon|Hägn med storlek 3 eller större, eller 2 platser i reptilhuset // 2 Asiensymboler|2 attraktion|Iconic Animal (Asia): 1 attraktion per Asiensymbol i allas parker, högst 8.|{own} {uni}
+477|Veiled Chameleon|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset|4 attraktion|Snapping 1: ta 1 valfritt kort i displayen.|{rep}
+478|Chinese Water Dragon|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset // Intill minst 1 vattenruta|3 attraktion|Sunbathing 2: sälj upp till 2 kort från handen för 4 pengar styck.|{ri}
+479|American Alligator|Hägn med storlek 4 eller större, eller 2 platser i reptilhuset // Intill minst 1 vattenruta|7 attraktion|Snapping 1: ta 1 valfritt kort i displayen.|{rep} {ri}
+480|Broad-Snouted Caiman|Hägn med storlek 4 eller större, eller 2 platser i reptilhuset // Intill minst 1 vattenruta|6 attraktion|Snapping 1: ta 1 valfritt kort i displayen.|{rep} {ri}
+481|Galápagos Giant Tortoise|Hägn med storlek 3 eller större, eller 2 platser i reptilhuset // 2 Amerikasymboler, ditt kort Animals på sida II|8 attraktion, 2 naturvårdspoäng, 1 rykte|Sunbathing 4: sälj upp till 4 kort från handen för 4 pengar styck.|
+482|Anaconda|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // Intill minst 1 vattenruta // Partnerzoot i Amerika|6 attraktion|Constriction: alla får 1 strypmarkör för varje spår där de ligger före dig, attraktion och naturvård. // Ensam: flytta ett valfritt av dina handlingskort till plats 1 i stället.|{con} {five} {ri}
+483|Boa Constrictor|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // 2 forskningssymboler|7 attraktion|Constriction: alla får 1 strypmarkör för varje spår där de ligger före dig, attraktion och naturvård. // Ensam: flytta ett valfritt av dina handlingskort till plats 1 i stället.|{con} {five}
+484|European Pond Turtle|Hägn med storlek 1 eller större, eller 1 plats i reptilhuset // Intill minst 1 vattenruta|4 attraktion|Ingen förmåga, bara poäng.|{ri}
+485|Common European Adder|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset // Partnerzoot i Europa|2 attraktion|Hypnosis 3: använd ett handlingskort som ligger på plats 1, 2 eller 3 hos spelaren med mest attraktion, som en extra handling. // Ensam: gör 1 handling till med dina egna kort i stället.|{hyp} {five}
+486|Common Wall Lizard|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset // Intill minst 1 stenruta|2 attraktion|Ingen förmåga, bara poäng.|{ri}
+487|European Grass Snake|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset // Intill minst 1 vattenruta|3 attraktion|Clever: flytta ett valfritt av dina handlingskort till plats 1 om du vill.|{aft} {ri}
+488|Slow Worm|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset // Intill minst 1 vattenruta|2 attraktion|Ingen förmåga, bara poäng.|{ri}
+489|Saltwater Crocodile|Hägn med storlek 5, eller 3 platser i reptilhuset // Intill minst 1 vattenruta // Partnerzoot i Australien|9 attraktion|Snapping 2: 2 gånger: ta ett valfritt kort i displayen. Du får fylla på däremellan.|{rep} {two} {ri}
+490|Gould's Monitor|Hägn med storlek 3 eller större, eller 2 platser i reptilhuset|6 attraktion|Scavenging 2: blanda slänghögen, dra 2 kort ur den och behåll 1.|{sca}
+491|Frilled Lizard|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // Intill minst 1 stenruta|5 attraktion|Sprint 1: ta det översta kortet i leken.|{ri}
+492|Inland Taipan|Hägn med storlek 2 eller större, eller 1 plats i reptilhuset // Intill minst 1 stenruta // 1 Australiensymbol, 1 forskningssymbol|5 attraktion|Venom 2: alla med mer attraktion än du får 2 giftmarkörer på sina handlingskort. // Ensam: ta 2 X-markörer i stället.|{ven} {five} {ri}
+493|Thorny Devil|Hägn med storlek 1 eller större, eller 0 platser i reptilhuset // Intill minst 1 stenruta|3 attraktion|Ingen förmåga, bara poäng.|{ri}
+494|African Ostrich|Hägn med storlek 5, eller 4 platser i stora fågelvoljären|8 attraktion|Sprint 2: ta de 2 översta korten i leken.|
+495|Secretary Bird|Hägn med storlek 4 eller större, eller 1 plats i stora fågelvoljären|4 attraktion, 1 naturvårdspoäng|Ingen förmåga, bara poäng.|
+496|Marabou|Hägn med storlek 3 eller större, eller 1 plats i stora fågelvoljären|4 attraktion|Scavenging 2: blanda slänghögen, dra 2 kort ur den och behåll 1.|{sca}
+497|Lesser Flamingo|Hägn med storlek 2 eller större // Intill minst 1 vattenruta|6 attraktion|Posturing 1: lägg upp till 1 kiosk eller paviljong gratis.|{kio} {ri}
+498|Shoebill|Hägn med storlek 1 eller större, eller 1 plats i stora fågelvoljären // 2 forskningssymboler|3 attraktion, 1 naturvårdspoäng|Ingen förmåga, bara poäng.|
+499|Cinereous Vulture|Hägn med storlek 5, eller 1 plats i stora fågelvoljären|6 attraktion|Scavenging 3: blanda slänghögen, dra 3 kort ur den och behåll 1.|{sca}
+500|Long-Billed Vulture|Hägn med storlek 4 eller större, eller 1 plats i stora fågelvoljären // Intill minst 1 stenruta // 1 forskningssymbol|5 attraktion, 1 naturvårdspoäng, 1 rykte|Scavenging 3: blanda slänghögen, dra 3 kort ur den och behåll 1.|{sca} {ri}
+501|Indian Peafowl|Hägn med storlek 3 eller större // 1 Asiensymbol|7 attraktion|Posturing 2: lägg upp till 2 kiosker eller paviljonger gratis.|{kio}
+502|Great Hornbill|Hägn med storlek 2 eller större|6 attraktion|Boost (Build): flytta ditt kort Build till plats 1 eller plats 5 om du vill.|{aft} {shift}
+503|Snowy Owl|Hägn med storlek 1 eller större // 2 fågelsymboler|4 attraktion, 1 rykte|Perception 4: dra 4 kort ur leken, behåll 2 och släng 2.|
+504|Andean Condor|Hägn med storlek 5, eller 1 plats i stora fågelvoljären // Intill minst 1 stenruta // 1 fågelsymbol|7 attraktion, 1 rykte|Scavenging 4: blanda slänghögen, dra 4 kort ur den och behåll 1.|{sca} {ri}
+505|Bald Eagle|Hägn med storlek 4 eller större, eller 1 plats i stora fågelvoljären // Intill minst 1 vattenruta // Ditt kort Animals på sida II|8 attraktion|Determination: gör 1 handling till, med valfritt av dina handlingskort.|{aft} {xok} {ri}
+506|King Vulture|Hägn med storlek 3 eller större, eller 1 plats i stora fågelvoljären // 3 fågelsymboler|9 attraktion|Scavenging 5: blanda slänghögen, dra 5 kort ur den och behåll 1.|{sca}
+507|Greater Rhea|Hägn med storlek 2 eller större|5 attraktion|Sprint 1: ta det översta kortet i leken.|
+508|Scarlet Macaw|Hägn med storlek 1 eller större // Partnerzoot i Amerika|4 attraktion|Posturing 3: lägg upp till 3 kiosker eller paviljonger gratis.|{kio}
+509|Golden Eagle|Hägn med storlek 5, eller 1 plats i stora fågelvoljären // Intill minst 1 stenruta // Ditt kort Animals på sida II|7 attraktion|Determination: gör 1 handling till, med valfritt av dina handlingskort.|{aft} {xok} {ri}
+510|White Stork|Hägn med storlek 4 eller större, eller 1 plats i stora fågelvoljären // 1 Europasymbol|4 attraktion|Multiplier (Build): lägg en x2-markör på ditt kort Build. Nästa gång du använder det gör du handlingen två gånger.|{mul}
+511|Greater Flamingo|Hägn med storlek 3 eller större // Intill minst 1 vattenruta|7 attraktion|Posturing 1: lägg upp till 1 kiosk eller paviljong gratis.|{kio} {ri}
+512|Eurasian Eagle-Owl|Hägn med storlek 2 eller större // Partnerzoot i Europa|4 attraktion|Perception 4: dra 4 kort ur leken, behåll 2 och släng 2.|
+513|Barn Owl|Hägn med storlek 1 eller större|3 attraktion|Perception 4: dra 4 kort ur leken, behåll 2 och släng 2.|
+514|Emu|Hägn med storlek 5 // 2 Australiensymboler|7 attraktion|Peacocking: lägg stora fågelvoljären gratis, om den får plats.|{pea}
+515|Australian Pelican|Hägn med storlek 4 eller större // Intill minst 2 vattenrutor|5 attraktion|Action (Build): du får göra handlingen Build också, som en extra handling.|{aft} {nox} {ri}
+516|Northern Cassowary|Hägn med storlek 3 eller större // Partnerzoot i Australien|6 attraktion|Multiplier (Build): lägg en x2-markör på ditt kort Build. Nästa gång du använder det gör du handlingen två gånger.|{mul}
+517|Laughing Kookaburra|Hägn med storlek 2 eller större // 1 Australiensymbol|0 attraktion|Iconic Animal (Australia): 1 attraktion per Australiensymbol i allas parker, högst 8.|{own} {uni}
+518|Lesser Bird-of-Paradise|Hägn med storlek 1 eller större|5 attraktion|Posturing 1: lägg upp till 1 kiosk eller paviljong gratis.|{kio}
+519|(Domestic) Goat|1 plats i klapphägnet|0 attraktion|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+520|Sheep|1 plats i klapphägnet|0 attraktion|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+521|Horse|1 plats i klapphägnet|0 attraktion, 1 rykte|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+522|Donkey|1 plats i klapphägnet|0 attraktion|Inventive: ta 1 X-markör. // Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{x5} {pet}
+523|Domestic Rabbit|1 plats i klapphägnet|0 attraktion|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+524|Mangalica|1 plats i klapphägnet|0 attraktion|Digging 1: högst 1 gång: släng ett kort ur displayen och fyll på, eller byt ett kort från handen mot ett nytt ur leken. // Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+525|Guinea Pig|1 plats i klapphägnet|0 attraktion|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+526|Alpaca|1 plats i klapphägnet|0 attraktion|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+527|Coconut Lorikeet|1 plats i klapphägnet|0 attraktion|Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pet}
+528|Bennett's Wallaby|1 plats i klapphägnet|0 attraktion|Pouch 1: lägg 1 kort från handen under djuret om du vill, för 2 attraktion. // Petting Zoo Animal: 3 attraktion per klappdjur i din park, det här inräknat.|{pou} {pet}

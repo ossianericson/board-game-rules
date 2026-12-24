@@ -1,0 +1,303 @@
+# Ark Nova
+@hint Type the number on the card: 001–011 final scoring, 101–132 projects, 201–264 sponsors, 401–528 animals.
+@none no icons
+@type a|#a3560d|Animal|{} money
+@type s|#1f5f94|Sponsor|Level {}
+@type b|#2f6b35|Base project|
+@type k|#2f6b35|Conservation project|
+@type f|#8d4632|Final scoring|
+@tag predator|Predator
+@tag herbivore|Herbivore
+@tag primate|Primate
+@tag reptile|Reptile
+@tag bird|Bird
+@tag bear|Bear
+@tag pet|Petting zoo
+@tag africa|Africa
+@tag asia|Asia
+@tag americas|Americas
+@tag europe|Europe
+@tag australia|Australia
+@tag science|Research
+@tag water|Water
+@tag rock|Rock
+@set base|Base game
+@note sup|Support it with the Association action, strength 5: put one of your tokens on a free level that you fulfill and take its points.
+@note hand|Play it from your hand with the Association action, strength 5, and support it at once: put one of your tokens on a free level that you fulfill and take its points. Others can support it later.
+@note rel|Play it from your hand with the Association action, strength 5, and support it at once: discard an animal from your zoo that fits a free level and take the points. Others can support it later.
+@note relm|The size must match the level. First you lose the appeal printed on the animal, but you keep its other points. Its icons leave your zoo and an enclosure becomes empty.
+@note once|You can support each project only once. There is room for one token on each level.
+@note pic|The icon on the project itself does not count in your zoo.
+@note brd|The requirement is the same for all three levels, so choose the best one that is free.
+@note ani|The categories are predator, herbivore, primate, reptile, bird, bear and petting zoo.
+@note uni|Icons on your partner zoos and universities count too.
+@note own|The card's own icon counts.
+@note ri|Each rock and water in the requirements of your animals and buildings counts as an icon in your zoo.
+@note sm|Small animals have size 1 or 2. Petting zoo animals count.
+@note lg|Large animals have size 4 or 5.
+@note cov|Rock and water do not need to be covered.
+@note new|There is a newer version of this card with other numbers. Go by the one you hold.
+@note x5|You can never hold more than 5 X-tokens.
+@note uno|No more than 1 token per project, and only for the base projects below the Association board. 5 supported projects are enough for the point, whichever kind they are.
+@note patent|Every other player gets 2 money per point you take.
+@note kio|The usual building rules apply: kiosks at least 3 spaces apart.
+@note aft|This happens when the Animals action is over, so the Animals card has already gone to slot 1.
+@note shift|The cards it passes move one step the other way.
+@note nox|You cannot take an X-token instead of the action.
+@note xok|You may take an X-token instead of the action.
+@note hun|With no animal among them, all are discarded.
+@note mul|Each X-token you pay raises only one of the two actions. An unused x2 token is lost at the next break.
+@note ful|The worker can be used at once. Nothing happens if you have hired them all.
+@note jum|If the token reaches the last space you take 1 X-token, and a break comes after your turn.
+@note pou|The cards underneath have no function. The appeal stays even if the animal is released.
+@note res|Before anyone has 10 conservation points you simply have one card more, and choose which to discard when someone gets there.
+@note ass|You play the project later with the Association action, as usual.
+@note flo|One herbivore can share with any number of flock animals. Without one, this animal needs an empty enclosure as usual.
+@note dig|Choose anew each time, after seeing the new card.
+@note rep|Your reputation does not matter here.
+@note ven|The tokens go on slot 1 first, then slot 2. A player who ends a turn with a token left, without having used a card with one, pays 2 money.
+@note con|1 token goes on slot 5, a second one on slot 4. The next action with such a card has 2 less strength.
+@note hyp|You may pay your own X-tokens. The card then goes to slot 1 at its owner. Nothing happens if you have the most appeal yourself.
+@note pil|Without cards they must pay, and with less than 5 money they must let you draw.
+@note tie|At least 1 conservation point is needed to have the most.
+@note five|Only players with at least 5 appeal can be hit, and the appeal of this animal does not count when you compare.
+@note sca|The cards are drawn at random, so you cannot look for one.
+@note pea|You do not need side II of Build. There can only be one in each zoo.
+@note pet|The first gives 3 appeal, the second 6 and the third 9. Then the petting zoo is full. They cannot live in other enclosures.
+@note dbl|The partner zoo of its continent makes it 6 cheaper, not 3, because the icon is there twice.
+@note two|The icon is there twice, so everything that reacts to it happens twice.
+001|Large Animal Zoo|f|||base||1 conservation point with 1 large animal // 2 with 2 // 3 with 4 // 4 with 5|At the end of the game it counts the large animals in your zoo.|{lg} {new}
+002|Small Animal Zoo|f|||base||1 conservation point with 3 small animals // 2 with 6 // 3 with 8 // 4 with 10|At the end of the game it counts the small animals in your zoo.|{sm}
+003|Research Zoo|f|||base||1 conservation point with 3 research icons // 2 with 4 // 3 with 5 // 4 with 6|At the end of the game it counts the research icons in your zoo.|{uni} {new}
+004|Architectural Zoo|f|||base||1 conservation point if you have built next to every water space // 1 if you have built next to every rock space // 1 if every border space is covered // 1 if the whole zoo map is covered|At the end of the game it checks how you have built. Each point is counted on its own.|{cov}
+005|Conservation Zoo|f|||base||1 conservation point with 3 supported projects // 2 with 4 // 3 with 5 // 4 with 6|At the end of the game it counts the conservation projects you have supported.|Count the tokens that are missing from the left side of your zoo map. {new}
+006|Naturalists' Zoo|f|||base||1 conservation point with 6 empty building spaces // 2 with 12 // 3 with 18 // 4 with 24|At the end of the game it counts the spaces on your zoo map where nothing is built.|Rock and water do not count.
+007|Favorite Zoo|f|||base||1 conservation point with 6 reputation // 2 with 9 // 3 with 12 // 4 with 15|At the end of the game it counts your reputation.|
+008|Sponsored Zoo|f|||base||1 conservation point with 3 sponsor cards // 2 with 6 // 3 with 8 // 4 with 10|At the end of the game it counts the sponsor cards you have played.|{new}
+009|Diverse Species Zoo|f|||base||1 conservation point per animal category where you have more icons than the player to your right, at most 4|At the end of the game it compares your animal icons with those of the player to your right.|{ani} Playing solo: do not use it, draw another card.
+010|Climbing Park|f|||base||1 conservation point with 1 rock icon // 2 with 3 // 3 with 5 // 4 with 7|At the end of the game it counts the rock icons in your zoo.|{ri} {new}
+011|Aquatic Park|f|||base||1 conservation point with 2 water icons // 2 with 4 // 3 with 6 // 4 with 8|At the end of the game it counts the water icons in your zoo.|{ri} {new}
+101|Species Diversity|b|||base|Different animal categories in your zoo|5 conservation points with 5 different animal categories // 3 with 4 // 2 with 3|{sup}|{ani} {once}
+102|Habitat Diversity|b|||base|Different continents in your zoo|5 conservation points with 5 different continents // 3 with 4 // 2 with 3|{sup}|{uni} {once}
+103|Africa|b||africa|base|Africa icons in your zoo|5 conservation points with 5 Africa icons // 3 with 4 // 2 with 2|{sup}|{pic} {once}
+104|Americas|b||americas|base|Americas icons in your zoo|5 conservation points with 5 Americas icons // 3 with 4 // 2 with 2|{sup}|{pic} {once}
+105|Australia|b||australia|base|Australia icons in your zoo|5 conservation points with 5 Australia icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+106|Asia|b||asia|base|Asia icons in your zoo|5 conservation points with 5 Asia icons // 3 with 4 // 2 with 2|{sup}|{pic} {once}
+107|Europe|b||europe|base|Europe icons in your zoo|5 conservation points with 5 Europe icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+108|Primates|b||primate|base|Primate icons in your zoo|5 conservation points with 5 primate icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+109|Reptiles|b||reptile|base|Reptile icons in your zoo|5 conservation points with 5 reptile icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+110|Predators|b||predator|base|Predator icons in your zoo|5 conservation points with 5 predator icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+111|Herbivores|b||herbivore|base|Herbivore icons in your zoo|5 conservation points with 5 herbivore icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+112|Birds|b||bird|base|Bird icons in your zoo|5 conservation points with 5 bird icons // 4 with 4 // 2 with 2|{sup}|{pic} {once}
+113|Bavarian Forest National Park|k||europe|base|An animal with an Europe icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+114|Yosemite National Park|k||americas|base|An animal with an Americas icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+115|Angthong National Park|k||asia|base|An animal with an Asia icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+116|Serengeti National Park|k||africa|base|An animal with an Africa icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+117|Blue Mountains National Park|k||australia|base|An animal with an Australia icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+118|Savanna|k||predator|base|An animal with a predator icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+119|Low Mountain Range|k||bird|base|An animal with a bird icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+120|Bamboo Forest|k||herbivore|base|An animal with a herbivore icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+121|Sea Cave|k||reptile|base|An animal with a reptile icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+122|Jungle|k||primate|base|An animal with a primate icon to release|5 conservation points for a large animal, size 4 or 5 // 4 for size 3 // 3 for a small animal, size 1 or 2 // 1 reputation when the card is played|{rel}|{relm}
+123|Bird Breeding Program|k||bird|base|A bird in your zoo and the partner zoo of its continent|2 conservation points and 2 reputation // 1 conservation point and 2 reputation // 2 conservation points|{hand}|{brd} {pic}
+124|Predator Breeding Program|k||predator|base|A predator in your zoo and the partner zoo of its continent|2 conservation points and 2 reputation // 1 conservation point and 2 reputation // 2 conservation points|{hand}|{brd} {pic}
+125|Reptile Breeding Program|k||reptile|base|A reptile in your zoo and the partner zoo of its continent|2 conservation points and 2 reputation // 1 conservation point and 2 reputation // 2 conservation points|{hand}|{brd} {pic}
+126|Herbivore Breeding Program|k||herbivore|base|A herbivore in your zoo and the partner zoo of its continent|2 conservation points and 2 reputation // 1 conservation point and 2 reputation // 2 conservation points|{hand}|{brd} {pic}
+127|Primate Breeding Program|k||primate|base|A primate in your zoo and the partner zoo of its continent|2 conservation points and 2 reputation // 1 conservation point and 2 reputation // 2 conservation points|{hand}|{brd} {pic}
+128|Aquatic|k||water|base|Water icons in your zoo|4 conservation points with 5 water icons // 3 with 4 // 2 with 2|{hand}|{ri} {pic}
+129|Geological|k||rock|base|Rock icons in your zoo|4 conservation points with 5 rock icons // 3 with 3 // 2 with 2|{hand}|{ri} {pic}
+130|Small Animals|k|||base|Small animals in your zoo|4 conservation points with 8 small animals // 3 with 5 // 2 with 2|{hand}|{sm}
+131|Large Animals|k|||base|Large animals in your zoo|4 conservation points with 4 large animals // 3 with 3 // 2 with 2|{hand}|{lg}
+132|Research|k||science|base|Research icons in your zoo|4 conservation points with 5 research icons // 3 with 4 // 2 with 2|{hand}|{uni} {pic}
+201|Science Lab|s|5|science|base|Your Sponsors card on side II|At the end: 1 conservation point with 3 research icons, 2 with 6|When played and each break: take 1 card, from the deck or from the display within your reputation range.|{own} {uni}
+202|Spokesperson|s|5|science|base|1 research icon||Each time you play a research icon: 1 reputation.|{own}
+203|Veterinarian|s|4|science|base||At the end: 1 conservation point with 3 universities|When played: 2 money with 1 university, 5 with 2 and 10 with 3. // From now on it takes strength 4, not 5, to support a conservation project.|
+204|Science Museum|s|4|science|base|4 research icons||When played: 2 money per research icon in your zoo. // Each time you play a research icon: 1 conservation point.|{own} {uni}
+205|Gorilla Field Research|s|3|science|base|3 research icons|1 conservation point, 2 reputation|No effect when played, only points.|
+206|Medical Breakthrough|s|5|science|base|4 research icons||When played: 2 appeal per conservation project you have supported. // Each break: 1 conservation point.|
+207|Basic Research|s|4|science|base|Your Sponsors card on side II // At most 25 appeal||When played: 1 conservation point per 2 different continents or animal categories in your zoo.|{patent} With 7 different ones you get 3 points. {ani}
+208|Science Library|s|4|science|base||At the end: 1 conservation point with 5 different animal categories|When played: 1 appeal per research icon in your zoo. // Each time anyone plays a research icon: you get 2 money.|{own} {ani}
+209|Technology Institute|s|5|science|base||At the end: 1 conservation point with 3 universities|When played and each break: 1 X-token.|{x5}
+210|Expert on the Americas|s|4|americas|base||At the end: 1 conservation point with 5 kiosks|When played: 1 appeal per Americas icon in your zoo. // Each time you play an Americas icon: you may place 1 kiosk for free.|{own} {kio}
+211|Expert on Europe|s|5|europe|base||At the end: 1 conservation point with 5 occupied enclosures of size 1|When played: 1 appeal per Europe icon in your zoo. // Each time you play an Europe icon: you may place an enclosure of size 1 for free.|{own} Empty enclosures give no points at the end.
+212|Expert on Australia|s|5|australia|base|||When played: 1 appeal per Australia icon in your zoo. // Each time you play an Australia icon: you may put 1 card from your hand under this one and get 2 appeal (Pouch 1).|{own} The cards underneath have no function.
+213|Expert on Asia|s|5|asia|base|||When played: 1 appeal per Asia icon in your zoo. // Each time you play an Asia icon: you may place 1 pavilion for free.|{own}
+214|Expert on Africa|s|4|africa|base||At the end: 1 appeal per X-token you have left|When played: 1 appeal per Africa icon in your zoo. // Each time you play an Africa icon: you may move any one of your action cards to slot 1 when the action is over.|{own}
+215|Breeding Cooperation|s|4||base|2 partner zoos|At the end: 1 conservation point with 5 supported conservation projects|When played: put 2 of your tokens on the card. // When you support a base project you may discard 1 of them and count it as any icon.|{uno}
+216|Talented Communicator|s|5||base|Your Sponsors card on side II|At the end: 1 conservation point with at least 9 reputation|When played: you get 1 more association worker (Full-throated).|{ful}
+217|Engineer|s|4||base||At the end: 5 appeal if the whole zoo map is covered|Each time you build with the Build action: you may build 1 more of the same kind as something you just built, at the usual price.|Not special enclosures. {cov}
+218|Breeding Program|s|4||base|2 research icons|At the end: 1 conservation point with 5 supported conservation projects|When played: put 2 of your tokens on the card. // When you support a base project you may discard 1 of them and count it as any icon.|{uno}
+219|Diversity Researcher|s|5|science|base|Your Sponsors card on side II|At the end: 2 appeal for each pair of 1 rock and 1 water icon, at most 3 pairs|When played: 2 money per rock icon and per water icon in your zoo. // From now on you may build on rock and water, and ignore every requirement to be next to them.|{ri} Rock and water you have built on no longer count for Hydrologist, Geologist and Architectural Zoo.
+220|Federal Grants|s|4|science|base||At the end: 1 conservation point with at least 9 reputation|When played and each break: 3 money.|
+221|Archaeologist|s|4|science|base|1 research icon|At the end: 1 conservation point if every border space is covered|Each time you get the bonus on a border space: take 1 more bonus, any that is still uncovered on your zoo map.|{cov}
+222|Release of Patents|s|5||base|At most 25 appeal||When played: 1 conservation point per research icon in your zoo, at most 3.|{patent} {uni}
+223|Science Institute|s|3|science science|base|||No effect. What it gives you is the 2 research icons.|{two}
+224|Migration Recording|s|4|science|base|1 research icon||When played: 1 X-token. // Each time you support a project where an animal is released (113 to 122): 1 extra conservation point. You may support the same one several times.|Only 1 token on the same project each time you use the Association action.
+225|Quarantine Lab|s|3|science|base||At the end: 1 conservation point with icons from all 5 continents|When played: 1 X-token. // Venom, Constriction, Hypnosis and Pilfering no longer affect you.|They hit the next player in line instead. {uni}
+226|Foreign Institute|s|6|science|base||2 reputation // At the end: 1 conservation point with icons from all 5 continents|No effect when played, only points.|{uni}
+227|WAZA Special Assignment|s|6||base|At least 6 reputation||When played: choose small or large animals. Turn up cards from the deck until one of that kind comes, take it and discard the rest. // Each time you play an animal of the kind you chose: 2 appeal if small, 4 if large. You may no longer play the other kind.|{sm} {lg} Size 3 can still be played but gives nothing extra.
+228|WAZA Small Animals Program|s|5||base|At least 3 reputation||When played: 2 money per small animal in your zoo. // When you play only small animals in an Animals action: you may play 1 more small animal from your hand at the usual price, and then take 1 small animal from the display.|{sm} You may take the one from the display even if you do not play an extra one. Your reputation does not matter.
+229|Expert in Small Animals|s|5||base|||When played: 1 appeal per small animal in your zoo. // Each small animal you play costs 3 less.|{sm}
+230|Expert in Large Animals|s|4||base|||When played: 2 appeal per large animal in your zoo. // Each large animal you play costs 4 less.|{lg}
+231|Sponsorship: Primates|s|3||base|1 primate icon||When played: 1 appeal per primate icon in your zoo. // Each break: 3 money with 1 primate icon in your zoo, 6 with 3 and 9 with 5.|This card has no icon of its own.
+232|Sponsorship: Reptiles|s|3||base|1 reptile icon||When played: 1 appeal per reptile icon in your zoo. // Each break: 3 money with 1 reptile icon in your zoo, 6 with 3 and 9 with 5.|This card has no icon of its own.
+233|Sponsorship: Vultures|s|3||base|1 bird icon||When played: 1 appeal per bird icon in your zoo. // Each break: 3 money with 1 bird icon in your zoo, 6 with 3 and 9 with 5.|This card has no icon of its own.
+234|Sponsorship: Lions|s|3||base|1 predator icon||When played: 1 appeal per predator icon in your zoo. // Each break: 3 money with 1 predator icon in your zoo, 6 with 3 and 9 with 5.|This card has no icon of its own.
+235|Sponsorship: Elephants|s|3||base|1 herbivore icon||When played: 1 appeal per herbivore icon in your zoo. // Each break: 3 money with 1 herbivore icon in your zoo, 6 with 3 and 9 with 5.|This card has no icon of its own.
+236|Primatologist|s|4|primate|base|||Each time anyone plays a primate icon: you get 3 money.|{own}
+237|Herpetologist|s|4|reptile|base|||Each time anyone plays a reptile icon: you get 3 money.|{own}
+238|Ornithologist|s|4|bird|base|||Each time anyone plays a bird icon: you get 3 money.|{own}
+239|Expert in Predators|s|4|predator|base|||Each time anyone plays a predator icon: you get 3 money.|{own}
+240|Expert in Herbivores|s|4|herbivore|base|||Each time anyone plays a herbivore icon: you get 3 money.|{own}
+241|Hydrologist|s|5|water|base||At the end: 1 conservation point if you have built next to every water space|When played: 1 appeal per water icon in your zoo. // For each space you cover next to water: 1 money.|{own} {ri}
+242|Geologist|s|5|rock|base||At the end: 1 conservation point if you have built next to every rock space|When played: 3 appeal per 2 rock icons in your zoo. // For each space you cover next to rock: 1 money.|3 icons give no more than 2. {own} {ri}
+243|Meerkat Den|s|5|herbivore|base|At least 3 reputation // Place it next to at least 1 rock space|At the end: 1 conservation point with 6 herbivore icons|When played: place the building, 3 spaces. // Each time you play a herbivore icon: 2 appeal.|{own} {ri}
+244|Penguin Pool|s|5|bird|base|At least 3 reputation // Place it next to at least 1 water space|At the end: 1 conservation point with 6 bird icons|When played: place the building, 4 spaces. // Each time you play a bird icon: 2 appeal.|{own} {ri}
+245|Aquarium|s|5||base|At least 3 reputation // Place it next to at least 2 water spaces|At the end: 1 conservation point with 6 water icons|When played: place the building, 4 spaces. // Each time you play a water icon: 2 appeal.|{ri}
+246|Cable Car|s|6||base|Place it next to at least 2 rock spaces|At the end: 1 conservation point with 6 rock icons|When played: place the building, 4 spaces. // Each time you play a rock icon: 2 appeal.|{ri}
+247|Baboon Rock|s|6|primate|base|Place it next to at least 1 rock space|At the end: 1 conservation point with 6 primate icons|When played: place the building, 4 spaces. // Each time you play a primate icon: 2 appeal.|{own} {ri}
+248|Rhesus Monkey Park|s|5|primate|base|||When played: place the building, 4 spaces. // Each time you play a primate icon: 1 X-token.|{own} {x5}
+249|Barred Owl Hut|s|6|bird|base|||When played: place the building, 3 spaces. // Each time you play a bird icon: draw 2 cards from the deck, keep 1 and discard 1 (Perception 2).|{own}
+250|Sea Turtle Tank|s|5|reptile|base|Place it next to at least 1 water space||When played: place the building, 4 spaces. // Each time you play a reptile icon: you may sell up to 2 cards from your hand for 4 money each (Sunbathing 2).|{own} {ri}
+251|Polar Bear Exhibit|s|5|bear predator|base|Place it next to at least 1 water space|At the end: 1 conservation point with 3 bear icons, 2 with 6|When played: place the building, 4 spaces. // Each time anyone plays a bear icon: you get 2 appeal.|{own} {ri}
+252|Spotted Hyena Compound|s|5|predator|base|Place it next to at least 1 rock space||When played: place the building, 4 spaces. // Each time you play a predator icon: turn up as many cards from the deck as you have predator icons. Keep 1 animal and discard the rest (Hunter).|{own} {hun} {ri}
+253|Okapi Stable|s|6|herbivore|base|||When played: place the building, 4 spaces. Put 3 of your tokens on the card. // Each time you play a herbivore icon: you may discard 1 token and play a sponsor card from your hand. You pay money equal to its level.|{own} So it works at most 3 times per game.
+254|Zoo School|s|5||base|Place it on at least 2 border spaces|1 conservation point, 1 reputation|When played: place the building, 3 spaces. Then take 1 card, from the deck or from the display within your reputation range.|
+255|Adventure Playground|s|3||base|Place it next to at least 1 rock space|4 appeal|When played: place the building, 2 spaces.|{ri}
+256|Water Playground|s|3||base|Place it next to at least 1 water space|4 appeal|When played: place the building, 2 spaces.|{ri}
+257|Side Entrance|s|3||base|Place it on 2 border spaces|At the end: 5 appeal if the whole zoo map is covered|When played: place the building, 2 spaces. It does not have to touch your other buildings. // Each break: 2 money per building next to it.|Empty standard enclosures give nothing. {cov}
+258|Native Seabirds|s|5|bird|base|At most 25 appeal|At the end: 1 conservation point per 2 water spaces with nothing built next to them|When played: 1 appeal per water space that you have built next to.|With 5 such spaces at the end you get 2 points.
+259|Native Lizards|s|5|reptile|base|At most 25 appeal|At the end: 1 conservation point per 2 rock spaces with nothing built next to them|When played: 1 appeal per rock space that you have built next to.|With 3 such spaces at the end you get 1 point.
+260|Native Farm Animals|s|5|herbivore|base|At most 25 appeal|At the end: 1 conservation point for every group of 6 empty spaces that lie together|When played: 1 appeal per empty border space that you have built next to.|Rock and water count neither as border spaces nor as empty. 13 empty spaces together give 2 points.
+261|Guided School Tours|s|3||base||1 conservation point, 1 appeal // At the end: 1 conservation point with 5 different animal categories|No effect when played, only points.|{ani}
+262|Explorer|s|5||base|Your Sponsors card on side II||When played: 2 money per different continent and animal category in your zoo. // Each time you get one that your zoo did not have: 1 appeal and 2 money.|{ani}
+263|WAZA Large Animal Program|s|5||base|Your Sponsors card on side II // At least 6 reputation||When played: you may place an enclosure of size 5 for free. // For each large animal you play: ignore 1 requirement of your choice.|Each icon is a requirement of its own, so Lion then needs 2 predator icons and not 3. Rock and water cannot be ignored. {lg}
+264|Free-Range New World Monkeys|s|5|primate|base|At most 25 appeal|At the end: 1 conservation point per 2 bonus spaces with nothing built next to them|When played: 1 appeal per uncovered bonus space that you have built next to.|With 3 such spaces at the end you get 1 point.
+401|Cheetah|a|17|predator predator africa|base|Enclosure of size 5|6 appeal|Sprint 3: take the top 3 cards of the deck.|{two}
+402|Lion|a|16|predator africa|base|Enclosure of size 4 or larger // 3 predator icons|9 appeal|Pack: 1 appeal per predator icon in your zoo, its own included.|
+403|Leopard|a|20|predator africa|base|Enclosure of size 3 or larger // Next to at least 1 rock space // The partner zoo in Africa|7 appeal, 1 conservation point|Hunter 4: turn up the top 4 cards of the deck and keep 1 animal. The rest are discarded.|{hun} {ri}
+404|Caracal|a|9|predator africa|base|Enclosure of size 2 or larger|4 appeal|Hunter 2: turn up the top 2 cards of the deck and keep 1 animal. The rest are discarded.|{hun}
+405|Fennec Fox|a|8|predator africa|base|Enclosure of size 1 or larger|3 appeal|Clever: move any one of your action cards to slot 1 if you like.|{aft}
+406|Siberian Tiger|a|30|predator asia|base|Enclosure of size 5 // 3 Asia icons|10 appeal, 2 conservation points, 1 reputation|No ability, only points.|
+407|Sumatran Tiger|a|26|predator asia|base|Enclosure of size 4 or larger // Next to at least 2 water spaces // 2 research icons|8 appeal, 2 conservation points, 1 reputation|No ability, only points.|{ri}
+408|Sloth Bear|a|14|predator bear asia|base|Enclosure of size 3 or larger|6 appeal|Boost (Association): move your Association card to slot 1 or slot 5 if you like.|{aft} {shift}
+409|Sun Bear|a|16|predator bear asia|base|Enclosure of size 2 or larger // The partner zoo in Asia|5 appeal|Action (Association): you may do the Association action too, as an extra action.|{aft} {nox}
+410|Yellow-Throated Marten|a|7|predator asia|base|Enclosure of size 1 or larger|3 appeal|Hunter 1: turn up the top card of the deck. An animal goes to your hand, anything else is discarded.|
+411|Grizzly Bear|a|22|predator bear americas|base|Enclosure of size 5 // 2 predator icons, your Animals card on side II|9 appeal|Inventive: 1 X-token per bear icon in all zoos, at most 3. // Full-throated: you get 1 more association worker.|{x5} {ful}
+412|Jaguar|a|16|predator americas|base|Enclosure of size 4 or larger // 1 Americas icon|8 appeal|Hunter 4: turn up the top 4 cards of the deck and keep 1 animal. The rest are discarded.|{hun}
+413|Cougar|a|10|predator americas|base|Enclosure of size 3 or larger // Next to at least 1 rock space|5 appeal|Jumping 3: move the break token 3 steps and take 3 money.|{jum} {ri}
+414|South American Coati|a|11|predator bear americas|base|Enclosure of size 2 or larger // Next to at least 1 rock space|4 appeal|Inventive: take 1 X-token.|{x5} {ri}
+415|Raccoon|a|11|predator bear americas|base|Enclosure of size 1 or larger|4 appeal|Boost (Association): move your Association card to slot 1 or slot 5 if you like.|{aft} {shift}
+416|Eurasian Brown Bear|a|20|predator bear europe|base|Enclosure of size 5 // Next to at least 1 water space // 1 bear icon, your Animals card on side II|8 appeal|Multiplier (Association): put an x2 token on your Association card. The next time you use it you do the action twice. // Full-throated: you get 1 more association worker.|{mul} {ful} {ri}
+417|Wolf|a|12|predator europe|base|Enclosure of size 4 or larger|4 appeal|Pack: 1 appeal per predator icon in your zoo, its own included.|
+418|Eurasian Lynx|a|11|predator europe|base|Enclosure of size 3 or larger // 2 Europe icons|2 appeal|Iconic Animal (Europe): 1 appeal per Europe icon in all zoos, at most 8.|{own} {uni}
+419|European Badger|a|5|predator europe|base|Enclosure of size 2 or larger|3 appeal|Boost (Animals): move your Animals card to slot 1 or slot 5 if you like.|{aft} {shift}
+420|Stoat|a|4|predator europe|base|Enclosure of size 1 or larger // 1 Europe icon|3 appeal|Hunter 1: turn up the top card of the deck. An animal goes to your hand, anything else is discarded.|
+421|New Zealand Fur Seal|a|17|predator australia|base|Enclosure of size 5 // Next to at least 1 rock space and 1 water space // Your Animals card on side II|8 appeal|Full-throated: you get 1 more association worker.|{ful} {ri}
+422|Australian Sea Lion|a|18|predator australia|base|Enclosure of size 4 or larger // Next to at least 1 water space // The partner zoo in Australia|7 appeal, 1 conservation point|Sunbathing 3: sell up to 3 cards from your hand for 4 money each.|{ri}
+423|New Zealand Sea Lion|a|17|predator australia|base|Enclosure of size 3 or larger // Next to at least 1 water space|6 appeal|Pack: 1 appeal per predator icon in your zoo, its own included.|{ri}
+424|Australian Dingo|a|13|predator australia|base|Enclosure of size 2 or larger|3 appeal|Pack: 1 appeal per predator icon in your zoo, its own included.|
+425|Tasmanian Devil|a|11|predator australia|base|Enclosure of size 1 or larger // 1 research icon|4 appeal, 1 reputation|Pouch 1: put 1 card from your hand under this animal if you like, for 2 appeal.|{pou}
+426|African Bush Elephant|a|36|herbivore africa africa|base|Enclosure of size 5 // Your Animals card on side II|10 appeal, 1 reputation|Resistance: draw 2 final scoring cards and keep 1.|{res} {dbl}
+427|White Rhinoceros|a|24|herbivore africa|base|Enclosure of size 4 or larger // Next to at least 1 rock space // 1 research icon|9 appeal|Assertion: look through the base projects that are not in the game and take 1 of your choice.|{ass} {ri}
+428|Giraffe|a|16|herbivore africa|base|Enclosure of size 3 or larger|7 appeal|Boost (Sponsors): move your Sponsors card to slot 1 or slot 5 if you like.|{aft} {shift}
+429|Grevy's Zebra|a|12|herbivore africa|base|Enclosure of size 2 or larger // 3 Africa icons|6 appeal, 1 reputation|Boost (Sponsors): move your Sponsors card to slot 1 or slot 5 if you like. // Flock Animal 2: needs no enclosure of its own if you already have a herbivore of size 2 or more. They share.|{aft} {shift} {flo}
+430|Pygmy Hippopotamus|a|15|herbivore africa|base|Enclosure of size 2 or larger // Next to at least 1 water space // The partner zoo in Africa|6 appeal|Action (Sponsors): you may do the Sponsors action too, as an extra action.|{aft} {nox} {ri}
+431|Asian Elephant|a|33|herbivore asia asia|base|Enclosure of size 5 // Next to at least 1 water space // Your Animals card on side II|8 appeal, 1 conservation point|Resistance: draw 2 final scoring cards and keep 1.|{res} {dbl} {ri}
+432|Indian Rhinoceros|a|25|herbivore asia|base|Enclosure of size 4 or larger // Your Animals card on side II|9 appeal|Assertion: look through the base projects that are not in the game and take 1 of your choice.|{ass}
+433|Giant Panda|a|27|herbivore bear asia|base|Enclosure of size 3 or larger // 1 herbivore icon, 1 bear icon, the partner zoo in Asia|10 appeal, 2 conservation points, 1 reputation|No ability, only points.|
+434|Red Panda|a|16|herbivore bear asia|base|Enclosure of size 2 or larger // 2 research icons|6 appeal|Multiplier (Sponsors): put an x2 token on your Sponsors card. The next time you use it you do the action twice.|{mul}
+435|Malayan Tapir|a|17|herbivore asia|base|Enclosure of size 2 or larger|5 appeal, 1 reputation|Digging 3: up to 3 times: discard a card from the display and refill it, or swap a card from your hand for a new one from the deck.|{dig}
+436|American Bison|a|18|herbivore americas americas|base|Enclosure of size 5 // 3 Americas icons|4 appeal|Iconic Animal (Americas): 1 appeal per Americas icon in all zoos, at most 8.|{own} {uni} {dbl}
+437|Muskox|a|13|herbivore americas|base|Enclosure of size 4 or larger // 1 Americas icon|5 appeal|Sponsor Magnet: take every sponsor card in the display.|{rep}
+438|Reindeer|a|12|herbivore americas|base|Enclosure of size 3 or larger|5 appeal|Flock Animal 3: needs no enclosure of its own if you already have a herbivore of size 3 or more. They share.|{flo}
+439|Lama|a|10|herbivore americas|base|Enclosure of size 2 or larger|4 appeal|Flock Animal 2: needs no enclosure of its own if you already have a herbivore of size 2 or more. They share.|{flo}
+440|Mountain Tapir|a|15|herbivore americas|base|Enclosure of size 2 or larger // Next to at least 1 rock space|4 appeal, 1 conservation point|Digging 2: up to 2 times: discard a card from the display and refill it, or swap a card from your hand for a new one from the deck.|{dig} {ri}
+441|European Bison|a|19|herbivore europe europe|base|Enclosure of size 5 // The partner zoo in Europe|6 appeal|Sponsor Magnet: take every sponsor card in the display.|{rep} {dbl}
+442|Moose|a|19|herbivore europe|base|Enclosure of size 4 or larger // 2 herbivore icons|7 appeal|Multiplier (Sponsors): put an x2 token on your Sponsors card. The next time you use it you do the action twice. // Flock Animal 4: needs no enclosure of its own if you already have a herbivore of size 4 or more. They share.|{mul} {flo}
+443|Red Deer|a|12|herbivore europe|base|Enclosure of size 3 or larger|5 appeal|Flock Animal 3: needs no enclosure of its own if you already have a herbivore of size 3 or more. They share.|{flo}
+444|Alpine Ibex|a|10|herbivore europe|base|Enclosure of size 2 or larger // Next to at least 2 rock spaces|5 appeal|Jumping 2: move the break token 2 steps and take 2 money.|{jum} {ri}
+445|Crested Porcupine|a|8|herbivore europe|base|Enclosure of size 1 or larger|3 appeal|Digging 2: up to 2 times: discard a card from the display and refill it, or swap a card from your hand for a new one from the deck.|{dig}
+446|Dugong|a|25|herbivore australia australia|base|Enclosure of size 5 // Next to at least 2 water spaces // Your Animals card on side II|9 appeal, 1 conservation point|Digging 4: up to 4 times: discard a card from the display and refill it, or swap a card from your hand for a new one from the deck.|{dig} {dbl} {ri}
+447|Red Kangaroo|a|23|herbivore australia|base|Enclosure of size 4 or larger|7 appeal|Pouch 2: put up to 2 cards from your hand under this animal. Each gives 2 appeal. // Flock Animal 4: needs no enclosure of its own if you already have a herbivore of size 4 or more. They share.|{pou} {flo}
+448|Koala|a|21|herbivore bear australia|base|Enclosure of size 3 or larger // Next to at least 1 rock space // 1 Australia icon|8 appeal, 1 reputation|Pouch 2: put up to 2 cards from your hand under this animal. Each gives 2 appeal.|{pou} {ri}
+449|Platypus|a|10|herbivore australia|base|Enclosure of size 2 or larger // Next to at least 1 water space|4 appeal|Venom 1: everyone with more appeal than you gets 1 Venom token on their action cards. // Solo: take 1 X-token instead.|{ven} {five} {ri}
+450|Common Wombat|a|9|herbivore australia|base|Enclosure of size 2 or larger|4 appeal|Pouch 1: put 1 card from your hand under this animal if you like, for 2 appeal.|{pou}
+451|Proboscis Monkey|a|32|primate asia|base|Enclosure of size 5 // Next to at least 1 rock space // 2 primate icons, your Animals card on side II|10 appeal, 2 conservation points|Dominance: take the base project Primates (108), if it is not already in the game.|{ass} {ri}
+452|Senegal Bushbaby|a|10|primate africa|base|Enclosure of size 1 or larger // 2 Africa icons|1 appeal|Iconic Animal (Africa): 1 appeal per Africa icon in all zoos, at most 8.|{own} {uni}
+453|Collared Mangabey|a|20|primate africa|base|Enclosure of size 4 or larger // 1 Africa icon|8 appeal|Action (Cards): you may do the Cards action too, as an extra action.|{aft} {nox}
+454|Ring-Tailed Lemur|a|12|primate africa|base|Enclosure of size 3 or larger // Next to at least 1 rock space|6 appeal|Sunbathing 3: sell up to 3 cards from your hand for 4 money each.|{ri}
+455|Mantled Guereza|a|13|primate africa|base|Enclosure of size 3 or larger|6 appeal|Clever: move any one of your action cards to slot 1 if you like.|{aft}
+456|Barbary Macaque|a|13|primate africa|base|Enclosure of size 2 or larger // The partner zoo in Africa|6 appeal|Pilfering 1: the player with the most appeal chooses: you draw 1 random card from their hand, or they give you 5 money. // Solo: take 1 card from the deck instead.|{pil} {five}
+457|Mandrill|a|28|primate primate africa|base|Enclosure of size 5 // 3 primate icons|9 appeal, 2 conservation points|Multiplier (Cards): put an x2 token on your Cards card. The next time you use it you do the action twice.|{mul} {two}
+458|Japanese Macaque|a|18|primate asia|base|Enclosure of size 3 or larger // Next to at least 1 water space // 1 Asia icon|7 appeal|Pilfering 2: hits both the player with the most appeal and the one with the most conservation points. Each chooses: you draw 1 random card from their hand, or they give you 5 money. // Solo: take 2 cards from the deck instead.|{pil} {tie} {five} {ri}
+459|Red-Shanked Douc|a|17|primate asia|base|Enclosure of size 4 or larger // 1 research icon|7 appeal, 1 reputation|Inventive: 1 X-token with 1 primate icon in your zoo, 2 with 3 and 3 with 5.|{own} {x5}
+460|Dusky Leaf Monkey|a|12|primate asia|base|Enclosure of size 2 or larger|5 appeal|Clever: move any one of your action cards to slot 1 if you like.|{aft}
+461|Horsfield's Tarsier|a|14|primate asia|base|Enclosure of size 1 or larger // The partner zoo in Asia|3 appeal, 2 reputation|Jumping 4: move the break token 4 steps and take 4 money.|{jum}
+462|Northern Plains Gray Langur|a|13|primate asia|base|Enclosure of size 3 or larger // Next to at least 1 rock space|6 appeal|Jumping 3: move the break token 3 steps and take 3 money.|{jum} {ri}
+463|Panamanian White-Faced Capuchin|a|11|primate americas|base|Enclosure of size 2 or larger // The partner zoo in the Americas|5 appeal|Pilfering 1: the player with the most appeal chooses: you draw 1 random card from their hand, or they give you 5 money. // Solo: take 1 card from the deck instead.|{pil} {five}
+464|Brown Spider Monkey|a|17|primate americas|base|Enclosure of size 4 or larger // 1 primate icon|6 appeal, 1 conservation point|Inventive: 1 X-token with 1 primate icon in your zoo, 2 with 3 and 3 with 5.|{own} {x5}
+465|Golden Lion Tamarin|a|10|primate americas|base|Enclosure of size 1 or larger|4 appeal|Clever: move any one of your action cards to slot 1 if you like.|{aft}
+466|Bolivian Red Howler|a|12|primate americas|base|Enclosure of size 3 or larger|6 appeal|Boost (Cards): move your Cards card to slot 1 or slot 5 if you like.|{aft} {shift}
+467|Ecuadorian Squirrel Monkey|a|12|primate americas|base|Enclosure of size 2 or larger|5 appeal|Clever: move any one of your action cards to slot 1 if you like.|{aft}
+468|Cotton-Top Tamarin|a|15|primate americas|base|Enclosure of size 1 or larger // 2 research icons|4 appeal, 1 conservation point, 1 reputation|No ability, only points.|
+469|Nile Crocodile|a|13|reptile africa|base|Enclosure of size 5, or 3 places in the reptile house // Next to at least 1 water space // 3 reptile icons|9 appeal|Snapping 2: 2 times: take any card in the display. You may refill it in between.|{rep} {ri}
+470|Western Green Mamba|a|13|reptile africa|base|Enclosure of size 2 or larger, or 1 place in the reptile house // 1 Africa icon, 1 reptile icon|6 appeal|Venom 2: everyone with more appeal than you gets 2 Venom tokens on their action cards. // Solo: take 2 X-tokens instead.|{ven} {five}
+471|African Spurred Tortoise|a|22|reptile africa|base|Enclosure of size 3 or larger, or 2 places in the reptile house|6 appeal, 1 conservation point|Sunbathing 3: sell up to 3 cards from your hand for 4 money each.|
+472|Rock Monitor|a|12|reptile africa|base|Enclosure of size 2 or larger, or 1 place in the reptile house // Next to at least 1 rock space|5 appeal|Sunbathing 3: sell up to 3 cards from your hand for 4 money each.|{ri}
+473|Common Agama|a|9|reptile africa|base|Enclosure of size 1 or larger, or 0 places in the reptile house|3 appeal|Sunbathing 2: sell up to 2 cards from your hand for 4 money each.|
+474|Indian Rock Python|a|14|reptile asia|base|Enclosure of size 2 or larger, or 1 place in the reptile house // 2 reptile icons|7 appeal|Constriction: everyone gets 1 Constriction token for each track where they are ahead of you, appeal and conservation. // Solo: move any one of your action cards to slot 1 instead.|{con} {five}
+475|King Cobra|a|13|reptile asia|base|Enclosure of size 2 or larger, or 1 place in the reptile house // 2 research icons, your Animals card on side II|6 appeal|Hypnosis 3: use an action card that lies in slot 1, 2 or 3 at the player with the most appeal, as an extra action. // Solo: do 1 more action with your own cards instead.|{hyp} {five}
+476|Komodo Dragon|a|14|reptile asia|base|Enclosure of size 3 or larger, or 2 places in the reptile house // 2 Asia icons|2 appeal|Iconic Animal (Asia): 1 appeal per Asia icon in all zoos, at most 8.|{own} {uni}
+477|Veiled Chameleon|a|14|reptile asia|base|Enclosure of size 1 or larger, or 0 places in the reptile house|4 appeal|Snapping 1: take any 1 card in the display.|{rep}
+478|Chinese Water Dragon|a|8|reptile asia|base|Enclosure of size 1 or larger, or 0 places in the reptile house // Next to at least 1 water space|3 appeal|Sunbathing 2: sell up to 2 cards from your hand for 4 money each.|{ri}
+479|American Alligator|a|18|reptile americas|base|Enclosure of size 4 or larger, or 2 places in the reptile house // Next to at least 1 water space|7 appeal|Snapping 1: take any 1 card in the display.|{rep} {ri}
+480|Broad-Snouted Caiman|a|16|reptile americas|base|Enclosure of size 4 or larger, or 2 places in the reptile house // Next to at least 1 water space|6 appeal|Snapping 1: take any 1 card in the display.|{rep} {ri}
+481|Galápagos Giant Tortoise|a|30|reptile americas|base|Enclosure of size 3 or larger, or 2 places in the reptile house // 2 Americas icons, your Animals card on side II|8 appeal, 2 conservation points, 1 reputation|Sunbathing 4: sell up to 4 cards from your hand for 4 money each.|
+482|Anaconda|a|13|reptile americas|base|Enclosure of size 2 or larger, or 1 place in the reptile house // Next to at least 1 water space // The partner zoo in the Americas|6 appeal|Constriction: everyone gets 1 Constriction token for each track where they are ahead of you, appeal and conservation. // Solo: move any one of your action cards to slot 1 instead.|{con} {five} {ri}
+483|Boa Constrictor|a|16|reptile americas|base|Enclosure of size 2 or larger, or 1 place in the reptile house // 2 research icons|7 appeal|Constriction: everyone gets 1 Constriction token for each track where they are ahead of you, appeal and conservation. // Solo: move any one of your action cards to slot 1 instead.|{con} {five}
+484|European Pond Turtle|a|9|reptile europe|base|Enclosure of size 1 or larger, or 1 place in the reptile house // Next to at least 1 water space|4 appeal|No ability, only points.|{ri}
+485|Common European Adder|a|10|reptile europe|base|Enclosure of size 1 or larger, or 0 places in the reptile house // The partner zoo in Europe|2 appeal|Hypnosis 3: use an action card that lies in slot 1, 2 or 3 at the player with the most appeal, as an extra action. // Solo: do 1 more action with your own cards instead.|{hyp} {five}
+486|Common Wall Lizard|a|4|reptile europe|base|Enclosure of size 1 or larger, or 0 places in the reptile house // Next to at least 1 rock space|2 appeal|No ability, only points.|{ri}
+487|European Grass Snake|a|8|reptile europe|base|Enclosure of size 1 or larger, or 0 places in the reptile house // Next to at least 1 water space|3 appeal|Clever: move any one of your action cards to slot 1 if you like.|{aft} {ri}
+488|Slow Worm|a|4|reptile europe|base|Enclosure of size 1 or larger, or 0 places in the reptile house // Next to at least 1 water space|2 appeal|No ability, only points.|{ri}
+489|Saltwater Crocodile|a|23|reptile reptile australia|base|Enclosure of size 5, or 3 places in the reptile house // Next to at least 1 water space // The partner zoo in Australia|9 appeal|Snapping 2: 2 times: take any card in the display. You may refill it in between.|{rep} {two} {ri}
+490|Gould's Monitor|a|15|reptile australia|base|Enclosure of size 3 or larger, or 2 places in the reptile house|6 appeal|Scavenging 2: shuffle the discard pile, draw 2 cards from it and keep 1.|{sca}
+491|Frilled Lizard|a|12|reptile australia|base|Enclosure of size 2 or larger, or 1 place in the reptile house // Next to at least 1 rock space|5 appeal|Sprint 1: take the top card of the deck.|{ri}
+492|Inland Taipan|a|10|reptile australia|base|Enclosure of size 2 or larger, or 1 place in the reptile house // Next to at least 1 rock space // 1 Australia icon, 1 research icon|5 appeal|Venom 2: everyone with more appeal than you gets 2 Venom tokens on their action cards. // Solo: take 2 X-tokens instead.|{ven} {five} {ri}
+493|Thorny Devil|a|6|reptile australia|base|Enclosure of size 1 or larger, or 0 places in the reptile house // Next to at least 1 rock space|3 appeal|No ability, only points.|{ri}
+494|African Ostrich|a|20|bird africa|base|Enclosure of size 5, or 4 places in the large bird aviary|8 appeal|Sprint 2: take the top 2 cards of the deck.|
+495|Secretary Bird|a|14|bird africa|base|Enclosure of size 4 or larger, or 1 place in the large bird aviary|4 appeal, 1 conservation point|No ability, only points.|
+496|Marabou|a|10|bird africa|base|Enclosure of size 3 or larger, or 1 place in the large bird aviary|4 appeal|Scavenging 2: shuffle the discard pile, draw 2 cards from it and keep 1.|{sca}
+497|Lesser Flamingo|a|15|bird africa|base|Enclosure of size 2 or larger // Next to at least 1 water space|6 appeal|Posturing 1: place up to 1 kiosk or pavilion for free.|{kio} {ri}
+498|Shoebill|a|9|bird africa|base|Enclosure of size 1 or larger, or 1 place in the large bird aviary // 2 research icons|3 appeal, 1 conservation point|No ability, only points.|
+499|Cinereous Vulture|a|16|bird asia|base|Enclosure of size 5, or 1 place in the large bird aviary|6 appeal|Scavenging 3: shuffle the discard pile, draw 3 cards from it and keep 1.|{sca}
+500|Long-Billed Vulture|a|20|bird asia|base|Enclosure of size 4 or larger, or 1 place in the large bird aviary // Next to at least 1 rock space // 1 research icon|5 appeal, 1 conservation point, 1 reputation|Scavenging 3: shuffle the discard pile, draw 3 cards from it and keep 1.|{sca} {ri}
+501|Indian Peafowl|a|18|bird asia|base|Enclosure of size 3 or larger // 1 Asia icon|7 appeal|Posturing 2: place up to 2 kiosks or pavilions for free.|{kio}
+502|Great Hornbill|a|13|bird asia|base|Enclosure of size 2 or larger|6 appeal|Boost (Build): move your Build card to slot 1 or slot 5 if you like.|{aft} {shift}
+503|Snowy Owl|a|11|bird asia|base|Enclosure of size 1 or larger // 2 bird icons|4 appeal, 1 reputation|Perception 4: draw 4 cards from the deck, keep 2 and discard 2.|
+504|Andean Condor|a|17|bird americas|base|Enclosure of size 5, or 1 place in the large bird aviary // Next to at least 1 rock space // 1 bird icon|7 appeal, 1 reputation|Scavenging 4: shuffle the discard pile, draw 4 cards from it and keep 1.|{sca} {ri}
+505|Bald Eagle|a|23|bird americas|base|Enclosure of size 4 or larger, or 1 place in the large bird aviary // Next to at least 1 water space // Your Animals card on side II|8 appeal|Determination: do 1 more action, with any of your action cards.|{aft} {xok} {ri}
+506|King Vulture|a|12|bird americas|base|Enclosure of size 3 or larger, or 1 place in the large bird aviary // 3 bird icons|9 appeal|Scavenging 5: shuffle the discard pile, draw 5 cards from it and keep 1.|{sca}
+507|Greater Rhea|a|12|bird americas|base|Enclosure of size 2 or larger|5 appeal|Sprint 1: take the top card of the deck.|
+508|Scarlet Macaw|a|16|bird americas|base|Enclosure of size 1 or larger // The partner zoo in the Americas|4 appeal|Posturing 3: place up to 3 kiosks or pavilions for free.|{kio}
+509|Golden Eagle|a|20|bird europe|base|Enclosure of size 5, or 1 place in the large bird aviary // Next to at least 1 rock space // Your Animals card on side II|7 appeal|Determination: do 1 more action, with any of your action cards.|{aft} {xok} {ri}
+510|White Stork|a|9|bird europe|base|Enclosure of size 4 or larger, or 1 place in the large bird aviary // 1 Europe icon|4 appeal|Multiplier (Build): put an x2 token on your Build card. The next time you use it you do the action twice.|{mul}
+511|Greater Flamingo|a|16|bird europe|base|Enclosure of size 3 or larger // Next to at least 1 water space|7 appeal|Posturing 1: place up to 1 kiosk or pavilion for free.|{kio} {ri}
+512|Eurasian Eagle-Owl|a|10|bird europe|base|Enclosure of size 2 or larger // The partner zoo in Europe|4 appeal|Perception 4: draw 4 cards from the deck, keep 2 and discard 2.|
+513|Barn Owl|a|12|bird europe|base|Enclosure of size 1 or larger|3 appeal|Perception 4: draw 4 cards from the deck, keep 2 and discard 2.|
+514|Emu|a|22|bird australia|base|Enclosure of size 5 // 2 Australia icons|7 appeal|Peacocking: place the large bird aviary for free, if there is room.|{pea}
+515|Australian Pelican|a|13|bird australia|base|Enclosure of size 4 or larger // Next to at least 2 water spaces|5 appeal|Action (Build): you may do the Build action too, as an extra action.|{aft} {nox} {ri}
+516|Northern Cassowary|a|12|bird australia|base|Enclosure of size 3 or larger // The partner zoo in Australia|6 appeal|Multiplier (Build): put an x2 token on your Build card. The next time you use it you do the action twice.|{mul}
+517|Laughing Kookaburra|a|9|bird australia|base|Enclosure of size 2 or larger // 1 Australia icon|0 appeal|Iconic Animal (Australia): 1 appeal per Australia icon in all zoos, at most 8.|{own} {uni}
+518|Lesser Bird-of-Paradise|a|15|bird australia|base|Enclosure of size 1 or larger|5 appeal|Posturing 1: place up to 1 kiosk or pavilion for free.|{kio}
+519|(Domestic) Goat|a|7|pet|base|1 place in the petting zoo|0 appeal|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+520|Sheep|a|7|pet|base|1 place in the petting zoo|0 appeal|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+521|Horse|a|7|pet|base|1 place in the petting zoo|0 appeal, 1 reputation|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+522|Donkey|a|7|pet|base|1 place in the petting zoo|0 appeal|Inventive: take 1 X-token. // Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{x5} {pet}
+523|Domestic Rabbit|a|7|pet|base|1 place in the petting zoo|0 appeal|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+524|Mangalica|a|7|pet|base|1 place in the petting zoo|0 appeal|Digging 1: at most 1 time: discard a card from the display and refill it, or swap a card from your hand for a new one from the deck. // Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+525|Guinea Pig|a|7|pet|base|1 place in the petting zoo|0 appeal|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+526|Alpaca|a|7|pet|base|1 place in the petting zoo|0 appeal|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+527|Coconut Lorikeet|a|7|pet|base|1 place in the petting zoo|0 appeal|Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pet}
+528|Bennett's Wallaby|a|7|pet|base|1 place in the petting zoo|0 appeal|Pouch 1: put 1 card from your hand under this animal if you like, for 2 appeal. // Petting Zoo Animal: 3 appeal per petting zoo animal in your zoo, this one included.|{pou} {pet}

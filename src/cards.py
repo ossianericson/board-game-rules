@@ -9,6 +9,7 @@ def read(path):
         if not l: continue
         if l.startswith('# '): g['n']=l[2:]
         elif l.startswith('@hint '): g['h']=l[6:]
+        elif l.startswith('@none '): g['z']=l[6:]
         elif l[0]=='@':
             k,r=l[1:].split(' ',1);p=r.split('|');g[k][p[0]]=p[1:]
         else: g['c'].append((i,l.split('|')))
@@ -20,7 +21,7 @@ def load():
         e,s=read(f),read(f[:-6]+'sv.txt');b=os.path.basename(f);G=e['n']
         def ck(ok,*a):
             if not ok: bad.append((b,)+a)
-        ck(G==s['n'],'game name')
+        ck(G==s['n'],'game name');ck(('z' in e)==('z' in s),'@none in one language')
         for k in('type','tag','set','note'): ck(list(e[k])==list(s[k]),k,'keys differ')
         ck([i for i,_ in e['c']]==[i for i,_ in s['c']],'not the same lines in both files')
         seen=set();C=[]
@@ -40,6 +41,7 @@ def load():
             C.append(['' if n=='-' else n,name,ty,cost,tags,st]+[x for a,z in zip(p[6:],q[2:]) for x in (a,z)])
         for k in e['note']: ck(nums(e['note'][k][0])==nums(s['note'][k][0]),'note',k,'numbers differ')
         o={'h':[e['h'],s['h']],'c':C}
+        if 'z' in e and 'z' in s: o['z']=[e['z'],s['z']]
         o['type']={k:[v[0],v[1],s['type'][k][0],v[2],s['type'][k][1]] for k,v in e['type'].items()}
         o['tag']={k:v+s['tag'][k] for k,v in e['tag'].items()}
         for k in('set','note'): o[k]={x:[v[0],s[k][x][0]] for x,v in e[k].items()}

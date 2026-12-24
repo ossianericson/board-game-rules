@@ -17,7 +17,7 @@ function txt(s,l){return e(s.replace(/\{(\w+)\}/g,function(m,k){return D.note[k]
 function cost(c,l){return c[3]===''?'':D.type[c[2]][l?4:3].replace('{}',c[3]).replace(' M€','\u00a0M€')}
 function head(x,l){var c=x.c;return(c[0]?'<i>'+c[0]+'</i>':'')+'<b>'+e(c[1])+'</b><em>'+e(cost(c,l))+'</em>'}
 function body(x,l){var c=x.c,T=D.type[c[2]],pay=[],w=[['Requirement','Krav'],['Points','Poäng'],['Effect','Effekt'],['Easily missed','Lätt att missa']];
-var tg=c[4]?c[4].split(' ').map(function(t){var v=D.tag[t],h=v.length/2,p=h>1&&v[l*h+1];if(p&&pay.indexOf(p)<0)pay.push(p);return'<span>'+e(v[l*h])+'</span>'}).join(''):'<span class="kx-0">'+(l?'inga märken':'no tags')+'</span>';
+var tg=c[4]?c[4].split(' ').map(function(t){var v=D.tag[t],h=v.length/2,p=h>1&&v[l*h+1];if(p&&pay.indexOf(p)<0)pay.push(p);return'<span>'+e(v[l*h])+'</span>'}).join(''):'<span class="kx-0">'+(D.z?e(D.z[l]):l?'inga märken':'no tags')+'</span>';
 function row(k,o){var s=c[o+l];return s?'<dt>'+w[k][l]+'</dt><dd'+(k===3?' class="kx-m"':'')+'>'+txt(s,l).split(' // ').map(function(p){return'<p>'+p+'</p>'}).join('')+'</dd>':''}
 return'<div class="kx-b"><p class="kx-t"><span class="kx-y">'+e(T[l?2:1])+'</span>'+tg+'<span class="kx-s">'+e(D.set[c[5]][l])+'</span></p>'+(pay.length&&c[3]!==''&&c[0]?'<p class="kx-p">'+e(pay.join(', ').replace(/^./,function(a){return a.toUpperCase()}))+'.</p>':'')+'<dl>'+row(0,6)+row(2,10)+row(1,8)+row(3,12)+'</dl></div>'}
 function list(l){var s=q[mode].trim(),r,o;
