@@ -35,6 +35,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t3_canasta.js` | Score sheet for Canasta, with its own screen |
 | `src/js/t4_round.js` | Round helper per game (`RD`) |
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
+| `src/js/t6_sound.js` | Dice sounds, tested by `test_sound.py` |
 | `src/js/t6_dice3d.js` | Dice in 3D (D4, D6, D8, D10, D12, D20), used by Yatzy, backgammon and the dice tool |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
@@ -86,6 +87,8 @@ Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): a
 - The result is drawn with `rnd` and, in Yatzy and backgammon, saved **before** the dice roll. The movement is then turned so that the right side ends up on top, so it never affects chance, and leaving during a roll never gives a new throw.
 - One canvas lies over the game (`d3:1` in `PG`) or over `#dg` (`.d3w`). The elements `.die.c3` with a `.bx` inside are still the buttons and carry the `aria-label`; `D3.show` draws a die where each `.bx` is. Call it last in the drawing function, because with reduced motion the roll is done at once.
 - `test_dice3d.js` checks thousands of rolls (right side up, on the table, home again), `test_dice3d.py` the screens. The Yatzy sheet has smaller rows below 740 px of height, so that it fits an iPhone in Safari.
+
+Dice sounds: `SND` in `t6_sound.js`, made in the code (no sound files), off from the start, saved as `snd` and shared by every game with `d3:1` and the dice tool. `hop` and `toss` say when the dice hit something (`.hits`), so the knocks fit the movement, and leaving silences the rest. No audio is created before the sound is turned on. On an iPhone the mute switch silences it, which is the intention (general knowledge, not tried on a real phone). Claude cannot listen: how it sounds has only been checked as numbers.
 
 Backgammon: board and rules are `b...` in `t7_logic.js`, level Hard and the cube in `t7_bgnet.js`, the screen in `t8_board.js`. Easy and Normal use hand-written weights (`beval`). Hard (`bhard`) uses a small network trained by self-play (`BGD`, two parts: contact and race; answers win, gammon win, gammon loss) and tries its best five moves against all 21 answers, about 0.2 s at most on a computer. Match to 1, 3, 5 or 7 (`s.m`, one game from the start). The doubling cube (`s.cb`) is off from the start and only offered in a match. `s.cf`: 0 before, 1 during and 2 after the Crawford game. `s.f` is `d` while a double waits for an answer and `x` between two games, both saved, so leaving never loses a match. `bcube` decides for all levels, with Easy and Normal misjudging their chances. Chosen by Claude: no Jacoby and no beavers, 64 is the highest, a player whose cube already gives enough points for the match cannot double (it could only hurt), and when the computer doubles depends on `.65` of the way between "gains" and "should be dropped". Tests: `test_backgammon.js` (each level beats the one below, same numbers every time), `test_backgammon.py`.
 
@@ -235,7 +238,7 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 1. Yatzy against the computer: Easy and Normal, 1 to 6 seats, a person or the computer in each: klart
 2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: klart
 3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: klart
-4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: not started
+4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: klart
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: not started
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: not started
 7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: not started

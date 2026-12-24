@@ -7,11 +7,11 @@ function psave(s){if(s)PST[PC.id]=s;else delete PST[PC.id];save('play',PST)}
 function later(ms,f){var k=ptok;setTimeout(function(){if(k===ptok&&PC)f()},ms)}
 function pbtn(id,t,c){return '<button type="button" id="'+id+'" class="'+(c||'')+'">'+t+'</button>'}
 function playOpen(id){var g=PG[id];if(!g)return;PC={id:id,g:g};ptok++;pY=scrollY;pv.hidden=false;pv.lang=H.lang;pv.style.setProperty('--fe',g.fe);pv.setAttribute('aria-label',g.n[L()]);H.classList.add('playing');
-pv.innerHTML='<header>'+pbtn('px','‹ '+X('Back','Tillbaka'))+'<b>'+g.n[L()]+'</b>'+pbtn('pn',X('New','Nytt'))+'</header><div id="pm" aria-live="polite"></div><div id="pb"></div><div id="pf"></div>'+(g.d3?'<canvas class="d3" aria-hidden="true"></canvas>':'')+'<div id="pp" hidden></div>';
-pq('#px').onclick=function(){if(ppush)history.back();else playClose()};pq('#pn').onclick=function(){psetup(true)};
+pv.innerHTML='<header>'+pbtn('px','‹ '+X('Back','Tillbaka'))+'<b>'+g.n[L()]+'</b>'+(g.d3?SND.btn():'')+pbtn('pn',X('New','Nytt'))+'</header><div id="pm" aria-live="polite"></div><div id="pb"></div><div id="pf"></div>'+(g.d3?'<canvas class="d3" aria-hidden="true"></canvas>':'')+'<div id="pp" hidden></div>';
+pq('#px').onclick=function(){if(ppush)history.back();else playClose()};pq('#pn').onclick=function(){psetup(true)};SND.wire(pv);
 try{history.pushState({play:id},'');ppush=true}catch(e){ppush=false}
 var s=PST[id],ok=false;if(s)try{ok=g.resume(cp(s))!==false}catch(e){ok=false}if(!ok){psave(null);if(g.quick)g.start(pset());else psetup(false)}pq('#px').focus({preventScroll:true})}
-function playClose(){if(!PC)return;ptok++;PC=null;pv.hidden=true;pv.innerHTML='';H.classList.remove('playing');ppush=false;scrollTo(0,pY)}
+function playClose(){if(!PC)return;ptok++;SND.stop();PC=null;pv.hidden=true;pv.innerHTML='';H.classList.remove('playing');ppush=false;scrollTo(0,pY)}
 addEventListener('popstate',function(){if(PC)playClose()});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&PC){if(!pq('#pp').hidden&&pq('#pno'))pq('#pno').click();else pq('#px').click()}});
 addEventListener('resize',function(){if(PC&&PC.g.layout)PC.g.layout()});
