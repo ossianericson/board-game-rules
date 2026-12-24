@@ -1,0 +1,49 @@
+# The dice in WebKit, the engine of Safari: Chrome shows things that Safari does not. Needs, on Ubuntu:
+#   apt-get install gir1.2-webkit2-4.1 python3-gi python3-gi-cairo xvfb
+# Without them the test says SKIPPED. Pictures go to /tmp/w_*.png
+import os,sys,json,subprocess,shutil
+if len(sys.argv)<2:
+    e=dict(os.environ,WEBKIT_DISABLE_COMPOSITING_MODE='1',WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS='1',LIBGL_ALWAYS_SOFTWARE='1')
+    for py in('/usr/bin/python3.%d'%i for i in range(14,9,-1)):
+        if os.path.exists(py) and shutil.which('xvfb-run') and not subprocess.run([py,'-c',"import gi;gi.require_foreign('cairo');gi.require_version('WebKit2','4.1');from gi.repository import WebKit2"],capture_output=True).returncode:
+            raise SystemExit(subprocess.run(['xvfb-run','-a',py,os.path.abspath(__file__),'go'],env=e,stderr=subprocess.DEVNULL).returncode)
+    print('SKIPPED: WebKit is not installed, so nothing is known about Safari');raise SystemExit(0)
+import gi
+gi.require_version('Gtk','3.0');gi.require_version('WebKit2','4.1')
+from gi.repository import Gtk,WebKit2,GLib
+U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
+def run(w,h,steps):
+    """steps: (javascript with an answer, ms to wait first, name of picture)"""
+    win=Gtk.OffscreenWindow();win.set_default_size(w,h);v=WebKit2.WebView();v.set_size_request(w,h);win.add(v);win.show_all();out=[];loop=GLib.MainLoop()
+    v.get_settings().set_property('allow-file-access-from-file-urls',True)
+    def step(i):
+        if i>=len(steps):loop.quit();return False
+        js,ms,shot=steps[i]
+        def got(o,r):
+            try:out.append(json.loads(v.evaluate_javascript_finish(r).to_string()))
+            except Exception as x:out.append('ERROR '+str(x)[-160:])
+            if not shot:return step(i+1)
+            def snap(o,r):v.get_snapshot_finish(r).write_to_png('/tmp/w_%s.png'%shot);step(i+1)
+            v.get_snapshot(WebKit2.SnapshotRegion.VISIBLE,WebKit2.SnapshotOptions.NONE,None,snap)
+        GLib.timeout_add(ms,lambda:v.evaluate_javascript('JSON.stringify((()=>{'+js+'})())',-1,None,None,None,got) or False);return False
+    v.connect('load-changed',lambda o,e:e==WebKit2.LoadEvent.FINISHED and GLib.timeout_add(400,step,0) and None)
+    v.load_uri(U);GLib.timeout_add(60000,loop.quit);loop.run();win.destroy();return out
+# 1 for every die element with a die drawn in its middle, .3 if faded
+AT="""let c=document.querySelector('%s .d3'),r=c.getBoundingClientRect(),g=c.getContext('2d'),k=c.width/r.width;return [...document.querySelectorAll('%s .die.c3 .bx')].map(e=>{let b=e.getBoundingClientRect(),n=0,m=0;if(!b.width)return 0;for(let x=.25;x<.8;x+=.1)for(let y=.25;y<.8;y+=.1){let a=g.getImageData((b.left+b.width*x-r.left)*k,(b.top+b.height*y-r.top)*k,1,1).data[3];n+=a>250;m+=a>60&&a<100}return n>30?1:m>30?.3:0})"""
+pv,pk=AT%('#pv','#pv'),AT%('#pk','#pk');Q="document.querySelector('%s')";OPEN="localStorage.clear();document.querySelector('[for=sv]').click();document.querySelectorAll('.cat').forEach(c=>c.open=true);"
+FLY="let c=document.querySelector('%s .d3'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data,n=0;for(let i=3;i<d.length;i+=4)n+=d[i]>250;return n>2000"
+bad=[]
+def ok(n,v,x):
+    print('ok' if v else 'FAIL',n,x)
+    if not v:bad.append(n)
+one=lambda n:lambda a:a==[1]*n
+for w,h in((390,664),(320,568)):
+    r=run(w,h,[(OPEN+"document.querySelector('.sv [data-play=yatzy]').click();return 1",0,None),("document.querySelector('#pgo').click();return 1",300,None),(pv,300,'y0'),
+     ("document.querySelector('#yr').click();return 1",0,None),(FLY%'#pv',450,'y1'),(pv,3200,None),("document.querySelectorAll('.yd .die')[1].click();return 1",0,None),(pv,100,'y%d'%w),
+     ("document.querySelector('#px').click();return 1",0,None),("document.querySelector('.sv [data-play=backgammon]').click();return 1",400,None),("document.querySelector('#pgo').click();return 1",400,None),(pv,300,'b%d'%w)])
+    ok('yatzy %d: before, thrown, landed, one kept'%w,[r[2],r[4],r[5],r[7]]==[[1]*5,True,[1]*5,[1]*5],[r[2],r[4],r[5],r[7]]);ok('backgammon %d'%w,r[11]==[1,1],r[11])
+for n,tap in(('Conan',1),('Wingspan',1),('The Quacks of Quedlinburg',0),('Carcassonne',0),('Backgammon',0),('Uno',0)):
+    r=run(390,844,[(OPEN+"let g=document.querySelector('.sv .g[data-n=\"%s\"]');g.open=true;g.querySelector('.w').open=true;return 1"%n,0,None),("document.querySelector('.mt [data-v=dice]').click();document.querySelector('#dr').click();document.querySelector('#dw').scrollIntoView({block:'center'});return 1",300,None),
+     (FLY%'#pk',400,'t_%s1'%n[:3]),(pk,1500,None),("let b=document.querySelector('#dg button');if(b)b.click();return !!b",0,None),(pk,150,'t_'+n[:3])])
+    e=[.3 if n=='Wingspan' else 1]+[1]*(len(r[3])-1);ok('dice tool '+n,r[2]==True and len(r[3])>0 and set(r[3])=={1} and r[5]==e,r[2:])
+print('webkit problems',bad);raise SystemExit(1 if bad else 0)

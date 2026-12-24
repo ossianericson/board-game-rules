@@ -45,6 +45,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
 | `src/js/t8_lookup.js` | Card lookup: the search box on a game's rules page |
 | `src/js/t8_table.js` | The card table shared by the card games in `SP`: other players, middle, own hand, buttons, results. What a game gives it is listed at the top |
+| `src/tests/test_webkit.py` | The dice in WebKit, the engine of Safari. All other screen tests run in Chrome only. What to install is at the top of the file |
 | `src/tests/cardlib.js`, `cardlib.py` | The shared logic test and screen test for the card games |
 
 ## Rules for the content
@@ -190,6 +191,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - `build.py` changes `</` to `<\/` in all scripts, so a regular expression that starts with `<` breaks. Write `/[<]/`.
 
 - Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
+- **Chrome is not Safari.** The 3D dice were first published invisible on Ossian's iPhone, although all tests passed: in Safari a box inside a `<button>` with `width:100%` and `aspect-ratio` gets the size 0. Give such a box a size of its own (`--dw`), and run `test_webkit.py`. New screens should be looked at there too.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
 - Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `KNM`, `KLV`, `kchips`, CSS `kx`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
