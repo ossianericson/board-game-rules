@@ -56,7 +56,6 @@ with sync_playwright() as p:
     pg.click('#ul');print('undone',pg.locator('[data-t=blue]').inner_text(),pg.locator('input[data-c=blue]').input_value())
     g=game('Plump','score');[fill(x,'b',v) for x,v in zip(['red','blue','green','yellow'],[3,3,2,2])];print('Plump',pg.locator('#ck').inner_text());fill('yellow','b',0);[fill(x,'t',v) for x,v in zip(['red','blue','green'],[3,4,3])];print(pg.locator('#ck').inner_text());g.screenshot(path='/tmp/q4.png');pg.click('#sr');print([pg.locator('[data-t]').nth(i).inner_text() for i in range(4)],pg.locator('#pk .ph2').first.inner_text())
     g=game('Chicago','score');fill('red','p',47);pg.click('#sr');print('Chicago',pg.locator('[data-t=red]').inner_text());fill('red','p',15);pg.locator('button[data-n=f-red-p]').click();print('neg',pg.locator('input[data-c=red]').input_value());pg.click('#sr');print(pg.locator('[data-t=red]').inner_text())
-    g=game('Canasta','score');fill('red','me',300);fill('red','nc',1);fill('red','r3',4);pg.locator('[data-f=go][data-o="1"]').click();fill('red','hd',0);pg.click('#sr');print('Canasta',pg.locator('[data-t=red]').inner_text(),300+500+800+100)
     # every tab in every game: overflow + errors, both languages
     for lg in('sv','en'):
         pg.locator('[for=%s]'%lg).click();bad=[];n=0

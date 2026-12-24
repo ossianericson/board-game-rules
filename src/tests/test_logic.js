@@ -1,4 +1,4 @@
-const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay HXP HXN HXC HXS HXD hxnew hxmoves hxall hxwin hxin hxbest kalnew kalsow kalbest fwpts fwsum fwlead'.split(' ');
+const fs=require('fs');const N='yz ysum rnew rmoves rplay rcount rbest bnew blegal ball bdo bwin bbest bpip bone gscore gv gbest kdeal kdrop kpick fdeal fdrop fpick froom bn_ cnew cmoves cdo cend cchk cpos jval jsum jbj jshoe jcan jdeal jact jnext jbank jback jpay ROUW rouCol rouNums rouSpots rouBack rouSum rouPut rouUndo rouPay HXP HXN HXC HXS HXD hxnew hxmoves hxall hxwin hxin hxbest kalnew kalsow kalbest fwpts fwsum fwlead canpts canfirst cansum'.split(' ');
 const L=new Function(fs.readFileSync(__dirname+'/../js/t7_logic.js','utf8')+';return {'+N.join(',')+'}')();
 const {yz,ysum,rnew,rmoves,rplay,rcount,rbest,bnew,blegal,ball,bdo,bwin,bbest,bpip,gscore,gbest,fdrop,bn_}=L;const R=n=>Math.floor(Math.random()*n);let bad=0;const eq=(n,a,b)=>{if(JSON.stringify(a)!==JSON.stringify(b)){bad++;console.log('FAIL',n,a,b)}};
 eq('ones',yz(0,[1,1,3,1,5]),3);eq('pair',yz(6,[3,3,5,5,1]),10);eq('2p',yz(7,[3,3,5,5,1]),16);eq('2p same',yz(7,[4,4,4,4,1]),0);eq('3',yz(8,[2,2,2,5,5]),6);eq('4',yz(9,[6,6,6,6,6]),24);eq('ls',yz(10,[5,4,3,2,1]),15);eq('ls no',yz(10,[6,4,3,2,1]),0);eq('ss',yz(11,[2,3,4,5,6]),20);eq('fh',yz(12,[6,6,6,2,2]),22);eq('fh5',yz(12,[6,6,6,6,6]),0);eq('ch',yz(13,[1,2,3,4,6]),16);eq('y',yz(14,[1,1,1,1,1]),50);eq('y no',yz(14,[1,1,1,1,2]),0);eq('bonus',ysum([3,6,9,12,15,18]).t,113);eq('no bonus',ysum([2,6,9,12,15,18]).t,62);
@@ -114,4 +114,14 @@ eq('fw variants',[fwpts(P(0,5),{one:1}),fwpts(Z(4),{minus:1}),fwpts(Z(7),{minus:
 eq('fw who leads: right of red, else left of dealer',[0,1,2,3].map(w=>fwlead(P(w,7),0,o)).concat([0,1,2,3].map(g=>fwlead(Z(7),g,o)),fwlead(P(2,7),3,{left:1})),[3,0,1,2,1,2,3,0,0]);
 eq('fw 12 is not enough',fwsum([P(0,13),P(0,11)],o),{t:[12,0],w:-1});eq('fw 13 wins',fwsum([P(0,13),P(0,12)],o),{t:[13,0],w:0});eq('fw first to 13 stays winner',fwsum([P(0,0),P(1,13)],o),{t:[14,14],w:1});
 eq('fw four deals',[fwsum([P(0,0),P(0,7),P(0,7)],{four:1}).w,fwsum([P(0,0),P(0,7),P(0,7),Z(6)],{four:1}),fwsum([P(0,7),P(1,6),Z(6),Z(7)],{four:1})],[-1,{t:[3,14],w:1},{t:[2,2],w:2}])}
+{const {canpts,canfirst,cansum}=L,D=(w,hid,...a)=>({w,hid,a});
+eq('canasta points',canpts(D(0,0,{me:300,nc:1,r3:4}),0),300+500+800+100);eq('canasta hidden, mixed, cards left',canpts(D(0,1,{me:445,mc:2,r3:1,hd:35}),0),445+600+200+100-35);
+eq('canasta red threes without a meld',[1,2,3,4].map(n=>canpts(D(-1,0,{r3:n,hd:50}),0)),[-150,-250,-350,-850]);eq('canasta other side',canpts(D(0,1,{me:100},{hd:20}),1),-20);
+eq('canasta first meld',[-5,0,1495,1500,2995,3000,5000].map(canfirst),[15,50,50,90,90,120,120]);
+const g=(a,b)=>D(-1,0,{me:a},{me:b});eq('canasta goes on',cansum([g(4000,995),g(995,0)],2,5000),{t:[4995,995],w:-1,tie:false});eq('canasta highest wins',cansum([g(5000,5005)],2,5000),{t:[5000,5005],w:1,tie:false});eq('canasta tie goes on',cansum([g(5000,5000)],2,5000),{t:[5000,5000],w:-1,tie:true});eq('canasta 7500',cansum([g(5000,0)],2,7500).w,-1);
+// the playable game counts the same way
+const {SP,KO}=new Function(['t7_cards.js','t7_canasta.js'].map(f=>fs.readFileSync(__dirname+'/../js/'+f,'utf8')).join('\n')+';return{SP,KO}')(),C=SP.canasta;let n=0,off=0;
+for(let i=0;i<120;i++){const s=C.start({n:i%2?2:4,lv:1,gl:0},R);while(s.ph==='spel')C.play(s,C.cpu(C.view(s,s.t),i%3?1:0,R),R);n++;const d=D(s.out<0?-1:C.sd(s,s.out),s.hid?1:0,...s.sc.map((x,k)=>({me:x.c,nc:x.p,mc:x.m,r3:s.r3[k].length,hd:x.h})));if(s.gp[0]!==canpts(d,0)||s.gp[1]!==canpts(d,1))off++}
+eq('canasta sheet and game agree, '+n+' deals',off,0);
+}
 console.log('fel',bad);process.exit(bad?1:0)

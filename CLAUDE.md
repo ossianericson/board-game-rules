@@ -146,6 +146,8 @@ Bismarck: logic is `bis...` in `t7_bismarck.js`, the screen is `t3_bismarck.js`,
 
 Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved in `ST.Bridge.s` (fields listed at the top of the file). CSS and ids start with `br`. Built like Fyrmanswhist: four seats, seats 1+3 against 2+4, same undo, change and delete. A deal is entered as level, suit, declarer, doubling and tricks taken by declarer's pair, or "everyone passed". Duplicate scoring, each deal alone, points go to the pair that earns them. 4, 8, 12 or 16 deals, can be raised during the game. Who is vulnerable follows the 16 standard boards with the first dealer as North, can be changed by hand, and is **saved in each deal**, so ticking a variant or deleting a deal never changes old scores. Rubber bridge is described in `exp.txt` but not counted, and the sheet says so when it is ticked. Tests: `test_bridge.js` (published tables, plus every contract counted a second way), `test_bridge.py`.
 
+Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen is `t3_canasta.js`, saved in `ST.Canasta.s` (fields listed at the top of the file). Ids start with `ca`. Two pairs, or 2 to 4 players on their own, to 5,000 or 7,500 (pagat's goal for three). Shows the smallest first meld for each side, counts red threes (100 each, 800 for all four, minus without a meld, checked against pagat.com) and refuses more than four in a deal. Tap an old deal to change or delete it. Sheets from the old version (one entry per color) are converted when opened. Chosen by Claude: a tie at the goal means another deal, and a wrong-looking sum or going out without a canasta gives a warning but can be saved. Tests: `test_logic.js` (also against the playable game), `test_canasta_sheet.py`.
+
 ## Traps
 
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
@@ -179,4 +181,4 @@ Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved
 
 ## Next, asked for by Ossian and not built yet
 
-1. **Rules and score sheets, one game per chat:** Canasta (better score sheet: pairs or single, red threes, first meld).
+Nothing at the moment.

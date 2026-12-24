@@ -142,3 +142,8 @@ M.slice(0,18).forEach(function(m){b[m.f]=0;b[m.t]=p+1;var c=.5*m.c+.5*hxlook(b,p
 function fwpts(d,o){var hi=d.t>6?0:1,n=(hi?13-d.t:d.t)-6,r=[0,0];if(!d.k)r[hi]=n*(o.one||d.w%2===hi?1:2);else if(o.minus)r[hi]=-n;else r[1-hi]=n;return r}
 function fwsum(r,o){var t=[0,0],w=-1;r.forEach(function(d,i){var p=fwpts(d,o);t[0]+=p[0];t[1]+=p[1];if(w<0)w=o.four?(i===3?(t[0]===t[1]?2:t[0]>t[1]?0:1):-1):t[0]>12?0:t[1]>12?1:-1});return{t:t,w:w}}
 function fwlead(d,g,o){return d.k||o.left?(g+1)%4:(d.w+3)%4}
+/* Canasta score sheet: a deal is {w:side that went out or -1, hid:1 if hidden, a:[{me cards melded, nc natural, mc mixed canastas, r3 red threes, hd left in hand} per side]} */
+function canpts(d,i){var x=d.a[i]||{},n=x.r3||0,r=n*100+(n===4?400:0);return(x.me||0)+500*(x.nc||0)+300*(x.mc||0)+(d.w===i?d.hid?200:100:0)+(x.me?r:-r)-(x.hd||0)}
+function canfirst(t){return t<0?15:t<1500?50:t<3000?90:120}
+/* totals, and the winner: highest when someone has reached the goal. -1 while the game goes on, also at a tie */
+function cansum(r,n,end){var t=[],i,m,w;for(i=0;i<n;i++)t.push(r.reduce(function(s,d){return s+canpts(d,i)},0));m=Math.max.apply(null,t);w=t.filter(function(x){return x===m}).length>1||m<end||!r.length?-1:t.indexOf(m);return{t:t,w:w,tie:m>=end&&w<0}}
