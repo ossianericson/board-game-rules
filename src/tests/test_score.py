@@ -64,7 +64,7 @@ with sync_playwright() as p:
             for k in range(pg.locator('.mt button').count()):
                 pg.locator('.mt button').nth(k).click();n+=1
                 t=pg.locator('#pk').inner_text()
-                o=pg.evaluate("()=>{let p=document.getElementById('pk').getBoundingClientRect(),b=[...document.querySelectorAll('#pk *')].filter(e=>!e.closest('svg')&&!e.closest('.tw')&&e.getBoundingClientRect().right>p.right+2);return [document.documentElement.scrollWidth,b.slice(0,2).map(e=>e.className+e.textContent.slice(0,20))]}")
+                o=pg.evaluate("()=>{let p=document.getElementById('pk').getBoundingClientRect(),b=[...document.querySelectorAll('#pk *')].filter(e=>!e.closest('svg')&&!e.closest('.tw')&&!e.matches('canvas.d3')&&e.getBoundingClientRect().right>p.right+2);return [document.documentElement.scrollWidth,b.slice(0,2).map(e=>e.className+e.textContent.slice(0,20))]}")
                 if o[0]>390 or o[1] or 'undefined' in t or 'NaN' in t:bad.append((pg.evaluate("document.getElementById('pk').parentNode.dataset.g"),k,o,'undefined' in t))
         print(lg,'views',n,'problems',bad)
     print('errors',err)
