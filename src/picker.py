@@ -102,7 +102,7 @@ förlorade förra gången|lost last time
 har bäst pokeransikte|has the best poker face
 senast lade patiens|most recently played solitaire
 kan ett korttrick|can do a card trick'''}
-TS={'Agricola':[90,'turn'],'Ark Nova':[120,'turn'],'Brass: Birmingham':[120,'turn'],'Carcassonne':[45,'turn'],'Chinese checkers':[30,'turn'],'Conan':[120,'turn'],'Concordia':[60,'turn'],'Dune: Imperium':[60,'turn'],'Dune: Imperium – Uprising':[60,'turn'],'Hansa Teutonica: Big Box':[60,'turn'],'Pandemic':[120,'all'],'Power Grid':[60,'turn'],'Puerto Rico':[60,'turn'],'The Quacks of Quedlinburg':[90,'all'],'Robo Rally: 30th Anniversary':[90,'all'],'Terraforming Mars':[90,'turn'],'Wingspan':[60,'turn'],'Backgammon':[45,'turn'],'Kalaha':[30,'turn'],'Mahjong for two':[30,'turn'],"Poker: Texas hold'em":[30,'turn']}
+TS={'Agricola':[90,'turn'],'Ark Nova':[120,'turn'],'Brass: Birmingham':[120,'turn'],'Carcassonne':[45,'turn'],'Chinese checkers':[30,'turn'],'Conan':[120,'turn'],'Concordia':[60,'turn'],'Dune: Imperium':[60,'turn'],'Dune: Imperium – Uprising':[60,'turn'],'Hansa Teutonica: Big Box':[60,'turn'],'Pandemic':[120,'all'],'Power Grid':[60,'turn'],'Puerto Rico':[60,'turn'],'The Quacks of Quedlinburg':[90,'all'],'Robo Rally: 30th Anniversary':[90,'all'],'Terraforming Mars':[90,'turn'],'Wingspan':[60,'turn'],'Backgammon':[45,'turn'],'Kalaha':[30,'turn'],'Mahjong for two':[30,'turn'],"Poker: Texas hold'em":[30,'turn'],'Blackjack':[20,'turn']}
 TN={'Pandemic':['You plan together here, so a timer is rarely needed.','Här planerar ni tillsammans, så en timer behövs sällan.'],
 'Robo Rally: 30th Anniversary':['Everyone programs at once, so one shared timer works best.','Alla programmerar samtidigt, så en gemensam timer passar bäst.'],
 'The Quacks of Quedlinburg':['Everyone draws at once, so one shared timer works best.','Alla drar samtidigt, så en gemensam timer passar bäst.'],
@@ -114,7 +114,7 @@ def data(games):
         if t in SK: continue
         n=[int(x) for x in re.findall(r'\d+',g['m'].split('·')[0].split(' best')[0])]
         v,sv,en=NOTE.get(t,('s','',''))
-        q=Q.get(t) or Q['cards'];assert g['k']=='Card games' or t in Q,t
+        q=Q.get(t) or Q['cards'];assert g['k'] in('Card games','Casino games') or t in Q,t
         o[t]={'v':v,'n':[en,sv],'q':q.split('\n'),'m':max(n)}
         if t in PAL:o[t]['p']=PAL[t].split()
         if t in TS:o[t]['ts']=TS[t]
@@ -188,4 +188,25 @@ CSS+='''[data-q]{overflow-wrap:anywhere}.brs{grid-template-columns:repeat(5,1fr)
 .brl{display:flex;align-items:center;gap:10px}.brl span:first-child{min-width:0;overflow-wrap:anywhere}#pk .brl button{flex:none;margin-left:auto;min-height:44px;padding:0 12px;border:1px solid var(--mut);border-radius:4px;background:none}#pk .brr{grid-template-columns:22px 1fr minmax(76px,42%)}#pk .brr em{white-space:normal;overflow-wrap:anywhere;font-size:14px}.brr em b{display:block;font-size:17px}
 '''
 CSS+=open('play.css',encoding='utf8').read()
-PLAY=[('klondike','#1d6a4f','Klondike','Harpan','1 player','1 spelare','solitaire patiens'),('freecell','#275f80','FreeCell','FreeCell','1 player, all cards open','1 spelare, öppna kort','solitaire patiens'),('yatzy','#8a5a12','Yatzy','Yatzy','1–6 players','1–6 spelare','dice tärningar yahtzee'),('chess','#44525d','Chess','Schack','2 players','2 spelare',''),('reversi','#2c6e47','Reversi','Reversi','like Othello, 1–2 players','som Othello, 1–2 spelare','othello'),('backgammon','#6b2d3c','Backgammon','Backgammon','1–2 players','1–2 spelare',''),('chinese','#7d4a1a','Chinese checkers','Kinaschack','2, 3, 4 or 6, people or computer','2, 3, 4 eller 6, personer eller datorn','stjärnhalma halma star stjärna kinaschack chinese checkers'),('kalaha','#a5482c','Kalaha','Kalaha','1–2 players','1–2 spelare','mancala kalah kulor balls marbles skålar bowls'),('pairs','#61468a','Find pairs','Hitta par','1–4 players, for kids too','1–4 spelare, även barn','memory'),('golf','#1f6f73','Golf (cards)','Golf (kort)','1–4 players','1–4 spelare',''),('blackjack','#1e5945','Blackjack','Blackjack','1–4 against the dealer','1–4 mot banken','21 tjugoett cards kort kortspel chips marker casino kasino'),('holdem','#1b4332',"Texas hold'em","Texas hold'em",'1 against 1–5 computer players','1 mot 1–5 datorspelare','poker holdem cards kort kortspel chips marker casino kasino'),('roulette','#8a2331','Roulette','Roulette','1–4 at the same table','1–4 vid samma bord','wheel hjul snurra kula ball chips marker casino kasino')]
+# Tiles under "Play here", in groups, A-Z by the Swedish name. Tile: id, color, name en, name sv, players en, players sv, extra search words
+PLAY=[
+('Small games','Småspel',[
+    ('backgammon', '#6b2d3c', 'Backgammon', 'Backgammon', '1–2 players', '1–2 spelare', ''),
+    ('kalaha', '#a5482c', 'Kalaha', 'Kalaha', '1–2 players', '1–2 spelare', 'mancala kalah kulor balls marbles skålar bowls'),
+    ('chinese', '#7d4a1a', 'Chinese checkers', 'Kinaschack', '2, 3, 4 or 6, people or computer', '2, 3, 4 eller 6, personer eller datorn', 'stjärnhalma halma star stjärna kinaschack chinese checkers'),
+    ('reversi', '#2c6e47', 'Reversi', 'Reversi', 'like Othello, 1–2 players', 'som Othello, 1–2 spelare', 'othello'),
+    ('chess', '#44525d', 'Chess', 'Schack', '2 players', '2 spelare', ''),
+    ('yatzy', '#8a5a12', 'Yatzy', 'Yatzy', '1–6 players', '1–6 spelare', 'dice tärningar yahtzee'),
+]),
+('Card games','Kortspel',[
+    ('freecell', '#275f80', 'FreeCell', 'FreeCell', '1 player, all cards open', '1 spelare, öppna kort', 'solitaire patiens'),
+    ('golf', '#1f6f73', 'Golf (cards)', 'Golf (kort)', '1–4 players', '1–4 spelare', ''),
+    ('klondike', '#1d6a4f', 'Klondike', 'Harpan', '1 player', '1 spelare', 'solitaire patiens'),
+    ('pairs', '#61468a', 'Find pairs', 'Hitta par', '1–4 players, for kids too', '1–4 spelare, även barn', 'memory'),
+]),
+('Casino games','Casinospel',[
+    ('blackjack', '#1e5945', 'Blackjack', 'Blackjack', '1–4 against the dealer', '1–4 mot banken', '21 tjugoett cards kort kortspel chips marker casino kasino'),
+    ('roulette', '#8a2331', 'Roulette', 'Roulette', '1–4 at the same table', '1–4 vid samma bord', 'wheel hjul snurra kula ball chips marker casino kasino'),
+    ('holdem', '#1b4332', "Texas hold'em", "Texas hold'em", '1 against 1–5 computer players', '1 mot 1–5 datorspelare', 'poker holdem cards kort kortspel chips marker casino kasino'),
+]),
+]

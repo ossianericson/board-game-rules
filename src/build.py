@@ -76,7 +76,7 @@ P=[]
 SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0),P)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
-CAT={'Board games':'Brädspel','Backgammon, kalaha and mahjong':'Backgammon, kalaha och mahjong','Card games':'Kortspel','Casino games':'Casinospel'}
+CAT={'Small games':'Småspel','Casino games':'Casinospel','Board games':'Brädspel','Card games':'Kortspel'}
 NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)'}
 H=[];XC=[]
 def exps(gi,g):
@@ -98,7 +98,7 @@ SCJ=open('js/t3_score.js',encoding='utf8').read();RDJ=open('js/t4_round.js',enco
 def wbox(t,c=''):
     return '' if t in picker.SK else f'<details class="w{c}" data-g="{html.escape(t)}"><summary>'+('<span>'+T("Timer and tools","Timer och verktyg")+' <small>'+T("who starts","vem börjar")+(T(", score",", poäng") if f"'{t}':{{" in SCJ or t in ('Vändtia','Skitgubbe') else '')+(T(", round",", runda") if t and (f"'{t}':" in RDJ or f'"{t}":' in RDJ) else '')+T(", dice",", tärning")+'</small></span>')+'</summary></details>'
 def pcat():
-    return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{len(picker.PLAY)}</span></summary><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in picker.PLAY)+'</div></details>'
+    return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{sum(len(q[2]) for q in picker.PLAY)}</span></summary>'+''.join(f'<div class="pgg"><h3>{q[1] if SV else q[0]}</h3><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in q[2])+'</div></div>' for q in picker.PLAY)+'</details>'
 def pbt(t):
     i={'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Chinese checkers':'chinese','Kalaha':'kalaha'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
@@ -179,7 +179,7 @@ function find(m,v){v=v.trim().toLowerCase();var any=false;
 A('.g',m).forEach(function(g){var nm=v&&g.querySelector('.t').textContent.toLowerCase().indexOf(v)>-1,hit=false;
 A('.s',g).forEach(function(s){var h=!v||nm||s.textContent.toLowerCase().indexOf(v)>-1,x=s.classList.contains('x'),p=s.previousElementSibling;s.classList.toggle('f',!!v&&!nm&&h);s.hidden=!h;s.open=v&&!nm?h:!x&&!!p&&(p.className==='gap'||p.classList.contains('x')||p.className==='m'||p.classList.contains('w')||p.classList.contains('pbt'));if(h)hit=true});
 g.hidden=!hit;g.open=!!(v.length>1&&hit);if(hit)any=true});
-A('.pti',m).forEach(function(b){b.hidden=!!v&&(b.textContent+' '+b.getAttribute('data-w')).toLowerCase().indexOf(v)<0;if(!b.hidden)any=true});A('.pcat',m).forEach(function(c){c.hidden=!c.querySelector('.pti:not([hidden])')});
+A('.pti',m).forEach(function(b){b.hidden=!!v&&(b.textContent+' '+b.getAttribute('data-w')).toLowerCase().indexOf(v)<0;if(!b.hidden)any=true});A('.pgg,.pcat',m).forEach(function(c){c.hidden=!c.querySelector('.pti:not([hidden])')});
 A('.cat:not(.pcat)',m).forEach(function(c){c.hidden=!c.querySelector('.g:not([hidden])');if(v)c.open=true});m.querySelector('.none').hidden=any}
 M.forEach(function(m){var q=m.querySelector('input[type=search]');q.addEventListener('input',function(){find(m,q.value)})});
 function title(){var s=R.sv.checked;H.lang=s?'sv':'en';d.title=s?'Spelregler':'Game rules'}

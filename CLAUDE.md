@@ -23,7 +23,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/rules.txt` | English rules. `@@ Category`, `# Title\|year\|#color\|players and time\|link`, `## Section`, then `-`, `1.`, `\| table`, plain text |
 | `src/exp.txt` | English expansions and house rules. `# Title`, `## Name` (a trailing `~` marks it "overview") |
 | `src/sv/r1–r4.txt`, `e1–e2.txt` | Swedish. **Same number of lines and the same line types as the English**, checked by `svload.py`. `~` or `~5` copies lines unchanged, `## =` reuses an earlier translation |
-| `src/picker.py` | Data per game: player colors, who starts, fun questions, timer suggestions, the list of playable games, most CSS |
+| `src/picker.py` | Data per game: player colors, who starts, fun questions, timer suggestions, the playable games in groups, most CSS |
 | `src/play.css` | CSS for the playable games |
 | `src/js/t1_core.js` | Players, colors, saved data, who starts (wheel, fingers, question) |
 | `src/js/t2_timer.js` | Turn timer, time bank, shared timer, the bar at the bottom |
@@ -48,11 +48,22 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 - The rules themselves must work without JavaScript, because the iPhone file preview runs none. Tools and games may need it.
 - Everything runs offline in one file. No servers, no outside libraries, no tracking.
 
+## Order on the front page
+
+Agreed with Ossian on 24 December 2026. `test_order.py` checks it.
+
+1. "Play here / Spela här": the tiles in three groups, Small games, Card games and Casino games (`PLAY` in `picker.py`).
+2. The rules, by `@@ Category` in `rules.txt`: Small games, Casino games, Board games, Card games. Swedish names are in `CAT` in `build.py`.
+
+- Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the card games.
+- A new playable game with rules goes in both places. The category follows the type of game: blackjack and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
+- Do not move rules into "Play here": that part is hidden without JavaScript.
+
 ## Playable games
 
 Requirements from Ossian: no server, no hidden hands between people on the same phone, saved games, and everything easy to find under "Play here / Spela här" at the top of the front page.
 
-Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in `PLAY` in `picker.py`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
+Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in the right group of `PLAY` in `picker.py`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 

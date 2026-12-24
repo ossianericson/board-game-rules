@@ -1,4 +1,347 @@
+@@ Small games
+
+# Backgammon|classic|#6b2d3c|2 players · 5–30 min a game|
+## At a glance
+Bring your 15 checkers round the board into your home, then bear them all off before your opponent does.
+## Setup
+@board
+Points are numbered 1–24 from your own side. Your opponent's numbering is the mirror image.
+| Your point | 24 | 13 | 8 | 6
+| Checkers | 2 | 5 | 3 | 5
+- **Home board:** points 1–6. **Outer board:** 7–12.
+- You move from 24 down to 1. Your opponent moves the other way.
+## Start
+Each player rolls one die. The higher number starts and **plays both dice**. Roll again if they are equal.
+## Moving
+- Each die is a separate move, with one checker or two.
+- **Doubles:** play the number four times.
+- You may land on an empty point, your own point, or a point with **one** opposing checker.
+- Two or more opposing checkers block a point. You may jump over it but not touch down, even between two dice.
+- You **must use both dice** if there is any legal way. If only one can be played, use the larger if possible.
+- If nothing is legal, you lose the turn.
+## Hitting and the bar
+- Landing on a single checker (a blot) sends it to the **bar**.
+- With a checker on the bar you must enter it before any other move.
+- Enter in your opponent's home board: a 1 enters on your 24 point, a 6 on your 19.
+- If those points are blocked, your turn is over.
+## Bearing off
+- Only when **all 15** of your checkers are in your home board.
+- A roll of 4 takes a checker off your 4 point.
+- If that point is empty, you must move a checker from a higher point. If none is higher, take one off your highest occupied point.
+- If you are hit, bring that checker all the way home before continuing.
+- You may move inside the board instead of bearing off.
+## Winning
+| Result | When | Value
+| Single game | The loser has borne off at least one checker | 1
+| Gammon | The loser has borne off none | 2
+| Backgammon | None off, and one still on the bar or in the winner's home board | 3
+Multiply by the doubling cube.
+## Doubling cube
+- Before rolling, you may offer to double the stakes.
+- Your opponent **drops** and loses the current stake, or **takes** and now owns the cube.
+- Only the owner may double next: 2, 4, 8, 16, 32, 64.
+## Match rules
+- **Crawford:** when a player is 1 point from winning the match, the next game is played without the cube.
+- **Jacoby** (money games): gammons count only if the cube has been turned.
+- **Beaver** (optional): after a double, redouble at once and keep the cube.
+## Table manners
+- Roll in the cup on your right side. Both dice must land flat there, or roll both again.
+- Your move is over when you pick up the dice.
+- Agree first whether an illegal move must be corrected.
+## Good opening moves
+From / to, using your own numbering.
+| Roll | Play
+| 3-1 | 8/5, 6/5
+| 4-2 | 8/4, 6/4
+| 6-1 | 13/7, 8/7
+| 5-3 | 8/3, 6/3
+| 6-5 | 24/13
+| 6-4 | 24/14, or 8/2 6/2
+| 6-3 | 24/18, 13/10
+| 6-2 | 24/18, 13/11
+| 5-4 | 24/20, 13/8
+| 5-2 | 13/11, 13/8
+| 5-1 | 24/23, 13/8
+| 4-3 | 24/20, 13/10
+| 4-1 | 24/23, 13/9
+| 3-2 | 24/21, 13/11
+| 2-1 | 13/11, 6/5
+## Plan ahead
+- Know your plan: **race** if you are ahead, **block** or **hold** a point if you are behind.
+- Count pips (each checker × its point). The lower total leads the race.
+- Six blocked points in a row cannot be jumped. Build towards that.
+- Doubling: many players take with a **25%** chance or better, and drop below it.
+- Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
+
+# Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
+## At a glance
+Sow the balls round the board and collect as many as you can in your own **store**, the big bowl. Most balls at the end wins. The game is also called Kalah or Mancala.
+## Setup
+- Put the board between you. The **6 small bowls** nearest you are yours, and so is the store on your right.
+- Put **6 balls in each small bowl**, 72 in all. For a shorter game use 3, 4 or 5.
+- The stores start empty. Draw who starts.
+## Your turn
+1. Pick up **all** the balls from one of your own small bowls.
+2. Drop them **one at a time** in the bowls that follow, to the right (counterclockwise).
+3. Drop one in **your own store** when you pass it, then go on into the other player's bowls.
+4. **Skip** the other player's store.
+With 13 balls or more you go all the way round, and the bowl you emptied gets a ball too.
+## Extra turn
+If your **last ball** lands in your own store, you play again. You can get several extra turns in a row.
+## Capturing
+- If your **last ball** lands in one of your own small bowls and that bowl was **empty**, you take it and every ball in the bowl opposite. They all go in your store.
+- If the bowl opposite is empty, you take just your last ball.
+- Then your turn is over.
+## The end
+- The game ends as soon as one side has no balls in its small bowls.
+- The player with the **empty side** also gets the balls left on the other side.
+- The most balls in the store wins. With 72 balls, **37** is enough. The same number is a draw.
+## Plan ahead
+- Count first: a bowl whose balls reach exactly to your store gives an extra turn. The bowl next to the store needs 1, the next one 2, and so on.
+- Take the extra turn **before** a capture, as the capture ends your turn.
+- Look at your full bowls. Is there an empty bowl opposite that the other player can reach?
+- Watch the end: many balls on your side go to the other player if they run out first.
+
+# Chinese checkers|classic|#7d4a1a|2, 3, 4 or 6 players · 15–30 min|https://fgbradleys.com/wp-content/uploads/rules/Chinese_Checkers_Rules.pdf
+## At a glance
+Be first to move your **10 pieces** across the star to the corner straight opposite. Steps are slow. Long chains of hops are fast.
+## Setup
+@star
+Each player takes one color and fills a corner with 10 pieces.
+| Players | Corners in use
+| 2 | 1 and 4, opposite each other
+| 3 | 1, 3 and 5, every other corner. All aim for an empty corner
+| 4 | 2, 3, 5 and 6, two pairs opposite each other
+| 6 | All of them
+Draw who starts. Then play goes clockwise.
+## Your turn
+Move **one** piece in one of two ways. You may not do both in the same turn.
+- **Step:** to an empty hole right beside it, in any of the 6 directions.
+- **Hop:** over one piece right beside it, to the empty hole directly behind.
+- After a hop you may hop again with the same piece, and change direction. Stop when you like.
+- You may hop over your own pieces and everyone else's.
+- Nothing is captured. All pieces stay on the board.
+## Corners
+- A piece may stop in any corner, also one that belongs to others.
+- A piece that has reached your goal corner may move inside it, but not leave it.
+## Winning
+You win when you have filled **every free hole** in your goal corner. If someone else's piece is still standing there, it does not stop you. At least one piece in the corner must be yours.
+## House rules
+Agree before you start.
+- **Swap:** if someone else's piece blocks a hole in your goal, you may trade places with it instead of making a move.
+- **All ten:** you must get all 10 pieces in. Then a piece left behind can block you.
+- **Play on:** the others continue for second place and so on.
+- **Teams:** with 4 or 6 players, those opposite each other can play as a pair.
+## Plan ahead
+- Build a ladder of pieces with one empty hole between them, so that many can hop the same way.
+- Keep to the middle. The way round the sides is longer.
+- Do not leave a piece alone at the back. It has nothing to hop over.
+- Use the others' pieces, and look at which ladders you leave open for them.
+- Fill the tip of the goal first, so the way in stays open.
+
+# Mahjong for two|classic|#1d5c4f|2 players · 20–30 min a hand · Chinese style|https://sloperama.com/mjfaq/mjfaq13b.html
+## At a glance
+Take and discard tiles until you have **four sets and a pair**. Mahjong is made for four, so there is no single official two-player game. This is a common Chinese-style version. Tick a variant above for others.
+## The tiles
+136 tiles, 4 of each kind. Leave out flowers, seasons and jokers.
+| Group | Tiles
+| Three suits | Circles, bamboo, characters, each 1–9
+| Winds | East, south, west, north
+| Dragons | Red, green, white
+The 1 of bamboo is usually a bird. The white dragon can be blank or a frame.
+## Setup
+1. Shuffle all tiles face down. Build **four walls**, each 17 stacks long and 2 high, in a square.
+2. Roll dice for who is **East**, the dealer. The other player sits opposite and is **West**.
+3. Break the wall where the dice say. Take 4 tiles each in turn until both have 12.
+4. East then takes 2 more and West 1. East has **14**, West **13**.
+All four walls count as one long wall. Deal nothing to the empty seats.
+## Sets
+| Set | What it is
+| Pung | 3 identical tiles
+| Kong | 4 identical tiles
+| Chow | 3 in a row in one suit, such as 4-5-6
+| Pair | 2 identical tiles
+Winds and dragons cannot form chows.
+## Your turn
+1. **Take** a tile from the wall, or claim the tile your opponent just discarded.
+2. **Declare** a kong if you have one and want to.
+3. **Discard** one tile face up and say its name.
+East starts by discarding, without taking a tile.
+## Claiming a discard
+You may claim only the **latest** discard, and only to:
+- complete a **pung** or **kong**. Lay the set face up. It is now fixed.
+- complete your **winning hand**, with any kind of set.
+You may **not** claim a discard for a chow, except to win. With two players that would be too easy. Chows you draw yourself are fine and stay hidden in your hand.
+## Kongs
+- A kong counts as one set, so take a **replacement tile** from the other end of the wall.
+- **Hidden:** four you drew yourself. Lay them down with the end tiles face down.
+- **From a discard:** claim the fourth tile when you hold three.
+- **Added:** put the fourth tile on a pung you already have on the table. Your opponent may win on that tile, called robbing the kong.
+## Winning
+- 4 sets and a pair, **14 tiles**, plus one more for each kong. Say "mahjong" and show the hand.
+- If the wall runs out, nobody wins the hand.
+- East stays East after winning or a drawn hand. Otherwise swap seats.
+## Scoring
+Count fan, then use the second table.
+| Your hand has | Fan
+| Last tile taken from the wall | 1
+| Nothing claimed from discards | 1
+| Only chows, and a pair | 1
+| Each pung or kong of dragons | 1
+| Pung or kong of your own wind | 1
+| Only pungs and kongs | 3
+| One suit plus winds or dragons | 3
+| One suit only | 7
+What the fan are worth:
+| Fan | 0 | 1 | 2 | 3 | 4–6 | 7–9 | 10+
+| Points | 1 | 2 | 4 | 8 | 16 | 32 | 64
+The loser pays **double** the points. Experienced players often need at least **3 fan** to win. Leave that out while learning.
+## Plan ahead
+- Decide early: one suit, or mostly pungs. A mixed hand is slow and worth little.
+- Discard lone winds and dragons first.
+- Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
+- Every tile you claim shows your plan. Claim only when it really helps.
+
+@@ Casino games
+
+# Blackjack|classic|#1e5945|2–8 players, one of them is the dealer|https://bicyclecards.com/how-to-play/blackjack/
+## At a glance
+Beat the dealer, not each other. Get closer to **21** than the dealer without going over. Play with chips that are worth nothing.
+## Card values
+| Card | Value
+| 2–10 | Its number
+| Jack, queen, king | 10
+| Ace | 1 or 11, whichever suits the hand
+- A hand where the ace counts as 11 is called **soft**. It cannot go bust on the next card, because the ace can drop to 1.
+- **Blackjack** is an ace and a 10-value card as your first two cards. It beats every other 21.
+- Suits do not matter.
+## Setup
+- Choose a dealer, who also runs the bank. Everyone else gets the same number of chips.
+- One deck is enough for a few players. Shuffle two or more together if you are many.
+## A round
+1. Everyone places a bet.
+2. Deal two cards each, face up. The dealer gets one face up and one face down.
+3. If the dealer shows an ace or a 10-value card, the dealer checks the hidden card. With blackjack the round ends at once.
+4. The players take their turns, starting left of the dealer.
+5. The dealer turns up the hidden card and draws by fixed rules.
+6. Compare hands and pay.
+## Your turn
+- **Hit:** take one more card. Do it as many times as you like.
+- **Stand:** take no more cards.
+- **Double down:** double your bet on your first two cards. You get exactly one more card.
+- **Split:** with two cards of the same rank, make two hands. Put an equal bet on the new one. Each hand gets a second card and is played on its own.
+- Over 21 is a **bust**. You lose your bet at once, even if the dealer goes bust later.
+When you split:
+- Split aces get only one card each.
+- 21 with an ace and a 10 after a split is a normal 21, not blackjack.
+## The dealer
+- The dealer has no choices: draw on **16 or less**, stand on **17 or more**.
+- Here the dealer also stands on a soft 17, such as ace and 6.
+- If every player is bust, the dealer does not need to draw.
+## Payment
+| Result | You get
+| Blackjack | 3:2, so 15 for a bet of 10
+| Closer to 21, or the dealer is bust | 1:1, so 10 for a bet of 10
+| Same total | Your bet back
+| Lower total, or bust | You lose the bet
+- If both you and the dealer have blackjack, you get your bet back.
+- If only the dealer has blackjack, it beats all other hands, even 21.
+## Agree before you start
+- Does the dealer draw on a soft 17? It is common, and a little worse for the players.
+- May you split again if you get another pair? Often up to 4 hands.
+- May you double after a split? Often yes.
+- May you split two different 10-value cards, such as king and queen?
+- **Insurance:** if the dealer shows an ace, you may bet up to half your bet that the dealer has blackjack. It pays 2:1.
+- When does the dealer change? For example every 10 rounds, or when someone gets blackjack.
+## Plan ahead
+- With 12–16, stand if the dealer shows 4–6. Take a card if the dealer shows 7 or higher.
+- Always stand on 17 or more without an ace counted as 11.
+- Always split aces and 8s. Never split 5s or 10s.
+- Double on 11 unless the dealer shows an ace, and on 10 if the dealer shows 9 or lower.
+- Skip insurance. It loses in the long run.
+
+# Poker: Texas hold'em|classic|#1b4332|2–10 players|
+## At a glance
+Make the best five-card hand from your **2** cards and **5** shared ones. Or make everyone else fold.
+## Hands, best first
+| Hand | Example
+| Royal flush | A-K-Q-J-10 in one suit
+| Straight flush | 5 in a row in one suit
+| Four of a kind | 9-9-9-9
+| Full house | 8-8-8-K-K
+| Flush | 5 of one suit
+| Straight | 5 in a row, ace high or low
+| Three of a kind | 7-7-7
+| Two pairs | J-J-4-4
+| Pair | Q-Q
+| High card | None of these
+Same hand? Compare the ranks, then the other cards. Suits never decide. Equal hands split the pot.
+## A hand
+1. The dealer button moves left each hand. The next two players put in the **small** and **big blind**.
+2. Everyone gets 2 cards. First betting round, starting left of the big blind.
+3. **Flop:** 3 shared cards. Bet, starting left of the dealer.
+4. **Turn:** 1 card. Bet.
+5. **River:** 1 card. Bet.
+6. **Showdown:** best five of the seven cards wins.
+With 2 players, the dealer has the small blind and acts first before the flop, last after it.
+## Betting
+- **Check:** pass, if nobody has bet.
+- **Bet / raise:** a raise must be at least as big as the last bet or raise.
+- **Call:** match the bet. **Fold:** give up.
+- The round ends when all have put in the same.
+- **All-in:** you can win only as much from each player as you put in. The rest goes in a side pot.
+- Before each of the flop, turn and river, the dealer discards one card face down.
+## Plan ahead
+- Play few hands, and more of them when you act late.
+- If you would not raise with it, think twice before calling with it.
+
+# Roulette|classic|#8a2331|1–8 players and a bank · any length|https://en.wikipedia.org/wiki/Roulette
+## At a glance
+Guess where the ball stops on the wheel. Bet on one number for a big win, or on many numbers for a better chance. These rules are for a wheel with **one zero**. Play with chips that are worth nothing.
+## The wheel
+- 37 pockets: 1–36, half red and half black, and a green 0.
+- The numbers are not in order around the wheel. Red and black take turns.
+- The table shows 1–36 in three columns with twelve rows, and 0 at the end.
+## A round
+1. Everyone places chips on the table. You may make as many bets as you like, and several players may bet on the same thing.
+2. The bank spins the wheel one way and rolls the ball the other way.
+3. You may bet until the bank says **no more bets**. Then nobody touches the chips.
+4. The ball stops in a pocket. The bank marks the number on the table.
+5. The bank takes the losing bets first, and then pays the winning ones.
+## Bets inside the table
+| Bet | Place the chip | Pays
+| One number (straight up) | On the number | 35:1
+| Two numbers (split) | On the line between them | 17:1
+| Three in a row (street) | At the end of the row | 11:1
+| Four in a square (corner) | Where the four meet | 8:1
+| Six numbers, two rows (six line) | At the end, between the rows | 5:1
+With the zero:
+- 0 can be split with 1, 2 or 3. Pays 17:1.
+- 0, 1, 2 or 0, 2, 3 is a bet on three numbers. Pays 11:1.
+- 0, 1, 2, 3 is a bet on four numbers. Pays 8:1.
+## Bets outside the table
+| Bet | Wins on | Pays
+| Red or black | The color | 1:1
+| Even or odd | Even or odd numbers | 1:1
+| Low or high | 1–18 or 19–36 | 1:1
+| Dozen | 1–12, 13–24 or 25–36 | 2:1
+| Column | The twelve numbers in the column | 2:1
+- On **0**, all these bets lose. Zero is not even, odd, red or black.
+## Payment
+- **35:1** means that a bet of 10 wins 350, and you also keep the 10 you bet.
+- Each bet counts on its own. Some may win while others lose.
+## Agree before you start
+- How many chips does everyone get, and what are the smallest and largest bets?
+- **La partage:** on 0 you lose only half of a bet that pays 1:1.
+- **En prison:** on 0 a bet that pays 1:1 stays for one more spin. If it wins then, you get it back without a profit.
+- An American wheel also has 00. The payments are the same, so the bank wins more.
+## Good to know
+- The bank keeps 1/37 of all bets on average, about 2.7 %. It is the same for every bet here.
+- The wheel has no memory. After five reds in a row, red is just as likely as before.
+- No betting system beats the wheel in the long run. Doubling after each loss only makes the losses rarer and bigger.
+
 @@ Board games
+
 # Agricola|2007|#8a5a12|1–5 players · 30 min each · original edition|https://ultraboardgames.com/agricola/game-rules.php
 ## At a glance
 Build the best-rounded farm in **14 rounds**. Each round you place family members on action spaces, one per space. Six harvests make you feed the family. Most points wins.
@@ -249,43 +592,6 @@ The game ends after the turn in which the last tile is placed. Score unfinished 
 - To take a share of a big city, start a separate piece nearby and join them.
 - Make rivals' features need rare tiles, and their meeples stay stuck.
 - One early farmer in a central field can be worth a lot. Three is usually too many.
-
-# Chinese checkers|classic|#7d4a1a|2, 3, 4 or 6 players · 15–30 min|https://fgbradleys.com/wp-content/uploads/rules/Chinese_Checkers_Rules.pdf
-## At a glance
-Be first to move your **10 pieces** across the star to the corner straight opposite. Steps are slow. Long chains of hops are fast.
-## Setup
-@star
-Each player takes one color and fills a corner with 10 pieces.
-| Players | Corners in use
-| 2 | 1 and 4, opposite each other
-| 3 | 1, 3 and 5, every other corner. All aim for an empty corner
-| 4 | 2, 3, 5 and 6, two pairs opposite each other
-| 6 | All of them
-Draw who starts. Then play goes clockwise.
-## Your turn
-Move **one** piece in one of two ways. You may not do both in the same turn.
-- **Step:** to an empty hole right beside it, in any of the 6 directions.
-- **Hop:** over one piece right beside it, to the empty hole directly behind.
-- After a hop you may hop again with the same piece, and change direction. Stop when you like.
-- You may hop over your own pieces and everyone else's.
-- Nothing is captured. All pieces stay on the board.
-## Corners
-- A piece may stop in any corner, also one that belongs to others.
-- A piece that has reached your goal corner may move inside it, but not leave it.
-## Winning
-You win when you have filled **every free hole** in your goal corner. If someone else's piece is still standing there, it does not stop you. At least one piece in the corner must be yours.
-## House rules
-Agree before you start.
-- **Swap:** if someone else's piece blocks a hole in your goal, you may trade places with it instead of making a move.
-- **All ten:** you must get all 10 pieces in. Then a piece left behind can block you.
-- **Play on:** the others continue for second place and so on.
-- **Teams:** with 4 or 6 players, those opposite each other can play as a pair.
-## Plan ahead
-- Build a ladder of pieces with one empty hole between them, so that many can hop the same way.
-- Keep to the middle. The way round the sides is longer.
-- Do not leave a piece alone at the back. It has nothing to hop over.
-- Use the others' pieces, and look at which ladders you leave open for them.
-- Fill the tip of the goal first, so the way in stays open.
 
 # Conan|2016|#8c1f1f|2–5 players · 60–90 min · Monolith|https://goblins.net/files/downloads/CONAN_barbarian_heroesrulebook_US_low.pdf
 ## At a glance
@@ -1195,173 +1501,6 @@ Bird points + bonus cards + goals + 1 for each egg, cached food and tucked card.
 - In round 4, laying eggs is often the best use of a turn.
 - Choose starting birds you can afford with the food you keep.
 
-@@ Backgammon, kalaha and mahjong
-
-# Backgammon|classic|#6b2d3c|2 players · 5–30 min a game|
-## At a glance
-Bring your 15 checkers round the board into your home, then bear them all off before your opponent does.
-## Setup
-@board
-Points are numbered 1–24 from your own side. Your opponent's numbering is the mirror image.
-| Your point | 24 | 13 | 8 | 6
-| Checkers | 2 | 5 | 3 | 5
-- **Home board:** points 1–6. **Outer board:** 7–12.
-- You move from 24 down to 1. Your opponent moves the other way.
-## Start
-Each player rolls one die. The higher number starts and **plays both dice**. Roll again if they are equal.
-## Moving
-- Each die is a separate move, with one checker or two.
-- **Doubles:** play the number four times.
-- You may land on an empty point, your own point, or a point with **one** opposing checker.
-- Two or more opposing checkers block a point. You may jump over it but not touch down, even between two dice.
-- You **must use both dice** if there is any legal way. If only one can be played, use the larger if possible.
-- If nothing is legal, you lose the turn.
-## Hitting and the bar
-- Landing on a single checker (a blot) sends it to the **bar**.
-- With a checker on the bar you must enter it before any other move.
-- Enter in your opponent's home board: a 1 enters on your 24 point, a 6 on your 19.
-- If those points are blocked, your turn is over.
-## Bearing off
-- Only when **all 15** of your checkers are in your home board.
-- A roll of 4 takes a checker off your 4 point.
-- If that point is empty, you must move a checker from a higher point. If none is higher, take one off your highest occupied point.
-- If you are hit, bring that checker all the way home before continuing.
-- You may move inside the board instead of bearing off.
-## Winning
-| Result | When | Value
-| Single game | The loser has borne off at least one checker | 1
-| Gammon | The loser has borne off none | 2
-| Backgammon | None off, and one still on the bar or in the winner's home board | 3
-Multiply by the doubling cube.
-## Doubling cube
-- Before rolling, you may offer to double the stakes.
-- Your opponent **drops** and loses the current stake, or **takes** and now owns the cube.
-- Only the owner may double next: 2, 4, 8, 16, 32, 64.
-## Match rules
-- **Crawford:** when a player is 1 point from winning the match, the next game is played without the cube.
-- **Jacoby** (money games): gammons count only if the cube has been turned.
-- **Beaver** (optional): after a double, redouble at once and keep the cube.
-## Table manners
-- Roll in the cup on your right side. Both dice must land flat there, or roll both again.
-- Your move is over when you pick up the dice.
-- Agree first whether an illegal move must be corrected.
-## Good opening moves
-From / to, using your own numbering.
-| Roll | Play
-| 3-1 | 8/5, 6/5
-| 4-2 | 8/4, 6/4
-| 6-1 | 13/7, 8/7
-| 5-3 | 8/3, 6/3
-| 6-5 | 24/13
-| 6-4 | 24/14, or 8/2 6/2
-| 6-3 | 24/18, 13/10
-| 6-2 | 24/18, 13/11
-| 5-4 | 24/20, 13/8
-| 5-2 | 13/11, 13/8
-| 5-1 | 24/23, 13/8
-| 4-3 | 24/20, 13/10
-| 4-1 | 24/23, 13/9
-| 3-2 | 24/21, 13/11
-| 2-1 | 13/11, 6/5
-## Plan ahead
-- Know your plan: **race** if you are ahead, **block** or **hold** a point if you are behind.
-- Count pips (each checker × its point). The lower total leads the race.
-- Six blocked points in a row cannot be jumped. Build towards that.
-- Doubling: many players take with a **25%** chance or better, and drop below it.
-- Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
-
-# Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
-## At a glance
-Sow the balls round the board and collect as many as you can in your own **store**, the big bowl. Most balls at the end wins. The game is also called Kalah or Mancala.
-## Setup
-- Put the board between you. The **6 small bowls** nearest you are yours, and so is the store on your right.
-- Put **6 balls in each small bowl**, 72 in all. For a shorter game use 3, 4 or 5.
-- The stores start empty. Draw who starts.
-## Your turn
-1. Pick up **all** the balls from one of your own small bowls.
-2. Drop them **one at a time** in the bowls that follow, to the right (counterclockwise).
-3. Drop one in **your own store** when you pass it, then go on into the other player's bowls.
-4. **Skip** the other player's store.
-With 13 balls or more you go all the way round, and the bowl you emptied gets a ball too.
-## Extra turn
-If your **last ball** lands in your own store, you play again. You can get several extra turns in a row.
-## Capturing
-- If your **last ball** lands in one of your own small bowls and that bowl was **empty**, you take it and every ball in the bowl opposite. They all go in your store.
-- If the bowl opposite is empty, you take just your last ball.
-- Then your turn is over.
-## The end
-- The game ends as soon as one side has no balls in its small bowls.
-- The player with the **empty side** also gets the balls left on the other side.
-- The most balls in the store wins. With 72 balls, **37** is enough. The same number is a draw.
-## Plan ahead
-- Count first: a bowl whose balls reach exactly to your store gives an extra turn. The bowl next to the store needs 1, the next one 2, and so on.
-- Take the extra turn **before** a capture, as the capture ends your turn.
-- Look at your full bowls. Is there an empty bowl opposite that the other player can reach?
-- Watch the end: many balls on your side go to the other player if they run out first.
-
-# Mahjong for two|classic|#1d5c4f|2 players · 20–30 min a hand · Chinese style|https://sloperama.com/mjfaq/mjfaq13b.html
-## At a glance
-Take and discard tiles until you have **four sets and a pair**. Mahjong is made for four, so there is no single official two-player game. This is a common Chinese-style version. Tick a variant above for others.
-## The tiles
-136 tiles, 4 of each kind. Leave out flowers, seasons and jokers.
-| Group | Tiles
-| Three suits | Circles, bamboo, characters, each 1–9
-| Winds | East, south, west, north
-| Dragons | Red, green, white
-The 1 of bamboo is usually a bird. The white dragon can be blank or a frame.
-## Setup
-1. Shuffle all tiles face down. Build **four walls**, each 17 stacks long and 2 high, in a square.
-2. Roll dice for who is **East**, the dealer. The other player sits opposite and is **West**.
-3. Break the wall where the dice say. Take 4 tiles each in turn until both have 12.
-4. East then takes 2 more and West 1. East has **14**, West **13**.
-All four walls count as one long wall. Deal nothing to the empty seats.
-## Sets
-| Set | What it is
-| Pung | 3 identical tiles
-| Kong | 4 identical tiles
-| Chow | 3 in a row in one suit, such as 4-5-6
-| Pair | 2 identical tiles
-Winds and dragons cannot form chows.
-## Your turn
-1. **Take** a tile from the wall, or claim the tile your opponent just discarded.
-2. **Declare** a kong if you have one and want to.
-3. **Discard** one tile face up and say its name.
-East starts by discarding, without taking a tile.
-## Claiming a discard
-You may claim only the **latest** discard, and only to:
-- complete a **pung** or **kong**. Lay the set face up. It is now fixed.
-- complete your **winning hand**, with any kind of set.
-You may **not** claim a discard for a chow, except to win. With two players that would be too easy. Chows you draw yourself are fine and stay hidden in your hand.
-## Kongs
-- A kong counts as one set, so take a **replacement tile** from the other end of the wall.
-- **Hidden:** four you drew yourself. Lay them down with the end tiles face down.
-- **From a discard:** claim the fourth tile when you hold three.
-- **Added:** put the fourth tile on a pung you already have on the table. Your opponent may win on that tile, called robbing the kong.
-## Winning
-- 4 sets and a pair, **14 tiles**, plus one more for each kong. Say "mahjong" and show the hand.
-- If the wall runs out, nobody wins the hand.
-- East stays East after winning or a drawn hand. Otherwise swap seats.
-## Scoring
-Count fan, then use the second table.
-| Your hand has | Fan
-| Last tile taken from the wall | 1
-| Nothing claimed from discards | 1
-| Only chows, and a pair | 1
-| Each pung or kong of dragons | 1
-| Pung or kong of your own wind | 1
-| Only pungs and kongs | 3
-| One suit plus winds or dragons | 3
-| One suit only | 7
-What the fan are worth:
-| Fan | 0 | 1 | 2 | 3 | 4–6 | 7–9 | 10+
-| Points | 1 | 2 | 4 | 8 | 16 | 32 | 64
-The loser pays **double** the points. Experienced players often need at least **3 fan** to win. Leave that out while learning.
-## Plan ahead
-- Decide early: one suit, or mostly pungs. A mixed hand is slow and worth little.
-- Discard lone winds and dragons first.
-- Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
-- Every tile you claim shows your plan. Claim only when it really helps.
-
 @@ Card games
 
 # Vändtia|classic|#8c2f39|2–4 players · 10 min|https://pagat.com/beating/vandtia.html
@@ -1457,62 +1596,6 @@ Next Anna deals and Bo is forehand. He picks **pass** and takes 5 tricks, Clara 
 - Do not save pass for last without a reason. You want four low open cards for it.
 - Empty a suit when you put cards away, so you can trump it, or in pass throw high cards on it.
 - The other two gain by working together against forehand, but each still scores alone.
-
-# Blackjack|classic|#1e5945|2–8 players, one of them is the dealer|https://bicyclecards.com/how-to-play/blackjack/
-## At a glance
-Beat the dealer, not each other. Get closer to **21** than the dealer without going over. Play with chips that are worth nothing.
-## Card values
-| Card | Value
-| 2–10 | Its number
-| Jack, queen, king | 10
-| Ace | 1 or 11, whichever suits the hand
-- A hand where the ace counts as 11 is called **soft**. It cannot go bust on the next card, because the ace can drop to 1.
-- **Blackjack** is an ace and a 10-value card as your first two cards. It beats every other 21.
-- Suits do not matter.
-## Setup
-- Choose a dealer, who also runs the bank. Everyone else gets the same number of chips.
-- One deck is enough for a few players. Shuffle two or more together if you are many.
-## A round
-1. Everyone places a bet.
-2. Deal two cards each, face up. The dealer gets one face up and one face down.
-3. If the dealer shows an ace or a 10-value card, the dealer checks the hidden card. With blackjack the round ends at once.
-4. The players take their turns, starting left of the dealer.
-5. The dealer turns up the hidden card and draws by fixed rules.
-6. Compare hands and pay.
-## Your turn
-- **Hit:** take one more card. Do it as many times as you like.
-- **Stand:** take no more cards.
-- **Double down:** double your bet on your first two cards. You get exactly one more card.
-- **Split:** with two cards of the same rank, make two hands. Put an equal bet on the new one. Each hand gets a second card and is played on its own.
-- Over 21 is a **bust**. You lose your bet at once, even if the dealer goes bust later.
-When you split:
-- Split aces get only one card each.
-- 21 with an ace and a 10 after a split is a normal 21, not blackjack.
-## The dealer
-- The dealer has no choices: draw on **16 or less**, stand on **17 or more**.
-- Here the dealer also stands on a soft 17, such as ace and 6.
-- If every player is bust, the dealer does not need to draw.
-## Payment
-| Result | You get
-| Blackjack | 3:2, so 15 for a bet of 10
-| Closer to 21, or the dealer is bust | 1:1, so 10 for a bet of 10
-| Same total | Your bet back
-| Lower total, or bust | You lose the bet
-- If both you and the dealer have blackjack, you get your bet back.
-- If only the dealer has blackjack, it beats all other hands, even 21.
-## Agree before you start
-- Does the dealer draw on a soft 17? It is common, and a little worse for the players.
-- May you split again if you get another pair? Often up to 4 hands.
-- May you double after a split? Often yes.
-- May you split two different 10-value cards, such as king and queen?
-- **Insurance:** if the dealer shows an ace, you may bet up to half your bet that the dealer has blackjack. It pays 2:1.
-- When does the dealer change? For example every 10 rounds, or when someone gets blackjack.
-## Plan ahead
-- With 12–16, stand if the dealer shows 4–6. Take a card if the dealer shows 7 or higher.
-- Always stand on 17 or more without an ace counted as 11.
-- Always split aces and 8s. Never split 5s or 10s.
-- Double on 11 unless the dealer shows an ace, and on 10 if the dealer shows 9 or lower.
-- Skip insurance. It loses in the long run.
 
 # Bridge|classic|#1f4e79|4 players in pairs · about 30 min|https://www.pagat.com/auctionwhist/bridge.html
 ## At a glance
@@ -1827,6 +1910,26 @@ Many play 25 for gin and 20 or 25 for the undercut. Agree first.
 - Knock early. In the first turns your opponent has many loose cards.
 - Throw high cards that do not fit soon.
 
+# Klondike (Harpan)|classic|#4a5568|1 player · 10 min|
+## At a glance
+The best-known solitaire. Build all four suits from ace to king.
+## Setup
+- Deal **7 columns** with 1, 2, 3 … 7 cards. Only the last card in each is face up.
+- The other 24 cards are the stock.
+## Play
+- On the columns, build **down** in **alternating colors**, such as a red 6 on a black 7.
+- You may move a whole face-up sequence.
+- Turn up a face-down card when it is uncovered.
+- Only a **king** may go to an empty column.
+- Put aces above the columns and build **up** in suit to the king.
+- Turn cards from the stock 1 at a time, or 3 at a time for a harder game. Only the top one can be used.
+- When the stock is empty, turn the pile over and go again.
+## End
+You win when all four suits are complete.
+## Plan ahead
+- Turn up face-down cards before you use the stock.
+- Do not empty a column without a king ready.
+
 # Hearts|classic|#a3263a|4 players, 3–5 possible · 30–45 min|
 ## At a glance
 Avoid taking hearts and the **queen of spades**. Lowest score wins.
@@ -1882,26 +1985,6 @@ Ties for most cards or spades give nothing. Play to **16**, or a total you agree
 - Do not leave a total on the table that one card can clear.
 - Count spades. They are worth more than you think.
 
-# Klondike (Harpan)|classic|#4a5568|1 player · 10 min|
-## At a glance
-The best-known solitaire. Build all four suits from ace to king.
-## Setup
-- Deal **7 columns** with 1, 2, 3 … 7 cards. Only the last card in each is face up.
-- The other 24 cards are the stock.
-## Play
-- On the columns, build **down** in **alternating colors**, such as a red 6 on a black 7.
-- You may move a whole face-up sequence.
-- Turn up a face-down card when it is uncovered.
-- Only a **king** may go to an empty column.
-- Put aces above the columns and build **up** in suit to the king.
-- Turn cards from the stock 1 at a time, or 3 at a time for a harder game. Only the top one can be used.
-- When the stock is empty, turn the pile over and go again.
-## End
-You win when all four suits are complete.
-## Plan ahead
-- Turn up face-down cards before you use the stock.
-- Do not empty a column without a king ready.
-
 # Plump|classic|#5b4a9c|3–5 players, 2 or more possible · 45 min|https://cdn.spfseniorerna.se/publishedmedia/7n4sm79qjvcl9zjbfxzb/Spelregler_Plump.pdf
 ## At a glance
 Guess **exactly** how many tricks you will take. Guess right and score. Guess wrong and you get a plump.
@@ -1926,41 +2009,6 @@ Most points after all rounds wins.
 ## Plan ahead
 - Look at the bids so far. If they add up to more than the tricks, everyone will fight for them.
 - Middle cards are the dangerous ones. Throw them when you cannot follow suit.
-
-# Poker: Texas hold'em|classic|#1b4332|2–10 players|
-## At a glance
-Make the best five-card hand from your **2** cards and **5** shared ones. Or make everyone else fold.
-## Hands, best first
-| Hand | Example
-| Royal flush | A-K-Q-J-10 in one suit
-| Straight flush | 5 in a row in one suit
-| Four of a kind | 9-9-9-9
-| Full house | 8-8-8-K-K
-| Flush | 5 of one suit
-| Straight | 5 in a row, ace high or low
-| Three of a kind | 7-7-7
-| Two pairs | J-J-4-4
-| Pair | Q-Q
-| High card | None of these
-Same hand? Compare the ranks, then the other cards. Suits never decide. Equal hands split the pot.
-## A hand
-1. The dealer button moves left each hand. The next two players put in the **small** and **big blind**.
-2. Everyone gets 2 cards. First betting round, starting left of the big blind.
-3. **Flop:** 3 shared cards. Bet, starting left of the dealer.
-4. **Turn:** 1 card. Bet.
-5. **River:** 1 card. Bet.
-6. **Showdown:** best five of the seven cards wins.
-With 2 players, the dealer has the small blind and acts first before the flop, last after it.
-## Betting
-- **Check:** pass, if nobody has bet.
-- **Bet / raise:** a raise must be at least as big as the last bet or raise.
-- **Call:** match the bet. **Fold:** give up.
-- The round ends when all have put in the same.
-- **All-in:** you can win only as much from each player as you put in. The rest goes in a side pot.
-- Before each of the flop, turn and river, the dealer discards one card face down.
-## Plan ahead
-- Play few hands, and more of them when you act late.
-- If you would not raise with it, think twice before calling with it.
 
 # Skitgubbe|classic|#6b4f2a|3 players best, 2–4 possible · 20 min|https://www.pagat.com/beating/skitgubbe.html
 ## At a glance
@@ -2078,50 +2126,3 @@ The simple ancestor of bridge. Win more tricks than the other pair.
 ## Plan ahead
 - Lead your longest suit.
 - Second player low, third player high.
-
-@@ Casino games
-
-# Roulette|classic|#8a2331|1–8 players and a bank · any length|https://en.wikipedia.org/wiki/Roulette
-## At a glance
-Guess where the ball stops on the wheel. Bet on one number for a big win, or on many numbers for a better chance. These rules are for a wheel with **one zero**. Play with chips that are worth nothing.
-## The wheel
-- 37 pockets: 1–36, half red and half black, and a green 0.
-- The numbers are not in order around the wheel. Red and black take turns.
-- The table shows 1–36 in three columns with twelve rows, and 0 at the end.
-## A round
-1. Everyone places chips on the table. You may make as many bets as you like, and several players may bet on the same thing.
-2. The bank spins the wheel one way and rolls the ball the other way.
-3. You may bet until the bank says **no more bets**. Then nobody touches the chips.
-4. The ball stops in a pocket. The bank marks the number on the table.
-5. The bank takes the losing bets first, and then pays the winning ones.
-## Bets inside the table
-| Bet | Place the chip | Pays
-| One number (straight up) | On the number | 35:1
-| Two numbers (split) | On the line between them | 17:1
-| Three in a row (street) | At the end of the row | 11:1
-| Four in a square (corner) | Where the four meet | 8:1
-| Six numbers, two rows (six line) | At the end, between the rows | 5:1
-With the zero:
-- 0 can be split with 1, 2 or 3. Pays 17:1.
-- 0, 1, 2 or 0, 2, 3 is a bet on three numbers. Pays 11:1.
-- 0, 1, 2, 3 is a bet on four numbers. Pays 8:1.
-## Bets outside the table
-| Bet | Wins on | Pays
-| Red or black | The color | 1:1
-| Even or odd | Even or odd numbers | 1:1
-| Low or high | 1–18 or 19–36 | 1:1
-| Dozen | 1–12, 13–24 or 25–36 | 2:1
-| Column | The twelve numbers in the column | 2:1
-- On **0**, all these bets lose. Zero is not even, odd, red or black.
-## Payment
-- **35:1** means that a bet of 10 wins 350, and you also keep the 10 you bet.
-- Each bet counts on its own. Some may win while others lose.
-## Agree before you start
-- How many chips does everyone get, and what are the smallest and largest bets?
-- **La partage:** on 0 you lose only half of a bet that pays 1:1.
-- **En prison:** on 0 a bet that pays 1:1 stays for one more spin. If it wins then, you get it back without a profit.
-- An American wheel also has 00. The payments are the same, so the bank wins more.
-## Good to know
-- The bank keeps 1/37 of all bets on average, about 2.7 %. It is the same for every bet here.
-- The wheel has no memory. After five reds in a row, red is just as likely as before.
-- No betting system beats the wheel in the long run. Doubling after each loss only makes the losses rarer and bigger.

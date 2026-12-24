@@ -5,4 +5,4 @@ node test_logic.js || exit 1
 node test_holdem.js || exit 1
 node test_bismarck.js || exit 1
 node test_bridge.js || exit 1
-for t in app start score fyrman bismarck bridge timer dice solo blackjack roulette chinese kalaha holdem boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done
+for t in app order start score fyrman bismarck bridge timer dice solo blackjack roulette chinese kalaha holdem boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done
