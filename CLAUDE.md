@@ -102,7 +102,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 2. Uno (`uno`): klart
 3. Vändtia (`vandtia`): klart
 4. Finns i sjön (`sjon`): klart
-5. Whist, with the trick engine that the next games use
+5. Whist (`whist`): klart, with the trick engine that the next games use
 6. Hearts
 7. Plump
 8. Fyrmanswhist
@@ -116,10 +116,13 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 
 ### Notes per game
 
+- The files `t7_tricks.js` and `t8_table.js` are shared: after a change there, run the tests of every card game.
 - **Vändåtta:** rules as on pagat.com. Ossian's page says "lappen" with one card left, so that is what counts here. Chosen by Claude: "lappen" is a button to tap before the card is played, the used cards are shuffled when the stock is empty, the deal ends without a winner if nobody can play or draw, 1, 3 or 5 deals, and a card may be drawn even if one can be played (as on pagat.com). Easy forgets "lappen" now and then.
 - **Uno:** 108 cards, the older official rules on Ossian's page, checked against Wikipedia. Cards are our own design (CSS `un…`): orange, blue, green and purple, each with its own shape. Never copy Mattel's cards or logo. Chosen by Claude: "Uno" is a button to tap before the card is played, forgetting it is always noticed, going out on a wild +4 cannot be challenged, one round, 200 or 500 points, house rules as one choice (stack +2 on +2, or draw until it fits). Not built: 7-0, jump-in. Easy sometimes plays a +4 that is not allowed.
 - **Vändtia:** the rules on Ossian's page, checked against pagat.com. Two differences from pagat: face-down cards are played only when all face-up cards are gone (pagat turns each one up when its cover is played), and "7 is see-through" and "try a card from the stock" are choices. Chosen by Claude: everyone may swap before the start, the person first; Easy never swaps. The end can go round in circles with few players left, so the computer plays more at random the longer a game lasts (`noise`). About 50 turns each.
 - **Finns i sjön:** the rules on Ossian's page, checked against Wikipedia (Go Fish), which has the end with all 13 fours and the extra turn for drawing the asked rank as common variants. Chosen by Claude: a hand that becomes empty takes a card at once, a tie is shared. Normal remembers everything that has been asked and given, Easy asks at random.
+- **Whist:** checked against pagat.com (5 points, or 7; honours not counted, as on Ossian's page). One game, no rubber. The person's partner is Bo, always across.
+- **The trick engine** (`t7_tricks.js`) plays all trick games. Easy (`KO.easy`) looks only at its own hand and the table. Normal (`KO.think`) deals the cards it cannot see at random many times (`KO.NS`), so that they agree with what everyone has seen, plays each deal to the end with simple play (`KO.sim`) and keeps the card that did best. A game says who wants tricks (`want`), who plays together (`side`) and what is good (`score`). About 5 ms a card on a computer. Tests set `KO.NS` low.
 
 ## Score sheets with their own screen
 
