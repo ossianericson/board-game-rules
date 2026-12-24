@@ -38,6 +38,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t6_dice3d.js` | Six-sided dice in 3D, used by Yatzy, backgammon and the dice tool |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
+| `src/js/t7_yatzy.js` | The computer player in Yatzy, tested by `test_yatzy.js` |
 | `src/js/t7_holdem.js` | Pure logic for Texas hold'em, tested by `test_holdem.js` |
 | `src/js/t7_bismarck.js` | Pure scoring for Bismarck, tested by `test_bismarck.js` |
 | `src/js/t7_bridge.js` | Pure scoring for Bridge, tested by `test_bridge.js` |
@@ -83,6 +84,8 @@ Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): a
 - The result is drawn with `rnd` and, in Yatzy and backgammon, saved **before** the dice roll. The movement is then turned so that the right side ends up on top, so it never affects chance, and leaving during a roll never gives a new throw.
 - One canvas lies over the game (`d3:1` in `PG`) or over `#dg` (`.d3w`). The elements `.die.c3` with a `.bx` inside are still the buttons and carry the `aria-label`; `D3.show` draws a die where each `.bx` is. Call it last in the drawing function, because with reduced motion the roll is done at once.
 - `test_dice3d.js` checks thousands of rolls (right side up, on the table, home again), `test_dice3d.py` the screens. The Yatzy sheet has smaller rows below 740 px of height, so that it fits an iPhone in Safari.
+
+Yatzy against the computer: logic is `ya...` in `t7_yatzy.js`, the screen is `t8_yatzy.js`. 1 to 6 seats, each a person, computer easy or computer normal (`skip` in `PG`). `yacpu` gets only the dice, the roll, its own column and the level, and the next dice are drawn after its choice. Easy keeps what it has most of (about 170 points a game), Normal counts out the average of every way to keep the dice for the rest of the turn (about 220). "Skip ahead / Hoppa fram" plays the computer's turns at once. Only people set records. After a person has filled a row, the computer waits 1.7 seconds so that Undo can be tapped. Row values `YAP` and `YAB` and all of this are chosen by Claude. Tests: `test_yatzy.js` (averages compared with trying every outcome), `test_yatzy.py`.
 
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
@@ -223,12 +226,14 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Next, asked for by Ossian and not built yet
 
-Queue asked for on 24 December 2026, to be done in this order, one commit per step, without asking between the steps (this goes before "one thing per chat"). For each step: build, test (WebKit too), publish, mark "klart". Fetch `main` before each push. The whole test suite runs after step 5 and at the end. The computer never uses hidden information, and a test shows that each level beats the one below. Rules and cards are checked against two sources. What is unclear is decided by Claude and written down. A step that gets stuck is skipped, with the reason here.
+Queue asked for on 24 December 2026 (seven steps, two more added later), to be done in this order, one commit per step, without asking between the steps (this goes before "one thing per chat"). For each step: build, test (WebKit too), publish, mark "klart". Fetch `main` before each push. The whole test suite runs after step 5 and at the end. The computer never uses hidden information, and a test shows that each level beats the one below. Rules and cards are checked against two sources. What is unclear is decided by Claude and written down. A step that gets stuck is skipped, with the reason here.
 
-1. Yatzy against the computer: Easy and Normal, 1 to 6 seats, a person or the computer in each: not started
+1. Yatzy against the computer: Easy and Normal, 1 to 6 seats, a person or the computer in each: klart
 2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: not started
 3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: not started
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: not started
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: not started
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: not started
 7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: not started
+8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): not started
+9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): not started
