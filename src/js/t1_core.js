@@ -35,7 +35,7 @@ if(n.length>=last.length||!g.m||n.length<Math.min(last.length,g.m,pal.length))la
 P.forEach(function(p){if(p.n.trim()){mem[key+'|'+p.n]=p.c;nameOf[p.c]=p.n}});save('players',last);save('playerColors',mem);save('colorNames',nameOf);if(ST[key]){ST[key].pl=cp(P);put()}
 if(TM&&TM.g===key)TM.ord.forEach(function(o){P.forEach(function(p){if(p.c===o.c)o.n=p.n})})}
 /* who starts */
-var VB={s:[' starts!',' börjar!'],d:[' deals!',' ger!'],e:[' is East!',' är öst!'],b:[' is the bank!',' är bank!']},VQ={s:[' starts',' börjar'],d:[' deals',' ger'],e:[' is East',' är öst'],b:[' is the bank',' är bank']};
+var VB={s:[' starts!',' börjar!'],d:[' deals!',' ger!'],e:[' is East!',' är öst!'],b:[' is the bank!',' är bank!'],w:[' is White and starts!',' är vit och börjar!'],k:[' is Black and starts!',' är svart och börjar!']},VQ={s:[' starts',' börjar'],d:[' deals',' ger'],e:[' is East',' är öst'],b:[' is the bank',' är bank'],w:[' is White',' är vit'],k:[' is Black',' är svart']};
 function pt(a,r){a=(a-90)*Math.PI/180;return(160+r*Math.cos(a)).toFixed(1)+' '+(172+r*Math.sin(a)).toFixed(1)}
 function turn(){var r=$('#rot');if(r)r.setAttribute('transform','rotate('+ang.toFixed(2)+' 160 172)')}
 function wheel(){var s=360/P.length;$('#rot').innerHTML=P.map(function(p,i){var m=(i+.5)*s,q=pt(m,102).split(' '),x=nm(p);if(x.length>11)x=x.slice(0,10)+'…';var f=Math.min(P.length>6?15:19,Math.max(10,(P.length>6?100:170)/x.length*1.6));

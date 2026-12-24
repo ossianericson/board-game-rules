@@ -11,6 +11,9 @@ NOTE={'Brass: Birmingham':('s','Turordningen lottas inför första rundan. Tryck
 'Dune: Imperium – Uprising':('s','Enligt reglerna visar uppdragskorten vem som börjar.','By the rules, the objective cards show who starts.'),
 'Conan':('s','Scenariot bestämmer vilken sida som börjar. Lotta gärna vem som är Overlord.','The scenario sets which side starts. You can draw who plays the Overlord.'),
 'Backgammon':('s','Enligt reglerna slår båda en tärning. Högst börjar och spelar båda tärningarna.','By the rules, each player rolls one die. The higher number starts and plays both dice.'),
+'Chess':('w','Lotta färgerna. Vit börjar.','Draw the colors. White starts.'),
+'Reversi':('k','Lotta färgerna. Svart börjar.','Draw the colors. Black starts.'),
+'Yatzy':('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.'),
 'Mahjong for two':('e','Lotta vem som är öst.','Draw who is East.'),
 'Hearts':('d','Lotta vem som ger. Den som har klöver 2 spelar ut först.','Draw who deals. Whoever has the 2 of clubs leads.'),
 'Gin rummy':('d','Lotta vem som ger. Den andra börjar.','Draw who deals. The other player starts.'),
@@ -21,7 +24,7 @@ for g in ('Vändtia','Bismarck','Skitgubbe','Vändåtta','Whist'): NOTE[g]=('d',
 NOTE['Fyrmanswhist']=('d',*D1)
 for g in ('Canasta','Chicago','Kasino','Plump',"Poker: Texas hold'em"): NOTE[g]=('d',*D1)
 NOTE['Bridge']=('d','Lotta vem som ger först. Givaren bjuder först.','Draw who deals first. The dealer also bids first.')
-SK={'Klondike (Harpan)'}
+SK={'Klondike (Harpan)','FreeCell'}
 Q={'':'''senast åt glass|most recently ate ice cream
 är yngst|is youngest
 har längst hår|has the longest hair
@@ -91,6 +94,15 @@ har varmast händer|has the warmest hands''',
 'Kalaha':'''senast plockade upp något från golvet|most recently picked something up off the floor
 har minst händer|has the smallest hands
 kan gissa närmast hur många kulor som får plats i en näve|can best guess how many balls fit in a fist''',
+'Chess':'''förlorade förra partiet|lost the last game
+har mest vitt på sig|is wearing the most white
+senast såg en häst|most recently saw a horse''',
+'Reversi':'''har mest svart på sig|is wearing the most black
+förlorade förra partiet|lost the last game
+senast ändrade sig|most recently had a change of mind''',
+'Yatzy':'''senast slog en sexa|most recently rolled a six
+kom sist förra gången|came last the last time
+har varmast händer|has the warmest hands''',
 'Mahjong for two':'''sitter längst österut|is sitting furthest east
 senast drack te|most recently drank tea
 senast åt med pinnar|most recently ate with chopsticks''',
@@ -102,7 +114,7 @@ förlorade förra gången|lost last time
 har bäst pokeransikte|has the best poker face
 senast lade patiens|most recently played solitaire
 kan ett korttrick|can do a card trick'''}
-TS={'Agricola':[90,'turn'],'Ark Nova':[120,'turn'],'Brass: Birmingham':[120,'turn'],'Carcassonne':[45,'turn'],'Chinese checkers':[30,'turn'],'Conan':[120,'turn'],'Concordia':[60,'turn'],'Dune: Imperium':[60,'turn'],'Dune: Imperium – Uprising':[60,'turn'],'Hansa Teutonica: Big Box':[60,'turn'],'Pandemic':[120,'all'],'Power Grid':[60,'turn'],'Puerto Rico':[60,'turn'],'The Quacks of Quedlinburg':[90,'all'],'Robo Rally: 30th Anniversary':[90,'all'],'Terraforming Mars':[90,'turn'],'Wingspan':[60,'turn'],'Backgammon':[45,'turn'],'Kalaha':[30,'turn'],'Mahjong for two':[30,'turn'],"Poker: Texas hold'em":[30,'turn'],'Blackjack':[20,'turn']}
+TS={'Agricola':[90,'turn'],'Ark Nova':[120,'turn'],'Brass: Birmingham':[120,'turn'],'Carcassonne':[45,'turn'],'Chinese checkers':[30,'turn'],'Conan':[120,'turn'],'Concordia':[60,'turn'],'Dune: Imperium':[60,'turn'],'Dune: Imperium – Uprising':[60,'turn'],'Hansa Teutonica: Big Box':[60,'turn'],'Pandemic':[120,'all'],'Power Grid':[60,'turn'],'Puerto Rico':[60,'turn'],'The Quacks of Quedlinburg':[90,'all'],'Robo Rally: 30th Anniversary':[90,'all'],'Terraforming Mars':[90,'turn'],'Wingspan':[60,'turn'],'Backgammon':[45,'turn'],'Kalaha':[30,'turn'],'Mahjong for two':[30,'turn'],'Chess':[60,'turn'],'Reversi':[30,'turn'],'Yatzy':[45,'turn'],"Poker: Texas hold'em":[30,'turn'],'Blackjack':[20,'turn']}
 TN={'Pandemic':['You plan together here, so a timer is rarely needed.','Här planerar ni tillsammans, så en timer behövs sällan.'],
 'Robo Rally: 30th Anniversary':['Everyone programs at once, so one shared timer works best.','Alla programmerar samtidigt, så en gemensam timer passar bäst.'],
 'The Quacks of Quedlinburg':['Everyone draws at once, so one shared timer works best.','Alla drar samtidigt, så en gemensam timer passar bäst.'],

@@ -201,6 +201,105 @@ The loser pays **double** the points. Experienced players often need at least **
 - Discard lone winds and dragons first.
 - Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
 - Every tile you claim shows your plan. Claim only when it really helps.
+# Reversi|classic|#2c6e47|2 players · about 20 min|https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english
+## At a glance
+Trap your opponent's discs between your own and they turn to your color. Most discs at the end wins. Othello is the same game with a fixed starting position.
+## Setup
+- A board of 8 × 8 squares and 64 discs, black on one side and white on the other.
+- Put 4 discs in the middle: 2 black and 2 white, each color on its own diagonal.
+- One player is black, the other white. **Black starts.**
+## Play
+- Place a disc on an empty square so that at least one **straight line** of opposing discs is trapped between it and a disc of yours that is already there.
+- Lines count in all 8 directions: sideways, up and down, and diagonally.
+- **Every** trapped disc turns to your color, in all directions at once.
+- You must turn at least one disc. If you cannot, you pass. If you can, you may **not** pass.
+- A disc is never moved or taken away, only turned.
+## End
+- The game is over when neither of you can place a disc, usually because the board is full.
+- Most discs in your color wins. With the same number it is a draw.
+## Easily missed
+- A disc that has been turned does not trap others in the same turn. Only the disc you placed counts.
+- The trapped discs must be in one line without gaps.
+## Plan ahead
+- **Corners** can never be turned. Get them, and avoid the squares beside an empty corner.
+- Few discs early on is often good: it gives you more to choose from and your opponent less.
+- Edges are strong, but mostly together with a corner.
+# Chess|classic|#44525d|2 players · from 5 min to several hours|https://rcc.fide.com/fide-laws-of-chess_fulltexthtml/
+## At a glance
+Attack your opponent's king so that it cannot get away: **checkmate**.
+## Setup
+- Each player has a light corner square at their **right hand**.
+- Back row from the left for White: rook, knight, bishop, **queen**, **king**, bishop, knight, rook. Black's pieces stand straight across from them.
+- The queen stands on her own color: the white queen on a light square, the black one on a dark square.
+- The 8 pawns stand in the row in front. **White starts.**
+## How the pieces move
+| Piece | Moves
+| King | 1 step in any direction
+| Queen | Any distance straight or diagonally
+| Rook | Any distance straight
+| Bishop | Any distance diagonally
+| Knight | 2 steps straight and 1 to the side. The only piece that may jump
+| Pawn | 1 step forward, or 2 from its starting square. Captures 1 step diagonally forward
+- You capture by moving to the square of an opposing piece. You may not move to a square with a piece of your own.
+- A pawn cannot capture straight ahead and is stopped by any piece in front of it.
+## Special moves
+- **Castling:** the king moves 2 steps towards a rook, and the rook goes to the square the king passed. Neither of them may have moved before, the squares between them must be empty, and the king may not be in check, pass an attacked square or end up on one.
+- **En passant:** if a pawn moves 2 steps and lands beside your pawn, you may capture it as if it had moved 1 step. Only in your very next move.
+- **Promotion:** a pawn that reaches the last row becomes a queen, rook, bishop or knight at once, whichever you choose.
+## Check and checkmate
+- **Check:** the king is attacked. You must get out of it: move the king, capture the attacker or put a piece in between.
+- You may never make a move that leaves your own king in check.
+- **Checkmate:** the king is in check and nothing helps. The game is over. The king itself is never captured.
+## Draw
+- **Stalemate:** the player to move has no legal move but is not in check.
+- **Too few pieces** for either side to give checkmate, such as king against king and knight.
+- The same position for the **3rd time**, with the same player to move.
+- **50 moves** by each player without a capture or a pawn move.
+- You agree on it.
+In a tournament the player has to claim a draw for the 3 positions or the 50 moves. The app ends the game by itself.
+## Table manners
+- Touch-move: if you touch a piece of your own you must move it, if you touch an opposing one you must capture it, if it is legal. Agree on whether this holds at home.
+- Castle with the king first, and with one hand.
+## Plan ahead
+- Rough value: pawn 1, knight 3, bishop 3, rook 5, queen 9.
+- At the start: pawns to the middle, bring out knights and bishops, castle early.
+- Before each move, ask what your opponent threatens.
+# Yatzy|classic|#8a5a12|1 or more players · about 15 min for 2|https://en.wikipedia.org/wiki/Yatzy
+## At a glance
+Roll five dice and fill the 15 rows of the score sheet, one each turn. Highest total wins.
+## Setup
+- Five dice and a score sheet with a column for each player.
+- Everyone rolls a die. Highest starts.
+## Your turn
+1. Roll all five dice.
+2. Keep the ones you want and roll the others again. You may do this **twice**, so 3 rolls at most. A die you kept may be rolled again the next time.
+3. Fill **one** empty row. If the dice fit none, you must cross one out: 0 points.
+## The upper half
+| Row | Points
+| Ones to sixes | The sum of the dice with that number
+| Bonus | **50** if the six rows add up to 63 or more
+63 is what three of each number gives.
+## The lower half
+| Row | You need | Points
+| One pair | Two alike | The sum of the two
+| Two pairs | Two different pairs | The sum of the four
+| Three of a kind | Three alike | The sum of the three
+| Four of a kind | Four alike | The sum of the four
+| Small straight | 1-2-3-4-5 | 15
+| Large straight | 2-3-4-5-6 | 20
+| Full house | Three alike and a pair of another number | The sum of all five
+| Chance | Anything | The sum of all five
+| Yatzy | Five alike | 50
+## End
+The game is over when all rows are filled. Highest total wins.
+## Easily missed
+- Only the dice that belong to the row count: 5-5-5-6-6 is 15 as three of a kind, but 27 as a full house.
+- Four alike are not two pairs, and five alike are not a full house. Some play otherwise, so agree first.
+- **Yahtzee** is the American cousin with other rows and other points, such as 35 in bonus.
+## Plan ahead
+- Aim for three of each in the upper half. Four sixes make up for a poor row of ones or twos.
+- Cross out ones or yatzy first when a turn goes wrong.
+- Keep chance for a bad roll late in the game.
 
 @@ Casino games
 
@@ -1824,6 +1923,32 @@ When all 13 fours are down, whoever has most wins.
 ## Plan ahead
 - Remember who asked for what. They have at least one of it.
 
+# FreeCell|classic|#275f80|1 player · about 10 min|https://en.wikipedia.org/wiki/FreeCell
+## At a glance
+A solitaire where you see every card from the start, so it is about thinking rather than luck. Build all four suits from ace to king.
+## Setup
+- Deal all 52 cards face up in **8 columns**: 7 cards in the first four, 6 in the others.
+- Above them there are **4 free cells**, with room for one card each, and 4 places for the suits.
+## Play
+- Move the last card in a column, or a card in a free cell.
+- On the columns, build **down** in **alternating colors**, such as a red 6 on a black 7.
+- An empty free cell takes any card. An empty column takes any card, not just a king.
+- Put aces in the places for the suits and build **up** in suit to the king.
+## Several cards at once
+By the rules you move one card at a time. A sequence in alternating colors may still be moved together if there is room to do it card by card.
+| Empty free cells | No empty column | One empty column
+| 0 | 1 | 2
+| 1 | 2 | 4
+| 2 | 3 | 6
+| 3 | 4 | 8
+| 4 | 5 | 10
+If you move **to** an empty column, it does not count as empty.
+## End
+You win when all four suits are complete. Nearly every deal can be solved, but not all.
+## Plan ahead
+- Look for the aces and twos first, and what lies on top of them.
+- An empty column is worth more than an empty free cell.
+- Do not fill all the free cells unless you see how to empty one again.
 # Fyrmanswhist|classic|#2f5d62|4 players in pairs · 30–45 min|https://en.wikipedia.org/wiki/Swedish_whist
 ## At a glance
 Swedish whist. No trumps. Each deal is either **play** (spel), where you want tricks, or **nolo**, where you avoid them. First pair to **13 points** wins.

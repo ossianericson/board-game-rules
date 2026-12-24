@@ -224,6 +224,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
 - Texas hold'em: blind levels (`NLHB`), start chips, how often blinds rise, that all hands are shown at showdown, and the strength of the computer are choices by Claude.
 - Golf (six cards): rules page checked against pagat.com and written to match the playable version. Pagat's base rule ends the round at once; the extra turn is its common variant. Find pairs is general knowledge.
+- Rules pages from 24 December 2026: Yatzy checked against Clas Ohlson's Swedish rules and Wikipedia, Reversi against the World Othello Federation and Wikipedia, FreeCell against Wikipedia and Solitaire Paradise, chess against FIDE's laws and Wikipedia. From general knowledge: the tips, piece values, touch-move at home, playing times, and that saved rolls are common in Maxi Yatzy. That Forced Yatzy gives the bonus at 42 comes from Wikipedia only.
 - Kalaha, chosen by Claude because the Swedish rulebooks do not say: if the bowl opposite is empty you still take your last ball, and a full lap (13+ balls) also puts a ball in the bowl you emptied. Who starts is drawn, then alternates.
 - Fyrmanswhist: the sources agree except on who leads in play. Swedish sources (kortspel.se, spelguru.com, kortspel.lyckans-talisman.se) say right of the red card, English Wikipedia says left of the dealer, which is offered as a variant. Assumed: 30–45 minutes, the shown card goes back to the hand, and the tips and common mistakes.
 - Bismarck: sources differ. Chosen as standard: 12 deals, forehand chooses after seeing the 4 open cards but not the hand (Wikibooks, Lyckans talisman, spelregler.org), goals 8-4-4 and 4-6-6, no duty to trump. Own trumps may be spades (Lyckans talisman; Wikibooks says no). Chosen by Claude because no source says: a tie is shared, and in Fixed order all three play one game before the next. About 60 minutes is an estimate.
@@ -239,7 +240,7 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: klart
 3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: klart
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: klart
-5. Rules pages for Yatzy, chess, Reversi and FreeCell: not started
+5. Rules pages for Yatzy, chess, Reversi and FreeCell: klart
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: not started
 7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: not started
 8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): not started

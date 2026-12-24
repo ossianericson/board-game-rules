@@ -523,3 +523,105 @@ Förloraren betalar **dubbla** poängen. Vana spelare kräver ofta minst **3 fan
 - Släng ensamma vindar och drakar först.
 - Följ vad som slängs. Slänger motståndaren ingen bambu samlar hen troligen på det.
 - Varje bricka du tar visar din plan. Ta bara när det verkligen hjälper.
+
+# Reversi|2 spelare · cirka 20 min
+## I korthet
+Stäng in motståndarens brickor mellan dina egna så byter de till din färg. Flest brickor i slutet vinner. Othello är samma spel med en bestämd startställning.
+## Förberedelser
+- Ett bräde med 8 × 8 rutor och 64 brickor, svarta på ena sidan och vita på den andra.
+- Lägg 4 brickor i mitten: 2 svarta och 2 vita, varje färg på sin egen diagonal.
+- En spelare är svart, den andra vit. **Svart börjar.**
+## Spelet
+- Lägg en bricka på en tom ruta så att minst en **rak linje** av motståndarens brickor stängs in mellan den och en av dina som redan ligger där.
+- Linjer räknas i alla 8 riktningar: åt sidorna, uppåt och nedåt och snett.
+- **Alla** instängda brickor vänds till din färg, i alla riktningar på en gång.
+- Du måste vända minst en bricka. Går det inte står du över. Går det får du **inte** stå över.
+- En bricka flyttas eller tas aldrig bort, den bara vänds.
+## Slut
+- Spelet är slut när ingen av er kan lägga, oftast för att brädet är fullt.
+- Flest brickor i sin färg vinner. Lika många är oavgjort.
+## Lätt att missa
+- En bricka som har vänts stänger inte in andra i samma drag. Bara den du lade räknas.
+- De instängda brickorna måste ligga i en linje utan luckor.
+## Planera
+- **Hörn** kan aldrig vändas. Ta dem, och undvik rutorna intill ett tomt hörn.
+- Få brickor i början är ofta bra: då har du fler drag att välja på och motståndaren färre.
+- Kanter är starka, men mest tillsammans med ett hörn.
+
+# Chess|2 spelare · från 5 min till flera timmar
+## I korthet
+Hota motståndarens kung så att den inte kommer undan: **schack matt**.
+## Förberedelser
+- Båda har en ljus hörnruta vid sin **högra hand**.
+- Bakre raden från vänster för vit: torn, häst, löpare, **dam**, **kung**, löpare, häst, torn. Svarts pjäser står rakt emot.
+- Damen står på sin egen färg: vit dam på ljus ruta, svart på mörk.
+- De 8 bönderna står på raden framför. **Vit börjar.**
+## Så går pjäserna
+| Pjäs | Går
+| Kung | 1 steg åt valfritt håll
+| Dam | Hur långt som helst rakt eller snett
+| Torn | Hur långt som helst rakt
+| Löpare | Hur långt som helst snett
+| Häst | 2 steg rakt och 1 åt sidan. Den enda som får hoppa
+| Bonde | 1 steg framåt, eller 2 från startrutan. Slår 1 steg snett framåt
+- Du slår genom att flytta till rutan där en motståndarpjäs står. Du får inte flytta till en ruta med en egen pjäs.
+- En bonde kan inte slå rakt fram och stoppas av vilken pjäs som helst framför sig.
+## Särskilda drag
+- **Rockad:** kungen går 2 steg mot ett torn, och tornet ställs på rutan som kungen passerade. Ingen av dem får ha flyttat tidigare, rutorna mellan dem ska vara tomma, och kungen får inte stå i schack, passera en hotad ruta eller hamna på en.
+- **En passant:** går en bonde 2 steg och hamnar bredvid din bonde får du slå den som om den bara hade gått 1 steg. Bara i ditt allra nästa drag.
+- **Förvandling:** en bonde som når sista raden blir direkt dam, torn, löpare eller häst, vilken du vill.
+## Schack och matt
+- **Schack:** kungen är hotad. Du måste ta dig ur det: flytta kungen, slå pjäsen som hotar eller ställ något emellan.
+- Du får aldrig göra ett drag som lämnar din egen kung i schack.
+- **Schack matt:** kungen står i schack och inget hjälper. Partiet är slut. Själva kungen slås aldrig.
+## Remi
+- **Patt:** den som ska dra har inget tillåtet drag men står inte i schack.
+- **För få pjäser** för att någon ska kunna sätta matt, till exempel kung mot kung och häst.
+- Samma ställning för **3:e gången**, med samma spelare vid draget.
+- **50 drag** var utan att någon har slagit eller flyttat en bonde.
+- Ni kommer överens.
+I tävling måste spelaren själv kräva remi vid 3 lika ställningar eller 50 drag. Appen avslutar partiet av sig själv.
+## Skick och bruk
+- Rörd är förd: rör du en egen pjäs måste du flytta den, rör du en av motståndarens måste du slå den, om det är tillåtet. Bestäm om det ska gälla hemma.
+- Vid rockad flyttar du kungen först, och med en hand.
+## Planera
+- Ungefärligt värde: bonde 1, häst 3, löpare 3, torn 5, dam 9.
+- I början: bönder till mitten, få ut hästar och löpare, gör rockad tidigt.
+- Fråga dig före varje drag vad motståndaren hotar med.
+
+# Yatzy|1 eller fler spelare · cirka 15 min för 2
+## I korthet
+Slå fem tärningar och fyll protokollets 15 rader, en varje tur. Högst summa vinner.
+## Förberedelser
+- Fem tärningar och ett protokoll med en kolumn för varje spelare.
+- Alla slår en tärning. Högst börjar.
+## Din tur
+1. Slå alla fem tärningarna.
+2. Spara dem du vill och slå om de andra. Det får du göra **två gånger**, alltså högst 3 slag. En tärning du sparat får du slå om nästa gång.
+3. Fyll **en** tom rad. Passar tärningarna ingenstans måste du stryka en: 0 poäng.
+## Övre halvan
+| Rad | Poäng
+| Ettor till sexor | Summan av tärningarna med det talet
+| Bonus | **50** om de sex raderna ger 63 eller mer
+63 är vad tre av varje tal ger.
+## Nedre halvan
+| Rad | Du behöver | Poäng
+| Ett par | Två lika | Summan av de två
+| Två par | Två olika par | Summan av de fyra
+| Tretal | Tre lika | Summan av de tre
+| Fyrtal | Fyra lika | Summan av de fyra
+| Liten stege | 1-2-3-4-5 | 15
+| Stor stege | 2-3-4-5-6 | 20
+| Kåk | Tre lika och ett par av ett annat tal | Summan av alla fem
+| Chans | Vad som helst | Summan av alla fem
+| Yatzy | Fem lika | 50
+## Slut
+Spelet är slut när alla rader är fyllda. Högst summa vinner.
+## Lätt att missa
+- Bara tärningarna som hör till raden räknas: 5-5-5-6-6 är 15 som tretal, men 27 som kåk.
+- Fyra lika är inte två par, och fem lika är inte kåk. En del spelar annorlunda, så bestäm först.
+- **Yahtzee** är den amerikanska släktingen, med andra rader och andra poäng, till exempel 35 i bonus.
+## Planera
+- Sikta på tre av varje i övre halvan. Fyra sexor väger upp en dålig rad ettor eller tvåor.
+- Stryk ettor eller yatzy först när en tur går snett.
+- Spara chansen till ett dåligt slag sent i spelet.

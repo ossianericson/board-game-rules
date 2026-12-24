@@ -804,3 +804,30 @@ Med nollan:
 - Banken behåller i snitt 1/37 av alla insatser, ungefär 2,7 %. Det är lika för alla insatser här.
 - Hjulet har inget minne. Efter fem röda i rad är rött precis lika troligt som förut.
 - Inget system slår hjulet i längden. Att dubbla efter varje förlust gör bara förlusterna ovanligare och större.
+
+# FreeCell|1 spelare · cirka 10 min
+## I korthet
+En patiens där du ser alla kort från början, så det handlar mer om att tänka än om tur. Bygg alla fyra färger från ess till kung.
+## Förberedelser
+- Lägg alla 52 kort uppvända i **8 kolumner**: 7 kort i de fyra första, 6 i de andra.
+- Ovanför finns **4 fria celler**, med plats för ett kort var, och 4 platser för färgerna.
+## Spelet
+- Flytta det sista kortet i en kolumn, eller ett kort i en fri cell.
+- I kolumnerna bygger du **nedåt** i **växlande färg**, till exempel röd 6 på svart 7.
+- En tom fri cell tar vilket kort som helst. En tom kolumn också, inte bara en kung.
+- Lägg ess på platserna för färgerna och bygg **uppåt** i samma färg till kung.
+## Flera kort på en gång
+Enligt reglerna flyttar du ett kort i taget. En följd i växlande färg får ändå flyttas ihop om det finns plats att göra det kort för kort.
+| Tomma fria celler | Ingen tom kolumn | En tom kolumn
+| 0 | 1 | 2
+| 1 | 2 | 4
+| 2 | 3 | 6
+| 3 | 4 | 8
+| 4 | 5 | 10
+Flyttar du **till** en tom kolumn räknas den inte som tom.
+## Slut
+Du vinner när alla fyra färger är klara. Nästan alla givar går att lösa, men inte alla.
+## Planera
+- Leta först upp essen och tvåorna, och vad som ligger ovanpå dem.
+- En tom kolumn är värd mer än en tom fri cell.
+- Fyll inte alla fria celler om du inte ser hur du ska tömma en igen.

@@ -468,3 +468,17 @@ Kan du inte lägga fortsätter du dra tills du får ett kort som passar. Händer
 Finns bara i vissa lådor. Alla är jokrar, så du väljer också färg.
 - **Byt hand (Wild Swap Hands):** byt hela din hand med en valfri spelare.
 - **Egna kort (Customizable):** skriv en egen regel med blyerts. Bestäm före start hur många ni använder, 1 till 3. De ger 50 i nyare officiella regler.
+
+# Yatzy
+## Maxiyatzy
+- **6 tärningar** och 20 rader. Nya är bland annat tre par, två tretal, femtal och full stege 1-2-3-4-5-6.
+- Bonusen är 100 poäng vid 84 eller mer.
+- Många sparar slag de inte använder till senare turer.
+## Tvingad ordning
+- Fyll raderna uppifrån och ner: först ettor, sedan tvåor och så vidare till yatzy.
+- Bonusen ges oftast vid 42 i stället för 63, alltså två av varje tal.
+
+# Reversi
+## Gammal öppning
+- Börja med ett **tomt** bräde. Turas om att lägga två brickor var på de 4 rutorna i mitten, utan att vända några.
+- Spela sedan som vanligt.
