@@ -58,6 +58,8 @@ T.winner=function(r){var w=r.filter(function(q){return q[0]===1}).map(function(q
 /* trick games. The cards lie in front of the players: me at the bottom, then clockwise. A finished trick shows who takes it */
 var SEAT={2:[[50,68],[50,0]],3:[[50,62],[8,12],[92,12]],4:[[50,68],[10,34],[50,0],[90,34]],5:[[50,68],[8,48],[24,2],[76,2],[92,48]]};
 T.trick=function(v,x){var n=v.n,w=v.tr.length===n&&n>1?KO.best_(v.tr,v.tp):-1,P=SEAT[n];return '<div class="ko-t t'+n+'">'+v.tr.map(function(c,k){var i=(v.ld+k)%n,p=P[i];return T.card(c,(k===w?'ko-w ':'')+(k===v.tr.length-1?T.once('k'+(v.gv||0)+'.'+v.pd.length+'.'+c,'ny d'+(i===0?'d':p[0]<40?'l':p[0]>60?'r':'u')):''),'left:'+p[0]+'%;top:'+p[1]+'%;transform:translateX(-'+p[0]+'%);z-index:'+(k+1))}).join('')+(x||'')+'</div>'};
+/* cards shown in front of the players instead of a trick: a = card per seat, -1 for none */
+T.shown=function(v,a,k){return '<div class="ko-t t'+v.n+'">'+a.map(function(c,i){var p=SEAT[v.n][i];return c<0?'':T.card(c,i===k?'ko-w':'','left:'+p[0]+'%;top:'+p[1]+'%;transform:translateX(-'+p[0]+'%)')}).join('')+'</div>'};
 T.trump=function(v){return v.tp<0?X('No trumps','Utan trumf'):X('Trumps ','Trumf ')+T.suit(v.tp)};
 T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('You must follow suit: ','Du måste bekänna färg: ')+T.suitn(csu(v.tr[0])));return}T.act(['p',[c]])};
 T.trickwait=function(v){return v.t<0?1500:850};

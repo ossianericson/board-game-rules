@@ -12,9 +12,9 @@ KO.take=function(s){var w=(s.ld+KO.best_(s.tr,s.tp))%s.n;s.lt={c:s.tr,l:s.ld,w:w
 /* Deal the unseen cards at random so that they agree with what everyone has seen: number of cards, suits a player lacks, and known cards kn {card: seat}. seen = more cards known to be out of play */
 KO.guess=function(v,R,kn,seen,all){var used={},H=[],need=[],i,j,c,U=[],best=null,a,t,ok;for(i=0;i<v.n;i++){H.push(i===v.me?v.h[i].slice():[]);need.push(i===v.me?0:v.h[i].length)}
 v.h[v.me].concat(v.tr||[],v.pd||[],seen||[]).forEach(function(c){used[c]=1});for(c in kn||{})if(!used[c]&&need[kn[c]]>0){H[kn[c]].push(+c);need[kn[c]]--;used[c]=1}
-(all||KO.D52).forEach(function(c){if(!used[c])U.push(c)});
-for(t=0;t<12;t++){var N=need.slice(),G=KO.fill(v.n,function(){return[]}),x=KO.mix(U.slice(),R),bad=0;/* hardest cards first */if(t<11)x.sort(function(a,b){return fr(a)-fr(b)});for(i=0;i<x.length;i++){c=x[i];var tot=0;for(j=0;j<v.n;j++)if(N[j]&&(t>10||!(v.vd[j]>>(c/13|0)&1)))tot+=N[j];if(!tot){bad++;continue}a=R(tot);for(j=0;j<v.n;j++)if(N[j]&&(t>10||!(v.vd[j]>>(c/13|0)&1))){a-=N[j];if(a<0)break}G[j].push(c);N[j]--}if(!N.some(function(q){return q>0})){best=G;break}}
-function fr(c){var k=0,j;for(j=0;j<v.n;j++)if(need[j]&&!(v.vd[j]>>(c/13|0)&1))k+=need[j];return k}
+(all||KO.D52).forEach(function(c){if(!used[c])U.push(c)});/* cards left in the stock count as one more hand */need.push(Math.max(0,U.length-need.reduce(function(a,b){return a+b},0)));var m=v.n+1,vd=v.vd.concat(0);
+for(t=0;t<12;t++){var N=need.slice(),G=KO.fill(m,function(){return[]}),x=KO.mix(U.slice(),R),bad=0;/* hardest cards first */if(t<11)x.sort(function(a,b){return fr(a)-fr(b)});for(i=0;i<x.length;i++){c=x[i];var tot=0;for(j=0;j<m;j++)if(N[j]&&(t>10||!(vd[j]>>(c/13|0)&1)))tot+=N[j];if(!tot){bad++;continue}a=R(tot);for(j=0;j<m;j++)if(N[j]&&(t>10||!(vd[j]>>(c/13|0)&1))){a-=N[j];if(a<0)break}G[j].push(c);N[j]--}if(!N.some(function(q){return q>0})){best=G;break}}
+function fr(c){var k=0,j;for(j=0;j<m;j++)if(need[j]&&!(vd[j]>>(c/13|0)&1))k+=need[j];return k}
 return H.map(function(h,i){return h.concat(best?best[i]:[])})};
 KO.D52=KO.fill(52,function(i){return i});
 /* A quick, sensible card. h = own hand, L = allowed cards, tr, tp, last = nobody plays after, w = 1 wants tricks, -1 avoids them, own = my side is winning the trick, pv = penalty of a card or null, top(c) = nobody can beat it, r = random number 0-99 */

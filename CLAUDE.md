@@ -104,7 +104,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 4. Finns i sjön (`sjon`): klart
 5. Whist (`whist`): klart, with the trick engine that the next games use
 6. Hearts (`hearts`): klart
-7. Plump
+7. Plump (`plump`): klart
 8. Fyrmanswhist
 9. Bismarck
 10. Chicago
@@ -124,6 +124,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Whist:** checked against pagat.com (5 points, or 7; honours not counted, as on Ossian's page). One game, no rubber. The person's partner is Bo, always across.
 - **The trick engine** (`t7_tricks.js`) plays all trick games. Easy (`KO.easy`) looks only at its own hand and the table. Normal (`KO.think`) deals the cards it cannot see at random many times (`KO.NS`), so that they agree with what everyone has seen, plays each deal to the end with simple play (`KO.sim`) and keeps the card that did best. A game says who wants tricks (`want`), who plays together (`side`) and what is good (`score`). About 5 ms a card on a computer. Tests set `KO.NS` low.
 - **Hearts:** checked against pagat.com, which lists the ban on points in the first trick as a variant; Ossian's page has it, so it holds here. The queen of spades does not open hearts. 3 or 4 players, ends at 50 or 100. With 3 the passing is left, right, none (from pagat). The computer defends against the moon but seldom shoots it.
+- **Plump:** checked against the linked rules from SPF Seniorerna, which agree with Ossian's page. 3 to 5 players, first round with 5, 7 or 10 cards. Chosen by Claude: with trumps ticked the next card is turned up and sets them. Not built: the one-card round with the card on the forehead.
 
 ## Score sheets with their own screen
 

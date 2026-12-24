@@ -98,3 +98,7 @@ html.playing,html.playing body{overflow:hidden}
 .ko-g{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:#fff;color:#1d2422;font-size:12px;font-weight:700;text-decoration:none}
 #pv:has(.nf) #ko-f{min-height:0}#pv:has(.nf) #pf{padding:4px 10px 6px}@media(max-height:620px){.ko-t{--cw:min(50px,7.6vh)}}
 .ht-a{font-size:64px;line-height:1.2}
+.ko-ns{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%}#pv #ko-f .ko-nb{min-width:52px;min-height:48px;padding:0;font-size:20px}.pl-q{min-height:80px;text-align:center;font-size:20px;line-height:1.4}.pl-p{display:inline-block;width:18px;height:16px;border-radius:50% 46% 54% 42%;background:#1d2a5c}@media(prefers-color-scheme:dark){.pl-p{background:#9fb0ff}}
+@media(max-height:620px){#pv #ko-f .ko-nb{min-width:44px;min-height:42px;flex:0 0 calc(16.6% - 6px)}.pl-q{min-height:0;font-size:16px;line-height:1.3}.k-plump .ko-i{gap:0 12px;font-size:14px;line-height:1.35}.k-plump.n4 .ko-p{padding:1px 8px}.k-plump.n4 .ko-d{min-height:20px}.k-plump .ko-h{padding-top:8px}#ko.k-plump{--cw:40px}.k-plump #ko-y{min-height:28px}}
+@media(max-height:620px){.ko-2{--cw:min(84px,9.5vh)}.un-m{gap:2px}}
+#pv header button{white-space:nowrap}#pv header b{min-width:0;text-align:center}
