@@ -38,7 +38,10 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t7_holdem.js` | Pure logic for Texas hold'em, tested by `test_holdem.js` |
 | `src/js/t7_bismarck.js` | Pure scoring for Bismarck, tested by `test_bismarck.js` |
 | `src/js/t7_bridge.js` | Pure scoring for Bridge, tested by `test_bridge.js` |
+| `src/js/t7_cards.js`, `t7_<game>.js` | Pure logic for the card games against the computer, one object per game in `SP`. The functions every game has are listed at the top of `t7_cards.js` |
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
+| `src/js/t8_table.js` | The card table shared by the card games in `SP`: other players, middle, own hand, buttons, results. What a game gives it is listed at the top |
+| `src/tests/cardlib.js`, `cardlib.py` | The shared logic test and screen test for the card games |
 
 ## Rules for the content
 
@@ -67,7 +70,7 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers, kalaha.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
 
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
@@ -78,6 +81,41 @@ Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.j
 Texas hold'em: logic is `nlh...` in `t7_holdem.js` (state described at the top), the screen is `t8_holdem.js`, CSS prefix `hq`. One person (seat 0) against 1–5 computer players. No limit. All amounts are in tens; an odd ten in a split goes to the first winner left of the button. An all-in smaller than a full raise does not open the betting again for those who have acted, unless several together make a full raise. The button moves to the next player still in; with two left, whoever had the big blind gets the button. Unmatched bets go back before the pots are made. A side pot can have one owner left if the others in it folded. `nlhcpu` may only use its own cards, the board and the betting; a test swaps all hidden cards and expects the same move. Normal beats Easy in the test. When the person folds, the hand can be skipped to the end.
 
 Kalaha: logic is `kal...` in `t7_logic.js` (`kalsow` plays one move, `kalbest` is the computer), the screen is `t8_kalaha.js`. Ossian's rules: 3–6 balls, extra turn, capture of the last ball and the bowl opposite, and the player whose side is empty gets the balls left on the other side (as in Swedish rulebooks; the English rules let each keep their own). This also holds when a capture empties the other player's side. The screen shows the board `v` while balls are sown one at a time, but the finished move is saved at once. `test_logic.js` checks 20,000 random games against a separate referee. `test_kalaha.py` tests the screen.
+
+## Card games against the computer
+
+One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
+
+1. `t7_<game>.js`: `SP.<id>` with `start, legal, play, view, cpu, cards`. `play` refuses illegal moves and changes nothing then. The state is saved as it is, so raise `ver` when its fields change; an older save is then dropped.
+2. `t8_<game>.js`: `kbord('<id>', make)`. The screen draws only from `view(s,0)`, and the computer moves only from `view(s,seat)`, so neither can use a hidden card. Text on both languages with `X(en,sv)`.
+3. Files in `JS` and a tile in `PLAY` in `picker.py`, the button in `pbt` in `build.py`, the tests in `test.sh`.
+4. `test_<game>.js` with `games` (whole games, odd moves refused, no lost cards, swapped hidden cards give the same move) and `strength` (Normal beats Easy). `test_<game>.py` with `Test(...).run(extra)`, which plays with random taps, closes and resumes, changes language, checks four phone sizes and plays offline.
+
+CSS prefix `ko-`, ids `ko`, `ko-o` (others), `ko-m` (middle), `ko-y` (own line), `ko-h` (hand), `ko-f` (buttons). Each part is only redrawn when it changes. A tap on the middle of the table hurries the computer players. A dark card cannot be played now; tapping it says why.
+
+### Kö: spelbara kortspel
+
+Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Klart" means published with all tests passing.
+
+1. Vändåtta (`vandatta`): klart
+2. Uno
+3. Vändtia
+4. Finns i sjön
+5. Whist, with the trick engine that the next games use
+6. Hearts
+7. Plump
+8. Fyrmanswhist
+9. Bismarck
+10. Chicago
+11. Kasino
+12. Gin rummy
+13. Skitgubbe
+14. Canasta
+15. Bridge
+
+### Notes per game
+
+- **Vändåtta:** rules as on pagat.com. Ossian's page says "lappen" with one card left, so that is what counts here. Chosen by Claude: "lappen" is a button to tap before the card is played, the used cards are shuffled when the stock is empty, the deal ends without a winner if nobody can play or draw, 1, 3 or 5 deals, and a card may be drawn even if one can be played (as on pagat.com). Easy forgets "lappen" now and then.
 
 ## Score sheets with their own screen
 
@@ -92,7 +130,7 @@ Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved
 ## Traps
 
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `KNM`, `KLV`, `kchips`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.

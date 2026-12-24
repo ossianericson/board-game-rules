@@ -2,6 +2,7 @@
 import os,re
 from playwright.sync_api import sync_playwright
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
+N=len(re.findall(r"^    \('",open(os.path.join(os.path.dirname(__file__),'../picker.py'),encoding='utf8').read(),re.M))
 RULES=[l[2:].split('|')[0] for l in open(os.path.join(os.path.dirname(__file__),'../rules.txt'),encoding='utf8') if l.startswith('# ')]
 def ck(n,a,w=True):print(n,'ok' if a==w else ['FAIL',a,'want',w])
 def key(s):return re.sub(r'^the ','',s.lower()).translate(str.maketrans('åäö','{|}'))
@@ -16,14 +17,14 @@ with sync_playwright() as p:
     # tiles
     ck('tile groups sv',[g[0] for g in T['sv']],['Småspel','Kortspel','Casinospel']);ck('tile groups en',[g[0] for g in T['en']],['Small games','Card games','Casino games'])
     ids=lambda l:[[t[0] for t in g[1]] for g in T[l]];ck('tiles same order in both',ids('sv'),ids('en'))
-    al=[i for g in ids('sv') for i in g];ck('every tile once',[len(al),len(set(al))],[13,13])
+    al=[i for g in ids('sv') for i in g];ck('every tile once',[len(al),len(set(al))],[N,N])
     bad=[]
     for i in al:
         pg.locator('.sv .pti[data-play=%s]'%i).click();pg.wait_for_timeout(120)
         if not(pg.locator('#pv').is_visible() and pg.locator('#pv header b').inner_text()):bad.append(i)
         pg.click('#px');pg.wait_for_timeout(60)
     ck('every tile opens its game',bad,[])
-    ck('tile count',[pg.locator('.%s .pcat summary span'%l).inner_text() for l in('sv','en')],['13','13'])
+    ck('tile count',[pg.locator('.%s .pcat summary span'%l).inner_text() for l in('sv','en')],[str(N)]*2)
     for n,t in T['sv']:x=[q[1] for q in t];ck('tiles A-Ö '+n,x,az(x))
     # rules
     ck('categories sv',[c[0] for c in C['sv']],['Småspel','Casinospel','Brädspel','Kortspel']);ck('categories en',[c[0] for c in C['en']],['Small games','Casino games','Board games','Card games'])
@@ -40,7 +41,7 @@ with sync_playwright() as p:
     q('roulette');ck('search one group',heads(),[['Casinospel'],['Roulette']])
     q('schack');ck('search small games',heads(),[['Småspel'],['Kinaschack','Schack']]);pg.screenshot(path='/tmp/o_search.png')
     q('sandmask');ck('no tile, no headings',[heads(),pg.locator('.sv .pcat').is_visible()],[[[],[]],False])
-    q('');ck('all back',[len(x) for x in heads()],[3,13])
+    q('');ck('all back',[len(x) for x in heads()],[3,N])
     # an open game in a moved category stays open when the language changes
     pg.locator('.sv .g[data-n="Chinese checkers"]>summary').click();pg.locator('[for=en]').click();ck('open after switch',pg.locator('.en .g[open] .t').all_inner_texts(),['Chinese checkers'])
     pg.locator('.en [data-play=chinese]').first.click();ck('tile opens',pg.locator('.pc h3').inner_text(),'Chinese checkers');pg.click('#px')
