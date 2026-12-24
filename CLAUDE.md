@@ -111,7 +111,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 11. Kasino (`kasino`): klart
 12. Gin rummy (`gin`): klart
 13. Skitgubbe (`skitgubbe`): klart
-14. Canasta
+14. Canasta (`canasta`): klart
 15. Bridge
 
 ### Notes per game
@@ -131,6 +131,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Kasino:** Swedish rules without building, checked against pagat.com. One deal, 16 or 21. That the 2 of spades is 15 and the 10 of diamonds 16 in hand is a choice, off by default. Chosen by Claude: a tie at the end is shared (pagat lets most spades decide), and the button "Visa vad jag kan ta" marks the most valuable capture. Normal remembers all captured cards. Building and Krypkasino are not built.
 - **Gin rummy:** checked against pagat.com, with its 10 for an undercut and 20 for gin. One deal or to 100. The app always lays out both hands and lays off in the best way (`lay`, `off`), compared in the test with trying every way. From pagat, not on Ossian's page: the winner of a deal deals next. Oklahoma is not built. Normal remembers which cards were taken from the pile.
 - **Skitgubbe:** checked against pagat.com. 2 to 4 players. Only single cards are played in part 2 (sequences are a variant on pagat). Chosen by Claude: the game is over as soon as only one player has cards, and cards left in hand after part 1 are not shown to the others (pagat shows them). Normal remembers every card that has been won or picked up in the open, so it is strong in part 2: seldom last against Easy.
+- **Canasta:** classic rules, checked against pagat.com. Pairs, or two players (15 cards, draw two, two canastas to go out). A card is 0-107, jokers are 52, 53, 106 and 107 (`c % 54`), so use `G.rk`, not `crk`. Chosen by Claude: the app picks the cards when the pile is taken, and enough groups for the first time; when the stock is empty a player may take the pile or end the deal (pagat forces some to take it); asking the partner before going out is not built. "Föreslå" marks what the Normal level would lay out. On the smallest phones a table full of groups scrolls a little.
 
 ## Score sheets with their own screen
 
