@@ -223,4 +223,12 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Next, asked for by Ossian and not built yet
 
-Nothing at the moment.
+Queue asked for on 24 December 2026, to be done in this order, one commit per step, without asking between the steps (this goes before "one thing per chat"). For each step: build, test (WebKit too), publish, mark "klart". Fetch `main` before each push. The whole test suite runs after step 5 and at the end. The computer never uses hidden information, and a test shows that each level beats the one below. Rules and cards are checked against two sources. What is unclear is decided by Claude and written down. A step that gets stuck is skipped, with the reason here.
+
+1. Yatzy against the computer: Easy and Normal, 1 to 6 seats, a person or the computer in each: not started
+2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: not started
+3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: not started
+4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: not started
+5. Rules pages for Yatzy, chess, Reversi and FreeCell: not started
+6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: not started
+7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: not started
