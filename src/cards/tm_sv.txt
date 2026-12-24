@@ -1,0 +1,255 @@
+# Terraforming Mars
+@hint Skriv numret på kortet, 001–208. Bolagen söker du på namn.
+@type g|Grönt|{} M€
+@type b|Blått|{} M€
+@type r|Rött, händelse|{} M€
+@type c|Bolag|Start {} M€
+@tag building|Byggnad|stål kan betala
+@tag space|Rymd|titan kan betala
+@tag science|Vetenskap
+@tag power|Energi
+@tag earth|Jord
+@tag jovian|Jupiter
+@tag plant|Växt
+@tag microbe|Mikrob
+@tag animal|Djur
+@tag city|Stad
+@set base|Grundspel
+@set ce|Corporate Era
+@note any|Minskningen måste göras, helt och på en spelare. Har ingen motståndare tillräckligt måste du sänka din egen, annars går kortet inte att spela.
+@note rm|Du får låta bli att ta bort, så du behöver aldrig drabba dig själv.
+@note en|Du måste ha energiproduktionen som försvinner.
+@note neg|M€-produktionen får gå under 0, ner till −5.
+@note early|Kravet är ett högsta värde, så spela kortet tidigt.
+@note own|Kortets egna märken räknas inte mot kravet, men bolagets gör det.
+@note disc|Rabatter läggs ihop, men kostnaden blir aldrig under 0.
+@note free|Kort du får så här är gratis, utan de vanliga 3 M€.
+@note tile|Brickan är din, så dina grönytor får ligga intill den.
+@note off|Den ligger utanför planeten: den har inga grannar och räknas inte som en stad på Mars.
+@note end|Räknas när spelet är slut, kortets eget märke inräknat.
+@note evp|Poäng på en händelse räknas i slutet, även om den ligger nedvänd.
+@note oneof|Det ena eller det andra varje generation, inte båda.
+@note nocard|Har du inget kort som kan samla dem går den delen förlorad.
+@note step|2 steg är 4 °C, 2 % syre eller 2 hav.
+@note first|Den tar en av dina två handlingar i första turen.
+001|Colonizer Training Camp|Syre högst 5 %|2|Ingen effekt när det spelas, bara poäng.|{early}
+002|Asteroid Mining Consortium|Egen titanproduktion|1|Sänk valfri spelares titanproduktion med 1 och höj din egen med 1.|{any}
+003|Deep Well Heating|||+1 energiproduktion. Höj temperaturen 1 steg.|
+004|Cloud Seeding|Minst 3 hav||−1 M€-produktion för dig, −1 värmeproduktion för valfri spelare. +2 växtproduktion.|{any} {neg}
+005|Search For Life|Syre högst 6 %|3 om det finns minst 1 vetenskapsresurs här|Handling: betala 1 M€ och vänd upp översta kortet i leken. Har det ett mikrobmärke lägger du 1 vetenskapsresurs här.|Kortet du vänder upp slängs, du får inte behålla det. Ett fynd räcker: fler ger inga extra poäng.
+006|Inventors' Guild|||Handling: titta på översta kortet i leken. Köp det eller släng det.|Att köpa kostar 3 M€ som vanligt.
+007|Martian Rails|||Handling: betala 1 energi och få 1 M€ per stad på Mars.|Alla spelares städer räknas, men inte städer utanför planeten som Phobos och Ganymede.
+008|Capital|Minst 4 hav|1 per hav intill brickan|−2 energiproduktion, +5 M€-produktion. Lägg brickan Capital.|Capital är en stad: den får inte ligga intill en annan stad, och den ger även poäng för grönytor. {en}
+009|Asteroid|||Höj temperaturen 1 steg. Få 2 titan. Ta bort upp till 3 växter från en spelare.|{rm}
+010|Comet|||Höj temperaturen 1 steg. Lägg ett hav. Ta bort upp till 3 växter från en spelare.|{rm}
+011|Big Asteroid|||Höj temperaturen 2 steg. Få 4 titan. Ta bort upp till 4 växter från en spelare.|{rm}
+012|Water Import From Europa||1 per Jupitermärke du har|Handling: betala 12 M€ och lägg ett hav.|Titan går att betala handlingen med också. {end}
+013|Space Elevator||2|+1 titanproduktion. // Handling: betala 1 stål och få 5 M€.|Både stål och titan går att betala kortet med.
+014|Development Center|||Handling: betala 1 energi och dra ett kort.|{free}
+015|Equatorial Magnetizer|||Handling: −1 energiproduktion och +1 TR.|Det kostar produktion för gott, inte sparad energi. {en}
+016|Domed Crater|Syre högst 7 %|1|−1 energiproduktion, +3 M€-produktion. Få 3 växter. Lägg en stad.|{early} {en}
+017|Noctis City|||−1 energiproduktion, +3 M€-produktion. Lägg en stad på rutan som är reserverad för Noctis City.|Får ligga intill andra städer. På kartor utan den rutan läggs den som en vanlig stad. {en}
+018|Methane From Titan|Syre minst 2 %|2|+2 värmeproduktion, +2 växtproduktion.|
+019|Imported Hydrogen|||Lägg ett hav. Välj sedan ett: få 3 växter, eller lägg 3 mikrober på ett annat kort, eller lägg 2 djur på ett annat kort.|Det andra kortet måste vara ett som samlar den resursen.
+020|Research Outpost|||Lägg en stad på en ruta utan några brickor runt om. // Effekt: varje kort du spelar kostar 1 M€ mindre.|Även hav räknas som brickor här. {disc}
+021|Phobos Space Haven||3|+1 titanproduktion. Lägg en stad på platsen som är reserverad för Phobos.|{off}
+022|Black Polar Dust|||−2 M€-produktion, +3 värmeproduktion. Lägg ett hav.|{neg}
+023|Arctic Algae|Temperatur högst −12 °C||Få 1 växt. // Effekt: när någon spelare lägger ett hav får du 2 växter.|Andras hav räknas. {early}
+024|Predators|Syre minst 11 %|1 per djur här|Handling: ta bort 1 djur från valfritt kort och lägg det här.|Det måste finnas ett djur att ta. Det får komma från ditt eget kort, men inte från Pets eller en motståndare med Protected Habitats.
+025|Space Station||1|Effekt: rymdkort kostar dig 2 M€ mindre.|{disc}
+026|Eos Chasma National Park|Temperatur minst −12 °C|1|+2 M€-produktion. Få 3 växter. Lägg 1 djur på valfritt kort som samlar djur.|{nocard}
+027|Interstellar Colony Ship|Minst 5 vetenskapsmärken|4|Ingen effekt när det spelas, bara poäng.|Vetenskapsmärken på spelade händelser räknas inte. {evp}
+028|Security Fleet||1 per stridsskepp här|Handling: betala 1 titan och lägg 1 stridsskepp här.|
+029|Cupola City|Syre högst 9 %||−1 energiproduktion, +3 M€-produktion. Lägg en stad.|{early} {en}
+030|Lunar Beam|||−2 M€-produktion, +2 värmeproduktion, +2 energiproduktion.|{neg}
+031|Optimal Aerobraking|||Effekt: när du spelar en rymdhändelse får du 3 M€ och 3 värme.|Bara röda kort med rymdmärke. Pengarna kommer efteråt, så de hjälper inte till att betala händelsen.
+032|Underground City|||−2 energiproduktion, +2 stålproduktion. Lägg en stad.|{en}
+033|Regolith Eaters|||Handling: lägg 1 mikrob här, eller ta bort 2 mikrober härifrån och höj syret 1 steg.|{oneof}
+034|GHG Producing Bacteria|Syre minst 4 %||Handling: lägg 1 mikrob här, eller ta bort 2 mikrober härifrån och höj temperaturen 1 steg.|{oneof}
+035|Ants|Syre minst 4 %|1 per 2 mikrober här|Handling: ta bort 1 mikrob från valfritt kort och lägg 1 här.|Det måste finnas en mikrob att ta. Motståndare med Protected Habitats är skyddade.
+036|Release of Inert Gases|||+2 TR.|TR ger inkomst varje generation, inte bara poäng.
+037|Nitrogen-Rich Asteroid|||+2 TR. Höj temperaturen 1 steg. +1 växtproduktion, eller +4 om du har 3 växtmärken.|Det är 4 i stället för 1, inte båda. Växtmärken på spelade händelser räknas inte.
+038|Rover Construction||1|Effekt: när en stad läggs får du 2 M€.|Andras städer räknas, även städer utanför planeten.
+039|Deimos Down|||Höj temperaturen 3 steg. Få 4 stål. Ta bort upp till 8 växter från en spelare.|{rm}
+040|Asteroid Mining||2|+2 titanproduktion.|
+041|Food Factory||1|−1 växtproduktion, +4 M€-produktion.|Du måste ha växtproduktionen som försvinner.
+042|ArchaeBacteria|Temperatur högst −18 °C||+1 växtproduktion.|{early}
+043|Carbonate Processing|||−1 energiproduktion, +3 värmeproduktion.|{en}
+044|Natural Preserve|Syre högst 4 %|1|+1 M€-produktion. Lägg den här brickan på en ruta utan några brickor runt om.|Även hav räknas som brickor här. {early} {tile}
+045|Nuclear Power|||−2 M€-produktion, +3 energiproduktion.|{neg}
+046|Lightning Harvest|Minst 3 vetenskapsmärken|1|+1 energiproduktion, +1 M€-produktion.|
+047|Algae|Minst 5 hav||Få 1 växt. +2 växtproduktion.|
+048|Adapted Lichen|||+1 växtproduktion.|
+049|Tardigrades||1 per 4 mikrober här|Handling: lägg 1 mikrob här.|Poäng bara för hela grupper om 4.
+050|Virus|||Ta bort upp till 2 djur eller upp till 5 växter från en spelare.|Pets och motståndare med Protected Habitats är skyddade. {rm}
+051|Miranda Resort||1|+1 M€-produktion för varje jordmärke du har.|Jordmärken på spelade händelser räknas inte.
+052|Fish|Temperatur minst +2 °C|1 per djur här|−1 växtproduktion för valfri spelare. // Handling: lägg 1 djur här.|{any}
+053|Lake Marineris|Temperatur minst 0 °C|2|Lägg 2 hav.|Varje hav ger 1 TR.
+054|Small Animals|Syre minst 6 %|1 per 2 djur här|−1 växtproduktion för valfri spelare. // Handling: lägg 1 djur här.|{any}
+055|Kelp Farming|Minst 6 hav|1|+2 M€-produktion, +3 växtproduktion. Få 2 växter.|
+056|Mine|||+1 stålproduktion.|
+057|Vesta Shipyard||1|+1 titanproduktion.|
+058|Beam From A Thorium Asteroid|Minst 1 Jupitermärke|1|+3 värmeproduktion, +3 energiproduktion.|{own}
+059|Mangrove|Temperatur minst +4 °C|1|Lägg en grönyta på en ruta reserverad för hav. Höj syret 1 steg.|Den behöver inte ligga intill dina egna brickor.
+060|Trees|Temperatur minst −4 °C|1|+3 växtproduktion. Få 1 växt.|
+061|Great Escarpment Consortium|Egen stålproduktion||Sänk valfri spelares stålproduktion med 1 och höj din egen med 1.|{any}
+062|Mineral Deposit|||Få 5 stål.|
+063|Mining Expedition|||Höj syret 1 steg. Få 2 stål. Ta bort upp till 2 växter från en spelare.|{rm}
+064|Mining Area|||Lägg den här brickan på en ruta med stål- eller titanbonus, intill en av dina egna brickor. +1 produktion av den resursen.|Du får även bonusen som är tryckt på rutan. Hav är ingens brickor. {tile}
+065|Building Industries|||−1 energiproduktion, +2 stålproduktion.|{en}
+066|Land Claim|||Lägg din markör på en tom landruta som inte är reserverad. Bara du får lägga en bricka där.|Det är ingen bricka än, och att lägga en där senare kostar som vanligt.
+067|Mining Rights|||Lägg den här brickan på en ruta med stål- eller titanbonus. +1 produktion av den resursen.|Du får även bonusen som är tryckt på rutan. {tile}
+068|Sponsors|||+2 M€-produktion.|
+069|Electro Catapult|Syre högst 8 %|1|−1 energiproduktion. // Handling: betala 1 växt eller 1 stål och få 7 M€.|{early} {en}
+070|Earth Catapult||2|Effekt: varje kort du spelar kostar 2 M€ mindre.|{disc}
+071|Advanced Alloys|||Effekt: ditt stål och ditt titan är värda 1 M€ mer styck.|Stål blir värt 3 M€ och titan 4.
+072|Birds|Syre minst 13 %|1 per djur här|−2 växtproduktion för valfri spelare. // Handling: lägg 1 djur här.|{any}
+073|Mars University||1|Effekt: när du spelar ett vetenskapsmärke, det här inräknat, får du slänga ett kort från handen och dra ett nytt.|En gång per märke, och vetenskapsmärken på händelser räknas när de spelas.
+074|Viral Enhancers|||Effekt: när du spelar ett växt-, mikrob- eller djurmärke, det här inräknat, får du 1 växt eller lägger 1 resurs på kortet du just spelade.|En gång per märke. Resursen får bara läggas på det nya kortet, och bara om det kan samla den.
+075|Towing A Comet|||Få 2 växter. Höj syret 1 steg. Lägg ett hav.|
+076|Space Mirrors|||Handling: betala 7 M€ för +1 energiproduktion.|
+077|Solar Wind Power|||+1 energiproduktion. Få 2 titan.|
+078|Ice Asteroid|||Lägg 2 hav.|Varje hav ger 1 TR.
+079|Quantum Extractor|Minst 4 vetenskapsmärken||+4 energiproduktion. // Effekt: rymdkort kostar dig 2 M€ mindre.|{own} {disc}
+080|Giant Ice Asteroid|||Höj temperaturen 2 steg. Lägg 2 hav. Ta bort upp till 6 växter från en spelare.|{rm}
+081|Ganymede Colony||1 per Jupitermärke du har|Lägg en stad på platsen som är reserverad för Ganymede.|{off} {end}
+082|Callisto Penal Mines||2|+3 M€-produktion.|
+083|Giant Space Mirror|||+3 energiproduktion.|
+084|Trans-Neptune Probe||1|Ingen effekt när det spelas, bara poäng.|
+085|Commercial District||1 per stad intill brickan|−1 energiproduktion, +4 M€-produktion. Lägg den här brickan.|Brickan är ingen stad i sig. Alla spelares städer intill räknas. {en}
+086|Robotic Workforce|||Kopiera produktionsrutan på ett av dina kort med byggnadsmärke.|Bara produktionen kopieras, inte handlingar, brickor eller poäng. Du måste kunna genomföra eventuella minskningar igen.
+087|Grass|Temperatur minst −16 °C||+1 växtproduktion. Få 3 växter.|
+088|Heather|Temperatur minst −14 °C||+1 växtproduktion. Få 1 växt.|
+089|Peroxide Power|||−1 M€-produktion, +2 energiproduktion.|{neg}
+090|Research||1|Dra 2 kort.|Det har två vetenskapsmärken, så effekter som reagerar på vetenskap sker två gånger. {free}
+091|Gene Repair|Minst 3 vetenskapsmärken|2|+2 M€-produktion.|{own}
+092|Io Mining Industries||1 per Jupitermärke du har|+2 titanproduktion, +2 M€-produktion.|{end}
+093|Bushes|Temperatur minst −10 °C||+2 växtproduktion. Få 2 växter.|
+094|Mass Converter|Minst 5 vetenskapsmärken||+6 energiproduktion. // Effekt: rymdkort kostar dig 2 M€ mindre.|{own} {disc}
+095|Physics Complex||2 per vetenskapsresurs här|Handling: betala 6 energi och lägg 1 vetenskapsresurs här.|Energi blir värme i varje produktionsfas, så du behöver alla 6 i samma generation.
+096|Greenhouses|||Få 1 växt per stad i spel.|Alla spelares städer räknas, även utanför planeten.
+097|Nuclear Zone||−2|Lägg den här brickan. Höj temperaturen 2 steg.|{tile}
+098|Tropical Resort||2|−2 värmeproduktion, +3 M€-produktion.|Du måste ha värmeproduktionen som försvinner.
+099|Toll Station|||+1 M€-produktion för varje rymdmärke som dina motståndare har.|Dina egna märken räknas inte, och inte heller märken på spelade händelser.
+100|Fueled Generators|||−1 M€-produktion, +1 energiproduktion.|{neg}
+101|Ironworks|||Handling: betala 4 energi, få 1 stål och höj syret 1 steg.|När syret är fullt får du fortfarande stålet, men ingen TR.
+102|Power Grid|||+1 energiproduktion för varje energimärke du har, det här inräknat.|
+103|Steelworks|||Handling: betala 4 energi, få 2 stål och höj syret 1 steg.|När syret är fullt får du fortfarande stålet, men ingen TR.
+104|Ore Processor|||Handling: betala 4 energi, få 1 titan och höj syret 1 steg.|När syret är fullt får du fortfarande titanet, men ingen TR.
+105|Earth Office|||Effekt: jordkort kostar dig 3 M€ mindre.|{disc}
+106|Acquired Company|||+3 M€-produktion.|
+107|Media Archives|||Få 1 M€ för varje händelse som har spelats hittills, av alla spelare.|Räkna allas nedvända händelser, inte bara dina.
+108|Open City|Syre minst 12 %|1|−1 energiproduktion, +4 M€-produktion. Få 2 växter. Lägg en stad.|{en}
+109|Media Group|||Effekt: när du har spelat en händelse får du 3 M€.|Bara dina egna händelser. Pengarna kommer efteråt, så de hjälper inte till att betala händelsen.
+110|Business Network|||−1 M€-produktion. // Handling: titta på översta kortet i leken. Köp det eller släng det.|Att köpa kostar 3 M€ som vanligt. {neg}
+111|Business Contacts|||Titta på de 4 översta korten i leken. Behåll 2 och släng de andra 2.|{free}
+112|Bribed Committee||−2|+2 TR.|TR och minuspoängen tar ut varandra i slutet, men den högre TR ger inkomst fram till dess.
+113|Solar Power||1|+1 energiproduktion.|
+114|Breathing Filters|Syre minst 7 %|2|Ingen effekt när det spelas, bara poäng.|
+115|Artificial Photosynthesis|||Välj ett: +1 växtproduktion eller +2 energiproduktion.|
+116|Artificial Lake|Temperatur minst −6 °C|1|Lägg ett hav på en landruta, inte på en ruta reserverad för hav.|Det räknas som ett av de 9 haven.
+117|Geothermal Power|||+2 energiproduktion.|
+118|Farming|Temperatur minst +4 °C|2|+2 M€-produktion, +2 växtproduktion. Få 2 växter.|
+119|Dust Seals|Högst 3 hav|1|Ingen effekt när det spelas, bara poäng.|{early}
+120|Urbanized Area|||−1 energiproduktion, +2 M€-produktion. Lägg en stad intill minst 2 andra städer.|Det är ett undantag från regeln att städer inte får ligga intill varandra. Alla spelares städer räknas. {en}
+121|Sabotage|||Ta bort upp till 3 titan, eller upp till 4 stål, eller upp till 7 M€ från en spelare.|Du får inget själv. {rm}
+122|Moss|Minst 3 hav, och 1 växt att förlora||Förlora 1 växt. +1 växtproduktion.|Du måste ha växten att betala med.
+123|Industrial Center|||Lägg den här brickan intill en stad. // Handling: betala 7 M€ för +1 stålproduktion.|Vems stad som helst duger. {tile}
+124|Hired Raiders|||Stjäl upp till 2 stål eller upp till 3 M€ från en spelare.|Du får det som den andra förlorar.
+125|Hackers||−1|−1 energiproduktion. Sänk valfri spelares M€-produktion med 2 och höj din egen med 2.|M€-produktionen kan gå ner till −5, så även en spelare på 0 kan drabbas. {any} {en}
+126|GHG Factories|||−1 energiproduktion, +4 värmeproduktion.|{en}
+127|Subterranean Reservoir|||Lägg ett hav.|
+128|Ecological Zone|En egen grönyta|1 per 2 djur här|Lägg den här brickan intill en grönyta. // Effekt: när du spelar ett djur- eller växtmärke, de här inräknade, lägger du 1 djur här.|Kortet börjar med 2 djur, från sina egna två märken. Brickan får ligga intill vems grönyta som helst. {tile}
+129|Zeppelins|Syre minst 5 %|1|+1 M€-produktion för varje stad på Mars.|Alla spelares städer räknas, men inte städer utanför planeten.
+130|Worms|Syre minst 4 %||+1 växtproduktion per 2 mikrobmärken du har, det här inräknat.|Avrunda nedåt.
+131|Decomposers|Syre minst 3 %|1 per 3 mikrober här|Effekt: när du spelar ett djur-, växt- eller mikrobmärke, det här inräknat, lägger du 1 mikrob här.|Kortet börjar med 1 mikrob, från sitt eget märke.
+132|Fusion Power|Minst 2 energimärken||+3 energiproduktion.|{own}
+133|Symbiotic Fungus|Temperatur minst −14 °C||Handling: lägg 1 mikrob på ett annat kort.|Det här kortet kan inte samla mikrober självt.
+134|Extreme-Cold Fungus|Temperatur högst −10 °C||Handling: få 1 växt, eller lägg 2 mikrober på ett annat kort.|Det här kortet kan inte samla mikrober självt. {early}
+135|Advanced Ecosystems|1 växt-, 1 djur- och 1 mikrobmärke|3|Ingen effekt när det spelas, bara poäng.|{own}
+136|Great Dam|Minst 4 hav|1|+2 energiproduktion.|
+137|Cartel|||+1 M€-produktion för varje jordmärke du har, det här inräknat.|Jordmärken på spelade händelser räknas inte.
+138|Strip Mine|||−2 energiproduktion, +2 stålproduktion, +1 titanproduktion. Höj syret 2 steg.|{en}
+139|Wave Power|Minst 3 hav|1|+1 energiproduktion.|
+140|Lava Flows|||Höj temperaturen 2 steg. Lägg den här brickan på Tharsis Tholus, Ascraeus Mons, Pavonis Mons eller Arsia Mons.|{tile}
+141|Power Plant|||+1 energiproduktion.|
+142|Mohole Area|||+4 värmeproduktion. Lägg den här brickan på en ruta reserverad för hav.|Den är inget hav: ingen TR och inga pengar för brickor intill. {tile}
+143|Large Convoy||2|Lägg ett hav. Dra 2 kort. Välj sedan ett: få 5 växter, eller lägg 4 djur på ett annat kort.|{evp} {free}
+144|Titanium Mine|||+1 titanproduktion.|
+145|Tectonic Stress Power|Minst 2 vetenskapsmärken|1|+3 energiproduktion.|
+146|Nitrophilic Moss|Minst 3 hav, och 2 växter att förlora||Förlora 2 växter. +2 växtproduktion.|Du måste ha växterna att betala med.
+147|Herbivores|Syre minst 8 %|1 per 2 djur här|Lägg 1 djur här. −1 växtproduktion för valfri spelare. // Effekt: när du lägger en grönyta lägger du 1 djur här.|Bara dina egna grönytor räknas. {any}
+148|Insects|Syre minst 6 %||+1 växtproduktion för varje växtmärke du har.|Kortets eget märke är mikrob, så det räknas inte.
+149|CEO's Favorite Project|||Lägg 1 resurs på ett kort som redan har minst 1 resurs.|Alla sorter går: djur, mikrober, vetenskap eller stridsskepp. Det går inte på ett tomt kort.
+150|Anti-Gravity Technology|Minst 7 vetenskapsmärken|3|Effekt: varje kort du spelar kostar 2 M€ mindre.|{own} {disc}
+151|Investment Loan|||−1 M€-produktion. Få 10 M€.|{neg}
+152|Insulation|||Sänk din värmeproduktion så många steg du vill och höj din M€-produktion lika många steg.|
+153|Adaptation Technology||1|Effekt: på varje kort du spelar får krav på temperatur, syre och hav slå fel med upp till 2 steg åt valfritt håll.|{step}
+154|Caretaker Contract|Temperatur minst 0 °C||Handling: betala 8 värme för +1 TR.|Bra när temperaturen är full och värmen inte har någon annan användning.
+155|Designed Microorganisms|Temperatur högst −14 °C||+2 växtproduktion.|{early}
+156|Standard Technology|||Effekt: när du har betalat ett standardprojekt får du 3 M€.|Att sälja patent räknas inte. Du måste kunna betala hela priset först.
+157|Nitrite Reducing Bacteria|||Lägg 3 mikrober här. // Handling: lägg 1 mikrob här, eller ta bort 3 mikrober härifrån för +1 TR.|{oneof} De första 3 mikroberna kan ge TR direkt.
+158|Industrial Microbes|||+1 energiproduktion, +1 stålproduktion.|
+159|Lichen|Temperatur minst −24 °C||+1 växtproduktion.|
+160|Power Supply Consortium|Minst 2 energimärken||Sänk valfri spelares energiproduktion med 1 och höj din egen med 1.|{own} {any}
+161|Convoy From Europa|||Lägg ett hav. Dra 1 kort.|{free}
+162|Imported GHG|||+1 värmeproduktion. Få 3 värme.|
+163|Imported Nitrogen|||+1 TR. Få 4 växter. Lägg 3 mikrober på ett annat kort och 2 djur på ett annat kort.|Du får allt, inte bara en av sakerna. {nocard}
+164|Micro-Mills|||+1 värmeproduktion.|
+165|Magnetic Field Generators|||−4 energiproduktion, +2 växtproduktion. +3 TR.|{en}
+166|Shuttles|Syre minst 5 %|1|−1 energiproduktion, +2 M€-produktion. // Effekt: rymdkort kostar dig 2 M€ mindre.|{en} {disc}
+167|Import of Advanced GHG|||+2 värmeproduktion.|
+168|Windmills|Syre minst 7 %|1|+1 energiproduktion.|
+169|Tundra Farming|Temperatur minst −6 °C|2|+1 växtproduktion, +2 M€-produktion. Få 1 växt.|
+170|Aerobraked Ammonia Asteroid|||+3 värmeproduktion, +1 växtproduktion. Lägg 2 mikrober på ett annat kort.|{nocard}
+171|Magnetic Field Dome|||−2 energiproduktion, +1 växtproduktion. +1 TR.|{en}
+172|Pets||1 per 2 djur här|Lägg 1 djur här. // Effekt: när en stad läggs lägger du 1 djur här. // Djur kan aldrig tas bort från det här kortet.|Andras städer räknas, även städer utanför planeten.
+173|Protected Habitats|||Effekt: motståndare får inte ta bort dina växter, djur eller mikrober.|Det skyddar inte din produktion.
+174|Protected Valley|||+2 M€-produktion. Lägg en grönyta på en ruta reserverad för hav. Höj syret 1 steg.|Den behöver inte ligga intill dina egna brickor.
+175|Satellites|||+1 M€-produktion för varje rymdmärke du har, det här inräknat.|Rymdmärken på spelade händelser räknas inte.
+176|Noctis Farming|Temperatur minst −20 °C|1|+1 M€-produktion. Få 2 växter.|Du behöver inte Noctis City för att spela det.
+177|Water Splitting Plant|Minst 2 hav||Handling: betala 3 energi och höj syret 1 steg.|
+178|Heat Trappers||−1|−2 värmeproduktion för valfri spelare. +1 energiproduktion.|{any}
+179|Soil Factory||1|−1 energiproduktion, +1 växtproduktion.|{en}
+180|Fuel Factory|||−1 energiproduktion, +1 titanproduktion, +1 M€-produktion.|{en}
+181|Ice Cap Melting|Temperatur minst +2 °C||Lägg ett hav.|
+182|Corporate Stronghold||−2|−1 energiproduktion, +3 M€-produktion. Lägg en stad.|{en}
+183|Biomass Combustors|Syre minst 6 %|−1|−1 växtproduktion för valfri spelare. +2 energiproduktion.|{any}
+184|Livestock|Syre minst 9 %|1 per djur här|−1 växtproduktion för dig, +2 M€-produktion. // Handling: lägg 1 djur här.|Växtproduktionen måste vara din egen, till skillnad från på Fish och Birds.
+185|Olympus Conference||1|Effekt: när du spelar ett vetenskapsmärke, det här inräknat, lägger du antingen 1 vetenskapsresurs här eller tar bort 1 härifrån och drar ett kort.|En gång per märke. Det egna märket ger den första resursen. {free}
+186|Rad-Suits|Minst 2 städer i spel, vems som helst|1|+1 M€-produktion.|Städerna behöver inte vara dina.
+187|Aquifer Pumping|||Handling: betala 8 M€ och lägg ett hav.|Stål går att betala handlingen med också.
+188|Flooding||−1|Lägg ett hav. Finns det brickor intill får du ta bort upp till 4 M€ från ägaren till en av dem.|Bara en spelare drabbas. {evp}
+189|Energy Saving|||+1 energiproduktion för varje stad i spel.|Alla spelares städer räknas, även utanför planeten.
+190|Local Heat Trapping|||Betala 5 värme. Välj sedan ett: få 4 växter, eller lägg 2 djur på ett annat kort.|Du behöver 5 värme i förråd, inte värmeproduktion.
+191|Permafrost Extraction|Temperatur minst −8 °C||Lägg ett hav.|
+192|Invention Contest|||Titta på de 3 översta korten i leken. Behåll 1 och släng de andra 2.|{free}
+193|Plantation|Minst 2 vetenskapsmärken||Lägg en grönyta. Höj syret 1 steg.|Den vanliga regeln gäller: intill dina egna brickor om det går.
+194|Power Infrastructure|||Handling: betala valfri mängd energi och få lika många M€.|
+195|Indentured Workers||−1|Nästa kort du spelar den här generationen kostar 8 M€ mindre.|Bara det allra nästa kortet, och bara den här generationen. Kostnaden blir aldrig under 0. {evp}
+196|Lagrange Observatory||1|Dra 1 kort.|{free}
+197|Terraforming Ganymede||2|+1 TR för varje Jupitermärke du har, det här inräknat.|Räknas en gång, när du spelar kortet.
+198|Immigration Shuttles||1 per 3 städer i spel, vems som helst|+5 M€-produktion.|Poängen räknas när spelet är slut, med städer utanför planeten inräknade. Bara hela grupper om 3.
+199|Restricted Area|||Lägg den här brickan. // Handling: betala 2 M€ och dra ett kort.|{free} {tile}
+200|Immigrant City|||−1 energiproduktion, −2 M€-produktion. Lägg en stad. // Effekt: när en stad läggs, den här inräknad, får du +1 M€-produktion.|Andras städer räknas, även städer utanför planeten. {en}
+201|Energy Tapping||−1|Sänk valfri spelares energiproduktion med 1 och höj din egen med 1.|{any}
+202|Underground Detonations|||Handling: betala 10 M€ för +2 värmeproduktion.|
+203|Soletta|||+7 värmeproduktion.|
+204|Technology Demonstration|||Dra 2 kort.|{free}
+205|Rad-Chem Factory|||−1 energiproduktion. +2 TR.|{en}
+206|Special Design|||På nästa kort du spelar den här generationen får krav på temperatur, syre och hav slå fel med upp till 2 steg åt valfritt håll.|Bara det allra nästa kortet. {step}
+207|Medical Lab||1|+1 M€-produktion per 2 byggnadsmärken du har, det här inräknat.|Avrunda nedåt.
+208|AI Central|Minst 3 vetenskapsmärken|1|−1 energiproduktion. // Handling: dra 2 kort.|{own} {en} {free}
+-|Beginner Corporation|||Du får 10 projektkort gratis i stället för att välja och betala.|Du väljer inte heller mellan två bolag.
+-|CrediCor|||Effekt: när du har betalat ett kort eller standardprojekt med en tryckt kostnad på 20 M€ eller mer får du 4 M€.|Den tryckta kostnaden gäller, även om en rabatt eller stål gjorde det billigare. Standardprojekten Greenery och City räknas.
+-|Ecoline|||+2 växtproduktion. Få 3 växter. // Effekt: en grönyta kostar dig 7 växter i stället för 8.|Gäller när växter görs om till grönytor, även efter sista produktionen.
+-|Helion|||+3 värmeproduktion. // Effekt: du får betala med värme som om det vore M€.|Det går inte åt andra hållet: M€ kan inte användas som värme.
+-|Interplanetary Cinematics|||Få 20 stål. // Effekt: när du spelar en händelse får du 2 M€.|Stål betalar bara kort med byggnadsmärke. Bara dina egna händelser räknas.
+-|Inventrix|||Din första handling i spelet: dra 3 kort. // Effekt: krav på temperatur, syre och hav får slå fel med upp till 2 steg åt valfritt håll.|{first} {step}
+-|Mining Guild|||+1 stålproduktion. Få 5 stål. // Effekt: när du lägger en bricka på en ruta med stål- eller titanbonus får du +1 stålproduktion.|1 steg per bricka, även om rutan har flera symboler. Alltid stål, även för titan.
+-|PhoboLog|||Få 10 titan. // Effekt: ditt titan är värt 1 M€ mer.|Titan blir värt 4 M€, eller 5 med Advanced Alloys.
+-|Saturn Systems|||+1 titanproduktion. // Effekt: när någon spelare spelar ett Jupitermärke, det här inräknat, får du +1 M€-produktion.|Andras kort räknas också. Bolagets eget märke ger det första steget.
+-|Teractor|||Effekt: jordkort kostar dig 3 M€ mindre.|{disc}
+-|Tharsis Republic|||Din första handling i spelet: lägg en stad gratis. // Effekt: när en stad läggs på Mars får du +1 M€-produktion. När du själv lägger en stad får du dessutom 3 M€.|{first} Din första stad utlöser båda effekterna. Städer utanför planeten ger bara de 3 M€.
+-|ThorGate|||+1 energiproduktion. // Effekt: kort med energimärke och standardprojektet Power plant kostar dig 3 M€ mindre.|Power plant kostar då 8 M€ i stället för 11.
+-|United Nations Mars Initiative|||Handling: har din TR ökat den här generationen får du betala 3 M€ för +1 TR.|En gång per generation, och bara efter att din TR har ökat.

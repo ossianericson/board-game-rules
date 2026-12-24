@@ -1,7 +1,7 @@
 # Builds ../index.html (website) and ../Board game rules.html (file version). Run: python3 src/build.py
 import os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-import re,html,svload,picker
+import re,html,svload,picker,cards
 SV=False
 T=lambda en,sv: sv if SV else en
 def inl(s):
@@ -74,6 +74,8 @@ def body(ls):
             out.append('</ol>')
         else: out.append(f'<p>{inl(l)}</p>');i+=1
     return ''.join(out)
+CARDS=cards.load()
+assert set(CARDS)<={g['t'] for g in games}
 P=[]
 SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0),P)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
@@ -104,6 +106,8 @@ def pcat():
 def pbt(t):
     i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Chinese checkers':'chinese','Kalaha':'kalaha'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
+# card lookup, filled by t8_lookup.js
+def kbox(t): return f'<div class="kx" data-kx="{html.escape(t)}"></div>' if t in CARDS else ''
 def render():
     H.clear()
     for gi,g in enumerate(games):
@@ -112,7 +116,7 @@ def render():
         link=f'<p class="src"><a href="{g["u"]}">{T("Longer rules online","Längre regler på nätet (oftast engelska)")}</a></p>' if g['u'] else ''
         if gi==0 or games[gi-1]['k']!=g['k']: H.append(('</details>' if gi else '')+f'<details class="cat"><summary><h3>{CAT[g["k"]] if SV else g["k"]}</h3><span>{sum(x["k"]==g["k"] for x in games)}</span></summary>')
         y=T('classic','klassiker') if g['y']=='classic' else g['y']
-        H.append(f'<details class="g" data-n="{html.escape(g["t"])}" style="--c:{g["c"]}"><summary><span class="t">{inl(nm)}</span><span class="y">{y}</span></summary><div class="in"><p class="m">{inl(m)}</p>{pbt(g["t"])}{wbox(g["t"])}{exps(gi,g)}{secs}{link}</div></details>')
+        H.append(f'<details class="g" data-n="{html.escape(g["t"])}" style="--c:{g["c"]}"><summary><span class="t">{inl(nm)}</span><span class="y">{y}</span></summary><div class="in"><p class="m">{inl(m)}</p>{kbox(g["t"])}{pbt(g["t"])}{wbox(g["t"])}{exps(gi,g)}{secs}{link}</div></details>')
     return wbox('',' top')+pcat()+f'<div class="rl"><h2>{T("Rules","Regler")}</h2><p class="lead">{T("Tap a game, tick the expansions or variants you use, then open a section.","Tryck på ett spel, bocka i de expansioner eller varianter ni använder och öppna sedan ett avsnitt.")}</p>'+''.join(H)+'</details></div>'
 EN=render();SV=True;SVH=render();SV=False
 css=''.join(c+',' for c in XC)[:-1]+'{display:block}.x.f{display:block}'
@@ -192,7 +196,7 @@ put('lang',n?'sv':'en');title()}
 var l=get('lang')||(/^sv/i.test(navigator.language||'')?'sv':'en');R[l==='sv'?'sv':'en'].checked=true;title();R.en.addEventListener('change',sw);R.sv.addEventListener('change',sw);
 var S={};try{S=JSON.parse(get('exp')||'{}')||{}}catch(e){}
 var C=A('.cb');C.forEach(function(c){var k=c.getAttribute('data-k');c.checked=!!S[k];c.addEventListener('change',function(){S[k]=c.checked;C.forEach(function(o){if(o.getAttribute('data-k')===k)o.checked=c.checked});put('exp',JSON.stringify(S))})})})();'''
-pjs=picker.JS.replace('/*DATA*/',picker.data(games)).replace('</','<\\/')
+pjs=picker.JS.replace('/*DATA*/',picker.data(games)).replace('/*CARDS*/',cards.data()).replace('</','<\\/')
 def page(l,h,ph,none,foot,B): return f'<main class="{l}" lang="{l}"><h1>{h}</h1><input type="search" placeholder="{ph}" aria-label="{ph}"><p class="none" hidden>{none}</p>{B}<footer>{foot}</footer></main>'
 E=page('en','Game rules','Search games and rules','No rules match. Try a shorter word.','Condensed rules in plain words. For card texts, scenarios and rare cases, the rulebook in the box decides. Card games have many house rules, so agree on yours first. Expansions marked “overview” list what changes, not every rule.',EN)
 V=page('sv','Spelregler','Sök spel och regler','Inga regler matchar. Prova ett kortare ord.','Kortfattade regler med enkla ord. Namn på kort, rutor och roller står ofta på engelska, som i de engelska utgåvorna. För korttexter, scenarier och ovanliga fall gäller regelboken i lådan. Kortspel har många husregler, så kom överens om era först. Expansioner märkta ”översikt” visar vad som ändras, inte alla regler.',SVH)

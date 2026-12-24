@@ -1,0 +1,255 @@
+# Terraforming Mars
+@hint Type the number on the card, 001–208. Corporations are found by name.
+@type g|#2f7d3a|Green|{} M€
+@type b|#2563b8|Blue|{} M€
+@type r|#b3282d|Red, event|{} M€
+@type c|#5d4a3c|Corporation|Start {} M€
+@tag building|Building|steel can pay
+@tag space|Space|titanium can pay
+@tag science|Science
+@tag power|Power
+@tag earth|Earth
+@tag jovian|Jovian
+@tag plant|Plant
+@tag microbe|Microbe
+@tag animal|Animal
+@tag city|City
+@set base|Base game
+@set ce|Corporate Era
+@note any|The decrease must be made, in full and on one player. If no opponent has enough you must lower your own, otherwise the card cannot be played.
+@note rm|Removing is optional, so you never have to hurt yourself.
+@note en|You must have the energy production to give up.
+@note neg|M€ production may go below 0, down to −5.
+@note early|The requirement is a maximum, so play it early.
+@note own|The card's own tags do not count toward the requirement, but your corporation's do.
+@note disc|Discounts add up, but a cost never goes below 0.
+@note free|Cards you get this way are free, without the usual 3 M€.
+@note tile|The tile is yours, so your greeneries may go next to it.
+@note off|It lies off the planet: it has no neighbors and does not count as a city on Mars.
+@note end|Counted at the end of the game, the card's own tag included.
+@note evp|Points on an event count at the end, even though it lies face down.
+@note oneof|One or the other each generation, not both.
+@note nocard|Without a card that can hold them, that part is lost.
+@note step|2 steps are 4 °C, 2% oxygen or 2 oceans.
+@note first|It takes up one of your two actions on the first turn.
+001|Colonizer Training Camp|g|8|jovian building|base|Oxygen at most 5%|2|No effect when played, only points.|{early}
+002|Asteroid Mining Consortium|g|13|jovian|ce|Titanium production of your own|1|Lower any player's titanium production by 1 and raise your own by 1.|{any}
+003|Deep Well Heating|g|13|power building|base|||+1 energy production. Raise the temperature 1 step.|
+004|Cloud Seeding|g|11||base|At least 3 oceans||−1 M€ production for you, −1 heat production for any player. +2 plant production.|{any} {neg}
+005|Search For Life|b|3|science|base|Oxygen at most 6%|3 if there is at least 1 science resource here|Action: pay 1 M€ and turn over the top card of the deck. If it has a microbe tag, put 1 science resource here.|The card you turn over is discarded, not kept. One find is enough: more finds give no extra points.
+006|Inventors' Guild|b|9|science|ce|||Action: look at the top card of the deck. Buy it or discard it.|Buying costs the usual 3 M€.
+007|Martian Rails|b|13|building|base|||Action: pay 1 energy and gain 1 M€ per city on Mars.|All players' cities count, but not cities off the planet such as Phobos and Ganymede.
+008|Capital|g|26|city building|base|At least 4 oceans|1 per ocean next to the tile|−2 energy production, +5 M€ production. Place the Capital tile.|Capital is a city: it may not be next to another city, and it scores for greeneries too. {en}
+009|Asteroid|r|14|space|base|||Raise the temperature 1 step. Gain 2 titanium. Remove up to 3 plants from one player.|{rm}
+010|Comet|r|21|space|base|||Raise the temperature 1 step. Place an ocean. Remove up to 3 plants from one player.|{rm}
+011|Big Asteroid|r|27|space|base|||Raise the temperature 2 steps. Gain 4 titanium. Remove up to 4 plants from one player.|{rm}
+012|Water Import From Europa|b|25|jovian space|base||1 per Jovian tag you have|Action: pay 12 M€ and place an ocean.|Titanium can pay for the action too. {end}
+013|Space Elevator|b|27|space building|ce||2|+1 titanium production. // Action: pay 1 steel and gain 5 M€.|Both steel and titanium can pay for the card.
+014|Development Center|b|11|science building|ce|||Action: pay 1 energy and draw a card.|{free}
+015|Equatorial Magnetizer|b|11|building|base|||Action: −1 energy production and +1 TR.|It costs production for good, not stored energy. {en}
+016|Domed Crater|g|24|city building|base|Oxygen at most 7%|1|−1 energy production, +3 M€ production. Gain 3 plants. Place a city.|{early} {en}
+017|Noctis City|g|18|city building|base|||−1 energy production, +3 M€ production. Place a city on the space reserved for Noctis City.|May be next to other cities. On maps without that space it is placed like any other city. {en}
+018|Methane From Titan|g|28|jovian space|base|Oxygen at least 2%|2|+2 heat production, +2 plant production.|
+019|Imported Hydrogen|r|16|earth space|base|||Place an ocean. Then choose one: gain 3 plants, or add 3 microbes to another card, or add 2 animals to another card.|The other card must be one that collects that resource.
+020|Research Outpost|b|18|science city building|base|||Place a city on a space with no tiles around it. // Effect: every card you play costs 1 M€ less.|Oceans count as tiles here too. {disc}
+021|Phobos Space Haven|g|25|space city|base||3|+1 titanium production. Place a city on the space reserved for Phobos.|{off}
+022|Black Polar Dust|g|15||base|||−2 M€ production, +3 heat production. Place an ocean.|{neg}
+023|Arctic Algae|b|12|plant|base|Temperature at most −12 °C||Gain 1 plant. // Effect: when any player places an ocean, gain 2 plants.|Other players' oceans count. {early}
+024|Predators|b|14|animal|base|Oxygen at least 11%|1 per animal here|Action: remove 1 animal from any card and add it here.|There must be an animal to take. It may come from your own card, but not from Pets or a player with Protected Habitats.
+025|Space Station|b|10|space|ce||1|Effect: space cards cost you 2 M€ less.|{disc}
+026|Eos Chasma National Park|g|16|plant building|base|Temperature at least −12 °C|1|+2 M€ production. Gain 3 plants. Add 1 animal to any card that holds animals.|{nocard}
+027|Interstellar Colony Ship|r|24|earth space|ce|At least 5 science tags|4|No effect when played, only points.|Science tags on played events do not count. {evp}
+028|Security Fleet|b|12|space|ce||1 per fighter here|Action: pay 1 titanium and add 1 fighter here.|
+029|Cupola City|g|16|city building|base|Oxygen at most 9%||−1 energy production, +3 M€ production. Place a city.|{early} {en}
+030|Lunar Beam|g|13|earth power|base|||−2 M€ production, +2 heat production, +2 energy production.|{neg}
+031|Optimal Aerobraking|b|7|space|base|||Effect: when you play a space event, gain 3 M€ and 3 heat.|Only red cards with a space tag. The money comes afterwards, so it cannot help pay for the event.
+032|Underground City|g|18|city building|base|||−2 energy production, +2 steel production. Place a city.|{en}
+033|Regolith Eaters|b|13|science microbe|base|||Action: add 1 microbe here, or remove 2 microbes from here and raise oxygen 1 step.|{oneof}
+034|GHG Producing Bacteria|b|8|science microbe|base|Oxygen at least 4%||Action: add 1 microbe here, or remove 2 microbes from here and raise the temperature 1 step.|{oneof}
+035|Ants|b|9|microbe|base|Oxygen at least 4%|1 per 2 microbes here|Action: remove 1 microbe from any card and add 1 here.|There must be a microbe to take. Players with Protected Habitats are safe.
+036|Release of Inert Gases|r|14||base|||+2 TR.|TR gives income every generation as well as points.
+037|Nitrogen-Rich Asteroid|r|31|space|base|||+2 TR. Raise the temperature 1 step. +1 plant production, or +4 if you have 3 plant tags.|It is 4 instead of 1, not both. Plant tags on played events do not count.
+038|Rover Construction|b|8|building|base||1|Effect: when any city is placed, gain 2 M€.|Other players' cities count, as do cities off the planet.
+039|Deimos Down|r|31|space|base|||Raise the temperature 3 steps. Gain 4 steel. Remove up to 8 plants from one player.|{rm}
+040|Asteroid Mining|g|30|jovian space|base||2|+2 titanium production.|
+041|Food Factory|g|12|building|base||1|−1 plant production, +4 M€ production.|You must have the plant production to give up.
+042|ArchaeBacteria|g|6|microbe|base|Temperature at most −18 °C||+1 plant production.|{early}
+043|Carbonate Processing|g|6|building|base|||−1 energy production, +3 heat production.|{en}
+044|Natural Preserve|g|9|science building|base|Oxygen at most 4%|1|+1 M€ production. Place this tile on a space with no tiles around it.|Oceans count as tiles here too. {early} {tile}
+045|Nuclear Power|g|10|power building|base|||−2 M€ production, +3 energy production.|{neg}
+046|Lightning Harvest|g|8|power|ce|At least 3 science tags|1|+1 energy production, +1 M€ production.|
+047|Algae|g|10|plant|base|At least 5 oceans||Gain 1 plant. +2 plant production.|
+048|Adapted Lichen|g|9|plant|base|||+1 plant production.|
+049|Tardigrades|b|4|microbe|ce||1 per 4 microbes here|Action: add 1 microbe here.|Points only for full groups of 4.
+050|Virus|r|1|microbe|ce|||Remove up to 2 animals or up to 5 plants from one player.|Pets and players with Protected Habitats are safe. {rm}
+051|Miranda Resort|g|12|jovian space|ce||1|+1 M€ production for each Earth tag you have.|Earth tags on played events do not count.
+052|Fish|b|9|animal|base|Temperature at least +2 °C|1 per animal here|−1 plant production for any player. // Action: add 1 animal here.|{any}
+053|Lake Marineris|g|18||base|Temperature at least 0 °C|2|Place 2 oceans.|Each ocean gives 1 TR.
+054|Small Animals|b|6|animal|base|Oxygen at least 6%|1 per 2 animals here|−1 plant production for any player. // Action: add 1 animal here.|{any}
+055|Kelp Farming|g|17|plant|base|At least 6 oceans|1|+2 M€ production, +3 plant production. Gain 2 plants.|
+056|Mine|g|4|building|ce|||+1 steel production.|
+057|Vesta Shipyard|g|15|jovian space|ce||1|+1 titanium production.|
+058|Beam From A Thorium Asteroid|g|32|jovian space power|base|At least 1 Jovian tag|1|+3 heat production, +3 energy production.|{own}
+059|Mangrove|g|12|plant|base|Temperature at least +4 °C|1|Place a greenery on a space reserved for ocean. Raise oxygen 1 step.|It need not be next to your own tiles.
+060|Trees|g|13|plant|base|Temperature at least −4 °C|1|+3 plant production. Gain 1 plant.|
+061|Great Escarpment Consortium|g|6||ce|Steel production of your own||Lower any player's steel production by 1 and raise your own by 1.|{any}
+062|Mineral Deposit|r|5||ce|||Gain 5 steel.|
+063|Mining Expedition|r|12||base|||Raise oxygen 1 step. Gain 2 steel. Remove up to 2 plants from one player.|{rm}
+064|Mining Area|g|4|building|ce|||Place this tile on a space with a steel or titanium bonus, next to one of your own tiles. +1 production of that resource.|You also take the bonus printed on the space. Oceans are nobody's tiles. {tile}
+065|Building Industries|g|6|building|ce|||−1 energy production, +2 steel production.|{en}
+066|Land Claim|r|1||ce|||Put your marker on an empty land space that is not reserved. Only you may place a tile there.|It is not a tile yet, and placing one there later costs as usual.
+067|Mining Rights|g|9|building|base|||Place this tile on a space with a steel or titanium bonus. +1 production of that resource.|You also take the bonus printed on the space. {tile}
+068|Sponsors|g|6|earth|ce|||+2 M€ production.|
+069|Electro Catapult|b|17|building|ce|Oxygen at most 8%|1|−1 energy production. // Action: pay 1 plant or 1 steel and gain 7 M€.|{early} {en}
+070|Earth Catapult|b|23|earth|ce||2|Effect: every card you play costs 2 M€ less.|{disc}
+071|Advanced Alloys|b|9|science|ce|||Effect: your steel and your titanium are each worth 1 M€ more.|Steel is then worth 3 M€ and titanium 4.
+072|Birds|b|10|animal|base|Oxygen at least 13%|1 per animal here|−2 plant production for any player. // Action: add 1 animal here.|{any}
+073|Mars University|b|8|science building|ce||1|Effect: when you play a science tag, this one included, you may discard a card from hand and draw a new one.|Once per tag, and science tags on events count when they are played.
+074|Viral Enhancers|b|9|science microbe|ce|||Effect: when you play a plant, microbe or animal tag, this one included, gain 1 plant or add 1 resource to the card you just played.|Once per tag. The resource only goes on the new card, and only if that card can hold it.
+075|Towing A Comet|r|23|space|base|||Gain 2 plants. Raise oxygen 1 step. Place an ocean.|
+076|Space Mirrors|b|3|power space|base|||Action: pay 7 M€ for +1 energy production.|
+077|Solar Wind Power|g|11|science space power|base|||+1 energy production. Gain 2 titanium.|
+078|Ice Asteroid|r|23|space|base|||Place 2 oceans.|Each ocean gives 1 TR.
+079|Quantum Extractor|b|13|science power|ce|At least 4 science tags||+4 energy production. // Effect: space cards cost you 2 M€ less.|{own} {disc}
+080|Giant Ice Asteroid|r|36|space|base|||Raise the temperature 2 steps. Place 2 oceans. Remove up to 6 plants from one player.|{rm}
+081|Ganymede Colony|g|20|jovian space city|base||1 per Jovian tag you have|Place a city on the space reserved for Ganymede.|{off} {end}
+082|Callisto Penal Mines|g|24|jovian space|ce||2|+3 M€ production.|
+083|Giant Space Mirror|g|17|power space|base|||+3 energy production.|
+084|Trans-Neptune Probe|g|6|science space|ce||1|No effect when played, only points.|
+085|Commercial District|g|16|building|ce||1 per city next to the tile|−1 energy production, +4 M€ production. Place this tile.|The tile is not a city itself. All players' cities next to it count. {en}
+086|Robotic Workforce|g|9|science|ce|||Copy the production box of one of your cards with a building tag.|Only the production changes are copied, not actions, tiles or points. You must be able to carry out any decreases again.
+087|Grass|g|11|plant|base|Temperature at least −16 °C||+1 plant production. Gain 3 plants.|
+088|Heather|g|6|plant|base|Temperature at least −14 °C||+1 plant production. Gain 1 plant.|
+089|Peroxide Power|g|7|power building|base|||−1 M€ production, +2 energy production.|{neg}
+090|Research|g|11|science science|ce||1|Draw 2 cards.|It has two science tags, so effects that react to science happen twice. {free}
+091|Gene Repair|g|12|science|ce|At least 3 science tags|2|+2 M€ production.|{own}
+092|Io Mining Industries|g|41|jovian space|ce||1 per Jovian tag you have|+2 titanium production, +2 M€ production.|{end}
+093|Bushes|g|10|plant|base|Temperature at least −10 °C||+2 plant production. Gain 2 plants.|
+094|Mass Converter|b|8|science power|ce|At least 5 science tags||+6 energy production. // Effect: space cards cost you 2 M€ less.|{own} {disc}
+095|Physics Complex|b|12|science building|ce||2 per science resource here|Action: pay 6 energy and add 1 science resource here.|Energy turns into heat every production phase, so you need all 6 in the same generation.
+096|Greenhouses|g|6|plant building|base|||Gain 1 plant per city in play.|All players' cities count, also off the planet.
+097|Nuclear Zone|g|10|earth|base||−2|Place this tile. Raise the temperature 2 steps.|{tile}
+098|Tropical Resort|g|13|building|ce||2|−2 heat production, +3 M€ production.|You must have the heat production to give up.
+099|Toll Station|g|12|space|ce|||+1 M€ production for each space tag your opponents have.|Your own tags do not count, nor do tags on played events.
+100|Fueled Generators|g|1|power building|base|||−1 M€ production, +1 energy production.|{neg}
+101|Ironworks|b|11|building|base|||Action: pay 4 energy, gain 1 steel and raise oxygen 1 step.|When oxygen is full you still get the steel, but no TR.
+102|Power Grid|g|18|power|base|||+1 energy production for each power tag you have, this one included.|
+103|Steelworks|b|15|building|base|||Action: pay 4 energy, gain 2 steel and raise oxygen 1 step.|When oxygen is full you still get the steel, but no TR.
+104|Ore Processor|b|13|building|base|||Action: pay 4 energy, gain 1 titanium and raise oxygen 1 step.|When oxygen is full you still get the titanium, but no TR.
+105|Earth Office|b|1|earth|ce|||Effect: Earth cards cost you 3 M€ less.|{disc}
+106|Acquired Company|g|10|earth|ce|||+3 M€ production.|
+107|Media Archives|g|8|earth|ce|||Gain 1 M€ for every event played so far, by all players.|Count the face-down events of everyone, not just yours.
+108|Open City|g|23|city building|base|Oxygen at least 12%|1|−1 energy production, +4 M€ production. Gain 2 plants. Place a city.|{en}
+109|Media Group|b|6|earth|ce|||Effect: after you play an event, gain 3 M€.|Only your own events. The money comes afterwards, so it cannot help pay for the event.
+110|Business Network|b|4|earth|ce|||−1 M€ production. // Action: look at the top card of the deck. Buy it or discard it.|Buying costs the usual 3 M€. {neg}
+111|Business Contacts|r|7|earth|ce|||Look at the top 4 cards of the deck. Keep 2 and discard the other 2.|{free}
+112|Bribed Committee|r|7|earth|ce||−2|+2 TR.|The TR and the minus points cancel out at the end, but the higher TR gives income until then.
+113|Solar Power|g|11|power building|base||1|+1 energy production.|
+114|Breathing Filters|g|11|science|base|Oxygen at least 7%|2|No effect when played, only points.|
+115|Artificial Photosynthesis|g|12|science|base|||Choose one: +1 plant production or +2 energy production.|
+116|Artificial Lake|g|15|building|base|Temperature at least −6 °C|1|Place an ocean on a land space, not on one reserved for ocean.|It counts as one of the 9 oceans.
+117|Geothermal Power|g|11|power building|base|||+2 energy production.|
+118|Farming|g|16|plant|base|Temperature at least +4 °C|2|+2 M€ production, +2 plant production. Gain 2 plants.|
+119|Dust Seals|g|2||base|At most 3 oceans|1|No effect when played, only points.|{early}
+120|Urbanized Area|g|10|city building|base|||−1 energy production, +2 M€ production. Place a city next to at least 2 other cities.|This is an exception to the rule that cities may not touch. All players' cities count. {en}
+121|Sabotage|r|1||ce|||Remove up to 3 titanium, or up to 4 steel, or up to 7 M€ from one player.|You gain nothing yourself. {rm}
+122|Moss|g|4|plant|base|At least 3 oceans, and 1 plant to lose||Lose 1 plant. +1 plant production.|You must have the plant to pay with.
+123|Industrial Center|b|4|building|ce|||Place this tile next to a city. // Action: pay 7 M€ for +1 steel production.|Any player's city will do. {tile}
+124|Hired Raiders|r|1||ce|||Steal up to 2 steel or up to 3 M€ from one player.|You receive what the other player loses.
+125|Hackers|g|3||ce||−1|−1 energy production. Lower any player's M€ production by 2 and raise your own by 2.|M€ production can go down to −5, so a player at 0 can be hit too. {any} {en}
+126|GHG Factories|g|11|building|base|||−1 energy production, +4 heat production.|{en}
+127|Subterranean Reservoir|r|11||base|||Place an ocean.|
+128|Ecological Zone|b|12|animal plant|base|A greenery of your own|1 per 2 animals here|Place this tile next to a greenery. // Effect: when you play an animal or plant tag, these included, add 1 animal here.|The card starts with 2 animals, from its own two tags. The tile may go next to any player's greenery. {tile}
+129|Zeppelins|g|13||base|Oxygen at least 5%|1|+1 M€ production for each city on Mars.|All players' cities count, but not cities off the planet.
+130|Worms|g|8|microbe|base|Oxygen at least 4%||+1 plant production for every 2 microbe tags you have, this one included.|Round down.
+131|Decomposers|b|5|microbe|base|Oxygen at least 3%|1 per 3 microbes here|Effect: when you play an animal, plant or microbe tag, this one included, add 1 microbe here.|The card starts with 1 microbe, from its own tag.
+132|Fusion Power|g|14|science power building|base|At least 2 power tags||+3 energy production.|{own}
+133|Symbiotic Fungus|b|4|microbe|base|Temperature at least −14 °C||Action: add 1 microbe to another card.|This card cannot hold microbes itself.
+134|Extreme-Cold Fungus|b|13|microbe|base|Temperature at most −10 °C||Action: gain 1 plant, or add 2 microbes to another card.|This card cannot hold microbes itself. {early}
+135|Advanced Ecosystems|g|11|plant microbe animal|base|1 plant, 1 animal and 1 microbe tag|3|No effect when played, only points.|{own}
+136|Great Dam|g|12|power building|base|At least 4 oceans|1|+2 energy production.|
+137|Cartel|g|8|earth|ce|||+1 M€ production for each Earth tag you have, this one included.|Earth tags on played events do not count.
+138|Strip Mine|g|25|building|base|||−2 energy production, +2 steel production, +1 titanium production. Raise oxygen 2 steps.|{en}
+139|Wave Power|g|8|power|base|At least 3 oceans|1|+1 energy production.|
+140|Lava Flows|r|18||base|||Raise the temperature 2 steps. Place this tile on Tharsis Tholus, Ascraeus Mons, Pavonis Mons or Arsia Mons.|{tile}
+141|Power Plant|g|4|power building|base|||+1 energy production.|
+142|Mohole Area|g|20|building|base|||+4 heat production. Place this tile on a space reserved for ocean.|It is not an ocean: no TR and no money for tiles next to it. {tile}
+143|Large Convoy|r|36|earth space|base||2|Place an ocean. Draw 2 cards. Then choose one: gain 5 plants, or add 4 animals to another card.|{evp} {free}
+144|Titanium Mine|g|7|building|ce|||+1 titanium production.|
+145|Tectonic Stress Power|g|18|power building|base|At least 2 science tags|1|+3 energy production.|
+146|Nitrophilic Moss|g|8|plant|base|At least 3 oceans, and 2 plants to lose||Lose 2 plants. +2 plant production.|You must have the plants to pay with.
+147|Herbivores|b|12|animal|base|Oxygen at least 8%|1 per 2 animals here|Add 1 animal here. −1 plant production for any player. // Effect: when you place a greenery, add 1 animal here.|Only your own greeneries count. {any}
+148|Insects|g|9|microbe|base|Oxygen at least 6%||+1 plant production for each plant tag you have.|The card's own tag is a microbe, so it does not count.
+149|CEO's Favorite Project|r|1||ce|||Add 1 resource to a card that already has at least 1 resource on it.|Any kind works: animals, microbes, science or fighters. It does not work on an empty card.
+150|Anti-Gravity Technology|b|14|science|ce|At least 7 science tags|3|Effect: every card you play costs 2 M€ less.|{own} {disc}
+151|Investment Loan|r|3|earth|ce|||−1 M€ production. Gain 10 M€.|{neg}
+152|Insulation|g|2||base|||Lower your heat production by as many steps as you like and raise your M€ production by the same number.|
+153|Adaptation Technology|b|12|science|base||1|Effect: on every card you play, requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|{step}
+154|Caretaker Contract|b|3||ce|Temperature at least 0 °C||Action: pay 8 heat for +1 TR.|Useful when the temperature is full and heat has no other use.
+155|Designed Microorganisms|g|16|science microbe|base|Temperature at most −14 °C||+2 plant production.|{early}
+156|Standard Technology|b|6|science|ce|||Effect: after you pay for a standard project, gain 3 M€.|Selling patents does not count. You must be able to pay the full price first.
+157|Nitrite Reducing Bacteria|b|11|microbe|base|||Add 3 microbes here. // Action: add 1 microbe here, or remove 3 microbes from here for +1 TR.|{oneof} The first 3 microbes can give TR straight away.
+158|Industrial Microbes|g|12|microbe building|base|||+1 energy production, +1 steel production.|
+159|Lichen|g|7|plant|base|Temperature at least −24 °C||+1 plant production.|
+160|Power Supply Consortium|g|5|power|ce|At least 2 power tags||Lower any player's energy production by 1 and raise your own by 1.|{own} {any}
+161|Convoy From Europa|r|15|space|base|||Place an ocean. Draw 1 card.|{free}
+162|Imported GHG|r|7|earth space|base|||+1 heat production. Gain 3 heat.|
+163|Imported Nitrogen|r|23|earth space|base|||+1 TR. Gain 4 plants. Add 3 microbes to another card and 2 animals to another card.|You get everything, not one of them. {nocard}
+164|Micro-Mills|g|3||base|||+1 heat production.|
+165|Magnetic Field Generators|g|20|building|base|||−4 energy production, +2 plant production. +3 TR.|{en}
+166|Shuttles|b|10|space|base|Oxygen at least 5%|1|−1 energy production, +2 M€ production. // Effect: space cards cost you 2 M€ less.|{en} {disc}
+167|Import of Advanced GHG|r|9|earth space|base|||+2 heat production.|
+168|Windmills|g|6|power building|base|Oxygen at least 7%|1|+1 energy production.|
+169|Tundra Farming|g|16|plant|base|Temperature at least −6 °C|2|+1 plant production, +2 M€ production. Gain 1 plant.|
+170|Aerobraked Ammonia Asteroid|r|26|space|base|||+3 heat production, +1 plant production. Add 2 microbes to another card.|{nocard}
+171|Magnetic Field Dome|g|5|building|base|||−2 energy production, +1 plant production. +1 TR.|{en}
+172|Pets|b|10|earth animal|base||1 per 2 animals here|Add 1 animal here. // Effect: when any city is placed, add 1 animal here. // Animals can never be removed from this card.|Other players' cities count, as do cities off the planet.
+173|Protected Habitats|b|5||ce|||Effect: opponents may not remove your plants, animals or microbes.|It does not protect your production.
+174|Protected Valley|g|23|plant building|base|||+2 M€ production. Place a greenery on a space reserved for ocean. Raise oxygen 1 step.|It need not be next to your own tiles.
+175|Satellites|g|10|space|ce|||+1 M€ production for each space tag you have, this one included.|Space tags on played events do not count.
+176|Noctis Farming|g|10|plant building|base|Temperature at least −20 °C|1|+1 M€ production. Gain 2 plants.|You do not need Noctis City to play it.
+177|Water Splitting Plant|b|12|building|base|At least 2 oceans||Action: pay 3 energy and raise oxygen 1 step.|
+178|Heat Trappers|g|6|power building|base||−1|−2 heat production for any player. +1 energy production.|{any}
+179|Soil Factory|g|9|building|base||1|−1 energy production, +1 plant production.|{en}
+180|Fuel Factory|g|6|building|ce|||−1 energy production, +1 titanium production, +1 M€ production.|{en}
+181|Ice Cap Melting|r|5||base|Temperature at least +2 °C||Place an ocean.|
+182|Corporate Stronghold|g|11|city building|ce||−2|−1 energy production, +3 M€ production. Place a city.|{en}
+183|Biomass Combustors|g|4|power building|base|Oxygen at least 6%|−1|−1 plant production for any player. +2 energy production.|{any}
+184|Livestock|b|13|animal|base|Oxygen at least 9%|1 per animal here|−1 plant production for you, +2 M€ production. // Action: add 1 animal here.|The plant production must be your own, unlike on Fish and Birds.
+185|Olympus Conference|b|10|science earth building|ce||1|Effect: when you play a science tag, this one included, either add 1 science resource here or remove 1 from here and draw a card.|Once per tag. Its own tag gives the first resource. {free}
+186|Rad-Suits|g|6||ce|At least 2 cities in play, any player's|1|+1 M€ production.|The cities need not be yours.
+187|Aquifer Pumping|b|18|building|base|||Action: pay 8 M€ and place an ocean.|Steel can pay for the action too.
+188|Flooding|r|7||base||−1|Place an ocean. If there are tiles next to it, you may remove up to 4 M€ from the owner of one of them.|Only one player is hit. {evp}
+189|Energy Saving|g|15|power|base|||+1 energy production for each city in play.|All players' cities count, also off the planet.
+190|Local Heat Trapping|r|1||base|||Pay 5 heat. Then choose one: gain 4 plants, or add 2 animals to another card.|You need 5 stored heat, not heat production.
+191|Permafrost Extraction|r|8||base|Temperature at least −8 °C||Place an ocean.|
+192|Invention Contest|r|2|science|ce|||Look at the top 3 cards of the deck. Keep 1 and discard the other 2.|{free}
+193|Plantation|g|15|plant|base|At least 2 science tags||Place a greenery. Raise oxygen 1 step.|The normal rule applies: next to your own tiles if possible.
+194|Power Infrastructure|b|4|power building|ce|||Action: pay any amount of energy and gain the same amount of M€.|
+195|Indentured Workers|r|0||ce||−1|The next card you play this generation costs 8 M€ less.|Only the very next card, and only this generation. A cost never goes below 0. {evp}
+196|Lagrange Observatory|g|9|science space|ce||1|Draw 1 card.|{free}
+197|Terraforming Ganymede|g|33|jovian space|ce||2|+1 TR for each Jovian tag you have, this one included.|Counted once, when you play the card.
+198|Immigration Shuttles|g|31|earth space|base||1 per 3 cities in play, any player's|+5 M€ production.|Points are counted at the end, with cities off the planet included. Only full groups of 3.
+199|Restricted Area|b|11|science|ce|||Place this tile. // Action: pay 2 M€ and draw a card.|{free} {tile}
+200|Immigrant City|b|13|city building|base|||−1 energy production, −2 M€ production. Place a city. // Effect: when any city is placed, this one included, +1 M€ production.|Other players' cities count, as do cities off the planet. {en}
+201|Energy Tapping|g|3|power|ce||−1|Lower any player's energy production by 1 and raise your own by 1.|{any}
+202|Underground Detonations|b|6|building|base|||Action: pay 10 M€ for +2 heat production.|
+203|Soletta|g|35|space|base|||+7 heat production.|
+204|Technology Demonstration|r|5|science space|ce|||Draw 2 cards.|{free}
+205|Rad-Chem Factory|g|8|building|base|||−1 energy production. +2 TR.|{en}
+206|Special Design|r|4|science|base|||On the next card you play this generation, requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|Only the very next card. {step}
+207|Medical Lab|g|13|science building|ce||1|+1 M€ production for every 2 building tags you have, this one included.|Round down.
+208|AI Central|b|21|science building|ce|At least 3 science tags|1|−1 energy production. // Action: draw 2 cards.|{own} {en} {free}
+-|Beginner Corporation|c|42||base|||You get 10 project cards for free instead of choosing and paying.|You also skip choosing between two corporations.
+-|CrediCor|c|57||base|||Effect: after you pay for a card or a standard project with a printed cost of 20 M€ or more, gain 4 M€.|The printed cost counts, even if a discount or steel made it cheaper. The standard projects Greenery and City qualify.
+-|Ecoline|c|36|plant|base|||+2 plant production. Gain 3 plants. // Effect: a greenery costs you 7 plants instead of 8.|Applies to turning plants into greeneries, also after the last production.
+-|Helion|c|42|space|base|||+3 heat production. // Effect: you may pay with heat as if it were M€.|It does not work the other way: M€ cannot be used as heat.
+-|Interplanetary Cinematics|c|30|building|base|||Gain 20 steel. // Effect: when you play an event, gain 2 M€.|Steel only pays for cards with a building tag. Only your own events count.
+-|Inventrix|c|45|science|base|||Your first action in the game: draw 3 cards. // Effect: requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|{first} {step}
+-|Mining Guild|c|30|building building|base|||+1 steel production. Gain 5 steel. // Effect: when you place a tile on a space with a steel or titanium bonus, +1 steel production.|1 step per tile, even if the space shows several symbols. Always steel, also for titanium.
+-|PhoboLog|c|23|space|base|||Gain 10 titanium. // Effect: your titanium is worth 1 M€ more.|Titanium is then worth 4 M€, or 5 with Advanced Alloys.
+-|Saturn Systems|c|42|jovian|ce|||+1 titanium production. // Effect: when any player plays a Jovian tag, this one included, +1 M€ production for you.|Other players' cards count too. The corporation's own tag gives the first step.
+-|Teractor|c|60|earth|ce|||Effect: Earth cards cost you 3 M€ less.|{disc}
+-|Tharsis Republic|c|40|building|base|||Your first action in the game: place a city for free. // Effect: when any city is placed on Mars, +1 M€ production. When you place a city yourself, also gain 3 M€.|{first} Your first city triggers both effects. Cities off the planet only give the 3 M€.
+-|ThorGate|c|48|power|base|||+1 energy production. // Effect: cards with a power tag and the standard project Power plant cost you 3 M€ less.|Power plant then costs 8 M€ instead of 11.
+-|United Nations Mars Initiative|c|40|earth|base|||Action: if your TR has gone up this generation, you may pay 3 M€ for +1 TR.|Once per generation, and only after your TR has gone up.

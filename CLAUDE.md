@@ -23,6 +23,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/rules.txt` | English rules. `@@ Category`, `# Title\|year\|#color\|players and time\|link`, `## Section`, then `-`, `1.`, `\| table`, plain text |
 | `src/exp.txt` | English expansions and house rules. `# Title`, `## Name` (a trailing `~` marks it "overview") |
 | `src/sv/r1–r4.txt`, `e1–e2.txt` | Swedish. **Same number of lines and the same line types as the English**, checked by `svload.py`. `~` or `~5` copies lines unchanged, `## =` reuses an earlier translation |
+| `src/cards/<game>_en.txt`, `_sv.txt` | Cards for the card lookup, see "Card lookup". Read and checked by `src/cards.py` |
 | `src/picker.py` | Data per game: player colors, who starts, fun questions, timer suggestions, the playable games in groups, most CSS |
 | `src/play.css` | CSS for the playable games |
 | `src/js/t1_core.js` | Players, colors, saved data, who starts (wheel, fingers, question) |
@@ -41,6 +42,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t7_bridge.js` | Pure scoring for Bridge, tested by `test_bridge.js` |
 | `src/js/t7_cards.js`, `t7_<game>.js` | Pure logic for the card games against the computer, one object per game in `SP`. The functions every game has are listed at the top of `t7_cards.js` |
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
+| `src/js/t8_lookup.js` | Card lookup: the search box on a game's rules page |
 | `src/js/t8_table.js` | The card table shared by the card games in `SP`: other players, middle, own hand, buttons, results. What a game gives it is listed at the top |
 | `src/tests/cardlib.js`, `cardlib.py` | The shared logic test and screen test for the card games |
 
@@ -150,11 +152,32 @@ Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved
 
 Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen is `t3_canasta.js`, saved in `ST.Canasta.s` (fields listed at the top of the file). Ids start with `ca`. Two pairs, or 2 to 4 players on their own, to 5,000 or 7,500 (pagat's goal for three). Shows the smallest first meld for each side, counts red threes (100 each, 800 for all four, minus without a meld, checked against pagat.com) and refuses more than four in a deal. Tap an old deal to change or delete it. Sheets from the old version (one entry per color) are converted when opened. Chosen by Claude: a tie at the goal means another deal, and a wrong-looking sum or going out without a canasta gives a warning but can be saved. Tests: `test_logic.js` (also against the playable game), `test_canasta_sheet.py`.
 
+## Card lookup
+
+"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
+
+- Two files with the same lines, `<game>_en.txt` and `<game>_sv.txt`. The build stops if lines, names, numbers in the texts, `{notes}` or empty fields differ. No text may contain `|`.
+- `# Name` as in `rules.txt`. `@hint text` is shown under the empty box.
+- `@type key|#color|name|cost text` (Swedish: `key|name|cost text`). `{}` in the cost text is the cost. The color needs to work with white text.
+- `@tag key|name|payment`: the payment is optional ("steel can pay") and is shown under the tags of numbered cards. `@set key|name` is the base game or expansion. `@note key|text` is a text that many cards share, written `{key}` in a card.
+- English card: `number|name|type|cost|tags|set|requirement|points|effect|easily missed`. Swedish card: `number|name|requirement|points|effect|easily missed`. Cost, tags and set are only in the English file, so they cannot differ. Tags are separated by spaces. Requirement, points, cost and easily missed may be empty. ` // ` starts a new line in a text.
+- Numbers: digits with letters before or one after, such as `001`, `P01`, `C01`. `-` means no number, found by name only. The same number may be used once in each set. Typing 1 shows 001 and also P01 and C01. The digit keypad has no letters, so P01 itself is typed under "Name", which also finds numbers.
+- An expansion to a game that is there: add `@set` and its cards to the same two files, and update the counts in `test_cards.py`.
+- Card names stay in English. Cards give no hits in the search on the front page, and the box is hidden without JavaScript.
+- `test_cards.py`: `src/tests/facts_tm.txt` holds cost, tags, set, requirement and points in code form, read by script from the source. The test reads them back from the texts in both languages and compares. Make a facts file for each new game. It also types every number on two phone sizes in both languages.
+
+**Terraforming Mars:** facts from the GitHub repo terraforming-mars/terraforming-mars (GPL code: only facts were used, all texts are our own), commit 56ae57c. Compared by script with ssimeonoff.github.io for all 208 projects: name, color, cost, tags, set, requirement, points and the numbers in the effect agree. The 12 corporations were compared by reading; the beginner corporation is only in the first source. "Easily missed" is Claude's selection, from the card texts, the game's code and the FAQ on rules.dized.com. The red-border rule: lowering a production must be done, on yourself if nobody else can; removing resources is optional. The corporation numbers in the source (R03 and so on) are left out. Chosen by Claude:
+- Colors: green, blue, red for events, brown for corporations. Cards with only points say "No effect when played, only points".
+- Mining Guild: the sources word it differently ("place a tile on" or "get as a placement bonus"); the first is used.
+- Only from the game's code, not from a rulebook: Noctis City is placed like any other city on maps without its reserved space, and a player at 0 M€ production can be hit by Hackers. General knowledge: 2 steps are 4 °C, 2 % oxygen or 2 oceans.
+
 ## Traps
+
+- `build.py` changes `</` to `<\/` in all scripts, so a regular expression that starts with `<` breaks. Write `/[<]/`.
 
 - Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `KNM`, `KLV`, `kchips`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `KNM`, `KLV`, `kchips`, CSS `kx`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
@@ -184,4 +207,4 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Next, asked for by Ossian and not built yet
 
-Nothing at the moment.
+- Card lookup for Ark Nova, base game, 235 cards: 001–011 final scoring, 101–132 conservation projects, 201–264 sponsors, 401–528 animals. Facts from `src/data` in the GitHub repo Ender-Wiggin2019/Next-Ark-Nova-Cards, abilities from Feuerland's rulebook. The search box and the format are there, see "Card lookup".

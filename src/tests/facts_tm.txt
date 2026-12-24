@@ -1,0 +1,223 @@
+# Facts read by script from terraforming-mars/terraforming-mars (56ae57c), compared with ssimeonoff.github.io. test_cards.py checks the cards against this file.
+# number|name|type|cost or start money|tags|set|requirement|points
+001|Colonizer Training Camp|g|8|jovian building|base|oxygen:5,max|2
+002|Asteroid Mining Consortium|g|13|jovian|ce|production:titanium,count:1|1
+003|Deep Well Heating|g|13|power building|base||
+004|Cloud Seeding|g|11||base|oceans:3|
+005|Search For Life|b|3|science|base|oxygen:6,max|special
+006|Inventors' Guild|b|9|science|ce||
+007|Martian Rails|b|13|building|base||
+008|Capital|g|26|city building|base|oceans:4|{oceans:{},nexttothis:{}}
+009|Asteroid|r|14|space|base||
+010|Comet|r|21|space|base||
+011|Big Asteroid|r|27|space|base||
+012|Water Import From Europa|b|25|jovian space|base||{tag:jovian}
+013|Space Elevator|b|27|space building|ce||2
+014|Development Center|b|11|science building|ce||
+015|Equatorial Magnetizer|b|11|building|base||
+016|Domed Crater|g|24|city building|base|oxygen:7,max|1
+017|Noctis City|g|18|city building|base||
+018|Methane From Titan|g|28|jovian space|base|oxygen:2|2
+019|Imported Hydrogen|r|16|earth space|base||
+020|Research Outpost|b|18|science city building|base||
+021|Phobos Space Haven|g|25|space city|base||3
+022|Black Polar Dust|g|15||base||
+023|Arctic Algae|b|12|plant|base|temperature:-12,max|
+024|Predators|b|14|animal|base|oxygen:11|{resourceshere:{}}
+025|Space Station|b|10|space|ce||1
+026|Eos Chasma National Park|g|16|plant building|base|temperature:-12|1
+027|Interstellar Colony Ship|r|24|earth space|ce|tag:science,count:5|4
+028|Security Fleet|b|12|space|ce||{resourceshere:{}}
+029|Cupola City|g|16|city building|base|oxygen:9,max|
+030|Lunar Beam|g|13|earth power|base||
+031|Optimal Aerobraking|b|7|space|base||
+032|Underground City|g|18|city building|base||
+033|Regolith Eaters|b|13|science microbe|base||
+034|GHG Producing Bacteria|b|8|science microbe|base|oxygen:4|
+035|Ants|b|9|microbe|base|oxygen:4|{resourceshere:{},per:2}
+036|Release of Inert Gases|r|14||base||
+037|Nitrogen-Rich Asteroid|r|31|space|base||
+038|Rover Construction|b|8|building|base||1
+039|Deimos Down|r|31|space|base||
+040|Asteroid Mining|g|30|jovian space|base||2
+041|Food Factory|g|12|building|base||1
+042|ArchaeBacteria|g|6|microbe|base|temperature:-18,max|
+043|Carbonate Processing|g|6|building|base||
+044|Natural Preserve|g|9|science building|base|oxygen:4,max|1
+045|Nuclear Power|g|10|power building|base||
+046|Lightning Harvest|g|8|power|ce|tag:science,count:3|1
+047|Algae|g|10|plant|base|oceans:5|
+048|Adapted Lichen|g|9|plant|base||
+049|Tardigrades|b|4|microbe|ce||{resourceshere:{},per:4}
+050|Virus|r|1|microbe|ce||
+051|Miranda Resort|g|12|jovian space|ce||1
+052|Fish|b|9|animal|base|temperature:2|{resourceshere:{}}
+053|Lake Marineris|g|18||base|temperature:0|2
+054|Small Animals|b|6|animal|base|oxygen:6|{resourceshere:{},per:2}
+055|Kelp Farming|g|17|plant|base|oceans:6|1
+056|Mine|g|4|building|ce||
+057|Vesta Shipyard|g|15|jovian space|ce||1
+058|Beam From A Thorium Asteroid|g|32|jovian space power|base|tag:jovian|1
+059|Mangrove|g|12|plant|base|temperature:4|1
+060|Trees|g|13|plant|base|temperature:-4|1
+061|Great Escarpment Consortium|g|6||ce|production:steel,count:1|
+062|Mineral Deposit|r|5||ce||
+063|Mining Expedition|r|12||base||
+064|Mining Area|g|4|building|ce||
+065|Building Industries|g|6|building|ce||
+066|Land Claim|r|1||ce||
+067|Mining Rights|g|9|building|base||
+068|Sponsors|g|6|earth|ce||
+069|Electro Catapult|b|17|building|ce|oxygen:8,max|1
+070|Earth Catapult|b|23|earth|ce||2
+071|Advanced Alloys|b|9|science|ce||
+072|Birds|b|10|animal|base|oxygen:13|{resourceshere:{}}
+073|Mars University|b|8|science building|ce||1
+074|Viral Enhancers|b|9|science microbe|ce||
+075|Towing A Comet|r|23|space|base||
+076|Space Mirrors|b|3|power space|base||
+077|Solar Wind Power|g|11|science space power|base||
+078|Ice Asteroid|r|23|space|base||
+079|Quantum Extractor|b|13|science power|ce|tag:science,count:4|
+080|Giant Ice Asteroid|r|36|space|base||
+081|Ganymede Colony|g|20|jovian space city|base||{tag:jovian}
+082|Callisto Penal Mines|g|24|jovian space|ce||2
+083|Giant Space Mirror|g|17|power space|base||
+084|Trans-Neptune Probe|g|6|science space|ce||1
+085|Commercial District|g|16|building|ce||{cities:{},nexttothis:{}}
+086|Robotic Workforce|g|9|science|ce||
+087|Grass|g|11|plant|base|temperature:-16|
+088|Heather|g|6|plant|base|temperature:-14|
+089|Peroxide Power|g|7|power building|base||
+090|Research|g|11|science science|ce||1
+091|Gene Repair|g|12|science|ce|tag:science,count:3|2
+092|Io Mining Industries|g|41|jovian space|ce||{tag:jovian}
+093|Bushes|g|10|plant|base|temperature:-10|
+094|Mass Converter|b|8|science power|ce|tag:science,count:5|
+095|Physics Complex|b|12|science building|ce||{resourceshere:{},each:2}
+096|Greenhouses|g|6|plant building|base||
+097|Nuclear Zone|g|10|earth|base||-2
+098|Tropical Resort|g|13|building|ce||2
+099|Toll Station|g|12|space|ce||
+100|Fueled Generators|g|1|power building|base||
+101|Ironworks|b|11|building|base||
+102|Power Grid|g|18|power|base||
+103|Steelworks|b|15|building|base||
+104|Ore Processor|b|13|building|base||
+105|Earth Office|b|1|earth|ce||
+106|Acquired Company|g|10|earth|ce||
+107|Media Archives|g|8|earth|ce||
+108|Open City|g|23|city building|base|oxygen:12|1
+109|Media Group|b|6|earth|ce||
+110|Business Network|b|4|earth|ce||
+111|Business Contacts|r|7|earth|ce||
+112|Bribed Committee|r|7|earth|ce||-2
+113|Solar Power|g|11|power building|base||1
+114|Breathing Filters|g|11|science|base|oxygen:7|2
+115|Artificial Photosynthesis|g|12|science|base||
+116|Artificial Lake|g|15|building|base|temperature:-6|1
+117|Geothermal Power|g|11|power building|base||
+118|Farming|g|16|plant|base|temperature:4|2
+119|Dust Seals|g|2||base|oceans:3,max|1
+120|Urbanized Area|g|10|city building|base||
+121|Sabotage|r|1||ce||
+122|Moss|g|4|plant|base|oceans:3|
+123|Industrial Center|b|4|building|ce||
+124|Hired Raiders|r|1||ce||
+125|Hackers|g|3||ce||-1
+126|GHG Factories|g|11|building|base||
+127|Subterranean Reservoir|r|11||base||
+128|Ecological Zone|b|12|animal plant|base|greeneries:1|{resourceshere:{},per:2}
+129|Zeppelins|g|13||base|oxygen:5|1
+130|Worms|g|8|microbe|base|oxygen:4|
+131|Decomposers|b|5|microbe|base|oxygen:3|{resourceshere:{},per:3}
+132|Fusion Power|g|14|science power building|base|tag:power,count:2|
+133|Symbiotic Fungus|b|4|microbe|base|temperature:-14|
+134|Extreme-Cold Fungus|b|13|microbe|base|temperature:-10,max|
+135|Advanced Ecosystems|g|11|plant microbe animal|base|tag:plant,tag:animal,tag:microbe|3
+136|Great Dam|g|12|power building|base|oceans:4|1
+137|Cartel|g|8|earth|ce||
+138|Strip Mine|g|25|building|base||
+139|Wave Power|g|8|power|base|oceans:3|1
+140|Lava Flows|r|18||base||
+141|Power Plant|g|4|power building|base||
+142|Mohole Area|g|20|building|base||
+143|Large Convoy|r|36|earth space|base||2
+144|Titanium Mine|g|7|building|ce||
+145|Tectonic Stress Power|g|18|power building|base|tag:science,count:2|1
+146|Nitrophilic Moss|g|8|plant|base|oceans:3|
+147|Herbivores|b|12|animal|base|oxygen:8|{resourceshere:{},per:2}
+148|Insects|g|9|microbe|base|oxygen:6|
+149|CEO's Favorite Project|r|1||ce||
+150|Anti-Gravity Technology|b|14|science|ce|tag:science,count:7|3
+151|Investment Loan|r|3|earth|ce||
+152|Insulation|g|2||base||
+153|Adaptation Technology|b|12|science|base||1
+154|Caretaker Contract|b|3||ce|temperature:0|
+155|Designed Microorganisms|g|16|science microbe|base|temperature:-14,max|
+156|Standard Technology|b|6|science|ce||
+157|Nitrite Reducing Bacteria|b|11|microbe|base||
+158|Industrial Microbes|g|12|microbe building|base||
+159|Lichen|g|7|plant|base|temperature:-24|
+160|Power Supply Consortium|g|5|power|ce|tag:power,count:2|
+161|Convoy From Europa|r|15|space|base||
+162|Imported GHG|r|7|earth space|base||
+163|Imported Nitrogen|r|23|earth space|base||
+164|Micro-Mills|g|3||base||
+165|Magnetic Field Generators|g|20|building|base||
+166|Shuttles|b|10|space|base|oxygen:5|1
+167|Import of Advanced GHG|r|9|earth space|base||
+168|Windmills|g|6|power building|base|oxygen:7|1
+169|Tundra Farming|g|16|plant|base|temperature:-6|2
+170|Aerobraked Ammonia Asteroid|r|26|space|base||
+171|Magnetic Field Dome|g|5|building|base||
+172|Pets|b|10|earth animal|base||{resourceshere:{},per:2}
+173|Protected Habitats|b|5||ce||
+174|Protected Valley|g|23|plant building|base||
+175|Satellites|g|10|space|ce||
+176|Noctis Farming|g|10|plant building|base|temperature:-20|1
+177|Water Splitting Plant|b|12|building|base|oceans:2|
+178|Heat Trappers|g|6|power building|base||-1
+179|Soil Factory|g|9|building|base||1
+180|Fuel Factory|g|6|building|ce||
+181|Ice Cap Melting|r|5||base|temperature:2|
+182|Corporate Stronghold|g|11|city building|ce||-2
+183|Biomass Combustors|g|4|power building|base|oxygen:6|-1
+184|Livestock|b|13|animal|base|oxygen:9|{resourceshere:{}}
+185|Olympus Conference|b|10|science earth building|ce||1
+186|Rad-Suits|g|6||ce|cities:2,all|1
+187|Aquifer Pumping|b|18|building|base||
+188|Flooding|r|7||base||-1
+189|Energy Saving|g|15|power|base||
+190|Local Heat Trapping|r|1||base||
+191|Permafrost Extraction|r|8||base|temperature:-8|
+192|Invention Contest|r|2|science|ce||
+193|Plantation|g|15|plant|base|tag:science,count:2|
+194|Power Infrastructure|b|4|power building|ce||
+195|Indentured Workers|r|0||ce||-1
+196|Lagrange Observatory|g|9|science space|ce||1
+197|Terraforming Ganymede|g|33|jovian space|ce||2
+198|Immigration Shuttles|g|31|earth space|base||{cities:{},all:true,per:3}
+199|Restricted Area|b|11|science|ce||
+200|Immigrant City|b|13|city building|base||
+201|Energy Tapping|g|3|power|ce||-1
+202|Underground Detonations|b|6|building|base||
+203|Soletta|g|35|space|base||
+204|Technology Demonstration|r|5|science space|ce||
+205|Rad-Chem Factory|g|8|building|base||
+206|Special Design|r|4|science|base||
+207|Medical Lab|g|13|science building|ce||1
+208|AI Central|b|21|science building|ce|tag:science,count:3|1
+-|Beginner Corporation|c|42||base||
+-|CrediCor|c|57||base||
+-|Ecoline|c|36|plant|base||
+-|Helion|c|42|space|base||
+-|Interplanetary Cinematics|c|30|building|base||
+-|Inventrix|c|45|science|base||
+-|Mining Guild|c|30|building building|base||
+-|PhoboLog|c|23|space|base||
+-|Saturn Systems|c|42|jovian|ce||
+-|Teractor|c|60|earth|ce||
+-|Tharsis Republic|c|40|building|base||
+-|ThorGate|c|48|power|base||
+-|United Nations Mars Initiative|c|40|earth|base||
