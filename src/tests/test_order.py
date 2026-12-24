@@ -1,5 +1,5 @@
 # The order on the front page: groups, A-Z by the Swedish name, the same in both languages, and the group headings when searching
-import os,re
+import glob,os,re
 from playwright.sync_api import sync_playwright
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 N=len(re.findall(r"^    \('",open(os.path.join(os.path.dirname(__file__),'../picker.py'),encoding='utf8').read(),re.M))
@@ -15,7 +15,7 @@ with sync_playwright() as p:
         g=b.new_context(viewport={'width':w,'height':844},locale='sv-SE',**k).new_page();g.on('pageerror',lambda e:err.append(str(e)));g.goto(U);return g
     pg=new();T={l:pg.evaluate(TILES,l) for l in('sv','en')};C={l:pg.evaluate(CATS,l) for l in('sv','en')}
     # tiles
-    ck('tile groups sv',[g[0] for g in T['sv']],['Småspel','Kortspel','Casinospel']);ck('tile groups en',[g[0] for g in T['en']],['Small games','Card games','Casino games'])
+    ck('tile groups sv',[g[0] for g in T['sv']],['Småspel','Patiens','Casinospel']);ck('tile groups en',[g[0] for g in T['en']],['Small games','Solitaire','Casino games'])
     ids=lambda l:[[t[0] for t in g[1]] for g in T[l]];ck('tiles same order in both',ids('sv'),ids('en'))
     al=[i for g in ids('sv') for i in g];ck('every tile once',[len(al),len(set(al))],[N,N])
     bad=[]
@@ -26,6 +26,13 @@ with sync_playwright() as p:
     ck('every tile opens its game',bad,[])
     ck('tile count',[pg.locator('.%s .pcat summary span'%l).inner_text() for l in('sv','en')],[str(N)]*2)
     for n,t in T['sv']:x=[q[1] for q in t];ck('tiles A-Ö '+n,x,az(x))
+    ck('solitaire',[q[0] for q in T['sv'][1][1]],['freecell','klondike'])
+    # card games for several players: no tile, but a button in their rules under Kortspel. Every game that can be played has a tile or a button there
+    J=''.join(open(f,encoding='utf8').read() for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../js/t8_*.js')));P=set(re.findall(r'\bPG\.(\w+)=',J))|set(re.findall(r"kbord\('(\w+)'",J))
+    KB={l:pg.evaluate("l=>[...document.querySelectorAll('main.'+l+' .cat:not(.pcat)')].flatMap(c=>c.querySelector('h2').textContent.match(/^(Kortspel|Card games)$/)?[...c.querySelectorAll('.pbt')].map(b=>b.dataset.play):[])",l) for l in('sv','en')}
+    ck('buttons same in both',KB['sv'],KB['en']);ck('every game is found',sorted(P-set(al)-set(KB['sv'])),[]);ck('no card game with both, except Harpan',[i for i in KB['sv'] if i in al],['klondike'])
+    for i in KB['sv']:pg.evaluate("i=>document.querySelector('.sv .pbt[data-play='+i+']').closest('.g').open=true",i);pg.click('.sv .pbt[data-play=%s]'%i);pg.wait_for_timeout(80);ck('button opens '+i,pg.locator('#pv').is_visible(),True);pg.click('#px');pg.wait_for_timeout(60)
+    pg.reload()
     # rules
     ck('categories sv',[c[0] for c in C['sv']],['Småspel','Casinospel','Brädspel','Kortspel']);ck('categories en',[c[0] for c in C['en']],['Small games','Casino games','Board games','Card games'])
     ids=lambda l:[[g[0] for g in c[2]] for c in C[l]];ck('rules same order in both',ids('sv'),ids('en'))

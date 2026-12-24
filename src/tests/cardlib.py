@@ -18,7 +18,10 @@ class Test:
     def S(s,pg=None):return (pg or s.pg).evaluate("i=>JSON.parse(localStorage.getItem('play')||'{}')[i]",s.id)
     def put(s,st):
         s.pg.evaluate("([i,s])=>{let p=JSON.parse(localStorage.getItem('play')||'{}');p[i]=s;localStorage.setItem('play',JSON.stringify(p))}",[s.id,st]);s.pg.reload();s.open()
-    def open(s,l='sv'):s.pg.click('.%s .pti[data-play=%s]'%(l,s.id));s.pg.wait_for_timeout(60)
+    def open(s,l='sv'):
+        g=s.pg.locator('.%s .g[data-n="%s"]'%(l,s.key))
+        if g.get_attribute('open') is None:g.locator('>summary').click()
+        g.locator('.pbt').click();s.pg.wait_for_timeout(60)
     def shot(s,n):s.pg.screenshot(path='/tmp/%s_%s.png'%(s.id,n))
     def fits(s,n):s.eq('fits '+n,s.pg.evaluate(FIT),[])
     def start(_t,**k):
@@ -42,7 +45,7 @@ class Test:
             b=p.chromium.launch();s.b=b;pg=s.pg=s.ctx(b,reduced_motion='reduce');pg.goto(U)
             for l in('en','sv'):
                 pg.locator('[for=%s]'%l).click();g=pg.locator('.%s .g[data-n="%s"]'%(l,s.key));g.locator('>summary').click();s.eq('button in the rules '+l,g.locator('.pbt[data-play=%s]'%s.id).count(),1);s.eq('score sheet and rules still there '+l,[g.locator('.s').count()>2,g.locator('.w').count()],[True,1]);g.locator('>summary').click()
-            pg.fill('.sv input[type=search]',s.sv);s.eq('search',s.sv in pg.locator('.sv .pti:visible b').all_inner_texts(),True);pg.fill('.sv input[type=search]','')
+            pg.fill('.sv input[type=search]',s.sv);s.eq('search',s.sv in pg.locator('.sv .g:visible .t').all_inner_texts(),True);pg.fill('.sv input[type=search]','')
             s.open();s.shot('setup');s.eq('setup title',pg.locator('.pc h3').inner_text(),s.sv);s.start();s.eq('saved at once',bool(S0:=s.S()),True)
             # hidden cards are not in the page
             if not s.o.get('open'):

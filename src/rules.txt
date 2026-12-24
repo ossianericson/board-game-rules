@@ -1910,6 +1910,35 @@ Many play 25 for gin and 20 or 25 for the undercut. Agree first.
 - Knock early. In the first turns your opponent has many loose cards.
 - Throw high cards that do not fit soon.
 
+# Golf|classic|#1f6f73|2–4 players, 1 in the app · 15 min|https://www.pagat.com/draw/golf.html
+## At a glance
+Six cards in front of you, most of them unknown. Swap your way to as **few points** as possible.
+## Setup
+1. Each player gets **6 cards face down**, in two rows of three. Nobody may look at them.
+2. Turn up **2** of your cards, in different columns.
+3. The rest is the stock. Turn up its top card to start the discard pile.
+## Your turn
+- Take the top card of the **stock** or of the **discard pile**.
+- Swap it for one of your six, face up or face down. The new card lies face up, and the old one goes on the discard pile.
+- A card from the stock may also be thrown straight on the discard pile. Then nothing is swapped.
+## End of the round
+When someone has all six cards face up, everyone else gets **one more turn**. Then all cards are turned up and counted.
+## Scoring
+| Card | Points
+| King | 0
+| Ace | 1
+| 2 | −2
+| 3–10 | Their number
+| Jack, queen | 10
+- **Two equal cards** above each other count 0, also two 2s.
+- Play 9 rounds, or as many as you like. **Lowest** total wins.
+## Agree before you start
+- Do the others get one more turn at the end? Some stop at once.
+- May the two first cards be in the same column?
+## Plan ahead
+- Swap high cards first, and turn up unknown cards early.
+- Remember which ranks are gone before you wait for a pair.
+
 # Klondike (Harpan)|classic|#4a5568|1 player · 10 min|
 ## At a glance
 The best-known solitaire. Build all four suits from ace to king.
@@ -1952,6 +1981,24 @@ Avoid taking hearts and the **queen of spades**. Lowest score wins.
 - Pass high spades unless you have several low ones to protect them.
 - Getting rid of a whole suit lets you throw bad cards.
 - If one player takes every heart, take one yourself to stop the moon.
+
+# Find pairs|classic|#61468a|1–4 players, more possible · 10 min|
+## At a glance
+Turn up two cards at a time and remember where they are. Whoever finds most **pairs** wins. Good for small children too.
+## Setup
+1. Take pairs of cards, such as two aces and two kings. **10 pairs** is a good start, 20 or more is hard.
+2. Shuffle and lay them **face down** with space between.
+## Your turn
+- Turn up **two** cards so that everyone sees them.
+- **A pair?** Keep it and go again.
+- **Not a pair?** Turn both face down in the same places. The next player goes.
+## End
+When all cards are gone, whoever has most pairs wins. Alone, you try to finish in as few tries as possible.
+## Agree before you start
+- With playing cards: is the same rank enough, or must the color match too?
+## Plan ahead
+- Turn up a **new** card first. If you know its partner, take that one second.
+- Watch the others' cards as closely as your own.
 
 # Kasino|classic|#94601a|2–4 players · 20–30 min|https://pagat.com/fishing/nordic_casino.html
 ## At a glance

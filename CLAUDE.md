@@ -53,20 +53,21 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 
 ## Order on the front page
 
-Agreed with Ossian on 24 December 2026. `test_order.py` checks it.
+Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order.py` checks it.
 
-1. "Play here / Spela här": the tiles in three groups, Small games, Card games and Casino games (`PLAY` in `picker.py`).
+1. "Play here / Spela här": tiles in three groups, Small games, Solitaire / Patiens and Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone: Harpan and FreeCell.
 2. The rules, by `@@ Category` in `rules.txt`: Small games, Casino games, Board games, Card games. Swedish names are in `CAT` in `build.py`.
 
+- **Card games for several players get no tile.** Their rules are under Card games / Kortspel, with the button "Play here in the app / Spela här i appen" at the top (`CARDS` in `picker.py`). This holds for every new card game, also when the others are computer players. A card game that can be played must therefore have a rules page.
 - Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the card games.
-- A new playable game with rules goes in both places. The category follows the type of game: blackjack and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
+- A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
 - Do not move rules into "Play here": that part is hidden without JavaScript.
 
 ## Playable games
 
-Requirements from Ossian: no server, no hidden hands between people on the same phone, saved games, and everything easy to find under "Play here / Spela här" at the top of the front page.
+Requirements from Ossian: no server, no hidden hands between people on the same phone, saved games, and everything easy to find: under "Play here / Spela här" at the top of the front page, or for card games by the button in their rules.
 
-Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in the right group of `PLAY` in `picker.py`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
+Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in the right group of `PLAY`, or for a card game in `CARDS`, in `picker.py`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
@@ -88,7 +89,7 @@ One person (seat 0) against computer players, partners included. Levels Easy and
 
 1. `t7_<game>.js`: `SP.<id>` with `start, legal, play, view, cpu, cards`. `play` refuses illegal moves and changes nothing then. The state is saved as it is, so raise `ver` when its fields change; an older save is then dropped.
 2. `t8_<game>.js`: `kbord('<id>', make)`. The screen draws only from `view(s,0)`, and the computer moves only from `view(s,seat)`, so neither can use a hidden card. Text on both languages with `X(en,sv)`.
-3. Files in `JS` and a tile in `PLAY` in `picker.py`, the button in `pbt` in `build.py`, the tests in `test.sh`.
+3. In `picker.py`: the files in `JS` and a line in `CARDS`, which gives the button in the rules. No tile. The tests go in `test.sh`.
 4. `test_<game>.js` with `games` (whole games, odd moves refused, no lost cards, swapped hidden cards give the same move) and `strength` (Normal beats Easy). `test_<game>.py` with `Test(...).run(extra)`, which plays with random taps, closes and resumes, changes language, checks four phone sizes and plays offline.
 
 CSS prefix `ko-`, ids `ko`, `ko-o` (others), `ko-m` (middle), `ko-y` (own line), `ko-h` (hand), `ko-f` (buttons). Each part is only redrawn when it changes. A tap on the middle of the table hurries the computer players. A dark card cannot be played now; tapping it says why.
@@ -152,6 +153,7 @@ Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved
 - Roulette: start chips, smallest bet (10), chip values and no largest bet are choices by Claude. Rules checked against Wikipedia, except the 11:1 for 0-1-2 and 0-2-3, which is general knowledge.
 - Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
 - Texas hold'em: blind levels (`NLHB`), start chips, how often blinds rise, that all hands are shown at showdown, and the strength of the computer are choices by Claude.
+- Golf (six cards): rules page checked against pagat.com and written to match the playable version. Pagat's base rule ends the round at once; the extra turn is its common variant. Find pairs is general knowledge.
 - Kalaha, chosen by Claude because the Swedish rulebooks do not say: if the bowl opposite is empty you still take your last ball, and a full lap (13+ balls) also puts a ball in the bowl you emptied. Who starts is drawn, then alternates.
 - Fyrmanswhist: the sources agree except on who leads in play. Swedish sources (kortspel.se, spelguru.com, kortspel.lyckans-talisman.se) say right of the red card, English Wikipedia says left of the dealer, which is offered as a variant. Assumed: 30–45 minutes, the shown card goes back to the hand, and the tips and common mistakes.
 - Bismarck: sources differ. Chosen as standard: 12 deals, forehand chooses after seeing the 4 open cards but not the hand (Wikibooks, Lyckans talisman, spelregler.org), goals 8-4-4 and 4-6-6, no duty to trump. Own trumps may be spades (Lyckans talisman; Wikibooks says no). Chosen by Claude because no source says: a tie is shared, and in Fixed order all three play one game before the next. About 60 minutes is an estimate.

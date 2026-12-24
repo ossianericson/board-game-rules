@@ -9,7 +9,7 @@ with sync_playwright() as p:
     def fits(n):
         o=pg.evaluate("()=>{let v=document.getElementById('pb').getBoundingClientRect();return [...document.querySelectorAll('#pb *,#pf *')].filter(e=>{let r=e.getBoundingClientRect(),f=e.closest('#pf');return r.width&&(r.right>391||r.left<-1||!f&&(r.bottom>v.bottom+2||r.top<v.top-2)||f&&r.bottom>761)&&!e.closest('svg')}).slice(0,3).map(e=>e.tagName+'.'+e.className+' '+JSON.stringify(e.getBoundingClientRect()))}");print(n,'fits' if not o else o)
     def op(id,*ch):
-        pg.click('.sv [data-play=%s]'%id);pg.wait_for_selector('#pgo')
+        pg.evaluate("i=>{let g=document.querySelector('.sv [data-play='+i+']').closest('.g');if(g)g.open=true}",id);pg.click('.sv [data-play=%s]'%id);pg.wait_for_selector('#pgo')
         for k,i in ch:pg.click('[data-c="%s"] [data-i="%d"]'%(k,i))
     def out():pg.click('#px');pg.wait_for_timeout(70)
     # reversi vs hard

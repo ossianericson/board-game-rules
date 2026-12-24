@@ -188,6 +188,8 @@ CSS+='''[data-q]{overflow-wrap:anywhere}.brs{grid-template-columns:repeat(5,1fr)
 .brl{display:flex;align-items:center;gap:10px}.brl span:first-child{min-width:0;overflow-wrap:anywhere}#pk .brl button{flex:none;margin-left:auto;min-height:44px;padding:0 12px;border:1px solid var(--mut);border-radius:4px;background:none}#pk .brr{grid-template-columns:22px 1fr minmax(76px,42%)}#pk .brr em{white-space:normal;overflow-wrap:anywhere;font-size:14px}.brr em b{display:block;font-size:17px}
 '''
 CSS+=open('play.css',encoding='utf8').read()
+# Card games for several players that can be played in the app. They have no tile: their rules, under Card games, have the button "Play here in the app". Name in rules.txt: id
+CARDS={'Find pairs':'pairs','Golf':'golf','Uno':'uno','Vändtia':'vandtia','Vändåtta':'vandatta'}
 # Tiles under "Play here", in groups, A-Z by the Swedish name. Tile: id, color, name en, name sv, players en, players sv, extra search words
 PLAY=[
 ('Small games','Småspel',[
@@ -198,14 +200,9 @@ PLAY=[
     ('chess', '#44525d', 'Chess', 'Schack', '2 players', '2 spelare', ''),
     ('yatzy', '#8a5a12', 'Yatzy', 'Yatzy', '1–6 players', '1–6 spelare', 'dice tärningar yahtzee'),
 ]),
-('Card games','Kortspel',[
-    ('freecell', '#275f80', 'FreeCell', 'FreeCell', '1 player, all cards open', '1 spelare, öppna kort', 'solitaire patiens'),
-    ('golf', '#1f6f73', 'Golf (cards)', 'Golf (kort)', '1–4 players', '1–4 spelare', ''),
-    ('klondike', '#1d6a4f', 'Klondike', 'Harpan', '1 player', '1 spelare', 'solitaire patiens'),
-    ('pairs', '#61468a', 'Find pairs', 'Hitta par', '1–4 players, for kids too', '1–4 spelare, även barn', 'memory'),
-    ('uno', '#a3263a', 'Uno', 'Uno', '1 against 1–5 computer players', '1 mot 1–5 datorspelare', 'kort cards joker wild'),
-    ('vandtia', '#8c2f39', 'Vändtia', 'Vändtia', '1 against 1–3 computer players', '1 mot 1–3 datorspelare', 'shithead kort cards'),
-    ('vandatta', '#b3541e', 'Vändåtta', 'Vändåtta', '1 against 1–4 computer players', '1 mot 1–4 datorspelare', 'crazy eights åtta lappen kort cards'),
+('Solitaire','Patiens',[
+    ('freecell', '#275f80', 'FreeCell', 'FreeCell', '1 player, all cards open', '1 spelare, öppna kort', 'solitaire patiens kort cards'),
+    ('klondike', '#1d6a4f', 'Klondike', 'Harpan', '1 player', '1 spelare', 'solitaire patiens kort cards'),
 ]),
 ('Casino games','Casinospel',[
     ('blackjack', '#1e5945', 'Blackjack', 'Blackjack', '1–4 against the dealer', '1–4 mot banken', '21 tjugoett cards kort kortspel chips marker casino kasino'),

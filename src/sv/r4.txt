@@ -484,6 +484,24 @@ Undvik att ta hjärter och **spader dam**. Lägst poäng vinner.
 - Blir du av med en hel färg kan du slänga dåliga kort.
 - Tar en spelare alla hjärter, ta en själv för att stoppa det.
 
+# Find pairs|1–4 spelare, fler går · 10 min
+## I korthet
+Vänd upp två kort åt gången och kom ihåg var de ligger. Den som hittar flest **par** vinner. Passar även små barn.
+## Förberedelser
+1. Ta fram par av kort, till exempel två ess och två kungar. **10 par** är en bra början, 20 eller fler är svårt.
+2. Blanda och lägg ut dem **nedvända** med mellanrum.
+## Din tur
+- Vänd upp **två** kort så att alla ser dem.
+- **Ett par?** Behåll det och spela igen.
+- **Inte ett par?** Vänd ner båda på samma platser. Nästa spelare tar över.
+## Slut
+När alla kort är borta vinner den som har flest par. Ensam försöker du klara det på så få försök som möjligt.
+## Bestäm innan ni börjar
+- Med vanliga kort: räcker samma valör, eller måste färgen också stämma?
+## Planera
+- Vänd ett **nytt** kort först. Vet du var dess par ligger tar du det som nummer två.
+- Titta lika noga på de andras kort som på dina egna.
+
 # Kasino|2–4 spelare · 20–30 min
 ## I korthet
 Ta kort på bordet med kort från handen. Det här är den vanliga svenska versionen, utan byggen.
@@ -515,6 +533,35 @@ Lika om flest kort eller spader ger inget. Spela till **16**, eller vad ni best�
 ## Planera
 - Lämna inte en summa på bordet som ett enda kort kan tömma.
 - Räkna spader. De är värda mer än man tror.
+
+# Golf|2–4 spelare, 1 går i appen · 15 min
+## I korthet
+Sex kort framför dig, de flesta okända. Byt dig fram till så **få poäng** som möjligt.
+## Förberedelser
+1. Alla får **6 kort nedvända**, i två rader med tre. Ingen får titta på dem.
+2. Vänd upp **2** av dina kort, i olika kolumner.
+3. Resten är talongen. Vänd upp det översta kortet som början på slänghögen.
+## Din tur
+- Ta det översta kortet i **talongen** eller i **slänghögen**.
+- Byt det mot ett av dina sex, uppvänt eller nedvänt. Det nya kortet ligger uppvänt, och det gamla går till slänghögen.
+- Ett kort från talongen får du också slänga direkt på slänghögen. Då byts inget.
+## Rundans slut
+När någon har alla sex kort uppvända får alla andra **en tur till**. Sedan vänds alla kort upp och räknas.
+## Poäng
+| Kort | Poäng
+| Kung | 0
+| Ess | 1
+| 2 | −2
+| 3–10 | Sin siffra
+| Knekt, dam | 10
+- **Två lika kort** över varandra räknas som 0, även två 2:or.
+- Spela 9 rundor, eller så många ni vill. **Lägst** summa vinner.
+## Bestäm innan ni börjar
+- Får de andra en tur till på slutet? Vissa slutar direkt.
+- Får de två första korten ligga i samma kolumn?
+## Planera
+- Byt höga kort först, och vänd upp okända kort tidigt.
+- Kom ihåg vilka valörer som är borta innan du väntar på ett par.
 
 # Klondike (Harpan)|1 spelare · 10 min
 ## I korthet
