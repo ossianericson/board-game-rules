@@ -69,7 +69,7 @@ Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order
 - **A card game that can be played goes in three places:** a tile in `PLAY`, its rules page, and `CARDS` in `picker.py`, which gives the button "Play here in the app / Spela här i appen" in the rules.
 - Searching unfolds the groups with a hit. When the search is cleared they go back to how they were.
 - Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the rules of the card games, but not among the tiles.
-- A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
+- A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack, baccarat, craps and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
 - Do not move rules into "Play here": that part is hidden without JavaScript.
 
 ## Playable games
@@ -80,7 +80,7 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
+Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, baccarat, craps, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
 
 Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): asked for by Ossian on 24 December 2026 and chosen from a mockup. Yatzy throws the dice over the sheet (`toss`, real physics, usually 1.7 seconds, at most about 2.6). Backgammon and the dice tool roll them where they are (`hop`, about 1.3 seconds). All six-sided dice are 3D, those of Conan, Wingspan, Quacks, Carcassonne and Pandemic included, and so are D4, D8, D10, D12 and D20 (`kin` works out the shapes, `die_` draws them).
 - On D4–D20 the number that counts turns dark and large when the die has landed and the others turn pale. A D4 has no side up: the number belongs to the corner at the top, and is drawn large on the side facing the viewer. Opposite sides add up to one more than the number of sides, 6 and 9 are underlined from D10 up, and a D10 goes from 1 to 10. Chosen by Claude.
@@ -97,6 +97,12 @@ Yatzy against the computer: logic is `ya...` in `t7_yatzy.js`, the screen is `t8
 Blackjack: logic is `j...` in `t7_logic.js`, the screen is `t8_blackjack.js`. Six decks, dealer stands on every 17 and checks for blackjack, double on any first two cards and after a split, split same rank only up to four hands, split aces get one card each, no insurance. Bets are in tens so 3:2 is always whole. `test_logic.js` plays a million rounds with basic strategy and checks the house edge (about 0.4 %). A table full of splits scrolls, but the dealer and the hand in turn stay in view.
 
 Roulette: logic is `rou...` in `t7_logic.js`, the screen is `t8_roulette.js`. One zero, standard payments, no la partage. A bet is a key such as `s17` or `p17-20`, listed above `rouSpots()`. All bets are open, so 1–4 players share the table: tap a name, then bet. The number is drawn and saved before the wheel turns, so leaving during the spin never gives a new one. The buttons 1, 2, 3, 4, 6 choose how many numbers a chip covers, and a tap goes to the nearest such place, because lines between numbers are too thin for a finger. With reduced motion on, the wheel does not spin. `test_logic.js` checks that every bet loses exactly 1/37, `test_roulette.py` taps all 145 places.
+
+Baccarat and craps: logic in `t7_casino.js` (`bac...`, `cra...`), both screens in `t8_casino.js` with the shared helpers `CAS`, CSS `cas-`, `bac-`, `cra-` plus roulette's name buttons and chips. 1 to 4 people at the same table: tap a name, then bet. The amount on a bet is that of the chosen player, the others show as dots.
+- **Baccarat** is punto banco: eight decks, fixed drawing rules, Banker pays 0.95:1, tie 8:1. The smallest chip is 20, so that the 5 % is a whole number. The round is drawn and saved before the cards are turned one by one.
+- **Craps:** pass, don't pass (12 gives the bet back), odds behind pass (at most 3, 4 or 5 times), numbers (place bets) and field (2 pays 2:1, 12 pays 3:1). A place bet stays until it is taken down and rests on a first throw. On 6 and 8 a chip of 10 counts as 12, so that 7:6 is whole. The dice are thrown with `D3` like in Yatzy; the result, payments and next shooter are saved before they roll. A round ends when the pass line is decided.
+- Rules checked against casino guides (Caesars, Venetian, Squawka) and Wikipedia. The tests compare with published figures: baccarat 1.06, 1.24 and 14.36 % by three million rounds, craps exactly over all 36 throws.
+- Chosen by Claude: 12 in the field pays 3:1 (some tables 2:1), place bets only when there is a point, no come bets, no odds behind don't pass, no bets on doubles, no pair bets in baccarat, the chip values. Tests: `test_casino.js`, `test_casino.py`.
 
 Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.js`, id `chinese`. 121 holes, corners 0–5 clockwise from the bottom, goal = corner + 3. 2, 3, 4 or 6 seats, each a person, computer easy or computer normal (`skip` in `PG` hides the name box for a computer seat). Asked for by Ossian: you win when no hole in the goal is empty and at least one piece there is yours. A tap takes the closest usable hole within 0.8 hole widths, and sliding shows a ring and a magnifier before release. The game saves moves, not boards, and Undo goes back to the latest move by a person. Easy sees at most two hops; normal also looks at its own next move. `@star` in `rules.txt` draws the board.
 
@@ -218,7 +224,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
 - **Chrome is not Safari.** The 3D dice were first published invisible on Ossian's iPhone, although all tests passed: in Safari a box inside a `<button>` with `width:100%` and `aspect-ratio` gets the size 0. Give such a box a size of its own (`--dw`), and run `test_webkit.py`. New screens should be looked at there too.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `KNM`, `KLV`, `kchips`, CSS `kx`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `CAS`, `SND`, `D3`, `ya`, `bac`, `cra`, `KNM`, `KLV`, `kchips`, CSS `kx`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
@@ -258,5 +264,5 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: klart
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: klart
 7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: klart
-8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): not started
-9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): not started
+8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): klart
+9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): klart

@@ -831,3 +831,87 @@ Du vinner när alla fyra färger är klara. Nästan alla givar går att lösa, m
 - Leta först upp essen och tvåorna, och vad som ligger ovanpå dem.
 - En tom kolumn är värd mer än en tom fri cell.
 - Fyll inte alla fria celler om du inte ser hur du ska tömma en igen.
+
+# Baccarat|1 eller fler spelare och en bank · valfri längd
+## I korthet
+Två händer delas ut, **Spelare** och **Bank**. Satsa på vilken som kommer närmast 9. Det här är punto banco, som spelas på de flesta kasinon. Spela med marker som inte är värda något.
+## Kortens värde
+- Ess är 1. Korten 2–9 är värda sitt tal. Tia, knekt, dam och kung är 0.
+- Räkna ihop korten och behåll bara den **sista siffran**: 7 + 8 = 15 räknas som 5. Du kan aldrig bli tjock.
+## En runda
+1. Alla satsar på Spelare, Bank eller Oavgjort. Spelare och Bank är bara namn på händerna, så vem som helst får satsa på vilken som helst.
+2. Dela två kort till varje hand, turvis, med Spelare först.
+3. Har någon av händerna **8 eller 9** är rundan slut direkt. Det kallas natural.
+4. Annars avgör tabellerna nedan vem som får ett tredje kort. Ingen väljer något.
+5. Handen närmast 9 vinner.
+## Tredje kortet för Spelare
+| Spelare har | Gör
+| 0–5 | Tar ett kort
+| 6 eller 7 | Stannar
+## Tredje kortet för Bank
+Om Spelare stannade tar Bank ett kort på 0–5 och stannar på 6 eller 7. Om Spelare tog ett kort ser du på det kortet:
+| Bank har | Tar ett kort om Spelares tredje kort var
+| 0–2 | Vad som helst
+| 3 | Allt utom en 8
+| 4 | 2–7
+| 5 | 4–7
+| 6 | 6 eller 7
+| 7 | Aldrig
+## Utbetalning
+| Insats | Betalar
+| Spelare | 1:1
+| Bank | 1:1, minus 5 % som banken behåller
+| Oavgjort | 8:1
+- Vid oavgjort får man tillbaka insatser på Spelare och Bank.
+- De 5 % finns för att Bank vinner lite oftare än Spelare.
+## Bestäm innan ni börjar
+- Hur många kortlekar? Kasinon använder 6 eller 8, och appen använder 8.
+- Vilken är minsta och högsta insats? Med insatser i steg om 20 blir 5 % alltid ett helt tal.
+- En del bord betalar 9:1 för oavgjort.
+## Bra att veta
+- Det banken behåller i snitt, med 8 kortlekar: Bank cirka 1,06 %, Spelare 1,24 %, Oavgjort 14,36 %.
+- Av 100 rundor vinner Bank ungefär 46, Spelare 45, och 9 eller 10 blir oavgjorda.
+- Tidigare rundor säger inget om nästa, även om många skriver upp dem.
+
+# Craps|1 eller fler spelare och en bank · valfri längd
+## I korthet
+En spelare, kastaren, kastar två tärningar. Alla satsar på hur det går. Spela med marker som inte är värda något.
+## En runda
+1. Satsa på **Pass** eller **Don't pass** före första kastet.
+2. **Första kastet:** 7 eller 11 vinner för Pass. 2, 3 eller 12 förlorar för Pass och kallas craps.
+3. Alla andra tal, 4, 5, 6, 8, 9 eller 10, blir **poängen**. Märk ut den.
+4. Kastaren fortsätter tills poängen eller en 7:a kommer upp. Alla andra tal ändrar inget för Pass.
+5. **Poängen först:** Pass vinner, och samma kastare börjar en ny runda.
+6. **En 7:a först:** Pass förlorar, och tärningarna går till nästa spelare.
+## Pass och Don't pass
+| Insats | Första kastet vinner | Första kastet förlorar | Därefter
+| Pass | 7, 11 | 2, 3, 12 | Poängen före en 7:a
+| Don't pass | 2, 3 | 7, 11 | En 7:a före poängen
+- Båda betalar 1:1.
+- **12** på första kastet ger Don't pass insatsen tillbaka, utan vinst.
+- När det finns en poäng måste en insats på Pass ligga kvar tills den avgörs.
+## Odds
+När det finns en poäng får du lägga en extra insats bakom Pass. Den vinner och förlorar tillsammans med Pass, och betalar exakt vad chansen är värd.
+| Poäng | Betalar | Högst
+| 4 eller 10 | 2:1 | 3 gånger insatsen på Pass
+| 5 eller 9 | 3:2 | 4 gånger
+| 6 eller 8 | 6:5 | 5 gånger
+## Satsa på ett tal
+Satsa på att ett tal kommer före en 7:a. Kallas place bets.
+| Tal | Betalar
+| 4 eller 10 | 9:5
+| 5 eller 9 | 7:5
+| 6 eller 8 | 7:6
+- En vinst betalas ut och insatsen ligger kvar. Du får ta ner den när som helst.
+- Insatsen vilar på ett första kast: då varken vinner eller förlorar den.
+- På 6 och 8 satsar du i steg om 12 i stället för 10, så att utbetalningen blir ett helt tal.
+## Fält
+- Gäller bara nästa kast. Vinner på 2, 3, 4, 9, 10, 11 och 12. Förlorar på 5, 6, 7 och 8.
+- Betalar 1:1, men 2 ger 2:1 och 12 ger 3:1. En del bord betalar 2:1 för båda.
+## Bestäm innan ni börjar
+- Vilken är minsta och högsta insats, och hur stora får oddsen vara?
+- Ett riktigt bord har fler insatser, till exempel **Come** (som Pass, men läggs efter första kastet) och insatser på dubbletter. De finns inte i appen.
+## Bra att veta
+- Det banken behåller i snitt: Pass 1,41 %, Don't pass 1,36 %, odds 0, Fält 2,78 %, 6 och 8 1,52 %, 5 och 9 4 %, 4 och 10 6,67 %.
+- 7 är den vanligaste summan: 6 av de 36 sätt som tärningarna kan landa på.
+- Tärningarna minns inget. En 7:a är aldrig på väg.

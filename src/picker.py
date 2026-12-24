@@ -19,6 +19,8 @@ NOTE={'Brass: Birmingham':('s','Turordningen lottas inför första rundan. Tryck
 'Gin rummy':('d','Lotta vem som ger. Den andra börjar.','Draw who deals. The other player starts.'),
 'Uno':('d','Enligt reglerna drar alla ett kort och högsta siffran ger. Spelaren till vänster börjar.','By the rules, everyone draws a card and the highest number deals. The player on the left starts.')}
 NOTE['Blackjack']=('d','Lotta vem som är bank. Spelaren till vänster om banken börjar.','Draw who is the dealer. The player left of the dealer starts.')
+NOTE['Baccarat']=('b','Lotta vem som är bank och delar ut korten.','Draw who is the bank and deals the cards.')
+NOTE['Craps']=('s','Lotta vem som kastar först.','Draw who throws first.')
 NOTE['Roulette']=('b','Lotta vem som är bank och snurrar hjulet.','Draw who is the bank and spins the wheel.')
 for g in ('Vändtia','Bismarck','Skitgubbe','Vändåtta','Whist'): NOTE[g]=('d',*DEAL)
 NOTE['Fyrmanswhist']=('d',*D1)
@@ -106,6 +108,12 @@ har varmast händer|has the warmest hands''',
 'Mahjong for two':'''sitter längst österut|is sitting furthest east
 senast drack te|most recently drank tea
 senast åt med pinnar|most recently ate with chopsticks''',
+'Baccarat':'''senast hade tur|most recently got lucky
+har snyggast skor|has the nicest shoes
+kan räkna snabbast till 9|can count to 9 the fastest''',
+'Craps':'''senast slog en sexa|most recently rolled a six
+har varmast händer|has the warmest hands
+har längst armar|has the longest arms''',
 'Roulette':'''senast hade tur|most recently got lucky
 kan snurra längst utan att bli yr|can spin around longest without getting dizzy
 har högst husnummer|has the highest house number''',
@@ -192,7 +200,7 @@ CSS='''.w>summary small{display:block;line-height:1.25;font-weight:400;font-size
 .fwg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}.fwg.n{grid-template-columns:repeat(7,1fr);gap:6px}#pk .fwg button,#pk .nm button{min-height:46px;min-width:44px;padding:4px;border:1px solid var(--mut);border-radius:4px;background:none;overflow-wrap:anywhere;line-height:1.2}#pk .fwg.n button{min-width:0}#pk .fwg [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 #pk .fwr{display:grid;grid-template-columns:22px 1fr auto auto;gap:10px;align-items:center;width:100%;min-height:50px;padding:6px 4px;border:0;border-bottom:1px solid var(--ln);background:none;text-align:left;line-height:1.25}.fwr span{min-width:0;overflow-wrap:anywhere}.fwr small{display:block;color:var(--mut);font-size:14px}#pk .fwr em{margin:0;min-width:58px;text-align:right}#pk .fwr[aria-current=true]{background:var(--th)}
 '''
-JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t3_fyrman.js','t3_bismarck.js','t3_bridge.js','t3_canasta.js','t4_round.js','t6_sound.js','t6_dice3d.js','t6_dice.js','t7_logic.js','t7_yatzy.js','t7_bgnet.js','t7_holdem.js','t7_bismarck.js','t7_bridge.js','t7_cards.js','t7_vandatta.js','t7_uno.js','t7_vandtia.js','t7_sjon.js','t7_tricks.js','t7_whist.js','t7_hearts.js','t7_plump.js','t7_fyrman.js','t7_bismarck2.js','t7_chicago.js','t7_kasino.js','t7_gin.js','t7_skitgubbe.js','t7_canasta.js','t7_bridge2.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t8_chinese.js','t8_kalaha.js','t8_blackjack.js','t8_roulette.js','t8_holdem.js','t8_table.js','t8_vandatta.js','t8_uno.js','t8_vandtia.js','t8_sjon.js','t8_whist.js','t8_hearts.js','t8_plump.js','t8_fyrman4.js','t8_bismarck2.js','t8_chicago.js','t8_kasino.js','t8_gin.js','t8_skitgubbe.js','t8_canasta.js','t8_bridge2.js','t8_lookup.js','t5_play.js'))
+JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t3_fyrman.js','t3_bismarck.js','t3_bridge.js','t3_canasta.js','t4_round.js','t6_sound.js','t6_dice3d.js','t6_dice.js','t7_logic.js','t7_yatzy.js','t7_bgnet.js','t7_casino.js','t7_holdem.js','t7_bismarck.js','t7_bridge.js','t7_cards.js','t7_vandatta.js','t7_uno.js','t7_vandtia.js','t7_sjon.js','t7_tricks.js','t7_whist.js','t7_hearts.js','t7_plump.js','t7_fyrman.js','t7_bismarck2.js','t7_chicago.js','t7_kasino.js','t7_gin.js','t7_skitgubbe.js','t7_canasta.js','t7_bridge2.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t8_chinese.js','t8_kalaha.js','t8_blackjack.js','t8_roulette.js','t8_casino.js','t8_holdem.js','t8_table.js','t8_vandatta.js','t8_uno.js','t8_vandtia.js','t8_sjon.js','t8_whist.js','t8_hearts.js','t8_plump.js','t8_fyrman4.js','t8_bismarck2.js','t8_chicago.js','t8_kasino.js','t8_gin.js','t8_skitgubbe.js','t8_canasta.js','t8_bridge2.js','t8_lookup.js','t5_play.js'))
 CSS+='''.biss{display:flex;gap:6px;margin:0 0 12px}.biss div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border:1px solid var(--ln);border-radius:4px}.biss .on{border-color:var(--ink);background:var(--th)}.biss span:not(.dot){max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}.biss b{font:700 28px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif}
 .bish{scroll-margin:170px 0 0}.bisk{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}#pk .bisk button{min-height:56px;padding:6px 8px;border:1px solid var(--mut);border-radius:4px;background:none;text-align:left;line-height:1.25}#pk .bisk button:last-child:nth-child(odd){grid-column:span 2}.bisk b,.bisk small{display:block}.bisk small{font-size:13px}#pk .bisk [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .bisl .fl{display:flex;align-items:center;gap:10px}.bisl .fl .dot{margin:0}.bisl .fl span:not(.dot){min-width:0;overflow-wrap:anywhere}.bisl .bisa{font-style:italic;color:var(--mut)}#pk .bistb button{min-height:44px;padding:0;border:0;background:none;text-align:left;white-space:normal}.bistb td{vertical-align:middle}.bistb small{display:block;color:var(--mut)}.bistb .on{background:var(--th)}.bisq{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:15px}#bisr{margin-bottom:4px}
@@ -249,7 +257,9 @@ PLAY=[
     ('whist', '#3d5a80', 'Whist', 'Whist', 'in pairs, vs computers', 'i par, med datorn', 'stick tricks cards kort kortspel'),
 ]),
 ('Casino games','Casinospel',[
+    ('baccarat', '#5f2a6d', 'Baccarat', 'Baccarat', '1–4 at the same table', '1–4 vid samma bord', 'punto banco cards kort kortspel chips marker casino kasino'),
     ('blackjack', '#1e5945', 'Blackjack', 'Blackjack', '1–4 against the dealer', '1–4 mot banken', '21 tjugoett cards kort kortspel chips marker casino kasino'),
+    ('craps', '#1f4f7a', 'Craps', 'Craps', '1–4 at the same table', '1–4 vid samma bord', 'dice tärningar pass point poäng chips marker casino kasino'),
     ('roulette', '#8a2331', 'Roulette', 'Roulette', '1–4 at the same table', '1–4 vid samma bord', 'wheel hjul snurra kula ball chips marker casino kasino'),
     ('holdem', '#1b4332', "Texas hold'em", "Texas hold'em", '1 against 1–5 computer players', '1 mot 1–5 datorspelare', 'poker holdem cards kort kortspel chips marker casino kasino'),
 ]),

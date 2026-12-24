@@ -104,7 +104,7 @@ def wbox(t,c=''):
 def pcat():
     return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{sum(len(q[2]) for q in picker.PLAY)}</span></summary>'+''.join(f'<div class="pgg"><h3>{q[1] if SV else q[0]}</h3><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in q[2])+'</div></div>' for q in picker.PLAY)+'</details>'
 def pbt(t):
-    i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Chinese checkers':'chinese','Kalaha':'kalaha','Reversi':'reversi','Chess':'chess','Yatzy':'yatzy','FreeCell':'freecell'}.get(t)
+    i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Baccarat':'baccarat','Craps':'craps','Chinese checkers':'chinese','Kalaha':'kalaha','Reversi':'reversi','Chess':'chess','Yatzy':'yatzy','FreeCell':'freecell'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
 # card lookup, filled by t8_lookup.js
 def kbox(t): return f'<div class="kx" data-kx="{html.escape(t)}"></div>' if t in CARDS else ''
