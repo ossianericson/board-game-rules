@@ -24,3 +24,4 @@ pick:function(a,R){return a[R(a.length)]},
 /* the move with the highest value. Ties are drawn */
 best:function(M,f,R){var b=-1e9,o=[];M.forEach(function(m){var v=f(m);if(v>b+1e-9){b=v;o=[m]}else if(v>b-1e-9)o.push(m)});return o[o.length>1?R(o.length):0]},
 flat:function(a){return [].concat.apply([],a)}};
+KO.D52=KO.fill(52,function(i){return i});

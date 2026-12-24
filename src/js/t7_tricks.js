@@ -16,7 +16,6 @@ v.h[v.me].concat(v.tr||[],v.pd||[],seen||[]).forEach(function(c){used[c]=1});for
 for(t=0;t<12;t++){var N=need.slice(),G=KO.fill(m,function(){return[]}),x=KO.mix(U.slice(),R),bad=0;/* hardest cards first */if(t<11)x.sort(function(a,b){return fr(a)-fr(b)});for(i=0;i<x.length;i++){c=x[i];var tot=0;for(j=0;j<m;j++)if(N[j]&&(t>10||!(vd[j]>>(c/13|0)&1)))tot+=N[j];if(!tot){bad++;continue}a=R(tot);for(j=0;j<m;j++)if(N[j]&&(t>10||!(vd[j]>>(c/13|0)&1))){a-=N[j];if(a<0)break}G[j].push(c);N[j]--}if(!N.some(function(q){return q>0})){best=G;break}}
 function fr(c){var k=0,j;for(j=0;j<m;j++)if(need[j]&&!(vd[j]>>(c/13|0)&1))k+=need[j];return k}
 return H.map(function(h,i){return h.concat(best?best[i]:[])})};
-KO.D52=KO.fill(52,function(i){return i});
 /* A quick, sensible card. h = own hand, L = allowed cards, tr, tp, last = nobody plays after, w = 1 wants tricks, -1 avoids them, 2 wants the last one, own = my side is winning the trick, pv = penalty of a card or null, top(c) = nobody can beat it, r = random number 0-99 */
 KO.quick=function(L,tr,tp,last,w,own,pv,top,r){var i,c,z,v,b=-1,bv=-1e9,W,ws,hw,win,cnt;if(L.length<2)return L[0];
 if(!tr.length&&w!==2){cnt=[0,0,0,0];for(i=0;i<L.length;i++)cnt[L[i]/13|0]++;for(i=0;i<L.length;i++){c=L[i];z=c/13|0;v=KO.hi(c);if(w>0){v=top(c)?60+(z===tp?-8:0)+(r<15?-60:0):cnt[z]*4-v+(z===tp?-6:0)}else v=-3*v-cnt[z]*2-(pv?pv(c)*2:0)-(z===tp?6:0);if(v>bv){bv=v;b=c}}return b}

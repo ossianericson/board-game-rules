@@ -108,7 +108,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 8. Fyrmanswhist (`fyrman`): klart
 9. Bismarck (`bismarck`): klart
 10. Chicago (`chicago`): klart
-11. Kasino
+11. Kasino (`kasino`): klart
 12. Gin rummy
 13. Skitgubbe
 14. Canasta
@@ -128,6 +128,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Fyrmanswhist:** standard rules as in the score sheet, with the same functions `fwpts` and `fwlead`. To 13 points or four deals; the other three variants are only in the score sheet. Files `t7_fyrman.js`, `t8_fyrman4.js` and `test_fyrman4.*`, because `t3_fyrman.js` and `test_fyrman.py` belong to the score sheet. The computer shows red a little more often than most people would: nolo comes in about one deal of ten.
 - **Bismarck:** standard rules as in the score sheet, counted with the same functions (`bis...`). 12 deals, or 9 without spades. Files `t7_bismarck2.js`, `t8_bismarck2.js`, `test_bismarck2.*`. While forehand chooses, not even their own hand is in the view. The four open cards are remembered by Normal. `AV` is the average of each game in simulation, measured by Claude, so that a game is chosen when the open cards suit it better than usual.
 - **Chicago:** checked against pagat.com. Hands are valued with `nlhval` from hold'em. Chosen by Claude: the app says for each player whether they have something as good as the best so far, and always truthfully; whoever says Chicago does not get the lead, since neither source says so; the stock is filled up with thrown cards when it runs out. The three questions under "Agree before you start" are not choices here: four of a kind gives 7, the swap stop is at 46, and no Chicago is needed to win.
+- **Kasino:** Swedish rules without building, checked against pagat.com. One deal, 16 or 21. That the 2 of spades is 15 and the 10 of diamonds 16 in hand is a choice, off by default. Chosen by Claude: a tie at the end is shared (pagat lets most spades decide), and the button "Visa vad jag kan ta" marks the most valuable capture. Normal remembers all captured cards. Building and Krypkasino are not built.
 
 ## Score sheets with their own screen
 
