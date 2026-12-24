@@ -23,6 +23,7 @@
 @set vn|Venus Next
 @set co|Colonies
 @set tu|Turmoil
+@set p2|Prelude 2
 @note any|The decrease must be made, in full and on one player. If no opponent has enough you must lower your own, otherwise the card cannot be played.
 @note rm|Removing is optional, so you never have to hurt yourself.
 @note en|You must have the energy production to give up.
@@ -49,6 +50,9 @@
 @note tpar|If you lead the party, your leader counts as one of the 2 delegates.
 @note tdel|Delegates placed by a card come from your reserve, not from the lobby, and you need enough of them there.
 @note tinf|It counts for every global event, on top of the influence the parties give you.
+@note tstd|A standard resource is M€, steel, titanium, a plant, energy or heat.
+@note tfail|If you cannot do all of it, the prelude is discarded and you gain 15 M€ instead.
+@note tven|Each step on the Venus track gives 1 TR, and you get the bonuses you pass.
 @note venr|With Venus Next this goes for Venus requirements too.
 001|Colonizer Training Camp|g|8|jovian building|base|Oxygen at most 5%|2|No effect when played, only points.|{early}
 002|Asteroid Mining Consortium|g|13|jovian|ce|Titanium production of your own|1|Lower any player's titanium production by 1 and raise your own by 1.|{any}
@@ -447,3 +451,57 @@ T16|Vote Of No Confidence|r|5||tu|You lead at least 1 party, and the chairman is
 -|Septem Tribus|c|36|wild|tu|||Action: gain 2 M€ for each party where you have at least 1 delegate.|{wild}
 -|TerraLabs Research|c|14|science earth|tu|||−1 TR. // Effect: a card costs you 1 M€ to buy instead of 3.|Applies to the starting hand, the research phase and actions that let you buy a card.
 -|Utopia Invest|c|40|building|tu|||+1 steel production, +1 titanium production. // Action: lower one of your productions by 1 and gain 4 of that resource.|M€ works too, and that production may go down to −5.
+P43|Applied Science|p||wild|p2|||Add 6 science resources here. // Action: remove 1 science resource from here. Then gain 1 standard resource, or add 1 resource to a card that already has at least 1.|{tstd} {wild}
+P44|Atmospheric Enhancers|p||venus|p2|||Choose one: raise the temperature 2 steps, raise oxygen 2 steps or raise Venus 2 steps. Turn over cards from the deck until 2 with a floater symbol have come up. Keep those and discard the rest.|You cannot split the steps. {free}
+P45|Board of Directors|p||earth|p2|||Add 4 director resources here. // Action: draw a prelude card. Discard it, or remove 1 director from here and pay 12 M€ to play it.|Discarding costs nothing: the director stays here.
+P46|Colony Trade Hub|p||space|p2|||+1 energy production. Gain 2 titanium. // Effect: when any colony is placed, gain 2 M€.|Other players' colonies count.
+P47|Corridors of Power|p||earth|p2|||+1 TR. Gain 4 M€. // Effect: each time you become the leader of a party, draw 1 card.|Losing the lead and taking it back gives a card again. {free}
+P48|Early Colonization|p||space|p2|||Move the marker up 2 steps on every colony tile. Place a colony. Gain 3 energy.|Tiles that are not open yet stay as they are.
+P49|Floating Trade Hub|p||space|p2|||Action: add 2 floaters to any card, or remove any number of floaters from here and gain that many of one standard resource.|The floaters may go on this card. {oneof} {tstd}
+P50|Focused Organization|p|||p2|||Draw 1 card. Gain 1 standard resource. // Action: discard 1 card from hand and pay 1 standard resource, then draw 1 card and gain 1 standard resource.|You may gain another kind than you paid. {tstd} {free} The sources differ on whether it has a space tag, so go by the card you hold.
+P51|High Circles|p||earth|p2|||+1 TR. Turn over cards from the deck until 1 with a party requirement has come up. Keep it and discard the rest. Place 2 delegates in one party. // Effect: you have +1 influence.|{tdel} {tinf} {free}
+P52|Industrial Complex|p||building|p2|||Pay 18 M€. Raise every production of yours that is below 1 to 1.|A negative M€ production goes all the way up to 1 too. {tfail}
+P53|Main Belt Asteroids|p||space|p2||1 per 2 asteroids here|Pay 5 M€. // Action: add 1 asteroid to any card. // Effect: when an asteroid is added here, gain 1 titanium.|Asteroids on other cards give no titanium. {tfail}
+P54|Nobel Prize|p||wild|p2||2|Gain 5 M€. Turn over cards from the deck until 2 with a requirement have come up. Keep those and discard the rest.|{wild} {free}
+P55|Old Mining Colony|p||space|p2|||+1 titanium production. Place a colony. Discard 1 card from hand.|{tfail}
+P56|Planetary Alliance|p||earth jovian venus|p2|||+2 TR. Turn over cards from the deck until 1 with a Jovian tag has come up, then do the same for 1 with a Venus tag. Keep those and discard the rest.|{free}
+P57|Preservation Program|p|||p2|||+5 TR. // Effect: you do not get the first TR step you gain in the action phase of each generation.|You keep all 5 TR from the card itself. What gave the lost TR still happens, so the temperature, for example, goes up all the same.
+P58|Project Eden|p||city plant|p2|||Place an ocean, a city and a greenery. Raise oxygen 1 step. Discard 3 cards from hand.|You choose the order. {tfail}
+P59|Recession|p|||p2|||Each opponent loses 5 M€ and lowers their M€ production by 1. Gain 10 M€.|An opponent with less money than that loses what they have.
+P60|Rise To Power|p|||p2|||+3 M€ production. Place 3 delegates, in the same party or in different ones.|{tdel}
+P61|Soil Bacteria|p||microbe|p2|||Gain 3 plants. Turn over cards from the deck until 2 with a microbe tag have come up. Keep those and discard the rest. // Effect: when you play a plant or microbe tag, this one included, gain 1 plant.|Once per tag. {free}
+P62|Space Lanes|p||space|p2|||Gain 3 titanium. // Effect: every card you play costs 2 M€ less for each Earth, Jovian and Venus tag on it.|{disc}
+P63|Suitable Infrastructure|p||building|p2|||Gain 5 steel. // Effect: when you raise any of your productions as part of an action, gain 2 M€.|Only once per action, however many productions or steps you raise. Playing a card is an action too.
+P64|Terraforming Deal|p||earth|p2|||Effect: gain 2 M€ for every step your TR goes up.|It works however you get the TR, as chairman too.
+P65|Venus Contract|p||venus|p2|||+1 TR. Turn over cards from the deck until 1 with a Venus tag has come up. Keep it and discard the rest. // Effect: gain 3 M€ for every step you raise Venus.|Only steps you raise yourself count. {free}
+P66|Venus L1 Shade|p||space|p2|||Raise Venus 3 steps.|{tven}
+P67|World Government Advisor|p||earth|p2|||+2 TR. Draw 1 card. // Action: raise the temperature, oxygen, the oceans or Venus 1 step, but without getting TR or other bonuses.|{free}
+P68|Ceres Tech Market|b|12|science space|p2||1|Gain 2 M€ for each colony you have. // Action: discard any number of cards from hand and gain 2 M€ for each.|
+P69|Cloud Tourism|b|11|jovian venus|p2||1 per 3 floaters here|+1 M€ production for each pair of 1 Earth and 1 Venus tag you have, this one included. // Action: add 1 floater here.|The card's own Venus tag can be half of a pair. Tags on played events do not count.
+P70|Colonial Envoys|r|4||p2|Unity rules, or you have 2 delegates there||Place 1 delegate for each colony you have, in the same party or in different ones.|{tpar} {tdel}
+P71|Colonial Representation|b|10||p2|||Gain 3 M€ for each colony you have. // Effect: you have +1 influence.|{tinf}
+P72|Envoys From Venus|r|1|venus|p2|At least 3 Venus tags||Place 2 delegates in one party.|{own} {tdel}
+P73|Floating Refinery|b|7|venus|p2|||Add 1 floater here for each Venus tag you have, this one included. // Action: add 1 floater here, or remove 2 floaters from any one of your cards and gain 1 titanium and 2 M€.|{oneof}
+P74|Frontier Town|g|11|city building|p2|Mars First rules, or you have 2 delegates there||−1 energy production. Place a city. Take the bonus printed on the space 2 extra times.|That makes 3 times in all, but the money for oceans next to it comes only once. {tpar} {en}
+P75|GHG Shipment|r|3|space|p2|Kelvinists rule, or you have 2 delegates there||+1 heat production. Gain 1 heat for each floater you have.|Floaters on all your cards count, and you keep them. {tpar}
+P76|Ishtar Expedition|r|6|venus|p2|Venus at least 10%||Gain 3 titanium. Turn over cards from the deck until 2 with a Venus tag have come up. Keep those and discard the rest.|{free}
+P77|Jovian Envoys|r|2||p2|At least 2 Jovian tags||Place 2 delegates in one party.|{tdel}
+P78|L1 Trade Terminal|b|25|space|p2||2|Add 1 resource to each of 3 different cards that already have resources. // Effect: when you trade, you may first move the marker on that colony tile up 2 steps.|Each card gets one more of the kind it collects. It adds up with Trade Envoys and Trading Colony. With fewer than 3 such cards, the rest is lost.
+P79|Microgravity Nutrition|g|11|microbe plant|p2||1|+1 M€ production for each colony you have.|
+P80|Red Appeasement|r|0||p2|Reds rule, or you have 2 delegates there, and no other player has passed||+2 M€ production. You have now passed and get no more turns this generation.|Do everything else first. {tpar} The sources differ on the cost, 0 or 1 M€, so go by the card you hold.
+P81|Soil Studies|r|13|microbe plant|p2|Temperature at most −4 °C||Gain 1 plant for each Venus tag, each plant tag and each colony you have, this card's plant tag included.|Tags on events played earlier do not count. {early}
+P82|Special Permit|r|5|plant|p2|Greens rule, or you have 2 delegates there||Steal 4 plants from one player.|You receive what the other player loses. Someone else must have at least 4 plants, otherwise the card cannot be played. {tpar}
+P83|Sponsoring Nation|g|21|earth|p2|At least 4 Earth tags||+3 TR. Place 2 delegates in one party.|{own} {tdel}
+P84|Stratospheric Expedition|r|12|venus space|p2||1|Add 2 floaters to any card. Turn over cards from the deck until 2 with a Venus tag have come up. Keep those and discard the rest.|{nocard} {evp} {free}
+P85|Summit Logistics|g|10|building space|p2|Scientists rule, or you have 2 delegates there||Gain 1 M€ for each Earth tag, each Jovian tag, each Venus tag and each colony you have. Draw 2 cards.|{tpar} {free}
+P86|Unexpected Application|r|4|venus|p2|||Discard 1 card from hand. Raise Venus 1 step.|You must have another card to discard. {tven}
+P87|Venus Allies|g|30|venus space|p2||2|Raise Venus 2 steps. Gain 4 M€ for each colony you have.|{tven}
+P88|Venus Orbital Survey|b|18|venus space|p2|||Action: turn over the top 2 cards of the deck. Take those with a Venus tag for free. Buy or discard each of the others.|Buying costs the usual 3 M€.
+P89|Venus Shuttles|b|9|venus|p2|||Add 2 floaters to a Venus card. // Action: pay 12 M€, but 1 M€ less for each Venus tag you have, and raise Venus 1 step.|The card's own tag counts, so you pay at most 11 M€. This card cannot hold floaters itself. {nocard}
+P90|Venus Trade Hub|b|12|venus space|p2|At least 2 Venus tags|1|Effect: when you trade, gain 3 M€.|{own}
+P91|WG Project|g|9|earth|p2|You are chairman||Draw 3 prelude cards. Play 1 and discard the other 2.|The prelude is played at once, in the middle of the game.
+-|EcoTec|c|42|microbe plant|p2|||+1 plant production. // Effect: when you play a plant, microbe or animal tag, these included, gain 1 plant or add 1 microbe to any card.|Once per tag. Its own two tags give 2 plants straight away.
+-|Nirgal Enterprises|c|30|power plant building|p2|||+1 energy production, +1 plant production, +1 steel production. // Effect: milestones and awards cost you 0 M€.|You still use an action, and only three of each can be taken in a game.
+-|Palladin Shipping|c|36|space|p2|||Gain 5 titanium. // Effect: when you play a space event, gain 1 titanium. // Action: pay 2 titanium and raise the temperature 1 step.|The titanium comes after you have paid for the event.
+-|Sagitta Frontier Services|c|31||p2|||+1 energy production, +2 M€ production. Turn over cards from the deck until 1 without tags has come up. Keep it and discard the rest. // Effect: when you play a card without tags, this one included, gain 4 M€. When you play a card with exactly 1 tag, gain 1 M€.|The event symbol counts as a tag, so an event with no other tag gives 1 M€ and is not the card you are looking for. {free}
+-|Spire|c|50|city earth|p2|||Your first action in the game: draw 4 cards, then discard 3 from hand. // Effect: when you play a card with at least 2 tags, this one included, add 1 science resource here. When you pay for a standard project, each science resource here can cover 2 M€ of the cost.|{first} The event symbol counts as a tag.

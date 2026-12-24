@@ -177,3 +177,60 @@ T16|Vote Of No Confidence|r|5||tu|partyleader:1|
 -|Septem Tribus|c|36|wild|tu||
 -|TerraLabs Research|c|14|science earth|tu||
 -|Utopia Invest|c|40|building|tu||
+P43|Applied Science|p||wild|p2||
+P44|Atmospheric Enhancers|p||venus|p2||
+P45|Board of Directors|p||earth|p2||
+P46|Colony Trade Hub|p||space|p2||
+P47|Corridors of Power|p||earth|p2||
+P48|Early Colonization|p||space|p2||
+P49|Floating Trade Hub|p||space|p2||
+# P50: NOT PROVEN: NamuWiki (and the 2023 preview) has a space tag, the source has none. Look at the printed card
+P50|Focused Organization|p|||p2||
+P51|High Circles|p||earth|p2||
+P52|Industrial Complex|p||building|p2||
+P53|Main Belt Asteroids|p||space|p2||{resourceshere:{},per:2}
+P54|Nobel Prize|p||wild|p2||2
+P55|Old Mining Colony|p||space|p2||
+P56|Planetary Alliance|p||earth jovian venus|p2||
+P57|Preservation Program|p|||p2||
+P58|Project Eden|p||city plant|p2||
+P59|Recession|p|||p2||
+P60|Rise To Power|p|||p2||
+P61|Soil Bacteria|p||microbe|p2||
+P62|Space Lanes|p||space|p2||
+P63|Suitable Infrastructure|p||building|p2||
+P64|Terraforming Deal|p||earth|p2||
+P65|Venus Contract|p||venus|p2||
+P66|Venus L1 Shade|p||space|p2||
+P67|World Government Advisor|p||earth|p2||
+P68|Ceres Tech Market|b|12|science space|p2||1
+# P69: the source writes resourcesHere:1, same meaning as resourcesHere:{}
+P69|Cloud Tourism|b|11|jovian venus|p2||{resourceshere:{},per:3}
+P70|Colonial Envoys|r|4||p2|party:unity|
+P71|Colonial Representation|b|10||p2||
+P72|Envoys From Venus|r|1|venus|p2|tag:venus,count:3|
+P73|Floating Refinery|b|7|venus|p2||
+P74|Frontier Town|g|11|city building|p2|party:mars|
+P75|GHG Shipment|r|3|space|p2|party:kelvinists|
+P76|Ishtar Expedition|r|6|venus|p2|venus:10|
+P77|Jovian Envoys|r|2||p2|tag:jovian,count:2|
+P78|L1 Trade Terminal|b|25|space|p2||2
+P79|Microgravity Nutrition|g|11|microbe plant|p2||1
+# P80: NOT PROVEN: NamuWiki (and the 2023 preview) has cost 1, the source has 0. Look at the printed card
+P80|Red Appeasement|r|0||p2|party:reds|
+P81|Soil Studies|r|13|microbe plant|p2|temperature:-4,max|
+P82|Special Permit|r|5|plant|p2|party:greens|
+P83|Sponsoring Nation|g|21|earth|p2|tag:earth,count:4|
+P84|Stratospheric Expedition|r|12|venus space|p2||1
+P85|Summit Logistics|g|10|building space|p2|party:scientists|
+P86|Unexpected Application|r|4|venus|p2||
+P87|Venus Allies|g|30|venus space|p2||2
+P88|Venus Orbital Survey|b|18|venus space|p2||
+P89|Venus Shuttles|b|9|venus|p2||
+P90|Venus Trade Hub|b|12|venus space|p2|tag:venus,count:2|1
+P91|WG Project|g|9|earth|p2|chairman:true|
+-|EcoTec|c|42|microbe plant|p2||
+-|Nirgal Enterprises|c|30|power plant building|p2||
+-|Palladin Shipping|c|36|space|p2||
+-|Sagitta Frontier Services|c|31||p2||
+-|Spire|c|50|city earth|p2||

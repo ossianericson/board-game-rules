@@ -23,6 +23,7 @@
 @set vn|Venus Next
 @set co|Colonies
 @set tu|Turmoil
+@set p2|Prelude 2
 @note any|Minskningen måste göras, helt och på en spelare. Har ingen motståndare tillräckligt måste du sänka din egen, annars går kortet inte att spela.
 @note rm|Du får låta bli att ta bort, så du behöver aldrig drabba dig själv.
 @note en|Du måste ha energiproduktionen som försvinner.
@@ -49,6 +50,9 @@
 @note tpar|Leder du partiet räknas din partiledare som en av de 2 delegaterna.
 @note tdel|Delegater som ett kort placerar kommer från din reserv, inte från lobbyn, och du måste ha tillräckligt många där.
 @note tinf|Det gäller vid varje global händelse, utöver inflytandet du får av partierna.
+@note tstd|En standardresurs är M€, stål, titan, växter, energi eller värme.
+@note tfail|Kan du inte göra allt slängs preludiet och du får 15 M€ i stället.
+@note tven|Varje steg på Venusspåret ger 1 TR, och du får bonusarna du passerar.
 @note venr|Med Venus Next gäller det även krav på Venus.
 001|Colonizer Training Camp|Syre högst 5 %|2|Ingen effekt när det spelas, bara poäng.|{early}
 002|Asteroid Mining Consortium|Egen titanproduktion|1|Sänk valfri spelares titanproduktion med 1 och höj din egen med 1.|{any}
@@ -447,3 +451,57 @@ T16|Vote Of No Confidence|Du leder minst 1 parti, och ordföranden är neutral||
 -|Septem Tribus|||Handling: få 2 M€ för varje parti där du har minst 1 delegat.|{wild}
 -|TerraLabs Research|||−1 TR. // Effekt: ett kort kostar dig 1 M€ att köpa i stället för 3.|Gäller starthanden, forskningsfasen och handlingar där du får köpa ett kort.
 -|Utopia Invest|||+1 stålproduktion, +1 titanproduktion. // Handling: sänk en av dina produktioner med 1 och få 4 av den resursen.|M€ går också, och den produktionen får gå ner till −5.
+P43|Applied Science|||Lägg 6 vetenskapsresurser här. // Handling: ta bort 1 vetenskapsresurs härifrån. Få sedan 1 standardresurs, eller lägg 1 resurs på ett kort som redan har minst 1.|{tstd} {wild}
+P44|Atmospheric Enhancers|||Välj ett: höj temperaturen 2 steg, höj syret 2 steg eller höj Venus 2 steg. Vänd upp kort från leken tills 2 med en svävarsymbol har kommit. Behåll dem och släng resten.|Du kan inte dela på stegen. {free}
+P45|Board of Directors|||Lägg 4 direktörsresurser här. // Handling: dra ett preludium. Släng det, eller ta bort 1 direktör härifrån och betala 12 M€ för att spela det.|Att slänga kostar inget: direktören ligger kvar.
+P46|Colony Trade Hub|||+1 energiproduktion. Få 2 titan. // Effekt: när en koloni läggs får du 2 M€.|Andras kolonier räknas.
+P47|Corridors of Power|||+1 TR. Få 4 M€. // Effekt: varje gång du blir ledare för ett parti drar du 1 kort.|Förlorar du ledningen och tar tillbaka den får du ett kort igen. {free}
+P48|Early Colonization|||Flytta markören upp 2 steg på alla kolonibrickor. Lägg en koloni. Få 3 energi.|Brickor som inte har öppnat än rörs inte.
+P49|Floating Trade Hub|||Handling: lägg 2 svävare på valfritt kort, eller ta bort valfritt antal svävare härifrån och få lika många av en standardresurs.|Svävarna får läggas på det här kortet. {oneof} {tstd}
+P50|Focused Organization|||Dra 1 kort. Få 1 standardresurs. // Handling: släng 1 kort från handen och betala 1 standardresurs, dra sedan 1 kort och få 1 standardresurs.|Du får ta en annan sort än du betalade. {tstd} {free} Källorna skiljer sig om det har ett rymdmärke, så följ kortet du håller i.
+P51|High Circles|||+1 TR. Vänd upp kort från leken tills 1 med partikrav har kommit. Behåll det och släng resten. Placera 2 delegater i ett parti. // Effekt: du har +1 inflytande.|{tdel} {tinf} {free}
+P52|Industrial Complex|||Betala 18 M€. Höj alla dina produktioner som är under 1 till 1.|Även en negativ M€-produktion höjs ända till 1. {tfail}
+P53|Main Belt Asteroids||1 per 2 asteroider här|Betala 5 M€. // Handling: lägg 1 asteroid på valfritt kort. // Effekt: när en asteroid läggs här får du 1 titan.|Asteroider på andra kort ger inget titan. {tfail}
+P54|Nobel Prize||2|Få 5 M€. Vänd upp kort från leken tills 2 med krav har kommit. Behåll dem och släng resten.|{wild} {free}
+P55|Old Mining Colony|||+1 titanproduktion. Lägg en koloni. Släng 1 kort från handen.|{tfail}
+P56|Planetary Alliance|||+2 TR. Vänd upp kort från leken tills 1 med Jupitermärke har kommit, gör sedan samma sak för 1 med Venusmärke. Behåll dem och släng resten.|{free}
+P57|Preservation Program|||+5 TR. // Effekt: du får inte det första TR-steget du tjänar i handlingsfasen varje generation.|Du behåller alla 5 TR från själva kortet. Det som skulle ha gett TR-steget händer ändå: temperaturen, till exempel, höjs i alla fall.
+P58|Project Eden|||Lägg ett hav, en stad och en grönyta. Höj syret 1 steg. Släng 3 kort från handen.|Du väljer ordningen. {tfail}
+P59|Recession|||Varje motståndare förlorar 5 M€ och sänker sin M€-produktion med 1. Få 10 M€.|En motståndare med mindre pengar än så förlorar det som finns.
+P60|Rise To Power|||+3 M€-produktion. Placera 3 delegater, i samma parti eller i olika.|{tdel}
+P61|Soil Bacteria|||Få 3 växter. Vänd upp kort från leken tills 2 med mikrobmärke har kommit. Behåll dem och släng resten. // Effekt: när du spelar ett växt- eller mikrobmärke, det här inräknat, får du 1 växt.|En gång per märke. {free}
+P62|Space Lanes|||Få 3 titan. // Effekt: varje kort du spelar kostar 2 M€ mindre för varje jord-, Jupiter- och Venusmärke på det.|{disc}
+P63|Suitable Infrastructure|||Få 5 stål. // Effekt: när du höjer någon av dina produktioner i en handling får du 2 M€.|Bara en gång per handling, hur många produktioner eller steg du än höjer. Att spela ett kort är också en handling.
+P64|Terraforming Deal|||Effekt: få 2 M€ för varje steg din TR ökar.|Det gäller hur du än får din TR, även som ordförande.
+P65|Venus Contract|||+1 TR. Vänd upp kort från leken tills 1 med Venusmärke har kommit. Behåll det och släng resten. // Effekt: få 3 M€ för varje steg du höjer Venus.|Bara steg du höjer själv räknas. {free}
+P66|Venus L1 Shade|||Höj Venus 3 steg.|{tven}
+P67|World Government Advisor|||+2 TR. Dra 1 kort. // Handling: höj temperaturen, syret, haven eller Venus 1 steg, men utan att få TR eller andra bonusar.|{free}
+P68|Ceres Tech Market||1|Få 2 M€ för varje koloni du har. // Handling: släng valfritt antal kort från handen och få 2 M€ för varje.|
+P69|Cloud Tourism||1 per 3 svävare här|+1 M€-produktion för varje par av 1 jordmärke och 1 Venusmärke du har, det här inräknat. // Handling: lägg 1 svävare här.|Kortets eget Venusmärke kan vara ena halvan av ett par. Märken på spelade händelser räknas inte.
+P70|Colonial Envoys|Unity styr, eller så har du 2 delegater där||Placera 1 delegat för varje koloni du har, i samma parti eller i olika.|{tpar} {tdel}
+P71|Colonial Representation|||Få 3 M€ för varje koloni du har. // Effekt: du har +1 inflytande.|{tinf}
+P72|Envoys From Venus|Minst 3 Venusmärken||Placera 2 delegater i ett parti.|{own} {tdel}
+P73|Floating Refinery|||Lägg 1 svävare här för varje Venusmärke du har, det här inräknat. // Handling: lägg 1 svävare här, eller ta bort 2 svävare från ett av dina kort och få 1 titan och 2 M€.|{oneof}
+P74|Frontier Town|Mars First styr, eller så har du 2 delegater där||−1 energiproduktion. Lägg en stad. Ta bonusen som är tryckt på rutan 2 gånger extra.|Det blir 3 gånger totalt, men pengarna för hav intill får du bara en gång. {tpar} {en}
+P75|GHG Shipment|Kelvinists styr, eller så har du 2 delegater där||+1 värmeproduktion. Få 1 värme för varje svävare du har.|Svävare på alla dina kort räknas, och du behåller dem. {tpar}
+P76|Ishtar Expedition|Venus minst 10 %||Få 3 titan. Vänd upp kort från leken tills 2 med Venusmärke har kommit. Behåll dem och släng resten.|{free}
+P77|Jovian Envoys|Minst 2 Jupitermärken||Placera 2 delegater i ett parti.|{tdel}
+P78|L1 Trade Terminal||2|Lägg 1 resurs på vart och ett av 3 olika kort som redan har resurser. // Effekt: när du handlar får du först flytta upp markören 2 steg på den kolonibrickan.|Varje kort får en till av den sort det samlar. Det läggs ihop med Trade Envoys och Trading Colony. Har du färre än 3 sådana kort går resten förlorad.
+P79|Microgravity Nutrition||1|+1 M€-produktion för varje koloni du har.|
+P80|Red Appeasement|Reds styr, eller så har du 2 delegater där, och ingen annan spelare har passat||+2 M€-produktion. Du har nu passat och får inga fler turer den här generationen.|Gör allt annat först. {tpar} Källorna skiljer sig om kostnaden, 0 eller 1 M€, så följ kortet du håller i.
+P81|Soil Studies|Temperatur högst −4 °C||Få 1 växt för varje Venusmärke, varje växtmärke och varje koloni du har, det här kortets växtmärke inräknat.|Märken på tidigare spelade händelser räknas inte. {early}
+P82|Special Permit|Greens styr, eller så har du 2 delegater där||Stjäl 4 växter från en spelare.|Du får det som den andra förlorar. Någon annan måste ha minst 4 växter, annars går kortet inte att spela. {tpar}
+P83|Sponsoring Nation|Minst 4 jordmärken||+3 TR. Placera 2 delegater i ett parti.|{own} {tdel}
+P84|Stratospheric Expedition||1|Lägg 2 svävare på valfritt kort. Vänd upp kort från leken tills 2 med Venusmärke har kommit. Behåll dem och släng resten.|{nocard} {evp} {free}
+P85|Summit Logistics|Scientists styr, eller så har du 2 delegater där||Få 1 M€ för varje jordmärke, varje Jupitermärke, varje Venusmärke och varje koloni du har. Dra 2 kort.|{tpar} {free}
+P86|Unexpected Application|||Släng 1 kort från handen. Höj Venus 1 steg.|Du måste ha ett annat kort att slänga. {tven}
+P87|Venus Allies||2|Höj Venus 2 steg. Få 4 M€ för varje koloni du har.|{tven}
+P88|Venus Orbital Survey|||Handling: vänd upp de 2 översta korten i leken. Ta dem som har Venusmärke gratis. Köp eller släng vart och ett av de andra.|Att köpa kostar 3 M€ som vanligt.
+P89|Venus Shuttles|||Lägg 2 svävare på ett Venuskort. // Handling: betala 12 M€, men 1 M€ mindre för varje Venusmärke du har, och höj Venus 1 steg.|Kortets eget märke räknas, så du betalar högst 11 M€. Det här kortet kan inte samla svävare självt. {nocard}
+P90|Venus Trade Hub|Minst 2 Venusmärken|1|Effekt: när du handlar får du 3 M€.|{own}
+P91|WG Project|Du är ordförande||Dra 3 preludier. Spela 1 och släng de andra 2.|Preludiet spelas direkt, mitt under spelet.
+-|EcoTec|||+1 växtproduktion. // Effekt: när du spelar ett växt-, mikrob- eller djurmärke, de här inräknade, får du 1 växt eller lägger 1 mikrob på valfritt kort.|En gång per märke. De två egna märkena ger 2 växter direkt.
+-|Nirgal Enterprises|||+1 energiproduktion, +1 växtproduktion, +1 stålproduktion. // Effekt: milstolpar och utmärkelser kostar dig 0 M€.|Det tar ändå en handling, och bara tre av varje kan tas i ett spel.
+-|Palladin Shipping|||Få 5 titan. // Effekt: när du spelar en rymdhändelse får du 1 titan. // Handling: betala 2 titan och höj temperaturen 1 steg.|Titanet kommer efter att du har betalat händelsen.
+-|Sagitta Frontier Services|||+1 energiproduktion, +2 M€-produktion. Vänd upp kort från leken tills 1 utan märken har kommit. Behåll det och släng resten. // Effekt: när du spelar ett kort utan märken, det här inräknat, får du 4 M€. När du spelar ett kort med exakt 1 märke får du 1 M€.|Händelsesymbolen räknas som ett märke, så en händelse utan andra märken ger 1 M€ och är inte kortet du letar efter. {free}
+-|Spire|||Din första handling i spelet: dra 4 kort och släng sedan 3 från handen. // Effekt: när du spelar ett kort med minst 2 märken, det här inräknat, lägger du 1 vetenskapsresurs här. När du betalar ett standardprojekt kan varje vetenskapsresurs här täcka 2 M€ av kostnaden.|{first} Händelsesymbolen räknas som ett märke.
