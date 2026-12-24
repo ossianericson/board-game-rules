@@ -125,3 +125,5 @@ html.playing,html.playing body{overflow:hidden}
 .over.ti .ko-e{padding:8px}#ko.over.ti .ko-e :is(td,th){padding-top:2px;padding-bottom:2px}.over.ti .ko-e h3{font-size:20px;margin-bottom:2px!important}.over.ti .ko-e p{margin-top:3px!important;line-height:1.35}.over.ti>#ko-o,.over.ti>#ko-y{display:none}#pv #ko-f .sj-f{min-width:76px;flex:1 1 0;max-width:120px;padding:0 6px}
 .ti .sj-l{display:none}
 .k-sjon.ti .ko-p{display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:center}.k-sjon.ti .sj-u{grid-column:1/3}
+@media(max-width:360px){#pv #ko-f button{min-width:84px;padding:0 9px}}
+.k-canasta.ti .cn-c>div{flex-direction:row}.k-canasta.ti .cn-r{min-height:0;padding:3px 6px}
