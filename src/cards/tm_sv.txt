@@ -1,5 +1,5 @@
 # Terraforming Mars
-@hint Skriv numret på kortet, 001–208. För P-nummer räcker siffrorna. Bolagen söker du på namn.
+@hint Skriv numret på kortet, 001–261. För P-nummer räcker siffrorna. Bolagen söker du på namn.
 @type g|Grönt|{} M€
 @type b|Blått|{} M€
 @type r|Rött, händelse|{} M€
@@ -16,9 +16,11 @@
 @tag animal|Djur
 @tag city|Stad
 @tag wild|Joker
+@tag venus|Venus
 @set base|Grundspel
 @set ce|Corporate Era
 @set pr|Prelude
+@set vn|Venus Next
 @note any|Minskningen måste göras, helt och på en spelare. Har ingen motståndare tillräckligt måste du sänka din egen, annars går kortet inte att spela.
 @note rm|Du får låta bli att ta bort, så du behöver aldrig drabba dig själv.
 @note en|Du måste ha energiproduktionen som försvinner.
@@ -37,6 +39,9 @@
 @note first|Den tar en av dina två handlingar i första turen.
 @note ppay|Preludierna spelas efter att du har betalat dina projektkort, så spara tillräckligt. Kan du inte betala slängs preludiet och du får 15 M€ i stället.
 @note wild|Varje gång du gör en handling ersätter jokern ett märke som du väljer, till exempel för att klara ett krav eller ta en milstolpe. Den utlöser inga effekter när den spelas och är inget märke alls i sluträkningen.
+@note vcard|Det måste vara ett av dina kort med Venusmärke, och ett som samlar den resursen.
+@note trio|En joker kan bara ersätta ett av märkena.
+@note venr|Med Venus Next gäller det även krav på Venus.
 001|Colonizer Training Camp|Syre högst 5 %|2|Ingen effekt när det spelas, bara poäng.|{early}
 002|Asteroid Mining Consortium|Egen titanproduktion|1|Sänk valfri spelares titanproduktion med 1 och höj din egen med 1.|{any}
 003|Deep Well Heating|||+1 energiproduktion. Höj temperaturen 1 steg.|
@@ -189,7 +194,7 @@
 150|Anti-Gravity Technology|Minst 7 vetenskapsmärken|3|Effekt: varje kort du spelar kostar 2 M€ mindre.|{own} {disc}
 151|Investment Loan|||−1 M€-produktion. Få 10 M€.|{neg}
 152|Insulation|||Sänk din värmeproduktion så många steg du vill och höj din M€-produktion lika många steg.|
-153|Adaptation Technology||1|Effekt: på varje kort du spelar får krav på temperatur, syre och hav slå fel med upp till 2 steg åt valfritt håll.|{step}
+153|Adaptation Technology||1|Effekt: på varje kort du spelar får krav på temperatur, syre och hav slå fel med upp till 2 steg åt valfritt håll.|{step} {venr}
 154|Caretaker Contract|Temperatur minst 0 °C||Handling: betala 8 värme för +1 TR.|Bra när temperaturen är full och värmen inte har någon annan användning.
 155|Designed Microorganisms|Temperatur högst −14 °C||+2 växtproduktion.|{early}
 156|Standard Technology|||Effekt: när du har betalat ett standardprojekt får du 3 M€.|Att sälja patent räknas inte. Du måste kunna betala hela priset först.
@@ -242,7 +247,7 @@
 203|Soletta|||+7 värmeproduktion.|
 204|Technology Demonstration|||Dra 2 kort.|{free}
 205|Rad-Chem Factory|||−1 energiproduktion. +2 TR.|{en}
-206|Special Design|||På nästa kort du spelar den här generationen får krav på temperatur, syre och hav slå fel med upp till 2 steg åt valfritt håll.|Bara det allra nästa kortet. {step}
+206|Special Design|||På nästa kort du spelar den här generationen får krav på temperatur, syre och hav slå fel med upp till 2 steg åt valfritt håll.|Bara det allra nästa kortet. {step} {venr}
 207|Medical Lab||1|+1 M€-produktion per 2 byggnadsmärken du har, det här inräknat.|Avrunda nedåt.
 208|AI Central|Minst 3 vetenskapsmärken|1|−1 energiproduktion. // Handling: dra 2 kort.|{own} {en} {free}
 -|Beginner Corporation|||Du får 10 projektkort gratis i stället för att välja och betala.|Du väljer inte heller mellan två bolag.
@@ -250,7 +255,7 @@
 -|Ecoline|||+2 växtproduktion. Få 3 växter. // Effekt: en grönyta kostar dig 7 växter i stället för 8.|Gäller när växter görs om till grönytor, även efter sista produktionen.
 -|Helion|||+3 värmeproduktion. // Effekt: du får betala med värme som om det vore M€.|Det går inte åt andra hållet: M€ kan inte användas som värme.
 -|Interplanetary Cinematics|||Få 20 stål. // Effekt: när du spelar en händelse får du 2 M€.|Stål betalar bara kort med byggnadsmärke. Bara dina egna händelser räknas.
--|Inventrix|||Din första handling i spelet: dra 3 kort. // Effekt: krav på temperatur, syre och hav får slå fel med upp till 2 steg åt valfritt håll.|{first} {step}
+-|Inventrix|||Din första handling i spelet: dra 3 kort. // Effekt: krav på temperatur, syre och hav får slå fel med upp till 2 steg åt valfritt håll.|{first} {step} {venr}
 -|Mining Guild|||+1 stålproduktion. Få 5 stål. // Effekt: när du lägger en bricka på en ruta med stål- eller titanbonus får du +1 stålproduktion.|1 steg per bricka, även om rutan har flera symboler. Alltid stål, även för titan.
 -|PhoboLog|||Få 10 titan. // Effekt: ditt titan är värt 1 M€ mer.|Titan blir värt 4 M€, eller 5 med Advanced Alloys.
 -|Saturn Systems|||+1 titanproduktion. // Effekt: när någon spelare spelar ett Jupitermärke, det här inräknat, får du +1 M€-produktion.|Andras kort räknas också. Bolagets eget märke ger det första steget.
@@ -305,3 +310,57 @@ P42|Space Hotels|Minst 2 jordmärken||+4 M€-produktion.|{own}
 -|Robinson Industries|||Handling: betala 4 M€ och höj din lägsta produktion 1 steg.|Är flera lika låga väljer du bland dem. M€-produktionen är en av de sex, så är den lägst måste du höja den.
 -|Valley Trust|||Din första handling i spelet: dra 3 preludier, spela ett och släng de andra. // Effekt: vetenskapskort kostar dig 2 M€ mindre.|{first} Ett kort med två vetenskapsmärken blir 4 M€ billigare. {disc}
 -|Vitor|||Din första handling i spelet: finansiera en utmärkelse gratis. // Effekt: varje kort med poäng som du spelar ger dig 3 M€. Kort med minuspoäng ger inget.|{first} Bolaget räknar sig självt, så du börjar i praktiken med 48 M€. Kort som kan ge poäng senare, till exempel 1 per djur, räknas direkt.
+213|Aerial Mappers||1|Handling: ta bort 1 svävare härifrån och dra ett kort, eller lägg 1 svävare på valfritt kort.|{oneof} {free}
+214|Aerosport Tournament|Minst 5 svävare|1|Få 1 M€ per stad i spel.|Alla spelares städer räknas, även utanför planeten. Du behåller svävarna. {evp}
+215|Air-Scrapping Expedition|||Lägg 3 svävare på ett av dina Venuskort. Höj Venus 1 steg.|{vcard} {nocard}
+216|Atalanta Planitia Lab|Minst 3 vetenskapsmärken|2|Dra 2 kort.|{own} {free}
+217|Atmoscoop|Minst 3 vetenskapsmärken|1|Lägg 2 svävare på valfritt kort. Välj sedan Venus eller temperaturen och höj 2 steg.|Du kan inte dela stegen mellan de två. {nocard}
+218|Comet for Venus|||En spelare med Venusmärke förlorar upp till 4 M€. Höj Venus 1 steg.|Den som saknar Venusmärke är skyddad, och märken på spelade händelser räknas inte. {rm}
+219|Corroder Suits|||+2 M€-produktion. Lägg 1 resurs på ett Venuskort.|Alla sorter går, och kortet får vara tomt. {vcard} {nocard}
+220|Dawn City|Minst 4 vetenskapsmärken|3|−1 energiproduktion, +1 titanproduktion. Lägg en stad på platsen som är reserverad för Dawn City.|{off} {en}
+221|Deuterium Export|||Handling: lägg 1 svävare här, eller ta bort 1 svävare härifrån för +1 energiproduktion.|{oneof}
+222|Dirigibles|||Effekt: svävare här kan betala kort med Venusmärke, för 3 M€ styck. // Handling: lägg 1 svävare på valfritt kort.|Bara svävarna på det här kortet kan betala, och du får inget tillbaka.
+223|Extractor Balloons|||Lägg 3 svävare här. // Handling: lägg 1 svävare här, eller ta bort 2 svävare härifrån och höj Venus 1 steg.|{oneof} Med de första 3 svävarna kan du höja Venus direkt.
+224|Extremophiles|Minst 2 vetenskapsmärken|1 per 3 mikrober här|Handling: lägg 1 mikrob här eller på ett annat kort.|
+225|Floating Habs|Minst 2 vetenskapsmärken|1 per 2 svävare här|Handling: betala 2 M€ för 1 svävare, som du lägger här eller på ett annat kort.|
+226|Forced Precipitation|||Handling: betala 2 M€ och lägg 1 svävare här, eller ta bort 2 svävare härifrån och höj Venus 1 steg.|{oneof}
+227|Freyja Biodomes|Venus minst 10 %|2|−1 energiproduktion, +2 M€-produktion. Ett annat Venuskort får 2 djur eller 2 mikrober.|{vcard} {nocard} {en}
+228|GHG Import From Venus|||Höj Venus 1 steg. +3 värmeproduktion.|
+229|Giant Solar Shade|||Höj Venus 3 steg.|Varje steg är 2 % och ger 1 TR. Når du 8 % drar du dessutom ett kort, och når du 16 % får du 1 extra TR.
+230|Gyropolis|||Lägg en stad. −2 energiproduktion. Varje Venusmärke och varje jordmärke du har ger +1 M€-produktion.|Kortets egna märken är ingetdera, och märken på spelade händelser räknas inte. {en}
+231|Hydrogen to Venus|||Räkna dina Jupitermärken och lägg lika många svävare på ett Venuskort. Höj Venus 1 steg.|{vcard} {nocard}
+232|Io Sulphur Research||2|Dra 1 kort. Med 3 eller fler Venusmärken drar du 3 kort i stället.|{free}
+233|Ishtar Mining|Venus minst 8 %||+1 titanproduktion.|
+234|Jet Stream Microscrappers|||Handling: betala 1 titan och lägg 2 svävare här, eller ta bort 2 svävare härifrån och höj Venus 1 steg.|{oneof}
+235|Local Shading|||Handling: lägg 1 svävare här, eller ta bort 1 svävare härifrån för +1 M€-produktion.|{oneof}
+236|Luna Metropolis||2|+1 M€-produktion för varje jordmärke du har, det här inräknat. Lägg en stad på platsen som är reserverad för Luna Metropolis.|{off} Jordmärken på spelade händelser räknas inte.
+237|Luxury Foods|1 Venus-, 1 jord- och 1 Jupitermärke|2|Ingen effekt när det spelas, bara poäng.|{trio}
+238|Maxwell Base|Venus minst 12 %|3|−1 energiproduktion. Lägg en stad på platsen som är reserverad för Maxwell Base. // Handling: lägg 1 resurs på något annat Venuskort.|Alla sorter går, och kortet får vara tomt. {vcard} {off} {en}
+239|Mining Quota|1 Venus-, 1 jord- och 1 Jupitermärke||+2 stålproduktion.|{trio}
+240|Neutralizer Factory|Venus minst 10 %||Höj Venus 1 steg.|
+241|Omnicourt|1 Venus-, 1 jord- och 1 Jupitermärke||+2 TR.|{trio}
+242|Orbital Reflectors|||Höj Venus 2 steg. +2 värmeproduktion.|
+243|Rotator Impacts|Venus högst 14 %||Handling: betala 6 M€ och lägg 1 asteroid här, eller ta bort 1 asteroid härifrån och höj Venus 1 steg.|Titan går att betala handlingen med också. Gränsen gäller bara när du spelar kortet, så handlingen fungerar även efter 14 %. {oneof}
+244|Sister Planet Support|1 Venus- och 1 jordmärke||+3 M€-produktion.|{own}
+245|Solarnet|1 Venus-, 1 jord- och 1 Jupitermärke|1|Dra 2 kort.|{trio} {free}
+246|Spin-Inducing Asteroid|Venus högst 10 %||Höj Venus 2 steg.|{early}
+247|Sponsored Academies||1|Släng 1 kort från handen och dra sedan 3 kort. Varje motståndare drar 1 kort.|Du slänger innan du ser de nya, så du behöver ett kort till på handen för att spela det här. {free}
+248|Stratopolis|Minst 2 vetenskapsmärken|1 per 3 svävare här|+2 M€-produktion. Lägg en stad på platsen som är reserverad för Stratopolis. // Handling: lägg 2 svävare på ett Venuskort, det här inräknat.|Båda svävarna hamnar på samma kort. {off}
+249|Stratospheric Birds|Venus minst 12 %, och 1 svävare att förlora|1 per djur här|Ta bort 1 svävare från ett av dina kort. // Handling: lägg 1 djur här.|Svävaren är en engångskostnad när du spelar kortet. Sedan är djuren gratis.
+250|Sulphur Exports|||Höj Venus 1 steg. +1 M€-produktion för varje Venusmärke du har, det här inräknat.|Venusmärken på spelade händelser räknas inte.
+251|Sulphur-Eating Bacteria|Venus minst 6 %||Handling: lägg 1 mikrob här, eller ta bort valfritt antal mikrober härifrån och få 3 M€ för varje.|{oneof}
+252|Terraforming Contract|TR minst 25||+4 M€-produktion.|
+253|Thermophiles|Venus minst 6 %||Handling: lägg 1 mikrob på ett Venuskort, det här inräknat, eller ta bort 2 mikrober härifrån och höj Venus 1 steg.|{oneof} {vcard}
+254|Water to Venus|||Höj Venus 1 steg.|
+255|Venus Governor|Minst 2 Venusmärken||+2 M€-produktion.|Det har två Venusmärken, så effekter som reagerar på Venusmärken sker två gånger. {own}
+256|Venus Magnetizer|Venus minst 10 %||Handling: −1 energiproduktion, och höj Venus 1 steg.|Det kostar produktion för gott, inte sparad energi. {en}
+257|Venus Soils|||Höj Venus 1 steg. +1 växtproduktion. Lägg 2 mikrober på ett annat kort.|Det andra kortet behöver inget Venusmärke. {nocard}
+258|Venus Waystation||1|Effekt: Venuskort kostar dig 2 M€ mindre.|Venus Governor har två Venusmärken och blir 4 M€ billigare. {disc}
+259|Venusian Animals|Venus minst 18 %|1 per djur här|Effekt: varje vetenskapsmärke du spelar, det här inräknat, ger 1 djur här.|Kortet börjar med 1 djur, från sitt eget märke. Vetenskapsmärken på händelser räknas när de spelas.
+260|Venusian Insects|Venus minst 12 %|1 per 2 mikrober här|Handling: lägg 1 mikrob här.|
+261|Venusian Plants|Venus minst 16 %|1|Ett annat Venuskort får 1 djur eller 1 mikrob. Höj Venus 1 steg.|{vcard} {nocard}
+-|Aphrodite|||+1 växtproduktion. // Effekt: varje gång Venus går upp 1 steg får du 2 M€.|Det spelar ingen roll vem som höjer: även andras steg ger dig pengar.
+-|Celestic||1 per 3 svävare här|Din första handling i spelet: vänd upp kort från leken tills 2 med en svävarsymbol har kommit. Behåll dem och släng resten. // Handling: lägg 1 svävare på valfritt kort.|{first} Svävaren får läggas på bolaget självt.
+-|Manutech|||+1 stålproduktion. // Effekt: för varje steg du höjer en produktion får du även 1 av den resursen.|Det gäller även bolagets egen produktion, så du börjar med 1 stål. M€-produktion räknas också.
+-|Morning Star Inc.|||Din första handling i spelet: vänd upp kort från leken tills 3 med Venusmärke har kommit. Behåll dem och släng resten. // Effekt: krav på Venus får slå fel med upp till 2 steg åt valfritt håll.|{first} På Venusspåret är 2 steg 4 %.
+-|Viron|||Handling: använd en handling på ett av dina blå kort en gång till, trots att den redan har använts den här generationen.|Kortet måste vara ditt eget, och du betalar det handlingen kostar igen.

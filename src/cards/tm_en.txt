@@ -1,5 +1,5 @@
 # Terraforming Mars
-@hint Type the number on the card, 001–208. For P numbers the digits are enough. Corporations are found by name.
+@hint Type the number on the card, 001–261. For P numbers the digits are enough. Corporations are found by name.
 @type g|#2f7d3a|Green|{} M€
 @type b|#2563b8|Blue|{} M€
 @type r|#b3282d|Red, event|{} M€
@@ -16,9 +16,11 @@
 @tag animal|Animal
 @tag city|City
 @tag wild|Wild
+@tag venus|Venus
 @set base|Base game
 @set ce|Corporate Era
 @set pr|Prelude
+@set vn|Venus Next
 @note any|The decrease must be made, in full and on one player. If no opponent has enough you must lower your own, otherwise the card cannot be played.
 @note rm|Removing is optional, so you never have to hurt yourself.
 @note en|You must have the energy production to give up.
@@ -37,6 +39,9 @@
 @note first|It takes up one of your two actions on the first turn.
 @note ppay|Preludes come after you have paid for your project cards, so keep enough money. If you cannot pay, the prelude is discarded and you gain 15 M€ instead.
 @note wild|Each time you take an action the wild tag stands in for one tag you choose, for example to meet a requirement or claim a milestone. It triggers no effects when it is played and is no tag at all in the final scoring.
+@note vcard|It must be one of your cards with a Venus tag, and one that collects that resource.
+@note trio|A wild tag can only stand in for one of the tags.
+@note venr|With Venus Next this goes for Venus requirements too.
 001|Colonizer Training Camp|g|8|jovian building|base|Oxygen at most 5%|2|No effect when played, only points.|{early}
 002|Asteroid Mining Consortium|g|13|jovian|ce|Titanium production of your own|1|Lower any player's titanium production by 1 and raise your own by 1.|{any}
 003|Deep Well Heating|g|13|power building|base|||+1 energy production. Raise the temperature 1 step.|
@@ -189,7 +194,7 @@
 150|Anti-Gravity Technology|b|14|science|ce|At least 7 science tags|3|Effect: every card you play costs 2 M€ less.|{own} {disc}
 151|Investment Loan|r|3|earth|ce|||−1 M€ production. Gain 10 M€.|{neg}
 152|Insulation|g|2||base|||Lower your heat production by as many steps as you like and raise your M€ production by the same number.|
-153|Adaptation Technology|b|12|science|base||1|Effect: on every card you play, requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|{step}
+153|Adaptation Technology|b|12|science|base||1|Effect: on every card you play, requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|{step} {venr}
 154|Caretaker Contract|b|3||ce|Temperature at least 0 °C||Action: pay 8 heat for +1 TR.|Useful when the temperature is full and heat has no other use.
 155|Designed Microorganisms|g|16|science microbe|base|Temperature at most −14 °C||+2 plant production.|{early}
 156|Standard Technology|b|6|science|ce|||Effect: after you pay for a standard project, gain 3 M€.|Selling patents does not count. You must be able to pay the full price first.
@@ -242,7 +247,7 @@
 203|Soletta|g|35|space|base|||+7 heat production.|
 204|Technology Demonstration|r|5|science space|ce|||Draw 2 cards.|{free}
 205|Rad-Chem Factory|g|8|building|base|||−1 energy production. +2 TR.|{en}
-206|Special Design|r|4|science|base|||On the next card you play this generation, requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|Only the very next card. {step}
+206|Special Design|r|4|science|base|||On the next card you play this generation, requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|Only the very next card. {step} {venr}
 207|Medical Lab|g|13|science building|ce||1|+1 M€ production for every 2 building tags you have, this one included.|Round down.
 208|AI Central|b|21|science building|ce|At least 3 science tags|1|−1 energy production. // Action: draw 2 cards.|{own} {en} {free}
 -|Beginner Corporation|c|42||base|||You get 10 project cards for free instead of choosing and paying.|You also skip choosing between two corporations.
@@ -250,7 +255,7 @@
 -|Ecoline|c|36|plant|base|||+2 plant production. Gain 3 plants. // Effect: a greenery costs you 7 plants instead of 8.|Applies to turning plants into greeneries, also after the last production.
 -|Helion|c|42|space|base|||+3 heat production. // Effect: you may pay with heat as if it were M€.|It does not work the other way: M€ cannot be used as heat.
 -|Interplanetary Cinematics|c|30|building|base|||Gain 20 steel. // Effect: when you play an event, gain 2 M€.|Steel only pays for cards with a building tag. Only your own events count.
--|Inventrix|c|45|science|base|||Your first action in the game: draw 3 cards. // Effect: requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|{first} {step}
+-|Inventrix|c|45|science|base|||Your first action in the game: draw 3 cards. // Effect: requirements for temperature, oxygen and oceans may be off by up to 2 steps either way.|{first} {step} {venr}
 -|Mining Guild|c|30|building building|base|||+1 steel production. Gain 5 steel. // Effect: when you place a tile on a space with a steel or titanium bonus, +1 steel production.|1 step per tile, even if the space shows several symbols. Always steel, also for titanium.
 -|PhoboLog|c|23|space|base|||Gain 10 titanium. // Effect: your titanium is worth 1 M€ more.|Titanium is then worth 4 M€, or 5 with Advanced Alloys.
 -|Saturn Systems|c|42|jovian|ce|||+1 titanium production. // Effect: when any player plays a Jovian tag, this one included, +1 M€ production for you.|Other players' cards count too. The corporation's own tag gives the first step.
@@ -305,3 +310,57 @@ P42|Space Hotels|g|12|space earth|pr|At least 2 Earth tags||+4 M€ production.|
 -|Robinson Industries|c|47||pr|||Action: pay 4 M€ and raise your lowest production 1 step.|If several are equally low, you choose among them. M€ production is one of the six, so if it is the lowest you have to raise that one.
 -|Valley Trust|c|37|earth|pr|||Your first action in the game: draw 3 preludes, play one and discard the others. // Effect: science cards cost you 2 M€ less.|{first} A card with two science tags is 4 M€ cheaper. {disc}
 -|Vitor|c|45|earth|pr|||Your first action in the game: fund an award for free. // Effect: every card with points that you play gives you 3 M€. Cards with minus points give nothing.|{first} The corporation counts itself, so you really begin with 48 M€. Cards that may score later, such as 1 per animal, count at once.
+213|Aerial Mappers|b|11|venus|vn||1|Action: remove 1 floater from here and draw a card, or put 1 floater on any card.|{oneof} {free}
+214|Aerosport Tournament|r|7||vn|At least 5 floaters|1|Gain 1 M€ per city in play.|All players' cities count, also off the planet. You keep the floaters. {evp}
+215|Air-Scrapping Expedition|r|13|venus|vn|||Put 3 floaters on one of your Venus cards. Raise Venus 1 step.|{vcard} {nocard}
+216|Atalanta Planitia Lab|g|10|venus science|vn|At least 3 science tags|2|Draw 2 cards.|{own} {free}
+217|Atmoscoop|g|22|jovian space|vn|At least 3 science tags|1|Put 2 floaters on any card. Then choose Venus or the temperature and raise it 2 steps.|You cannot split the steps between the two. {nocard}
+218|Comet for Venus|r|11|space|vn|||One player with a Venus tag loses up to 4 M€. Raise Venus 1 step.|Players without a Venus tag are safe, and tags on played events do not count. {rm}
+219|Corroder Suits|g|8|venus|vn|||+2 M€ production. Add 1 resource to a Venus card.|Any kind works, and the card may be empty. {vcard} {nocard}
+220|Dawn City|g|15|city space|vn|At least 4 science tags|3|−1 energy production, +1 titanium production. Place a city on the space reserved for Dawn City.|{off} {en}
+221|Deuterium Export|b|11|space venus power|vn|||Action: add 1 floater here, or remove 1 floater from here for +1 energy production.|{oneof}
+222|Dirigibles|b|11|venus|vn|||Effect: floaters here can pay for cards with a Venus tag, at 3 M€ each. // Action: put 1 floater on any card.|Only the floaters on this card can pay, and you get no change.
+223|Extractor Balloons|b|21|venus|vn|||Add 3 floaters here. // Action: add 1 floater here, or remove 2 floaters from here and raise Venus 1 step.|{oneof} The first 3 floaters let you raise Venus straight away.
+224|Extremophiles|b|3|venus microbe|vn|At least 2 science tags|1 per 3 microbes here|Action: put 1 microbe here or on another card.|
+225|Floating Habs|b|5|venus|vn|At least 2 science tags|1 per 2 floaters here|Action: pay 2 M€ for 1 floater, to put here or on another card.|
+226|Forced Precipitation|b|8|venus|vn|||Action: pay 2 M€ and add 1 floater here, or remove 2 floaters from here and raise Venus 1 step.|{oneof}
+227|Freyja Biodomes|g|14|plant venus|vn|Venus at least 10%|2|−1 energy production, +2 M€ production. Another Venus card gets 2 animals or 2 microbes.|{vcard} {nocard} {en}
+228|GHG Import From Venus|r|23|space venus|vn|||Raise Venus 1 step. +3 heat production.|
+229|Giant Solar Shade|g|27|space venus|vn|||Raise Venus 3 steps.|Each step is 2% and gives 1 TR. If you reach 8% you also draw a card, and if you reach 16% you gain 1 extra TR.
+230|Gyropolis|g|20|city building|vn|||Place a city. −2 energy production. Every Venus tag and every Earth tag of yours gives +1 M€ production.|The card's own tags are neither, and tags on played events do not count. {en}
+231|Hydrogen to Venus|r|11|space|vn|||Count your Jovian tags and put that many floaters on one Venus card. Raise Venus 1 step.|{vcard} {nocard}
+232|Io Sulphur Research|g|17|science jovian|vn||2|Draw 1 card. With 3 or more Venus tags you draw 3 cards instead.|{free}
+233|Ishtar Mining|g|5|venus|vn|Venus at least 8%||+1 titanium production.|
+234|Jet Stream Microscrappers|b|12|venus|vn|||Action: pay 1 titanium and add 2 floaters here, or remove 2 floaters from here and raise Venus 1 step.|{oneof}
+235|Local Shading|b|4|venus|vn|||Action: add 1 floater here, or remove 1 floater from here for +1 M€ production.|{oneof}
+236|Luna Metropolis|g|21|city space earth|vn||2|+1 M€ production for each Earth tag you have, this one included. Place a city on the space reserved for Luna Metropolis.|{off} Earth tags on played events do not count.
+237|Luxury Foods|g|8||vn|1 Venus, 1 Earth and 1 Jovian tag|2|No effect when played, only points.|{trio}
+238|Maxwell Base|b|18|city venus|vn|Venus at least 12%|3|−1 energy production. Place a city on the space reserved for Maxwell Base. // Action: put 1 resource on some other Venus card.|Any kind works, and the card may be empty. {vcard} {off} {en}
+239|Mining Quota|g|5|building|vn|1 Venus, 1 Earth and 1 Jovian tag||+2 steel production.|{trio}
+240|Neutralizer Factory|g|7|venus|vn|Venus at least 10%||Raise Venus 1 step.|
+241|Omnicourt|g|11|building|vn|1 Venus, 1 Earth and 1 Jovian tag||+2 TR.|{trio}
+242|Orbital Reflectors|g|26|venus space|vn|||Raise Venus 2 steps. +2 heat production.|
+243|Rotator Impacts|b|6|space|vn|Venus at most 14%||Action: pay 6 M€ and add 1 asteroid here, or remove 1 asteroid from here and raise Venus 1 step.|Titanium can pay for the action too. The limit only matters when you play the card, so the action works after 14% as well. {oneof}
+244|Sister Planet Support|g|7|venus earth|vn|1 Venus and 1 Earth tag||+3 M€ production.|{own}
+245|Solarnet|g|7||vn|1 Venus, 1 Earth and 1 Jovian tag|1|Draw 2 cards.|{trio} {free}
+246|Spin-Inducing Asteroid|r|16|space|vn|Venus at most 10%||Raise Venus 2 steps.|{early}
+247|Sponsored Academies|g|9|earth science|vn||1|Discard 1 card from hand, then draw 3 cards. Each opponent draws 1 card.|You discard before you see the new ones, so you need another card in hand to play this. {free}
+248|Stratopolis|b|22|city venus|vn|At least 2 science tags|1 per 3 floaters here|+2 M€ production. Place a city on the space reserved for Stratopolis. // Action: add 2 floaters to a Venus card, this one included.|Both floaters go on the same card. {off}
+249|Stratospheric Birds|b|12|venus animal|vn|Venus at least 12%, and 1 floater to lose|1 per animal here|Remove 1 floater from one of your cards. // Action: add 1 animal here.|The floater is a one-time cost when you play the card. The animals are free after that.
+250|Sulphur Exports|g|21|venus space|vn|||Raise Venus 1 step. +1 M€ production for each Venus tag you have, this one included.|Venus tags on played events do not count.
+251|Sulphur-Eating Bacteria|b|6|venus microbe|vn|Venus at least 6%||Action: add 1 microbe here, or remove any number of microbes from here and gain 3 M€ for each.|{oneof}
+252|Terraforming Contract|g|8|earth|vn|TR at least 25||+4 M€ production.|
+253|Thermophiles|b|9|venus microbe|vn|Venus at least 6%||Action: add 1 microbe to a Venus card, this one included, or remove 2 microbes from here and raise Venus 1 step.|{oneof} {vcard}
+254|Water to Venus|r|9|space|vn|||Raise Venus 1 step.|
+255|Venus Governor|g|4|venus venus|vn|At least 2 Venus tags||+2 M€ production.|It has two Venus tags, so effects that react to Venus tags happen twice. {own}
+256|Venus Magnetizer|b|7|venus|vn|Venus at least 10%||Action: −1 energy production, and raise Venus 1 step.|It costs production for good, not stored energy. {en}
+257|Venus Soils|g|20|venus plant|vn|||Raise Venus 1 step. +1 plant production. Add 2 microbes to another card.|The other card needs no Venus tag. {nocard}
+258|Venus Waystation|b|9|venus space|vn||1|Effect: Venus cards cost you 2 M€ less.|Venus Governor has two Venus tags and is 4 M€ cheaper. {disc}
+259|Venusian Animals|b|15|venus animal science|vn|Venus at least 18%|1 per animal here|Effect: each science tag you play, this one included, adds 1 animal here.|The card starts with 1 animal, from its own tag. Science tags on events count when they are played.
+260|Venusian Insects|b|5|venus microbe|vn|Venus at least 12%|1 per 2 microbes here|Action: add 1 microbe here.|
+261|Venusian Plants|g|13|venus plant|vn|Venus at least 16%|1|Another Venus card gets 1 animal or 1 microbe. Raise Venus 1 step.|{vcard} {nocard}
+-|Aphrodite|c|47|plant venus|vn|||+1 plant production. // Effect: each time Venus goes up 1 step, gain 2 M€.|It does not matter who raises it: other players' steps pay you too.
+-|Celestic|c|42|venus|vn||1 per 3 floaters here|Your first action in the game: turn over cards from the deck until 2 with a floater symbol have come up. Keep those and discard the rest. // Action: put 1 floater on any card.|{first} The floater may go on the corporation itself.
+-|Manutech|c|35|building|vn|||+1 steel production. // Effect: for each step you raise a production, also gain 1 of that resource.|It counts for the corporation's own production, so you begin with 1 steel. M€ production counts too.
+-|Morning Star Inc.|c|50|venus|vn|||Your first action in the game: turn over cards from the deck until 3 with a Venus tag have come up. Keep those and discard the rest. // Effect: requirements for Venus may be off by up to 2 steps either way.|{first} On the Venus track 2 steps are 4%.
+-|Viron|c|48|microbe|vn|||Action: use an action on one of your blue cards once more, although it has already been used this generation.|The card must be your own, and you pay what the action costs again.

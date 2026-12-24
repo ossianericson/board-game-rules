@@ -47,3 +47,57 @@ P42|Space Hotels|g|12|space earth|pr|tag:earth,count:2|
 -|Valley Trust|c|37|earth|pr||
 # corrected, Vitor: start money is 45, as both sources say in words; the code has 48 because it adds the 3 M€ the corporation earns by itself
 -|Vitor|c|45|earth|pr||
+213|Aerial Mappers|b|11|venus|vn||1
+214|Aerosport Tournament|r|7||vn|floaters:5|1
+215|Air-Scrapping Expedition|r|13|venus|vn||
+216|Atalanta Planitia Lab|g|10|venus science|vn|tag:science,count:3|2
+217|Atmoscoop|g|22|jovian space|vn|tag:science,count:3|1
+218|Comet for Venus|r|11|space|vn||
+219|Corroder Suits|g|8|venus|vn||
+220|Dawn City|g|15|city space|vn|tag:science,count:4|3
+221|Deuterium Export|b|11|space venus power|vn||
+222|Dirigibles|b|11|venus|vn||
+223|Extractor Balloons|b|21|venus|vn||
+224|Extremophiles|b|3|venus microbe|vn|tag:science,count:2|{resourceshere:{},per:3}
+225|Floating Habs|b|5|venus|vn|tag:science,count:2|{resourceshere:{},per:2}
+226|Forced Precipitation|b|8|venus|vn||
+227|Freyja Biodomes|g|14|plant venus|vn|venus:10|2
+228|GHG Import From Venus|r|23|space venus|vn||
+229|Giant Solar Shade|g|27|space venus|vn||
+230|Gyropolis|g|20|city building|vn||
+231|Hydrogen to Venus|r|11|space|vn||
+232|Io Sulphur Research|g|17|science jovian|vn||2
+233|Ishtar Mining|g|5|venus|vn|venus:8|
+234|Jet Stream Microscrappers|b|12|venus|vn||
+235|Local Shading|b|4|venus|vn||
+236|Luna Metropolis|g|21|city space earth|vn||2
+237|Luxury Foods|g|8||vn|tag:venus,tag:earth,tag:jovian|2
+238|Maxwell Base|b|18|city venus|vn|venus:12|3
+239|Mining Quota|g|5|building|vn|tag:venus,tag:earth,tag:jovian|
+240|Neutralizer Factory|g|7|venus|vn|venus:10|
+241|Omnicourt|g|11|building|vn|tag:venus,tag:earth,tag:jovian|
+242|Orbital Reflectors|g|26|venus space|vn||
+243|Rotator Impacts|b|6|space|vn|venus:14,max|
+244|Sister Planet Support|g|7|venus earth|vn|tag:venus,tag:earth|
+245|Solarnet|g|7||vn|tag:venus,tag:earth,tag:jovian|1
+246|Spin-Inducing Asteroid|r|16|space|vn|venus:10,max|
+247|Sponsored Academies|g|9|earth science|vn||1
+248|Stratopolis|b|22|city venus|vn|tag:science,count:2|{resourceshere:{},per:3}
+249|Stratospheric Birds|b|12|venus animal|vn|venus:12|{resourceshere:{}}
+250|Sulphur Exports|g|21|venus space|vn||
+251|Sulphur-Eating Bacteria|b|6|venus microbe|vn|venus:6|
+252|Terraforming Contract|g|8|earth|vn|tr:25|
+253|Thermophiles|b|9|venus microbe|vn|venus:6|
+254|Water to Venus|r|9|space|vn||
+255|Venus Governor|g|4|venus venus|vn|tag:venus,count:2|
+256|Venus Magnetizer|b|7|venus|vn|venus:10|
+257|Venus Soils|g|20|venus plant|vn||
+258|Venus Waystation|b|9|venus space|vn||1
+259|Venusian Animals|b|15|venus animal science|vn|venus:18|{resourceshere:{}}
+260|Venusian Insects|b|5|venus microbe|vn|venus:12|{resourceshere:{},per:2}
+261|Venusian Plants|g|13|venus plant|vn|venus:16|1
+-|Aphrodite|c|47|plant venus|vn||
+-|Celestic|c|42|venus|vn||{resourceshere:{},per:3}
+-|Manutech|c|35|building|vn||
+-|Morning Star Inc.|c|50|venus|vn||
+-|Viron|c|48|microbe|vn||
