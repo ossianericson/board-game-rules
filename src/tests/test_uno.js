@@ -17,7 +17,12 @@ s=S(['b1 b2','p1 p2'],'o9',{st:K('o4 g3')});G.play(s,['d'],R);eq('does not fit, 
 s=S(['o1 b2','p1 p2'],'o9');p(s,'o1',-1,0);eq('forgot uno',s.h[0].length,3);
 s=S(['ot','p1 pt w','g5 f'],'o9',{gl:500});p(s,'ot');eq('out on +2, next draws first',[s.lft[1].length,s.w,s.ph,s.to[0]>=1+20+50+5+50],[5,0,'klar',true]);s=S(['f','p1','g5'],'o9');p(s,'f',1);eq('out on +4',[s.lft[1].length,s.ph],[5,'slut']);
 s=S(['ot b1 b2','pt p2 p5','p3 p4'],'o9',{stk:1});p(s,'ot');eq('stack waits',[s.t,s.hit,G.legal(s).length],[1,2,2]);eq('only +2',p(s,'p2'),false);p(s,'pt');eq('4 now',[s.t,s.hit,s.h[2].length],[2,4,2]);G.play(s,['a'],R);eq('takes 4',[s.t,s.h[2].length,s.hit],[0,6,0]);
+s=S(['o7 b1 b2 b3','p1','p3 p4'],'o9',{sev:1,kv:[1,2,4]});eq('7 needs someone',[p(s,'o7'),G.play(s,['p',K('o7'),-1,1,0],R),G.play(s,['p',K('o7'),-1,1,3],R)],[false,false,false]);eq('one move per player',G.legal(s),[['p',K('o7'),-1,1,1],['p',K('o7'),-1,1,2],['d']]);eq('swap',G.play(s,['p',K('o7'),-1,0,1],R),true);eq('hands swapped, no uno needed',[s.h,s.kv,s.sm,s.t],[[K('p1'),K('b1 b2 b3'),K('p3 p4')],[2,1,4],[0,1],1]);
+s=S(['o0 b1 b2','p1','p3 p4'],'o9',{sev:1});p(s,'o0');eq('0 to the left',s.h,[K('p3 p4'),K('b1 b2'),K('p1')]);s=S(['o0 b1 b2','p1','p3 p4'],'o9',{sev:1,di:-1});p(s,'o0');eq('0 the other way',[s.h,s.t],[[K('p1'),K('p3 p4'),K('b1 b2')],2]);
+s=S(['o7','p1','p3 p4'],'o9',{sev:1});p(s,'o7');eq('last card 7 wins',[s.w,s.ph],[0,'slut']);s=S(['o7 b1','p1 p2'],'o9');p(s,'o7');eq('not without the rule',s.h[1],K('p1 p2'));
+{const v=G.view(S(['o7 o5 b1 b2 b3','p1','p3 p4 p5 p6 p8 p9'],'o9',{sev:1}),0);eq('Normal takes the smallest hand',G.cpu(v,1,R),['p',K('o7'),-1,1,1])}{const v=G.view(S(['o7 o5 b1','p1 p2 p3 p4','p5 p6 p8 p9'],'o9',{sev:1}),0);eq('Normal keeps a small hand',G.cpu(v,1,R)[1],K('o5'))}
 let f={};for(let i=0;i<6000;i++){z=G.start({n:4,lv:1,gl:0},R);const v=G.val(z.dc[0]);f[v]=1;if(v===14)eq('starts on +4',1,0);if(v===11)eq('reverse first',[z.t===z.D,z.di],[true,-1]);if(v===10)eq('skip first',z.t,(z.D+2)%4);if(v===12)eq('+2 first',[z.t,z.h[(z.D+1)%4].length],[(z.D+2)%4,9]);if(v===13)eq('wild first',[z.co,G.legal(z).length],[-1,4])}eq('all first cards seen',Object.keys(f).length,14);
-T.games('Uno',G,KO,{games:3000,opt:g=>({n:2+g%5,lv:1,gl:g%4?0:200,stk:g%3===1?1:0,til:g%3===2?1:0}),rand:12,cap:20000});
+T.games('Uno',G,KO,{games:3000,opt:g=>({n:2+g%5,lv:1,gl:g%4?0:200,stk:g%3===1?1:0,til:g%3===2?1:0,sev:g%4===1?1:0}),rand:12,cap:20000});
 for(const n of[2,4,6])T.strength('Uno '+n,G,{games:2500,opt:()=>({n,lv:1,gl:200}),won:T.high,fair:1/n});
+for(const n of[2,4])T.strength('Uno 7-0 '+n,G,{games:2500,opt:()=>({n,lv:1,gl:200,sev:1}),won:T.high,fair:1/n});
 T.done('Uno');
