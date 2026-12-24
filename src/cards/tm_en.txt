@@ -1,5 +1,5 @@
 # Terraforming Mars
-@hint Type the number on the card, 001–261. For P and C numbers the digits are enough. Corporations are found by name.
+@hint Type the number on the card, 001–261. For P, C and T numbers the digits are enough. Corporations are found by name.
 @type g|#2f7d3a|Green|{} M€
 @type b|#2563b8|Blue|{} M€
 @type r|#b3282d|Red, event|{} M€
@@ -22,6 +22,7 @@
 @set pr|Prelude
 @set vn|Venus Next
 @set co|Colonies
+@set tu|Turmoil
 @note any|The decrease must be made, in full and on one player. If no opponent has enough you must lower your own, otherwise the card cannot be played.
 @note rm|Removing is optional, so you never have to hurt yourself.
 @note en|You must have the energy production to give up.
@@ -45,6 +46,9 @@
 @note col|You take the bonus of the spot you build on. A colony tile holds one colony per player and 3 in all, and if there is no room anywhere the card cannot be played.
 @note fleet|With one more trade fleet you can trade one more time each generation. You pay for every trade, and a colony tile only has room for one fleet at a time.
 @note jcard|It must be one of your cards with a Jovian tag, and one that collects floaters.
+@note tpar|If you lead the party, your leader counts as one of the 2 delegates.
+@note tdel|Delegates placed by a card come from your reserve, not from the lobby, and you need enough of them there.
+@note tinf|It counts for every global event, on top of the influence the parties give you.
 @note venr|With Venus Next this goes for Venus requirements too.
 001|Colonizer Training Camp|g|8|jovian building|base|Oxygen at most 5%|2|No effect when played, only points.|{early}
 002|Asteroid Mining Consortium|g|13|jovian|ce|Titanium production of your own|1|Lower any player's titanium production by 1 and raise your own by 1.|{any}
@@ -422,3 +426,24 @@ C49|Warp Drive|b|14|science|co|At least 5 science tags|2|Effect: space cards cos
 -|Polyphemos|c|50||co|||+5 M€ production. Gain 5 titanium. // Effect: every card you buy to your hand costs you 5 M€ instead of 3.|This includes the cards you choose at the start. Cards that you draw without buying are still free.
 -|Poseidon|c|45||co|||Your first action in the game: place a colony for free. // Effect: when any colony is placed, +1 M€ production.|{first} Your first colony counts, and so do other players' colonies.
 -|Stormcraft Incorporated|c|48|jovian|co|||Effect: each floater here can be used as 2 heat. // Action: put 1 floater on any card.|Only the floaters on the corporation card can be used as heat.
+T01|Aerial Lenses|g|2||tu|Kelvinists rule, or you have 2 delegates there|−1|+2 heat production. Remove up to 2 plants from one player.|{tpar} {rm}
+T02|Banned Delegate|r|0||tu|You are chairman||Remove 1 delegate from any party.|It may be anyone's, a neutral one too, but not a party leader.
+T03|Cultural Metropolis|g|20|city building|tu|Unity rules, or you have 2 delegates there||−1 energy production, +3 M€ production. Place a city. Place 2 delegates in one party.|{tpar} {tdel} {en}
+T04|Diaspora Movement|g|7|jovian|tu|Reds rule, or you have 2 delegates there|1|Gain 1 M€ for each Jovian tag in play, this one included.|All players' Jovian tags count. {tpar}
+T05|Event Analysts|b|5|science|tu|Scientists rule, or you have 2 delegates there||Effect: you have +1 influence.|{tpar} {tinf}
+T06|GMO Contract|b|3|microbe science|tu|Greens rule, or you have 2 delegates there||Effect: when you play a plant, microbe or animal tag, this one included, gain 2 M€.|Once per tag. Its own microbe tag gives the first 2 M€. {tpar}
+T07|Martian Media Center|b|7|building|tu|Mars First rules, or you have 2 delegates there||+2 M€ production. // Action: pay 3 M€ and place 1 delegate in any party.|{tpar} {tdel}
+T08|Parliament Hall|g|8|building|tu|Mars First rules, or you have 2 delegates there|1|+1 M€ production for every 3 building tags you have, this one included.|Round down. {tpar}
+T09|PR Office|g|7|earth|tu|Unity rules, or you have 2 delegates there||+1 TR. Gain 1 M€ for each Earth tag you have, this one included.|Earth tags on played events do not count. {tpar}
+T10|Public Celebrations|r|8||tu|You are chairman|2|No effect when played, only points.|{evp}
+T11|Recruitment|r|2||tu|||Swap 1 neutral delegate in any party for one of your own from the reserve.|The neutral one may not be a party leader, but the swap can make you the leader.
+T12|Red Tourism Wave|r|3|earth|tu|Reds rule, or you have 2 delegates there||Gain 1 M€ for each empty space next to your tiles.|A space counts once, even if it touches several of your tiles. {tpar}
+T13|Sponsored Mohole|g|5|building|tu|Kelvinists rule, or you have 2 delegates there||+2 heat production.|{tpar}
+T14|Supported Research|g|3|science|tu|Scientists rule, or you have 2 delegates there||Draw 2 cards.|{tpar} {free}
+T15|Wildlife Dome|g|15|animal plant building|tu|Greens rule, or you have 2 delegates there||Place a greenery. Raise oxygen 1 step.|The normal rule applies: next to your own tiles if possible. {tpar}
+T16|Vote Of No Confidence|r|5||tu|You lead at least 1 party, and the chairman is neutral||Remove the neutral chairman and make one of your delegates from the reserve chairman instead. +1 TR.|The ruling party stays the same.
+-|Lakefront Resorts|c|54|building|tu|||Effect: when any ocean is placed, +1 M€ production. When you place a tile next to oceans, gain 3 M€ per ocean instead of 2.|Other players' oceans raise your production too.
+-|Pristar|c|53||tu||1 per preservation resource here|−2 TR. // Effect: if your TR has not gone up during the generation, gain 6 M€ and put 1 preservation resource here in the production phase.|A single TR step, whatever gave it, stops the effect that generation.
+-|Septem Tribus|c|36|wild|tu|||Action: gain 2 M€ for each party where you have at least 1 delegate.|{wild}
+-|TerraLabs Research|c|14|science earth|tu|||−1 TR. // Effect: a card costs you 1 M€ to buy instead of 3.|Applies to the starting hand, the research phase and actions that let you buy a card.
+-|Utopia Invest|c|40|building|tu|||+1 steel production, +1 titanium production. // Action: lower one of your productions by 1 and gain 4 of that resource.|M€ works too, and that production may go down to −5.

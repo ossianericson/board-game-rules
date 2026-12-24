@@ -257,6 +257,6 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: klart
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: klart
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: klart
-7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: Prelude, Venus Next and Colonies klart
+7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: all but Prelude 2 klart
 8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): not started
 9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): not started

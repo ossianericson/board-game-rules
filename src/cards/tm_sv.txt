@@ -1,5 +1,5 @@
 # Terraforming Mars
-@hint Skriv numret på kortet, 001–261. För P- och C-nummer räcker siffrorna. Bolagen söker du på namn.
+@hint Skriv numret på kortet, 001–261. För P-, C- och T-nummer räcker siffrorna. Bolagen söker du på namn.
 @type g|Grönt|{} M€
 @type b|Blått|{} M€
 @type r|Rött, händelse|{} M€
@@ -22,6 +22,7 @@
 @set pr|Prelude
 @set vn|Venus Next
 @set co|Colonies
+@set tu|Turmoil
 @note any|Minskningen måste göras, helt och på en spelare. Har ingen motståndare tillräckligt måste du sänka din egen, annars går kortet inte att spela.
 @note rm|Du får låta bli att ta bort, så du behöver aldrig drabba dig själv.
 @note en|Du måste ha energiproduktionen som försvinner.
@@ -45,6 +46,9 @@
 @note col|Du får bonusen på platsen där du bygger. En kolonibricka rymmer en koloni per spelare och 3 totalt, och finns det ingen plats någonstans går kortet inte att spela.
 @note fleet|Med en handelsflotta till kan du handla en gång till varje generation. Du betalar för varje handel, och en kolonibricka har bara plats för en flotta åt gången.
 @note jcard|Det måste vara ett av dina kort med Jupitermärke, och ett som samlar svävare.
+@note tpar|Leder du partiet räknas din partiledare som en av de 2 delegaterna.
+@note tdel|Delegater som ett kort placerar kommer från din reserv, inte från lobbyn, och du måste ha tillräckligt många där.
+@note tinf|Det gäller vid varje global händelse, utöver inflytandet du får av partierna.
 @note venr|Med Venus Next gäller det även krav på Venus.
 001|Colonizer Training Camp|Syre högst 5 %|2|Ingen effekt när det spelas, bara poäng.|{early}
 002|Asteroid Mining Consortium|Egen titanproduktion|1|Sänk valfri spelares titanproduktion med 1 och höj din egen med 1.|{any}
@@ -422,3 +426,24 @@ C49|Warp Drive|Minst 5 vetenskapsmärken|2|Effekt: rymdkort kostar dig 4 M€ mi
 -|Polyphemos|||+5 M€-produktion. Få 5 titan. // Effekt: varje kort du köper till handen kostar dig 5 M€ i stället för 3.|Det gäller även korten du väljer från början. Kort som du drar utan att köpa är fortfarande gratis.
 -|Poseidon|||Din första handling i spelet: lägg en koloni gratis. // Effekt: när en koloni läggs får du +1 M€-produktion.|{first} Din första koloni räknas, och det gör andras kolonier också.
 -|Stormcraft Incorporated|||Effekt: varje svävare här kan användas som 2 värme. // Handling: lägg 1 svävare på valfritt kort.|Bara svävarna på bolagskortet kan användas som värme.
+T01|Aerial Lenses|Kelvinists styr, eller så har du 2 delegater där|−1|+2 värmeproduktion. Ta bort upp till 2 växter från en spelare.|{tpar} {rm}
+T02|Banned Delegate|Du är ordförande||Ta bort 1 delegat från valfritt parti.|Den får vara vems som helst, även en neutral, men inte en partiledare.
+T03|Cultural Metropolis|Unity styr, eller så har du 2 delegater där||−1 energiproduktion, +3 M€-produktion. Lägg en stad. Placera 2 delegater i ett parti.|{tpar} {tdel} {en}
+T04|Diaspora Movement|Reds styr, eller så har du 2 delegater där|1|Få 1 M€ för varje Jupitermärke i spel, det här inräknat.|Alla spelares Jupitermärken räknas. {tpar}
+T05|Event Analysts|Scientists styr, eller så har du 2 delegater där||Effekt: du har +1 inflytande.|{tpar} {tinf}
+T06|GMO Contract|Greens styr, eller så har du 2 delegater där||Effekt: när du spelar ett växt-, mikrob- eller djurmärke, det här inräknat, får du 2 M€.|En gång per märke. Det egna mikrobmärket ger de första 2 M€. {tpar}
+T07|Martian Media Center|Mars First styr, eller så har du 2 delegater där||+2 M€-produktion. // Handling: betala 3 M€ och placera 1 delegat i valfritt parti.|{tpar} {tdel}
+T08|Parliament Hall|Mars First styr, eller så har du 2 delegater där|1|+1 M€-produktion per 3 byggnadsmärken du har, det här inräknat.|Avrunda nedåt. {tpar}
+T09|PR Office|Unity styr, eller så har du 2 delegater där||+1 TR. Få 1 M€ för varje jordmärke du har, det här inräknat.|Jordmärken på spelade händelser räknas inte. {tpar}
+T10|Public Celebrations|Du är ordförande|2|Ingen effekt när det spelas, bara poäng.|{evp}
+T11|Recruitment|||Byt ut 1 neutral delegat i valfritt parti mot en egen från reserven.|Den neutrala får inte vara partiledare, men bytet kan göra dig till ledare.
+T12|Red Tourism Wave|Reds styr, eller så har du 2 delegater där||Få 1 M€ för varje tom ruta intill dina brickor.|En ruta räknas en gång, även om den ligger intill flera av dina brickor. {tpar}
+T13|Sponsored Mohole|Kelvinists styr, eller så har du 2 delegater där||+2 värmeproduktion.|{tpar}
+T14|Supported Research|Scientists styr, eller så har du 2 delegater där||Dra 2 kort.|{tpar} {free}
+T15|Wildlife Dome|Greens styr, eller så har du 2 delegater där||Lägg en grönyta. Höj syret 1 steg.|Den vanliga regeln gäller: intill dina egna brickor om det går. {tpar}
+T16|Vote Of No Confidence|Du leder minst 1 parti, och ordföranden är neutral||Ta bort den neutrala ordföranden och gör en av dina delegater från reserven till ordförande i stället. +1 TR.|Det styrande partiet är fortfarande detsamma.
+-|Lakefront Resorts|||Effekt: när ett hav läggs får du +1 M€-produktion. När du lägger en bricka intill hav får du 3 M€ per hav i stället för 2.|Även andras hav höjer din produktion.
+-|Pristar||1 per bevaranderesurs här|−2 TR. // Effekt: har din TR inte ökat under generationen får du 6 M€ och lägger 1 bevaranderesurs här i produktionsfasen.|Ett enda TR-steg, vad det än kom från, stoppar effekten den generationen.
+-|Septem Tribus|||Handling: få 2 M€ för varje parti där du har minst 1 delegat.|{wild}
+-|TerraLabs Research|||−1 TR. // Effekt: ett kort kostar dig 1 M€ att köpa i stället för 3.|Gäller starthanden, forskningsfasen och handlingar där du får köpa ett kort.
+-|Utopia Invest|||+1 stålproduktion, +1 titanproduktion. // Handling: sänk en av dina produktioner med 1 och få 4 av den resursen.|M€ går också, och den produktionen får gå ner till −5.

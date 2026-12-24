@@ -155,3 +155,25 @@ C49|Warp Drive|b|14|science|co|tag:science,count:5|2
 -|Polyphemos|c|50||co||
 -|Poseidon|c|45||co||
 -|Stormcraft Incorporated|c|48|jovian|co||
+T01|Aerial Lenses|g|2||tu|party:kelvinists|-1
+T02|Banned Delegate|r|0||tu|chairman:true|
+T03|Cultural Metropolis|g|20|city building|tu|party:unity|
+# T04: number is written TO4 in the source, the card says T04
+T04|Diaspora Movement|g|7|jovian|tu|party:reds|1
+T05|Event Analysts|b|5|science|tu|party:scientists|
+T06|GMO Contract|b|3|microbe science|tu|party:greens|
+T07|Martian Media Center|b|7|building|tu|party:mars|
+T08|Parliament Hall|g|8|building|tu|party:mars|1
+T09|PR Office|g|7|earth|tu|party:unity|
+T10|Public Celebrations|r|8||tu|chairman:true|2
+T11|Recruitment|r|2||tu||
+T12|Red Tourism Wave|r|3|earth|tu|party:reds|
+T13|Sponsored Mohole|g|5|building|tu|party:kelvinists|
+T14|Supported Research|g|3|science|tu|party:scientists|
+T15|Wildlife Dome|g|15|animal plant building|tu|party:greens|
+T16|Vote Of No Confidence|r|5||tu|partyleader:1|
+-|Lakefront Resorts|c|54|building|tu||
+-|Pristar|c|53||tu||{resourceshere:{}}
+-|Septem Tribus|c|36|wild|tu||
+-|TerraLabs Research|c|14|science earth|tu||
+-|Utopia Invest|c|40|building|tu||
