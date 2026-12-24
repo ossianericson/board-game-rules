@@ -107,7 +107,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 7. Plump (`plump`): klart
 8. Fyrmanswhist (`fyrman`): klart
 9. Bismarck (`bismarck`): klart
-10. Chicago
+10. Chicago (`chicago`): klart
 11. Kasino
 12. Gin rummy
 13. Skitgubbe
@@ -127,6 +127,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Plump:** checked against the linked rules from SPF Seniorerna, which agree with Ossian's page. 3 to 5 players, first round with 5, 7 or 10 cards. Chosen by Claude: with trumps ticked the next card is turned up and sets them. Not built: the one-card round with the card on the forehead.
 - **Fyrmanswhist:** standard rules as in the score sheet, with the same functions `fwpts` and `fwlead`. To 13 points or four deals; the other three variants are only in the score sheet. Files `t7_fyrman.js`, `t8_fyrman4.js` and `test_fyrman4.*`, because `t3_fyrman.js` and `test_fyrman.py` belong to the score sheet. The computer shows red a little more often than most people would: nolo comes in about one deal of ten.
 - **Bismarck:** standard rules as in the score sheet, counted with the same functions (`bis...`). 12 deals, or 9 without spades. Files `t7_bismarck2.js`, `t8_bismarck2.js`, `test_bismarck2.*`. While forehand chooses, not even their own hand is in the view. The four open cards are remembered by Normal. `AV` is the average of each game in simulation, measured by Claude, so that a game is chosen when the open cards suit it better than usual.
+- **Chicago:** checked against pagat.com. Hands are valued with `nlhval` from hold'em. Chosen by Claude: the app says for each player whether they have something as good as the best so far, and always truthfully; whoever says Chicago does not get the lead, since neither source says so; the stock is filled up with thrown cards when it runs out. The three questions under "Agree before you start" are not choices here: four of a kind gives 7, the swap stop is at 46, and no Chicago is needed to win.
 
 ## Score sheets with their own screen
 

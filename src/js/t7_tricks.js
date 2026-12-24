@@ -17,20 +17,20 @@ for(t=0;t<12;t++){var N=need.slice(),G=KO.fill(m,function(){return[]}),x=KO.mix(
 function fr(c){var k=0,j;for(j=0;j<m;j++)if(need[j]&&!(vd[j]>>(c/13|0)&1))k+=need[j];return k}
 return H.map(function(h,i){return h.concat(best?best[i]:[])})};
 KO.D52=KO.fill(52,function(i){return i});
-/* A quick, sensible card. h = own hand, L = allowed cards, tr, tp, last = nobody plays after, w = 1 wants tricks, -1 avoids them, own = my side is winning the trick, pv = penalty of a card or null, top(c) = nobody can beat it, r = random number 0-99 */
+/* A quick, sensible card. h = own hand, L = allowed cards, tr, tp, last = nobody plays after, w = 1 wants tricks, -1 avoids them, 2 wants the last one, own = my side is winning the trick, pv = penalty of a card or null, top(c) = nobody can beat it, r = random number 0-99 */
 KO.quick=function(L,tr,tp,last,w,own,pv,top,r){var i,c,z,v,b=-1,bv=-1e9,W,ws,hw,win,cnt;if(L.length<2)return L[0];
-if(!tr.length){cnt=[0,0,0,0];for(i=0;i<L.length;i++)cnt[L[i]/13|0]++;for(i=0;i<L.length;i++){c=L[i];z=c/13|0;v=KO.hi(c);if(w>0){v=top(c)?60+(z===tp?-8:0)+(r<15?-60:0):cnt[z]*4-v+(z===tp?-6:0)}else v=-3*v-cnt[z]*2-(pv?pv(c)*2:0)-(z===tp?6:0);if(v>bv){bv=v;b=c}}return b}
-W=tr[KO.best_(tr,tp)];ws=W/13|0;hw=KO.hi(W);z=tr[0]/13|0;
+if(!tr.length&&w!==2){cnt=[0,0,0,0];for(i=0;i<L.length;i++)cnt[L[i]/13|0]++;for(i=0;i<L.length;i++){c=L[i];z=c/13|0;v=KO.hi(c);if(w>0){v=top(c)?60+(z===tp?-8:0)+(r<15?-60:0):cnt[z]*4-v+(z===tp?-6:0)}else v=-3*v-cnt[z]*2-(pv?pv(c)*2:0)-(z===tp?6:0);if(v>bv){bv=v;b=c}}return b}
+/* 2: only the last trick counts, so high cards are saved most of the time */if(w===2){for(i=0;i<L.length;i++){v=(r<25?1:-1)*KO.hi(L[i]);if(v>bv){bv=v;b=L[i]}}return b}W=tr[KO.best_(tr,tp)];ws=W/13|0;hw=KO.hi(W);z=tr[0]/13|0;
 for(i=0;i<L.length;i++){c=L[i];var s=c/13|0,k=KO.hi(c);win=s===ws?k>hw:s===tp;if(w>0){if(win)v=own&&(last||hw>11||s!==z)?-20-k:last?40-k-(s===tp&&z!==tp?0:0):s===tp&&z!==tp?38-k:top(c)?50:tr.length===1&&k<13?4-k*.5:20+k*.4;else v=(s===tp?-12:0)-k-(pv?0:0)}
 else{if(!win)v=20+k+(s===z?0:6)+(pv?pv(c)*3:0);else v=last?k-(pv?pv(c)*3:0):-k-(pv?pv(c)*2:0)}
 if(v>bv){bv=v;b=c}}return b};
 /* Play a guessed deal to the end with KO.quick. o: want(i,tn) -> 1 or -1, side(i), pv, nolead (suit that may not be led until it has been played, br = it has) */
-KO.sim=function(H,tr,ld,t,tp,tn,pp,o,R){var n=H.length,L,c,i,b,w,own,br=o.br,z;H=H.map(function(h){return h.slice()});tr=tr.slice();tn=tn.slice();pp=pp?pp.slice():null;
+KO.sim=function(H,tr,ld,t,tp,tn,pp,o,R){var n=H.length,L,c,i,b,w=-1,own,br=o.br,z;H=H.map(function(h){return h.slice()});tr=tr.slice();tn=tn.slice();pp=pp?pp.slice():null;
 function top(c){var z=c/13|0,k=KO.hi(c),i,j,h;for(i=0;i<n;i++)if(i!==t){h=H[i];for(j=0;j<h.length;j++)if((h[j]/13|0)===z&&KO.hi(h[j])>k)return false}return true}
 for(;;){if(tr.length===n){b=KO.best_(tr,tp);w=(ld+b)%n;tn[w]++;if(pp)for(i=0;i<n;i++)pp[w]+=o.pv(tr[i]);tr=[];ld=t=w}if(!H[t].length)break;L=KO.follow(H[t],tr);if(!tr.length&&o.nolead>=0&&!br){z=L.filter(function(c){return(c/13|0)!==o.nolead});if(z.length)L=z}
-own=false;if(tr.length&&o.side)own=o.side((ld+KO.best_(tr,tp))%n)===o.side(t);c=KO.quick(L,tr,tp,tr.length===n-1,o.want(t,tn,H[t].length),own,o.pv||null,top,R(100));if(o.nolead>=0&&(c/13|0)===o.nolead)br=true;KO.rm(H[t],c);tr.push(c);t=(t+1)%n}return{tn:tn,pp:pp}};
-/* The Normal level: try every allowed card in many guessed deals and keep the best. o as in KO.sim, and score(tn,pp) from the view of the player, kn, seen */
-KO.think=function(v,L,o,R){if(L.length<2)return L[0];var sum=KO.fill(L.length,0),k,i,H,h,tr,r,N=Math.max(2,Math.round(KO.NS*(o.k||1)));for(k=0;k<N;k++){H=KO.guess(v,R,o.kn,o.seen);if(o.fix)H=o.fix(H)||H;for(i=0;i<L.length;i++){h=H.slice();h[v.me]=H[v.me].filter(function(c){return c!==L[i]});tr=v.tr.concat(L[i]);var q=o;if(o.nolead>=0&&!o.br&&(L[i]/13|0)===o.nolead){q={};for(var z in o)q[z]=o[z];q.br=true}r=KO.sim(h,tr,v.ld,(v.t+1)%v.n,v.tp,v.tn,o.pp||null,q,R);sum[i]+=o.score(r.tn,r.pp)}}
+own=false;if(tr.length&&o.side)own=o.side((ld+KO.best_(tr,tp))%n)===o.side(t);c=KO.quick(L,tr,tp,tr.length===n-1,o.want(t,tn,H[t].length),own,o.pv||null,top,R(100));if(o.nolead>=0&&(c/13|0)===o.nolead)br=true;KO.rm(H[t],c);tr.push(c);t=(t+1)%n}return{tn:tn,pp:pp,lw:w}};
+/* The Normal level: try every allowed card in many guessed deals and keep the best. o as in KO.sim, and score(tn,pp,winner of the last trick) from the view of the player, kn, seen */
+KO.think=function(v,L,o,R){if(L.length<2)return L[0];var sum=KO.fill(L.length,0),k,i,H,h,tr,r,N=Math.max(2,Math.round(KO.NS*(o.k||1)));for(k=0;k<N;k++){H=KO.guess(v,R,o.kn,o.seen);if(o.fix)H=o.fix(H)||H;for(i=0;i<L.length;i++){h=H.slice();h[v.me]=H[v.me].filter(function(c){return c!==L[i]});tr=v.tr.concat(L[i]);var q=o;if(o.nolead>=0&&!o.br&&(L[i]/13|0)===o.nolead){q={};for(var z in o)q[z]=o[z];q.br=true}r=KO.sim(h,tr,v.ld,(v.t+1)%v.n,v.tp,v.tn,o.pp||null,q,R);sum[i]+=o.score(r.tn,r.pp,r.lw)}}
 var b=0;for(i=1;i<L.length;i++)if(sum[i]>sum[b]+1e-9||Math.abs(sum[i]-sum[b])<1e-9&&KO.hi(L[i])<KO.hi(L[b]))b=i;return L[b]};
 /* The Easy level: only looks at its own hand and the cards on the table */
 KO.easy=function(v,L,o,R){var own=v.tr.length>0&&o.side&&o.side((v.ld+KO.best_(v.tr,v.tp))%v.n)===o.side(v.t);if(R(100)<(o.slip==null?12:o.slip))return KO.pick(L,R);return KO.quick(L,v.tr,v.tp,v.tr.length===v.n-1,o.want(v.t,v.tn,v.h[v.t].length),own,o.pv||null,function(c){return c%13===0},R(100))};

@@ -103,3 +103,4 @@ html.playing,html.playing body{overflow:hidden}
 @media(max-height:620px){.ko-2{--cw:min(84px,9.5vh)}.un-m{gap:2px}}
 #pv header button{white-space:nowrap}#pv header b{min-width:0;text-align:center}
 .bi-o{display:flex;justify-content:center;gap:8px;--cw:min(72px,10.500vh);min-height:calc(var(--cw)*1.4)}.bi-h{display:flex;align-items:center;justify-content:center;gap:12px}#pv .bi-h .gc+.gc{margin-left:calc(var(--cw)*-.9)}.bi-h p{max-width:200px;font-size:15px;line-height:1.35}.bi-k{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:420px}.k-bismarck .ko-p .ko-d{font-size:13px}
+.ch-r{font-size:20px;line-height:1.4;text-align:center;padding:14px 18px;border-radius:10px;background:rgba(255,255,255,.12)}
