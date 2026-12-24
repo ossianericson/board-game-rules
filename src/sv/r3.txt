@@ -406,8 +406,8 @@ Båda slår en tärning. Högst börjar och **spelar båda tärningarna**. Slå 
 | Enkel vinst | Förloraren har tagit av minst en bricka | 1
 | Gammon | Förloraren har inte tagit av någon | 2
 | Backgammon | Ingen av, och en kvar på baren eller på vinnarens hemmaplan | 3
-Multiplicera med dubblingskuben.
-## Dubblingskuben
+Multiplicera med dubblingstärningen (kuben).
+## Dubblingstärningen (kuben)
 - Före ditt slag får du erbjuda dig att dubbla insatsen.
 - Motståndaren **lägger sig** och förlorar nuvarande insats, eller **antar** och äger nu kuben.
 - Bara ägaren får dubbla nästa gång: 2, 4, 8, 16, 32, 64.

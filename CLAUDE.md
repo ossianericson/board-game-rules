@@ -38,6 +38,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t6_dice3d.js` | Six-sided dice in 3D, used by Yatzy, backgammon and the dice tool |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
+| `src/js/t7_bgnet.js` | Backgammon: the network for level Hard, match chances and the doubling cube, tested by `test_backgammon.js` |
 | `src/js/t7_yatzy.js` | The computer player in Yatzy, tested by `test_yatzy.js` |
 | `src/js/t7_holdem.js` | Pure logic for Texas hold'em, tested by `test_holdem.js` |
 | `src/js/t7_bismarck.js` | Pure scoring for Bismarck, tested by `test_bismarck.js` |
@@ -84,6 +85,8 @@ Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): a
 - The result is drawn with `rnd` and, in Yatzy and backgammon, saved **before** the dice roll. The movement is then turned so that the right side ends up on top, so it never affects chance, and leaving during a roll never gives a new throw.
 - One canvas lies over the game (`d3:1` in `PG`) or over `#dg` (`.d3w`). The elements `.die.c3` with a `.bx` inside are still the buttons and carry the `aria-label`; `D3.show` draws a die where each `.bx` is. Call it last in the drawing function, because with reduced motion the roll is done at once.
 - `test_dice3d.js` checks thousands of rolls (right side up, on the table, home again), `test_dice3d.py` the screens. The Yatzy sheet has smaller rows below 740 px of height, so that it fits an iPhone in Safari.
+
+Backgammon: board and rules are `b...` in `t7_logic.js`, level Hard and the cube in `t7_bgnet.js`, the screen in `t8_board.js`. Easy and Normal use hand-written weights (`beval`). Hard (`bhard`) uses a small network trained by self-play (`BGD`, two parts: contact and race; answers win, gammon win, gammon loss) and tries its best five moves against all 21 answers, about 0.2 s at most on a computer. Match to 1, 3, 5 or 7 (`s.m`, one game from the start). The doubling cube (`s.cb`) is off from the start and only offered in a match. `s.cf`: 0 before, 1 during and 2 after the Crawford game. `s.f` is `d` while a double waits for an answer and `x` between two games, both saved, so leaving never loses a match. `bcube` decides for all levels, with Easy and Normal misjudging their chances. Chosen by Claude: no Jacoby and no beavers, 64 is the highest, a player whose cube already gives enough points for the match cannot double (it could only hurt), and when the computer doubles depends on `.65` of the way between "gains" and "should be dropped". Tests: `test_backgammon.js` (each level beats the one below, same numbers every time), `test_backgammon.py`.
 
 Yatzy against the computer: logic is `ya...` in `t7_yatzy.js`, the screen is `t8_yatzy.js`. 1 to 6 seats, each a person, computer easy or computer normal (`skip` in `PG`). `yacpu` gets only the dice, the roll, its own column and the level, and the next dice are drawn after its choice. Easy keeps what it has most of (about 170 points a game), Normal counts out the average of every way to keep the dice for the rest of the turn (about 220). "Skip ahead / Hoppa fram" plays the computer's turns at once. Only people set records. After a person has filled a row, the computer waits 1.7 seconds so that Undo can be tapped. Row values `YAP` and `YAB` and all of this are chosen by Claude. Tests: `test_yatzy.js` (averages compared with trying every outcome), `test_yatzy.py`.
 
@@ -211,7 +214,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - Some expansions are marked "overview": only what changes, not every rule.
 - Assumed: Quacks bonus die has 1 point on two sides. Pandemic Hinterlands die has four colors and two blanks.
 - From general knowledge: some player colors (Carcassonne, Dune, Power Grid, Terraforming Mars, Robo Rally robots).
-- Backgammon has no doubling cube in the playable version. The computer looks one turn ahead at most, so only Easy and Normal are offered. `src/tests/tune_backgammon.js` trains its weights by self-play.
+- Backgammon: how strong Hard is for a person is not known. It wins about two games of three against Normal. The match chances `BME` are the usual published table, written from general knowledge. `src/tests/tune_backgammon.js` tunes the weights of Easy and Normal, `src/tests/train_backgammon.c` trains Hard.
 - Blackjack: the table rules above, start chips and bet steps are choices by Claude, except 3:2, the dealer's 17, double and split, which Ossian asked for.
 - Roulette: start chips, smallest bet (10), chip values and no largest bet are choices by Claude. Rules checked against Wikipedia, except the 11:1 for 0-1-2 and 0-2-3, which is general knowledge.
 - Chinese checkers: a piece in the goal corner may not leave it, and pieces may stop in any corner. Both come from the linked rules, not from Ossian. The win rule lets someone win with few pieces if the player opposite is slow to leave.
@@ -229,7 +232,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 Queue asked for on 24 December 2026 (seven steps, two more added later), to be done in this order, one commit per step, without asking between the steps (this goes before "one thing per chat"). For each step: build, test (WebKit too), publish, mark "klart". Fetch `main` before each push. The whole test suite runs after step 5 and at the end. The computer never uses hidden information, and a test shows that each level beats the one below. Rules and cards are checked against two sources. What is unclear is decided by Claude and written down. A step that gets stuck is skipped, with the reason here.
 
 1. Yatzy against the computer: Easy and Normal, 1 to 6 seats, a person or the computer in each: klart
-2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: not started
+2. Backgammon: doubling cube as a choice, off from the start, match to 1, 3, 5 or 7 with the Crawford rule, new level Hard: klart
 3. D4, D8, D10, D12 and D20 in 3D, same style as the six-sided ones, easy to read, D4 included: not started
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: not started
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: not started
