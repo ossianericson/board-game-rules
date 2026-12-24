@@ -31,6 +31,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t3_fyrman.js` | Score sheet for Fyrmanswhist, with its own screen |
 | `src/js/t3_bismarck.js` | Score sheet for Bismarck. A game with its own sheet has `draw` in `SC` |
 | `src/js/t3_bridge.js` | Score sheet for Bridge, with its own screen |
+| `src/js/t3_canasta.js` | Score sheet for Canasta, with its own screen |
 | `src/js/t4_round.js` | Round helper per game (`RD`) |
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
 | `src/js/t6_dice.js` | Dice per game |

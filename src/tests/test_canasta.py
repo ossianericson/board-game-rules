@@ -1,4 +1,4 @@
-from cardlib import Test
+from cardlib import Test,U
 def C(t):
     r=[]
     for x in t.split():
@@ -28,4 +28,8 @@ def extra(t):
         if h>600:t.fits('everything on the table %d'%w)
     pg.set_viewport_size(dict(width=390,height=760))
     t.put(st(['8h','Ks 4s','As','4d'],sg='m',op=[1,0],cm=[1,0,0,0],la=[dict(d=1,m=[]),None,None,None],md=[md("Kc Kh Kd Kc' Ks' Kh' Kd'"),md()],r3=[C('3h 3d'),C("3h'")]));card('8h');pg.click('[data-b=s]');s=t.S();t.eq('out',(s['ph'],s['out'],s['to'][0]),('klar',0,500+70+100+200-20));t.shot('over');t.fits('over');pg.click('#px')
-T.run(extra)
+def tight(t):
+    extra(t);old=t.pg;t.pg=pg=t.ctx(t.b,375,553,reduced_motion='reduce');pg.goto(U);t.open();t.start(n=1,g=0,l=1);x=t.S();h=x['h'][0];x['t']=0;x['sg']='m'
+    while len(h)<42:h.append(x['st'].pop())
+    t.put(x);t.eq('42 cards',pg.locator('.ko-h .gc').count(),42);t.fits('42 cards at 375');t.shot('42');pg.context.close();t.pg=old
+T.run(tight)
