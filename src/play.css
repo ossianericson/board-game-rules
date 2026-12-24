@@ -97,3 +97,4 @@ html.playing,html.playing body{overflow:hidden}
 .ko-t{position:relative;--cw:min(66px,9vh);width:min(300px,92%);height:calc(var(--cw)*2.75)}#pv #ko .ko-t .gc{position:absolute}#pv #ko .ko-t.t2{height:calc(var(--cw)*2.6)}#pv .ko-t .ko-w{box-shadow:0 0 0 4px #ffd54a}#ko .ko-t .ny{animation-name:konyf}.ko-t .dd{--dy:70px}.ko-t .dl{--dx:-70px}.ko-t .dr{--dx:70px}.ko-t .du{--dy:-60px}@keyframes konyf{0%{margin-left:var(--dx,0);margin-top:var(--dy,0);opacity:.2}}
 .ko-g{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:#fff;color:#1d2422;font-size:12px;font-weight:700;text-decoration:none}
 #pv:has(.nf) #ko-f{min-height:0}#pv:has(.nf) #pf{padding:4px 10px 6px}@media(max-height:620px){.ko-t{--cw:min(50px,7.6vh)}}
+.ht-a{font-size:64px;line-height:1.2}
