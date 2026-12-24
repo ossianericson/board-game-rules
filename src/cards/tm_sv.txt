@@ -1,9 +1,10 @@
 # Terraforming Mars
-@hint Skriv numret på kortet, 001–208. Bolagen söker du på namn.
+@hint Skriv numret på kortet, 001–208. För P-nummer räcker siffrorna. Bolagen söker du på namn.
 @type g|Grönt|{} M€
 @type b|Blått|{} M€
 @type r|Rött, händelse|{} M€
 @type c|Bolag|Start {} M€
+@type p|Preludium|
 @tag building|Byggnad|stål kan betala
 @tag space|Rymd|titan kan betala
 @tag science|Vetenskap
@@ -14,8 +15,10 @@
 @tag microbe|Mikrob
 @tag animal|Djur
 @tag city|Stad
+@tag wild|Joker
 @set base|Grundspel
 @set ce|Corporate Era
+@set pr|Prelude
 @note any|Minskningen måste göras, helt och på en spelare. Har ingen motståndare tillräckligt måste du sänka din egen, annars går kortet inte att spela.
 @note rm|Du får låta bli att ta bort, så du behöver aldrig drabba dig själv.
 @note en|Du måste ha energiproduktionen som försvinner.
@@ -32,6 +35,8 @@
 @note nocard|Har du inget kort som kan samla dem går den delen förlorad.
 @note step|2 steg är 4 °C, 2 % syre eller 2 hav.
 @note first|Den tar en av dina två handlingar i första turen.
+@note ppay|Preludierna spelas efter att du har betalat dina projektkort, så spara tillräckligt. Kan du inte betala slängs preludiet och du får 15 M€ i stället.
+@note wild|Varje gång du gör en handling ersätter jokern ett märke som du väljer, till exempel för att klara ett krav eller ta en milstolpe. Den utlöser inga effekter när den spelas och är inget märke alls i sluträkningen.
 001|Colonizer Training Camp|Syre högst 5 %|2|Ingen effekt när det spelas, bara poäng.|{early}
 002|Asteroid Mining Consortium|Egen titanproduktion|1|Sänk valfri spelares titanproduktion med 1 och höj din egen med 1.|{any}
 003|Deep Well Heating|||+1 energiproduktion. Höj temperaturen 1 steg.|
@@ -253,3 +258,50 @@
 -|Tharsis Republic|||Din första handling i spelet: lägg en stad gratis. // Effekt: när en stad läggs på Mars får du +1 M€-produktion. När du själv lägger en stad får du dessutom 3 M€.|{first} Din första stad utlöser båda effekterna. Städer utanför planeten ger bara de 3 M€.
 -|ThorGate|||+1 energiproduktion. // Effekt: kort med energimärke och standardprojektet Power plant kostar dig 3 M€ mindre.|Power plant kostar då 8 M€ i stället för 11.
 -|United Nations Mars Initiative|||Handling: har din TR ökat den här generationen får du betala 3 M€ för +1 TR.|En gång per generation, och bara efter att din TR har ökat.
+P01|Allied Bank|||+4 M€-produktion. Få 3 M€.|
+P02|Aquifer Turbines|||Lägg ett hav. +2 energiproduktion. Betala 3 M€.|{ppay}
+P03|Biofuels|||+1 energiproduktion, +1 växtproduktion. Få 2 växter.|
+P04|Biolab|||+1 växtproduktion. Dra 3 kort.|{free}
+P05|Biosphere Support|||−1 M€-produktion, +2 växtproduktion.|{neg}
+P06|Business Empire|||+6 M€-produktion. Betala 6 M€.|{ppay}
+P07|Dome Farming|||+2 M€-produktion, +1 växtproduktion.|
+P08|Donation|||Få 21 M€.|
+P09|Early Settlement|||+1 växtproduktion. Lägg en stad.|
+P10|Ecology Experts|||+1 växtproduktion. Spela sedan ett kort från handen, vad det än kräver av temperatur, syre, hav eller Venus.|Du betalar ändå för kortet, och andra krav, till exempel på märken, måste vara uppfyllda. De två märkena här räknas redan. Har du inget kort som går att spela slängs preludiet och du får 15 M€ i stället.
+P11|Eccentric Sponsor|||Spela genast ett kort från handen för 25 M€ mindre.|Det som blir över av rabatten går förlorat, och kraven gäller som vanligt. Har du inget kort som går att spela slängs preludiet och du får 15 M€ i stället.
+P12|Experimental Forest|||Lägg en grönyta. Höj syret 1 steg. Vänd upp kort från leken tills 2 med växtmärke har kommit. Behåll dem och släng resten.|{free}
+P13|Galilean Mining|||+2 titanproduktion. Betala 5 M€.|{ppay}
+P14|Great Aquifer|||Lägg 2 hav.|Varje hav ger 1 TR.
+P15|Huge Asteroid|||Höj temperaturen 3 steg. Betala 5 M€.|Från −30 °C blir det −24 °C, så du får även bonusen på 1 värmeproduktion. {ppay}
+P16|Io Research Outpost|||+1 titanproduktion. Dra 1 kort.|{free}
+P17|Loan|||−2 M€-produktion. Få 30 M€.|{neg}
+P18|Martian Industries|||+1 energiproduktion, +1 stålproduktion. Få 6 M€.|
+P19|Metal-Rich Asteroid|||Få 4 stål och 4 titan. Höj temperaturen 1 steg.|
+P20|Metals Company|||+1 M€-produktion, +1 stålproduktion, +1 titanproduktion.|
+P21|Mining Operations|||+2 stålproduktion. Få 4 stål.|
+P22|Mohole|||+3 värmeproduktion. Få 3 värme.|
+P23|Mohole Excavation|||+1 stålproduktion, +2 värmeproduktion. Få 2 värme.|
+P24|Nitrogen Shipment|||+1 växtproduktion. +1 TR. Få 5 M€.|
+P25|Orbital Construction Yard|||+1 titanproduktion. Få 4 titan.|
+P26|Polar Industries|||+2 värmeproduktion. Lägg ett hav.|
+P27|Power Generation|||+3 energiproduktion.|
+P28|Research Network|||+1 M€-produktion. Dra 3 kort.|{wild} {free}
+P29|Self-Sufficient Settlement|||+2 M€-produktion. Lägg en stad.|
+P30|Smelting Plant|||Få 5 stål. Höj syret 2 steg.|
+P31|Society Support|||−1 M€-produktion, +1 växtproduktion, +1 energiproduktion, +1 värmeproduktion.|{neg}
+P32|Supplier|||+2 energiproduktion. Få 4 stål.|
+P33|Supply Drop|||Få 8 stål, 3 titan och 3 växter.|
+P34|UNMI Contractor|||+3 TR. Dra 1 kort.|{free}
+P35|Acquired Space Agency|||Få 6 titan. Vänd upp kort från leken tills 2 med rymdmärke har kommit. Behåll dem och släng resten.|{free}
+P36|House Printing||1|+1 stålproduktion.|
+P37|Lava Tube Settlement|||−1 energiproduktion, +2 M€-produktion. Lägg en stad på Tharsis Tholus, Ascraeus Mons, Pavonis Mons eller Arsia Mons.|Får ligga intill andra städer. {en}
+P38|Martian Survey|Syre högst 4 %|1|Dra 2 kort.|{early} {evp} {free}
+P39|Psychrophiles|Temperatur högst −20 °C||Handling: lägg 1 mikrob här. // Effekt: när du betalar ett kort med växtmärke kan varje mikrob här täcka 2 M€ av kostnaden.|Du får inget tillbaka om mikroberna är värda mer än kortet kostar. {early}
+P40|Research Coordination|||Ingen effekt när det spelas. Kortet ger dig ett jokermärke.|{wild}
+P41|SF Memorial||1|Dra 1 kort.|{free}
+P42|Space Hotels|Minst 2 jordmärken||+4 M€-produktion.|{own}
+-|Cheung Shing MARS|||+3 M€-produktion. // Effekt: byggnadskort kostar dig 2 M€ mindre.|{disc}
+-|Point Luna|||+1 titanproduktion. // Effekt: dra 1 kort för varje jordmärke du spelar, det här inräknat.|Du börjar med ett kort från bolagets eget märke. Ett kort med två jordmärken ger två kort, och händelser räknas. {free}
+-|Robinson Industries|||Handling: betala 4 M€ och höj din lägsta produktion 1 steg.|Är flera lika låga väljer du bland dem. M€-produktionen är en av de sex, så är den lägst måste du höja den.
+-|Valley Trust|||Din första handling i spelet: dra 3 preludier, spela ett och släng de andra. // Effekt: vetenskapskort kostar dig 2 M€ mindre.|{first} Ett kort med två vetenskapsmärken blir 4 M€ billigare. {disc}
+-|Vitor|||Din första handling i spelet: finansiera en utmärkelse gratis. // Effekt: varje kort med poäng som du spelar ger dig 3 M€. Kort med minuspoäng ger inget.|{first} Bolaget räknar sig självt, så du börjar i praktiken med 48 M€. Kort som kan ge poäng senare, till exempel 1 per djur, räknas direkt.

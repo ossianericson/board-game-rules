@@ -1,9 +1,10 @@
 # Terraforming Mars
-@hint Type the number on the card, 001–208. Corporations are found by name.
+@hint Type the number on the card, 001–208. For P numbers the digits are enough. Corporations are found by name.
 @type g|#2f7d3a|Green|{} M€
 @type b|#2563b8|Blue|{} M€
 @type r|#b3282d|Red, event|{} M€
 @type c|#5d4a3c|Corporation|Start {} M€
+@type p|#a8326b|Prelude|
 @tag building|Building|steel can pay
 @tag space|Space|titanium can pay
 @tag science|Science
@@ -14,8 +15,10 @@
 @tag microbe|Microbe
 @tag animal|Animal
 @tag city|City
+@tag wild|Wild
 @set base|Base game
 @set ce|Corporate Era
+@set pr|Prelude
 @note any|The decrease must be made, in full and on one player. If no opponent has enough you must lower your own, otherwise the card cannot be played.
 @note rm|Removing is optional, so you never have to hurt yourself.
 @note en|You must have the energy production to give up.
@@ -32,6 +35,8 @@
 @note nocard|Without a card that can hold them, that part is lost.
 @note step|2 steps are 4 °C, 2% oxygen or 2 oceans.
 @note first|It takes up one of your two actions on the first turn.
+@note ppay|Preludes come after you have paid for your project cards, so keep enough money. If you cannot pay, the prelude is discarded and you gain 15 M€ instead.
+@note wild|Each time you take an action the wild tag stands in for one tag you choose, for example to meet a requirement or claim a milestone. It triggers no effects when it is played and is no tag at all in the final scoring.
 001|Colonizer Training Camp|g|8|jovian building|base|Oxygen at most 5%|2|No effect when played, only points.|{early}
 002|Asteroid Mining Consortium|g|13|jovian|ce|Titanium production of your own|1|Lower any player's titanium production by 1 and raise your own by 1.|{any}
 003|Deep Well Heating|g|13|power building|base|||+1 energy production. Raise the temperature 1 step.|
@@ -253,3 +258,50 @@
 -|Tharsis Republic|c|40|building|base|||Your first action in the game: place a city for free. // Effect: when any city is placed on Mars, +1 M€ production. When you place a city yourself, also gain 3 M€.|{first} Your first city triggers both effects. Cities off the planet only give the 3 M€.
 -|ThorGate|c|48|power|base|||+1 energy production. // Effect: cards with a power tag and the standard project Power plant cost you 3 M€ less.|Power plant then costs 8 M€ instead of 11.
 -|United Nations Mars Initiative|c|40|earth|base|||Action: if your TR has gone up this generation, you may pay 3 M€ for +1 TR.|Once per generation, and only after your TR has gone up.
+P01|Allied Bank|p||earth|pr|||+4 M€ production. Gain 3 M€.|
+P02|Aquifer Turbines|p||power|pr|||Place an ocean. +2 energy production. Pay 3 M€.|{ppay}
+P03|Biofuels|p||microbe|pr|||+1 energy production, +1 plant production. Gain 2 plants.|
+P04|Biolab|p||science|pr|||+1 plant production. Draw 3 cards.|{free}
+P05|Biosphere Support|p||plant|pr|||−1 M€ production, +2 plant production.|{neg}
+P06|Business Empire|p||earth|pr|||+6 M€ production. Pay 6 M€.|{ppay}
+P07|Dome Farming|p||plant building|pr|||+2 M€ production, +1 plant production.|
+P08|Donation|p|||pr|||Gain 21 M€.|
+P09|Early Settlement|p||building city|pr|||+1 plant production. Place a city.|
+P10|Ecology Experts|p||plant microbe|pr|||+1 plant production. Then play one card from hand, whatever it requires of temperature, oxygen, oceans or Venus.|You still pay for the card, and other requirements such as tags must be met. The two tags here already count. If you have no card you can play, the prelude is discarded and you gain 15 M€ instead.
+P11|Eccentric Sponsor|p|||pr|||Play one card from hand right away for 25 M€ less.|Any discount left over is lost, and the requirements still hold. If you have no card you can play, the prelude is discarded and you gain 15 M€ instead.
+P12|Experimental Forest|p||plant|pr|||Place a greenery. Raise oxygen 1 step. Turn over cards from the deck until 2 with a plant tag have come up. Keep those and discard the rest.|{free}
+P13|Galilean Mining|p||jovian|pr|||+2 titanium production. Pay 5 M€.|{ppay}
+P14|Great Aquifer|p|||pr|||Place 2 oceans.|Each ocean gives 1 TR.
+P15|Huge Asteroid|p|||pr|||Raise the temperature 3 steps. Pay 5 M€.|From −30 °C that is −24 °C, so you also gain the bonus of 1 heat production. {ppay}
+P16|Io Research Outpost|p||jovian science|pr|||+1 titanium production. Draw 1 card.|{free}
+P17|Loan|p|||pr|||−2 M€ production. Gain 30 M€.|{neg}
+P18|Martian Industries|p||building|pr|||+1 energy production, +1 steel production. Gain 6 M€.|
+P19|Metal-Rich Asteroid|p|||pr|||Gain 4 steel and 4 titanium. Raise the temperature 1 step.|
+P20|Metals Company|p|||pr|||+1 M€ production, +1 steel production, +1 titanium production.|
+P21|Mining Operations|p||building|pr|||+2 steel production. Gain 4 steel.|
+P22|Mohole|p||building|pr|||+3 heat production. Gain 3 heat.|
+P23|Mohole Excavation|p||building|pr|||+1 steel production, +2 heat production. Gain 2 heat.|
+P24|Nitrogen Shipment|p|||pr|||+1 plant production. +1 TR. Gain 5 M€.|
+P25|Orbital Construction Yard|p||space|pr|||+1 titanium production. Gain 4 titanium.|
+P26|Polar Industries|p||building|pr|||+2 heat production. Place an ocean.|
+P27|Power Generation|p||power|pr|||+3 energy production.|
+P28|Research Network|p||wild|pr|||+1 M€ production. Draw 3 cards.|{wild} {free}
+P29|Self-Sufficient Settlement|p||building city|pr|||+2 M€ production. Place a city.|
+P30|Smelting Plant|p||building|pr|||Gain 5 steel. Raise oxygen 2 steps.|
+P31|Society Support|p|||pr|||−1 M€ production, +1 plant production, +1 energy production, +1 heat production.|{neg}
+P32|Supplier|p||power|pr|||+2 energy production. Gain 4 steel.|
+P33|Supply Drop|p|||pr|||Gain 8 steel, 3 titanium and 3 plants.|
+P34|UNMI Contractor|p||earth|pr|||+3 TR. Draw 1 card.|{free}
+P35|Acquired Space Agency|p|||pr|||Gain 6 titanium. Turn over cards from the deck until 2 with a space tag have come up. Keep those and discard the rest.|{free}
+P36|House Printing|g|10|building|pr||1|+1 steel production.|
+P37|Lava Tube Settlement|g|15|building city|pr|||−1 energy production, +2 M€ production. Place a city on Tharsis Tholus, Ascraeus Mons, Pavonis Mons or Arsia Mons.|May be next to other cities. {en}
+P38|Martian Survey|r|9|science|pr|Oxygen at most 4%|1|Draw 2 cards.|{early} {evp} {free}
+P39|Psychrophiles|b|2|microbe|pr|Temperature at most −20 °C||Action: add 1 microbe here. // Effect: when you pay for a card with a plant tag, each microbe here can cover 2 M€ of the cost.|You get no change if the microbes are worth more than the card costs. {early}
+P40|Research Coordination|g|4|wild|pr|||No effect when played. The card gives you a wild tag.|{wild}
+P41|SF Memorial|g|7|building|pr||1|Draw 1 card.|{free}
+P42|Space Hotels|g|12|space earth|pr|At least 2 Earth tags||+4 M€ production.|{own}
+-|Cheung Shing MARS|c|44|building|pr|||+3 M€ production. // Effect: building cards cost you 2 M€ less.|{disc}
+-|Point Luna|c|38|space earth|pr|||+1 titanium production. // Effect: draw 1 card for each Earth tag you play, this one included.|You start with a card from the corporation's own tag. A card with two Earth tags gives two cards, and events count. {free}
+-|Robinson Industries|c|47||pr|||Action: pay 4 M€ and raise your lowest production 1 step.|If several are equally low, you choose among them. M€ production is one of the six, so if it is the lowest you have to raise that one.
+-|Valley Trust|c|37|earth|pr|||Your first action in the game: draw 3 preludes, play one and discard the others. // Effect: science cards cost you 2 M€ less.|{first} A card with two science tags is 4 M€ cheaper. {disc}
+-|Vitor|c|45|earth|pr|||Your first action in the game: fund an award for free. // Effect: every card with points that you play gives you 3 M€. Cards with minus points give nothing.|{first} The corporation counts itself, so you really begin with 48 M€. Cards that may score later, such as 1 per animal, count at once.

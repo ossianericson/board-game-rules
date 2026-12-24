@@ -171,7 +171,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Card lookup
 
-"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations), and Ark Nova, base game (235 cards) and Marine Worlds (79 cards). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
+"Slå upp ett kort / Look up a card", asked for by Ossian: at the top of a game's rules page, search by the number on the card (digit keypad) or by name. Now there: Terraforming Mars, base game and Corporate Era (208 projects, 13 corporations) with its expansions, and Ark Nova, base game (235 cards) and Marine Worlds (79 cards). **To add a game, add its two files in `src/cards/`.** The box, the search and the page need no change.
 
 - Two files with the same lines, `<game>_en.txt` and `<game>_sv.txt`. The build stops if lines, names, numbers in the texts, `{notes}` or empty fields differ. No text may contain `|`.
 - `# Name` as in `rules.txt`. `@hint text` is shown under the empty box. `@none text` (optional) is what a card without tags says, instead of "no tags / inga märken".
@@ -187,6 +187,14 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - Colors: green, blue, red for events, brown for corporations. Cards with only points say "No effect when played, only points".
 - Mining Guild: the sources word it differently ("place a tile on" or "get as a placement bonus"); the first is used.
 - Only from the game's code, not from a rulebook: Noctis City is placed like any other city on maps without its reserved space, and a player at 0 M€ production can be hit by Hackers. General knowledge: 2 steps are 4 °C, 2 % oxygen or 2 oceans.
+
+**Terraforming Mars, expansions** (sets `pr` Prelude 47 cards, `vn` Venus Next 54, `co` Colonies 54, `tu` Turmoil 21, `p2` Prelude 2 54). Promo cards, global events and standard projects are not included. Facts in `facts_tm_exp.txt`, tested by `test_cards.py` for whichever sets are in the files. Read and compared by two helpers, and every effect checked against the source code by a third with fresh eyes.
+- Sources: terraforming-mars/terraforming-mars, commit 72b5006, compared by script with ssimeonoff.github.io (commit e8b3e34) for everything except P43–P91, which are missing there. Those were compared with NamuWiki (a machine-translated wiki), so they are the least certain.
+- **Not settled, look at the real cards:** P80 Red Appeasement costs 0 (repo) or 1 (NamuWiki and a preview), P50 Focused Organization has no tag (repo) or a space tag (the same two); both cards say so. P01 is called Allied Bank in the game's code and Allied Banks at ssimeonoff. P82 Special Permit: "4 plants" (repo) or "up to 4" (NamuWiki).
+- Vitor starts with 45 M€: the 48 in the code include the 3 it earns by itself.
+- Only from the game's code or a fan site (rulespal.com), not from a rulebook: discounts count per tag, trade bonuses add up, delegates placed by cards come from the reserve, C02 and P82 need somebody with enough to take, 15 M€ for a prelude that cannot be carried out (said there to be printed in Prelude 2), Robinson Industries and M€ production, Market Manipulation's limits.
+- Preludes have no cost, only tags. Swedish words chosen by Claude: svävare (floaters), Venusspåret, handelsflotta, läger, joker, preludium, direktörsresurs, bevaranderesurs.
+- 153, 206 and Inventrix also cover Venus requirements (rules of Venus Next), said with the note `venr`.
 
 **Ark Nova:** base game, 001–011 final scoring, 101–132 projects, 201–264 sponsors, 401–528 animals. Facts from `src/data` in the GitHub repo Ender-Wiggin2019/Next-Ark-Nova-Cards, commit 6f67a11 (no license file: only facts were used, all texts are our own). All 235 cards were compared with the card pictures on ssimeonoff.github.io/ark-nova: the 128 animals field by field with a script against what was read from the pictures, the rest by reading. Abilities and special cases from Feuerland's rulebook, FAQ V2 and the glossary (gamers-hq.de/media/pdf/9f/22/af/Ark-Nova-Glossary.pdf), read as summaries, not word for word. Our words follow the rules page: attraktion, naturvård, rykte, symboler, hägn. Ability names stay in English.
 - **The sources differ, and the card picture is used:** 129 Geological needs 5/3/2 rock icons (the repo says 5/4/2). 482 Anaconda is next to water (missing in the repo).
@@ -249,6 +257,6 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 4. Dice sounds in Yatzy, backgammon and the dice tool, made in the code, off from the start, a button that remembers the choice: klart
 5. Rules pages for Yatzy, chess, Reversi and FreeCell: klart
 6. Cards for Ark Nova: Marine Worlds, showing which ones replace cards in the base game: klart
-7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: not started
+7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: Prelude klart
 8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): not started
 9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): not started

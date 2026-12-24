@@ -1,0 +1,49 @@
+# Facts of the expansions, read by script from terraforming-mars/terraforming-mars (72b5006), compared with ssimeonoff.github.io (Prelude 2, P43-P91: with NamuWiki). Same form as facts_tm.txt.
+P01|Allied Bank|p||earth|pr||
+P02|Aquifer Turbines|p||power|pr||
+P03|Biofuels|p||microbe|pr||
+P04|Biolab|p||science|pr||
+P05|Biosphere Support|p||plant|pr||
+P06|Business Empire|p||earth|pr||
+P07|Dome Farming|p||plant building|pr||
+P08|Donation|p|||pr||
+P09|Early Settlement|p||building city|pr||
+P10|Ecology Experts|p||plant microbe|pr||
+P11|Eccentric Sponsor|p|||pr||
+P12|Experimental Forest|p||plant|pr||
+P13|Galilean Mining|p||jovian|pr||
+P14|Great Aquifer|p|||pr||
+P15|Huge Asteroid|p|||pr||
+P16|Io Research Outpost|p||jovian science|pr||
+P17|Loan|p|||pr||
+P18|Martian Industries|p||building|pr||
+P19|Metal-Rich Asteroid|p|||pr||
+P20|Metals Company|p|||pr||
+P21|Mining Operations|p||building|pr||
+P22|Mohole|p||building|pr||
+P23|Mohole Excavation|p||building|pr||
+P24|Nitrogen Shipment|p|||pr||
+P25|Orbital Construction Yard|p||space|pr||
+P26|Polar Industries|p||building|pr||
+P27|Power Generation|p||power|pr||
+P28|Research Network|p||wild|pr||
+P29|Self-Sufficient Settlement|p||building city|pr||
+P30|Smelting Plant|p||building|pr||
+P31|Society Support|p|||pr||
+P32|Supplier|p||power|pr||
+P33|Supply Drop|p|||pr||
+P34|UNMI Contractor|p||earth|pr||
+P35|Acquired Space Agency|p|||pr||
+P36|House Printing|g|10|building|pr||1
+P37|Lava Tube Settlement|g|15|building city|pr||
+P38|Martian Survey|r|9|science|pr|oxygen:4,max|1
+P39|Psychrophiles|b|2|microbe|pr|temperature:-20,max|
+P40|Research Coordination|g|4|wild|pr||
+P41|SF Memorial|g|7|building|pr||1
+P42|Space Hotels|g|12|space earth|pr|tag:earth,count:2|
+-|Cheung Shing MARS|c|44|building|pr||
+-|Point Luna|c|38|space earth|pr||
+-|Robinson Industries|c|47||pr||
+-|Valley Trust|c|37|earth|pr||
+# corrected, Vitor: start money is 45, as both sources say in words; the code has 48 because it adds the 3 M€ the corporation earns by itself
+-|Vitor|c|45|earth|pr||
