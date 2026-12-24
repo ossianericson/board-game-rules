@@ -108,3 +108,5 @@ html.playing,html.playing body{overflow:hidden}
 .ks-l{min-height:24px;font-size:15px;line-height:1.5;text-align:center}
 #pv #ko .gi-p button:disabled{opacity:1}#pv .ko-h .gi-m:after{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:#2f9e54}#pv .ko-h .gi-1:after{background:#d07a00}#pv .ko-h .gi-2:after{background:#7a4fc4}#pv .ko-h .gi-m .kt{top:5px}.gi-r{display:block;margin-top:6px;line-height:1.7;color:var(--ink)}
 .hqp.op.wi .hqt b{font-size:12px;letter-spacing:-.5px}.hqp.op.wi .hqt{gap:3px}#hq .hqo .op.wi .hqc .gc+.gc{margin-left:calc(var(--cw)*-.36)}
+.sk-p{display:flex;justify-content:center;gap:12px;--cw:min(72px,9.6vh)}.sk-p>div{display:flex;flex-direction:column;align-items:center;gap:3px}.sk-p.ej_{opacity:.45}.sk-w{font-size:17px;font-weight:600}
+@media(max-width:350px){.ko-pa{display:none}}
