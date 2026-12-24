@@ -811,6 +811,28 @@ Forehand may see their own 16 cards before choosing. Good games become easier to
 ## You must trump
 An older rule for the trump games: if you cannot follow suit, you must play a trump if you have one.
 
+# Bridge
+## The dealer's pair is vulnerable
+In deals 2 and 3 the **dealer's** pair is vulnerable instead of the other pair. Deals 1 and 4 are as usual. This is the older order in four-deal bridge, also called Chicago. The score sheet follows what you tick here.
+## Never vulnerable
+A simpler game for your first time: nobody is ever vulnerable, so there is only one column of points to learn.
+## Deal again when everyone passes
+If all four pass, the **same** dealer shuffles and deals again, and the deal does not count. Do not enter it in the score sheet.
+## Minibridge
+Bridge without real bidding, made for beginners.
+1. Count your high cards: ace 4, king 3, queen 2, jack 1. Starting with the dealer, everyone says their total.
+2. The pair with most points plays the contract. If it is 20 each, deal again.
+3. The one with most points in that pair is declarer. Their partner says how many cards they have in each suit.
+4. Declarer chooses the contract. Nobody doubles.
+5. The player to the left of declarer leads, dummy lays out the cards, and you play and score as usual.
+## Rubber bridge
+The older way to play at home. The **score sheet does not count this**, so use paper.
+- Trick points from several deals are added until a pair has **100**. That is a game. Then both start again from 0 towards the next.
+- A pair that has won a game is vulnerable.
+- First to **2 games** wins the rubber: 700 points if the others have no game, otherwise 500.
+- There is no 50 for a part score and no 300 or 500 for each game. Slams, extra tricks and missing tricks score as usual.
+- Four of A K Q J 10 of trumps in one hand give 100. All five, or four aces in no trumps, give 150.
+
 # Canasta
 ## Two players
 - **15 cards** each. Draw **2** from the stock each turn, but discard only 1.

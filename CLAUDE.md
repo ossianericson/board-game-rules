@@ -30,12 +30,14 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t3_score.js` | Score sheets per game (`SC`) |
 | `src/js/t3_fyrman.js` | Score sheet for Fyrmanswhist, with its own screen |
 | `src/js/t3_bismarck.js` | Score sheet for Bismarck. A game with its own sheet has `draw` in `SC` |
+| `src/js/t3_bridge.js` | Score sheet for Bridge, with its own screen |
 | `src/js/t4_round.js` | Round helper per game (`RD`) |
 | `src/js/t5_play.js` | Playing times, tabs, mounting the tools. Must be last: it closes the shared function |
 | `src/js/t6_dice.js` | Dice per game |
 | `src/js/t7_logic.js` | Pure game logic with no page access, tested in Node |
 | `src/js/t7_holdem.js` | Pure logic for Texas hold'em, tested by `test_holdem.js` |
 | `src/js/t7_bismarck.js` | Pure scoring for Bismarck, tested by `test_bismarck.js` |
+| `src/js/t7_bridge.js` | Pure scoring for Bridge, tested by `test_bridge.js` |
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
 
 ## Rules for the content
@@ -74,10 +76,12 @@ Fyrmanswhist: logic is `fw...` in `t7_logic.js`, the screen is `t3_fyrman.js`. F
 
 Bismarck: logic is `bis...` in `t7_bismarck.js`, the screen is `t3_bismarck.js`, saved in `ST.Bismarck.bis` (fields listed at the top of the file). Always three seats, clockwise. Only kinds and tricks are saved per deal; points, dealer and forehand are worked out. Fill in two players and the third is 16 minus the rest. A deal can be corrected at any time; choosing a kind that the same forehand played in another deal makes the two trade kinds. Variants (the ticks in `exp.txt`) are frozen when the game starts. `test_bismarck.py` tests the screen.
 
+Bridge: logic is `brg...` in `t7_bridge.js`, the screen is `t3_bridge.js`, saved in `ST.Bridge.s` (fields listed at the top of the file). CSS and ids start with `br`. Built like Fyrmanswhist: four seats, seats 1+3 against 2+4, same undo, change and delete. A deal is entered as level, suit, declarer, doubling and tricks taken by declarer's pair, or "everyone passed". Duplicate scoring, each deal alone, points go to the pair that earns them. 4, 8, 12 or 16 deals, can be raised during the game. Who is vulnerable follows the 16 standard boards with the first dealer as North, can be changed by hand, and is **saved in each deal**, so ticking a variant or deleting a deal never changes old scores. Rubber bridge is described in `exp.txt` but not counted, and the sheet says so when it is ticked. Tests: `test_bridge.js` (published tables, plus every contract counted a second way), `test_bridge.py`.
+
 ## Traps
 
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
@@ -100,8 +104,9 @@ Bismarck: logic is `bis...` in `t7_bismarck.js`, the screen is `t3_bismarck.js`,
 - Kalaha, chosen by Claude because the Swedish rulebooks do not say: if the bowl opposite is empty you still take your last ball, and a full lap (13+ balls) also puts a ball in the bowl you emptied. Who starts is drawn, then alternates.
 - Fyrmanswhist: the sources agree except on who leads in play. Swedish sources (kortspel.se, spelguru.com, kortspel.lyckans-talisman.se) say right of the red card, English Wikipedia says left of the dealer, which is offered as a variant. Assumed: 30–45 minutes, the shown card goes back to the hand, and the tips and common mistakes.
 - Bismarck: sources differ. Chosen as standard: 12 deals, forehand chooses after seeing the 4 open cards but not the hand (Wikibooks, Lyckans talisman, spelregler.org), goals 8-4-4 and 4-6-6, no duty to trump. Own trumps may be spades (Lyckans talisman; Wikibooks says no). Chosen by Claude because no source says: a tie is shared, and in Fixed order all three play one game before the next. About 60 minutes is an estimate.
+- Bridge: scores checked against law 77, Wikipedia and Swedish course material, zones against law 2 and Pagat. Chosen as standard: duplicate scoring and the zone order of numbered boards, as taught by Svenska Bridgeförbundet, with 4 deals. The older order (dealer's pair in deals 2 and 3) is a variant. Sources differ on when to open (12 high card points, or 13 with distribution); the text says about 12. Assumed: about 30 minutes, 6 points to answer, a tie is shared, the tips and common mistakes. "Never vulnerable" is a simplification by Claude.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
 
-1. **Rules and score sheets, one game per chat:** Canasta (better score sheet: pairs or single, red threes, first meld), Bridge (for beginners, score from contract, zone, doubling and tricks).
+1. **Rules and score sheets, one game per chat:** Canasta (better score sheet: pairs or single, red threes, first meld).

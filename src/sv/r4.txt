@@ -148,6 +148,126 @@ När du delar:
 - Dubbla på 11 om banken inte visar ett ess, och på 10 om banken visar 9 eller lägre.
 - Hoppa över försäkringen. Den förlorar i längden.
 
+# Bridge|4 spelare i par · cirka 30 min
+## I korthet
+Whist med budgivning. Paren bjuder om rätten att välja trumf och lovar hur många stick de ska ta. Håller löftet får paret poäng. Spricker det får det andra paret poäng. En kortlek med 52 kort, inga jokrar. Flest poäng efter **4 givar** vinner.
+## Given
+- 4 spelare i fasta par. Partner sitter mittemot varandra.
+- Lotta vem som ger först. Dela ut alla kort ett i taget, medurs, **13 var**.
+- Ess är högst och 2 är lägst. Given går åt vänster varje gång.
+- Visa eller berätta aldrig för partnern vad du har. Bara dina bud och de kort du spelar får tala.
+## Budgivning
+Ett bud är en **nivå** och en **färg**, eller sang (NT), som är utan trumf. Nivån är hur många stick över 6 du lovar. 1♠ betyder alltså 7 stick med spader som trumf, och 3 sang betyder 9 stick utan trumf.
+1. Givaren börjar. Sedan talar alla i tur och ordning medurs: bjud, passa, dubbla eller redubbla.
+2. Varje nytt bud måste vara **högre** än det förra: högre nivå, eller samma nivå i en högre färg.
+3. Du får bjuda igen senare, även om du har passat.
+4. **Tre pass i rad** efter ett bud avslutar budgivningen. Det sista budet är **kontraktet**.
+Passar alla fyra direkt får ingen poäng och nästa spelare ger.
+| Ordning, låg till hög | Namn | Poäng per trick
+| ♣ ♦ | Lågfärger | 20
+| ♥ ♠ | Högfärger | 30
+| Sang (NT) | Utan trumf | 40 för det första, sedan 30
+- **Dubbla:** du får dubbla motståndarnas senaste bud om du tror att de misslyckas. Då står mer på spel.
+- **Redubbla:** paret som blev dubblat får höja insatsen en gång till.
+- Ett nytt, högre bud tar bort dubblingen. Antalet stick som krävs ändras aldrig.
+## Spelförare och träkarl
+- **Spelföraren** spelar för paret som vann budgivningen. Det är den av de två som **först** nämnde kontraktets färg, eller sang.
+- Spelaren till **vänster om spelföraren** spelar ut första kortet.
+- Sedan lägger spelförarens partner, **träkarlen**, upp alla sina kort på bordet, sorterade i färger.
+- Spelföraren väljer kort från båda händerna. Träkarlen lägger bara det kort som begärs och ger inga råd.
+- De andra två är **försvarare**. De försöker stoppa kontraktet.
+## Spelet
+- **Bekänn färg** om du kan. Annars lägger du vad som helst. Du måste aldrig trumfa.
+- Högsta trumf vinner, annars högsta kortet i utspelad färg.
+- Handen som vinner sticket spelar ut nästa. Vinner träkarlen spelar spelföraren ut från träkarlen.
+- Spela alla 13 stick och räkna dem per par.
+## Poäng när kontraktet går hem
+Bara stick ni har **bjudit** räknas mot utgång. Ett bjudet stick utöver de sex första kallas trick. Lägg ihop delarna:
+| Del | Ozon | I zon
+| Bjudna trick, ♣ ♦ | 20 var | 20 var
+| Bjudna trick, ♥ ♠ | 30 var | 30 var
+| Bjudna trick, sang | 40 + 30 var | 40 + 30 var
+| Delkontrakt: bjudna trick värda under 100 | 50 | 50
+| Utgång: bjudna trick värda 100 eller mer | 300 | 500
+| Lillslam, nivå 6, utöver utgång | 500 | 750
+| Storslam, nivå 7, utöver utgång | 1000 | 1500
+| Övertrick | Som ett trick i färgen | Som ett trick i färgen
+Utgång är **3 sang**, **4♥**, **4♠**, **5♣** eller **5♦**, eller högre.
+| Om dubblat | Ozon | I zon
+| Bjudna trick | Gånger 2 | Gånger 2
+| För hemgången | 50 | 50
+| Varje övertrick | 100 | 200
+Om redubblat: bjudna trick gånger 4, 100 för hemgången och 200 eller 400 för varje övertrick. De högre trickpoängen räknas mot utgång, så 2♠ dubblat är 120 och ger utgång.
+## Poäng när kontraktet spricker
+Det andra paret får poäng för varje stick som fattas. Det kallas straff.
+| Straff | Ozon | I zon
+| Odubblat, varje | 50 | 100
+| Dubblat, det första | 100 | 200
+| Dubblat, andra och tredje | 200 var | 300 var
+| Dubblat, från det fjärde | 300 var | 300 var
+Om redubblat räknas de dubblade poängen två gånger.
+## Zon och ozon
+Att vara **i zon** betyder att mer står på spel: större bonus, men dyrare att misslyckas. Annars är man i ozon. Det avgörs av givens nummer, innan någon tittar på sina kort. Kalla första givarens par A och de andra B.
+| Giv | I zon
+| 1 | Ingen
+| 2 | Par A
+| 3 | Par B
+| 4 | Båda
+Spelar ni vidare är giv 5–8: A, B, båda, ingen. Giv 9–12 är B, båda, ingen, A. Giv 13–16 är båda, ingen, A, B. Poängräknaren håller reda på det.
+## Slut
+Efter **4 givar** har alla gett en gång, och paret med flest poäng vinner. Kom överens om 8, 12 eller 16 givar om ni har mer tid. Vid lika delar ni på segern eller spelar 4 till.
+## Exempel på en giv
+Medurs runt bordet: Anna, Bo, Cilla och Dan. Anna och Cilla är partner. Anna ger. Det är giv 1, så ingen är i zon.
+| | Anna | Cilla
+| ♠ | E K D 7 5 | Kn 9 6 2
+| ♥ | 8 4 | 9 7 3
+| ♦ | K D 6 | E Kn 5
+| ♣ | E 8 3 | K 6 4
+1. Anna bjuder **1♠**. Bo passar. Cilla har fyra spader och lite styrka, och bjuder **2♠**. Dan passar.
+2. Anna är stark och bjuder **4♠**, som är utgång. Bo, Cilla och Dan passar. Kontraktet är 4♠, alltså 10 stick.
+3. Anna nämnde spader först, så hon är spelförare. Bo spelar ut ♥K, och Cilla lägger upp sina kort på bordet som träkarl.
+4. Bo vinner med ♥K och sedan ♥D. Han spelar en tredje hjärter, men nu är Annas hjärter slut och hon trumfar med ♠5.
+5. Anna drar ut motståndarnas trumf. Totalt får hon 5 stick i spader, 3 i ruter och 2 i klöver. Hon förlorar 2 hjärter och 1 klöver.
+Det blir 10 stick, precis tillräckligt. Poäng: 4 × 30 = 120 för trick, plus 300 för utgång = **420** till Anna och Cilla.
+| Om det i stället varit | Poäng
+| 11 stick | 450 till Anna och Cilla
+| I zon, 10 stick | 620 till Anna och Cilla
+| Dubblat, 10 stick | 590 till Anna och Cilla
+| 9 stick | 50 till Bo och Dan
+| Dubblat, 8 stick | 300 till Bo och Dan
+## Enkel budgivning för nybörjare
+Räkna dina höga kort: ess 4, kung 3, dam 2, knekt 1. Det finns 40 i kortleken.
+- Med ungefär **12 eller mer** öppnar du budgivningen i din längsta färg. Har du mindre passar du.
+- Partnern har öppnat: med 6 eller mer säger du något. Har du minst fyra kort i samma färg höjer du den.
+- Försök hitta en färg där ni har **8 kort eller fler** tillsammans. Annars kan ni tänka på sang.
+| Poäng tillsammans, ungefär | Sikta på
+| Under 25 | Ett lågt kontrakt, delkontrakt
+| 25 | 3 sang, 4♥ eller 4♠
+| 28 | 5♣ eller 5♦
+| 33 | Nivå 6
+| 37 | Nivå 7
+## Vanliga misstag
+- Att glömma de första 6 sticken. Ett bud på 2 betyder 8 stick, inte 2.
+- Att fel spelare spelar ut. Det är den till **vänster** om spelföraren.
+- Fel spelförare. Det är den som nämnde färgen **först**, inte den som bjöd sist.
+- Att träkarlen hjälper till eller visar korten före första utspelet.
+- Att tro att övertrick ger utgång. Ni måste **bjuda** utgång för att få bonusen.
+- Att inte bekänna färg fast man kan.
+## Fusklapp
+- Nivå + 6 = stick ni behöver.
+- ♣ ♦ ♥ ♠ sang, från lågt till högt.
+- Tre pass avslutar budgivningen. Vänster om spelföraren spelar ut.
+- Trickpoäng: 20, 30, och för sang 40 + 30.
+- Utgång: 3 sang, 4♥, 4♠, 5♣, 5♦. Bonus 300, i zon 500.
+- Lägre än utgång: 50.
+- Straff: 50 per stick till de andra, i zon 100.
+- I zon i giv 1–4: ingen, A, B, båda.
+## Planera
+- Spelförare: innan du spelar från träkarlen, räkna säkra stick och planera var resten ska komma ifrån.
+- Spelförare: dra ofta ut motståndarnas trumf först, så att de inte kan trumfa dina höga kort.
+- Försvarare: mot sang spelar du ut från din längsta färg. Högsta kortet i en rad som K D Kn är ett säkert utspel.
+- Försvarare: andra hand lägger ofta lågt, tredje hand ofta högt.
+
 # Canasta|4 spelare i par, eller 2 · 60–90 min
 ## I korthet
 Samla kort av samma valör med din partner. Sju lika är en **canasta**, och ni behöver en för att gå ut. Första sidan till **5 000** vinner.

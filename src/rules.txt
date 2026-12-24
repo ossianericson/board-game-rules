@@ -1514,6 +1514,126 @@ When you split:
 - Double on 11 unless the dealer shows an ace, and on 10 if the dealer shows 9 or lower.
 - Skip insurance. It loses in the long run.
 
+# Bridge|classic|#1f4e79|4 players in pairs · about 30 min|https://www.pagat.com/auctionwhist/bridge.html
+## At a glance
+Whist with bidding. The pairs bid for the right to choose trumps, and promise how many tricks they will take. Keep the promise and you score. Miss it and the other pair scores. One deck of 52 cards, no jokers. Most points after **4 deals** wins.
+## The deal
+- 4 players in fixed pairs. Partners sit opposite each other.
+- Draw who deals first. Deal all the cards one at a time, clockwise, **13 each**.
+- The ace is high and the 2 is low. The deal passes to the left each time.
+- Never show or tell your partner what you hold. Only your bids and the cards you play may speak.
+## Bidding
+A bid is a **level** and a **suit**, or no trumps (NT). The level is how many tricks over 6 you promise. So 1♠ means 7 tricks with spades as trumps, and 3 NT means 9 tricks without trumps.
+1. The dealer starts. Then everyone speaks in turn, clockwise: bid, pass, double or redouble.
+2. Each new bid must be **higher** than the last: a higher level, or the same level in a higher suit.
+3. You may bid again later, even if you have passed.
+4. **Three passes in a row** after a bid end the bidding. The last bid is the **contract**.
+If all four pass at once, nobody scores and the next player deals.
+| Order, low to high | Name | Points per trick
+| ♣ ♦ | Minor suits | 20
+| ♥ ♠ | Major suits | 30
+| NT | No trumps | 40 for the first, then 30
+- **Double:** you may double the other pair's latest bid if you think they will fail. More points are at stake.
+- **Redouble:** the pair that was doubled may raise the stakes once more.
+- A new, higher bid cancels the double. The number of tricks needed never changes.
+## Declarer and dummy
+- **Declarer** plays for the pair that won the bidding. It is the one of the two who **first** named the suit of the contract, or no trumps.
+- The player to the **left of declarer** leads the first card.
+- Then declarer's partner, called **dummy**, lays all their cards face up, sorted by suit.
+- Declarer chooses the cards from both hands. Dummy only puts down the card asked for and gives no advice.
+- The other two are the **defenders**. They try to stop the contract.
+## Play
+- **Follow suit** if you can. Otherwise play any card. You never have to trump.
+- The highest trump wins, or else the highest card of the suit led.
+- The hand that wins the trick leads next. If dummy wins, declarer leads from dummy.
+- Play all 13 tricks and count them per pair.
+## Points when the contract is made
+Only the tricks you **bid** count towards game. Add up the parts:
+| Part | Not vulnerable | Vulnerable
+| Tricks bid, ♣ ♦ | 20 each | 20 each
+| Tricks bid, ♥ ♠ | 30 each | 30 each
+| Tricks bid, NT | 40 + 30 each | 40 + 30 each
+| Part score: bid tricks worth under 100 | 50 | 50
+| Game: bid tricks worth 100 or more | 300 | 500
+| Small slam, level 6, on top of game | 500 | 750
+| Grand slam, level 7, on top of game | 1000 | 1500
+| Extra tricks | As a trick in the suit | As a trick in the suit
+Game is **3 NT**, **4♥**, **4♠**, **5♣** or **5♦**, or higher.
+| If doubled | Not vulnerable | Vulnerable
+| Tricks bid | Times 2 | Times 2
+| For making it | 50 | 50
+| Each extra trick | 100 | 200
+If redoubled: tricks bid times 4, 100 for making it, and 200 or 400 for each extra trick. The higher trick points count towards game, so 2♠ doubled is 120 and gives game.
+## Points when the contract fails
+The other pair scores for each trick that is missing.
+| Missing trick | Not vulnerable | Vulnerable
+| Not doubled, each | 50 | 100
+| Doubled, the first | 100 | 200
+| Doubled, second and third | 200 each | 300 each
+| Doubled, from the fourth | 300 each | 300 each
+If redoubled, the doubled points count twice.
+## Vulnerable or not
+Being **vulnerable** means that more is at stake: larger bonuses, but it costs more to fail. It is decided by the number of the deal, before anyone looks at their cards. Call the first dealer's pair A and the others B.
+| Deal | Vulnerable
+| 1 | Nobody
+| 2 | Pair A
+| 3 | Pair B
+| 4 | Both
+If you play on, deals 5–8 are A, B, both, nobody. Deals 9–12 are B, both, nobody, A. Deals 13–16 are both, nobody, A, B. The score sheet keeps track.
+## End
+After **4 deals** everyone has dealt once, and the pair with most points wins. Agree on 8, 12 or 16 deals if you have more time. If tied, share the win or play 4 more.
+## Example deal
+Clockwise around the table: Anna, Bo, Cilla and Dan. Anna and Cilla are partners. Anna deals. It is deal 1, so nobody is vulnerable.
+| | Anna | Cilla
+| ♠ | A K Q 7 5 | J 9 6 2
+| ♥ | 8 4 | 9 7 3
+| ♦ | K Q 6 | A J 5
+| ♣ | A 8 3 | K 6 4
+1. Anna bids **1♠**. Bo passes. Cilla has four spades and some strength, and bids **2♠**. Dan passes.
+2. Anna is strong and bids **4♠**, which is game. Bo, Cilla and Dan pass. The contract is 4♠, so 10 tricks.
+3. Anna named spades first, so she is declarer. Bo leads ♥K, and Cilla lays her cards on the table as dummy.
+4. Bo wins with ♥K and then ♥Q. He leads a third heart, but now Anna is out of hearts and trumps with ♠5.
+5. Anna draws the other pair's trumps. In all she gets 5 tricks in spades, 3 in diamonds and 2 in clubs. She loses 2 hearts and 1 club.
+That is 10 tricks, just enough. Points: 4 × 30 = 120 for tricks, plus 300 for game = **420** to Anna and Cilla.
+| If it had been | Points
+| 11 tricks | 450 to Anna and Cilla
+| Vulnerable, 10 tricks | 620 to Anna and Cilla
+| Doubled, 10 tricks | 590 to Anna and Cilla
+| 9 tricks | 50 to Bo and Dan
+| Doubled, 8 tricks | 300 to Bo and Dan
+## Simple bidding for beginners
+Count your high cards: ace 4, king 3, queen 2, jack 1. There are 40 in the deck.
+- With about **12 or more**, open the bidding in your longest suit. With less, pass.
+- Your partner has opened: with 6 or more, say something. With at least four cards in the same suit, raise it.
+- Try to find a suit where you have **8 cards or more** together. Otherwise think of no trumps.
+| Points together, about | Aim for
+| Under 25 | A low contract, a part score
+| 25 | 3 NT, 4♥ or 4♠
+| 28 | 5♣ or 5♦
+| 33 | Level 6
+| 37 | Level 7
+## Common mistakes
+- Forgetting the first 6 tricks. A bid of 2 means 8 tricks, not 2.
+- The wrong player leads. It is the one to the **left** of declarer.
+- The wrong declarer. It is the one who named the suit **first**, not the one who bid last.
+- Dummy helping out or showing cards before the first lead.
+- Believing that extra tricks give game. You must **bid** game to get the bonus.
+- Not following suit even though you can.
+## Cheat sheet
+- Level + 6 = tricks you need.
+- ♣ ♦ ♥ ♠ NT, from low to high.
+- Three passes end the bidding. Left of declarer leads.
+- Trick points: 20, 30, and for NT 40 + 30.
+- Game: 3 NT, 4♥, 4♠, 5♣, 5♦. Bonus 300, vulnerable 500.
+- Less than game: 50.
+- Short of the contract: 50 per trick to the others, vulnerable 100.
+- Vulnerable in deals 1–4: nobody, A, B, both.
+## Plan ahead
+- Declarer: before you play from dummy, count the tricks you are sure of and plan where the rest will come from.
+- Declarer: often draw the other pair's trumps first, so that they cannot trump your high cards.
+- Defender: against no trumps, lead from your longest suit. The top card from a row such as K Q J is a safe lead.
+- Defender: second hand often plays low, third hand often plays high.
+
 # Canasta|classic|#7a3b69|4 players in pairs, or 2 · 60–90 min|https://pagat.com/rummy/canasta.html
 ## At a glance
 Collect cards of the same rank with your partner. Seven of a kind is a **canasta**, and you need one to go out. First side to **5,000** wins.

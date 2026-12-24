@@ -400,6 +400,28 @@ Förhand får se sina egna 16 kort innan valet. Det blir lättare att hitta ett 
 ## Trumftvång
 En äldre regel för trumfspelen: kan du inte bekänna färg måste du lägga trumf om du har någon.
 
+# Bridge
+## Givarens par i zon
+I giv 2 och 3 är **givarens** par i zon i stället för det andra paret. Giv 1 och 4 är som vanligt. Det är den äldre ordningen i fyrgivarsbridge, som också kallas Chicago. Poängräknaren följer det du bockar i här.
+## Aldrig i zon
+Ett enklare spel första gången: ingen är någonsin i zon, så det finns bara en kolumn poäng att lära sig.
+## Ge om när alla passar
+Passar alla fyra blandar **samma** givare och ger igen, och given räknas inte. Skriv inte in den i poängräknaren.
+## Minibridge
+Bridge utan riktig budgivning, gjord för nybörjare.
+1. Räkna dina höga kort: ess 4, kung 3, dam 2, knekt 1. Med start hos givaren säger alla sin summa.
+2. Paret med flest poäng spelar kontraktet. Blir det 20 var ger ni om.
+3. Den med flest poäng i det paret är spelförare. Partnern berättar hur många kort hen har i varje färg.
+4. Spelföraren väljer kontrakt. Ingen dubblar.
+5. Spelaren till vänster om spelföraren spelar ut, träkarlen lägger upp korten, och ni spelar och räknar som vanligt.
+## Robbert
+Det äldre sättet att spela hemma. **Poängräknaren räknar inte detta**, så använd papper.
+- Trickpoäng från flera givar läggs ihop tills ett par har **100**. Det är en utgång. Sedan börjar båda om från 0 mot nästa.
+- Ett par som har vunnit en utgång är i zon.
+- Först till **2 utgångar** vinner robberten: 700 poäng om de andra inte har någon utgång, annars 500.
+- Man får inte 50 för delkontrakt och inte 300 eller 500 för varje utgång. Slam, övertrick och straff räknas som vanligt.
+- Fyra av E K D Kn 10 i trumf på en hand ger 100. Alla fem, eller fyra ess i sang, ger 150.
+
 # Canasta
 ## Två spelare
 - **15 kort** var. Dra **2** från talongen varje tur, men släng bara 1.
