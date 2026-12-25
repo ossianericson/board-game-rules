@@ -1,6 +1,6 @@
-// The dice sounds as numbers: how loud they are from a small loudspeaker, that they never break up, and that every knock comes when a die lands
+// The sounds as numbers: how loud they are from a small loudspeaker, that they never break up, and that every knock comes when a die lands
 const fs=require('fs'),path=require('path'),J=f=>fs.readFileSync(path.join(__dirname,'../js',f),'utf8');
-const SND=new Function('load','save','X','d',J('t6_dicewav.js')+J('t6_sound.js')+';return SND')(()=>0,()=>{},a=>a,{});
+const SND=new Function('load','save','X','d',J('t6_dicewav.js')+J('t6_fxwav.js')+J('t6_sound.js')+';return SND')(()=>0,()=>{},a=>a,{});
 const D3=new Function('SND','calm','document','window',J('t6_dice3d.js')+';return D3')({stop(){},hits(){},hand:()=>[]},()=>false,{},{});
 let bad=0;const ok=(n,v,...x)=>{console.log(v?'ok':'FAIL',n,...x);if(!v)bad++};const R=24000;
 // as a phone plays it (little below 350 Hz) and as the ear hears it (A-weighting): the loudest eighth of a second, in dB
@@ -15,6 +15,8 @@ ok('rolled where they are: loud enough from a phone',lo>-28&&hi<-12,lo.toFixed(1
 {let lo=9,hi=-99,pk=0;for(let i=0;i<40;i++){const a=SND.blend(SND.hand(5).concat(D3.toss(dice(5),0,19,20).hits)),l=level(a);lo=Math.min(lo,l);hi=Math.max(hi,l);pk=Math.max(pk,peak(a))}ok('thrown over the table',lo>-24&&hi<-12&&pk<=.95,lo.toFixed(1),hi.toFixed(1),'dB',pk.toFixed(2))}
 {const c=SND.cup(),a=SND.blend(c),b=SND.blend(SND.land(5)),s=SND.blend([[0,.2,0]]),l=SND.blend([[0,1,0]]);ok('cup and all at once',a.length/R<1&&b.length/R<.5&&level(a)>-28&&level(b)>-22,level(a).toFixed(1),level(b).toFixed(1));ok('a hard knock is louder than a soft one',level(l)-level(s)>6,(level(l)-level(s)).toFixed(1),'dB');ok('nothing to play',SND.blend([]).length>0&&peak(SND.blend([]))===0)}
 {const x=[];for(let i=0;i<20;i++)x.push(Array.from(SND.blend([[0,.8,0]])).slice(0,400).map(v=>v.toFixed(3)).join());ok('knocks differ',new Set(x).size>15)}
+// cards, chips and pieces: about as loud as one die, no click where they begin or end, and short enough
+{const die=level(SND.blend(SND.land(1))),o=[];for(const [k,lo,hi,ms] of[['card',-4,3,130],['slide',-4,3,130],['sweep',-4,3,200],['chip',-4,3,70],['mix',-4,3,520],['wood',-4,4,90]]){const F=SND.fxs(k);F.forEach((a,i)=>{const l=level(a)-die,e=env(a),top=Math.max(...e);if(l<lo||l>hi)o.push([k,i,'loud',l.toFixed(1)]);if(peak(a)>.95||a.some(v=>v!==v))o.push([k,i,'peak',peak(a)]);if(Math.abs(a[0])>.03||Math.abs(a[a.length-1])>.03)o.push([k,i,'click',a[0],a[a.length-1]]);if(a.length/24>ms)o.push([k,i,'long',a.length/24]);if(top<.05)o.push([k,i,'silent'])});console.log('  ',k,F.length,'sounds,',F.map(a=>(level(a)-die).toFixed(1)).join(' '),'dB against one die')}ok('cards, chips and pieces',o.length===0,JSON.stringify(o));ok('several of those that come often',SND.fxs('card').length>2&&SND.fxs('chip').length>2&&SND.fxs('slide').length>2)}
 // off: nothing happens, also without a page
-ok('off from the start',SND.on()===false&&SND.hits([[0,1,0]])===0);
+ok('off from the start',SND.on()===false&&SND.hits([[0,1,0]])===0&&SND.fx('card')===0);SND.pack(5);SND.deal(5);SND.pay(5);
 console.log(bad?'FAIL '+bad:'sound ok');process.exit(bad?1:0);

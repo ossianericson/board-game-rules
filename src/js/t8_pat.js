@@ -6,4 +6,4 @@ tap:function(s,i,sn,j){if(G.can&&i===G.st){if(!G.can(s)){msg(X('The stock is emp
 /* finished suits first, then what the hint says, then columns with cards, last the empty ones */
 order:function(a,j,s){var r=[],e=[],w=[],h,i;for(i=0;i<G.n;i++){if(i===a||i===G.st)continue;if(o.fn&&i>=o.f&&i<o.f+o.fn||i===o.first)w.push(i);else(s.p[i].length?r:e).push(i)}r=w.concat(r);h=G.hint(s);if(h&&h[0]===a&&h[1]===j&&!(o.fn&&h[2]>=o.f&&h[2]<o.f+o.fn)){r=r.filter(function(x){return x!==h[2]});var k=0;while(o.fn&&k<r.length&&r[k]>=o.f&&r[k]<o.f+o.fn)k++;r.splice(k,0,h[2])}return r.concat(e)},
 stuck:o.never?null:function(s){return !PAT.moves(G,s).length},hint:function(s){return G.hint(s)}};T=table(m);
-PG[id]={kort:1,n:o.n,fe:o.fe,set:{chips:o.chips||[]},help:o.help,start:function(x){T.start(o.opt?o.opt(x):{})},resume:function(z){if(!z.o||!z.p)return false;if(o.sel)o.sel(null);return T.resume(z)},layout:T.layout};return T}
+PG[id]={kort:1,snd:1,n:o.n,fe:o.fe,set:{chips:o.chips||[]},help:o.help,start:function(x){T.start(o.opt?o.opt(x):{})},resume:function(z){if(!z.o||!z.p)return false;if(o.sel)o.sel(null);return T.resume(z)},layout:T.layout};return T}

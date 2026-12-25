@@ -1,4 +1,4 @@
-# Dice sounds: off from the start, the choice is remembered, one piece of sound for each roll in every dice game and the dice tool, silence after leaving.
+# Sounds of dice, cards, chips and pieces: off from the start, the choice is remembered, one piece of sound for each roll in every dice game and the dice tool, silence after leaving.
 # And what Safari needs: heard in silent mode, only while dice are in sight, a new engine when the old one is dead. How the rolls sound is in test_sound.js
 import os
 from pw import sync_playwright
@@ -21,10 +21,10 @@ with sync_playwright() as p:
     ty=lambda pg:get(pg,'navigator.audioSession.type')
     def rolled(pg,n,lo,hi):
         pg.wait_for_timeout(120);s=new(pg);ok(n,len(s)==1 and lo<s[0][0]<hi and .4<s[0][2]<=.95 and s[0][1]<.1,s)
-    pg=ctx();pg.click('.sv [data-play=yatzy]');pg.click('#pgo');bt=pg.locator('#pv .snd');ok('off from the start',bt.get_attribute('aria-pressed')=='false' and bt.get_attribute('aria-label')=='Tärningsljud');pg.click('#yr');pg.wait_for_timeout(300);ok('silent, and nothing created',get(pg,'[__c,__s.length,navigator.audioSession.type]')==[0,0,'auto']);pg.wait_for_selector('tr.ok')
+    pg=ctx();pg.click('.sv [data-play=yatzy]');pg.click('#pgo');bt=pg.locator('#pv .snd');ok('off from the start',bt.get_attribute('aria-pressed')=='false' and bt.get_attribute('aria-label')=='Ljud');pg.click('#yr');pg.wait_for_timeout(300);ok('silent, and nothing created',get(pg,'[__c,__s.length,navigator.audioSession.type]')==[0,0,'auto']);pg.wait_for_selector('tr.ok')
     bt.click();rolled(pg,'on, with a roll to hear it',.4,1);ok('remembered, and heard in silent mode',bt.get_attribute('aria-pressed')=='true' and get(pg,"[__c,localStorage.getItem('snd'),__k.state]")==[1,'1','running'] and ty(pg)=='playback');pg.screenshot(path='/tmp/s_yatzy.png')
     pg.click('#yr');rolled(pg,'yatzy',.7,2.8);x=get(pg,'__x');pg.click('#px');ok('silent after leaving, and the loudspeaker is let go',get(pg,'__x')>x and get(pg,'[__c,__q]')==[1,1] and ty(pg)=='auto');pg.wait_for_timeout(100)
-    pg.click('.sv [data-play=kvarn]');pg.click('#pgo');pg.wait_for_timeout(150);pg.click('#px');pg.wait_for_timeout(120);ok('nothing created where there are no dice',get(pg,'__c')==1 and ty(pg)=='auto')
+    pg.click('.sv [data-play=skepp]');pg.click('#pgo');pg.wait_for_timeout(150);pg.click('#px');pg.wait_for_timeout(120);ok('nothing created in a game without sounds',get(pg,'__c')==1 and ty(pg)=='auto')
     pg.reload();pg.click('.sv [data-play=backgammon]');pg.click('[data-c=m] [data-i="0"]');pg.click('#pgo');ok('remembered after a reload',pg.locator('#pv .snd').get_attribute('aria-pressed')=='true');pg.click('#bs')
     pg.click('#px');pg.wait_for_timeout(60);pg.evaluate("()=>{let a=JSON.parse(localStorage.play);a.backgammon.f='r';a.backgammon.d=null;a.backgammon.q=[];localStorage.play=JSON.stringify(a)}");pg.reload();pg.click('.sv [data-play=backgammon]');new(pg);pg.click('#br');rolled(pg,'backgammon',.9,1.6);pg.wait_for_selector('#bk_');pg.click('#px');pg.wait_for_timeout(60)
     # engines that die. Each time the next tap has to give a new one that is heard
@@ -58,6 +58,16 @@ with sync_playwright() as p:
     for u in(4,6,20):pg.click('#dt [data-v="%d"]'%u);new(pg);pg.click('#dr');rolled(pg,'dice tool T%d'%u,.8,1.7);pg.wait_for_timeout(1500)
     new(pg);pg.click('#dr');pg.wait_for_timeout(150);x=get(pg,'__x');pg.locator('.mt button').first.click();pg.wait_for_timeout(200);ok('silent after changing tab, and let go',get(pg,'__x')>x and get(pg,'__c')==get(pg,'__q') and ty(pg)=='auto');pg.locator('.mt [data-v=dice]').click()
     pg.click('#pk .snd');new(pg);pg.click('#dr');pg.wait_for_timeout(150);ok('off again',new(pg)==[] and get(pg,"[localStorage.getItem('snd'),__c-__q,navigator.audioSession.type]")==['0',0,'auto']);pg.screenshot(path='/tmp/s_tool.png');pg.reload();pg.click('.sv [data-play=yatzy]');ok('off is remembered too',pg.locator('#pv .snd').get_attribute('aria-pressed')=='false');pg.context.close()
+    # cards, chips and pieces. Lengths: card and slide .085-.12, sweep .185, chip .06, the pack .49, a piece .08
+    pg=ctx();pg.evaluate("()=>{localStorage.snd='1'}");pg.reload();L=lambda pg:sorted(x[0] for x in new(pg))
+    def play(g,*k):
+        pg.click('.sv .pti[data-play=%s]'%g);[pg.click('.pc '+x) for x in k];new(pg)
+        if pg.locator('#pgo').count():pg.click('#pgo')
+    play('whist');pg.wait_for_timeout(1300);s=L(pg);ok('whist: the pack is shuffled and dealt',s[-1]>.45 and sum(x<.13 for x in s)>=7,s);pg.wait_for_function("()=>/Din tur/.test(document.querySelector('#pm').innerText)",timeout=9000);pg.wait_for_timeout(100);new(pg);pg.locator('.ko-h .gc:not(.ej)').first.click();pg.wait_for_timeout(120);s=L(pg);ok('whist: one card',len(s)==1 and .08<s[0]<.13,s);pg.click('#px')
+    play('klondike');pg.wait_for_timeout(1300);new(pg);pg.click('#kt',position={'x':350,'y':30});pg.wait_for_timeout(120);s=L(pg);ok('klondike: a card from the stock',len(s)==1 and .08<s[0]<.13,s);pg.click('#px')
+    play('roulette');pg.wait_for_timeout(200);pg.locator('.rou-n button').nth(5).click();pg.wait_for_timeout(120);s=L(pg);ok('roulette: a chip',s==[.06],s);pg.click('#px')
+    play('chess','[data-c=m] button');pg.wait_for_timeout(200);new(pg);pg.click('#cb [data-i="52"]');pg.click('#cb [data-i="36"]');pg.wait_for_timeout(90);a=L(pg);pg.wait_for_timeout(350);s=L(pg);ok('chess: heard when the piece has arrived',a==[] and s==[.08],(a,s))
+    pg.click('#pv .snd');new(pg);pg.click('#cb [data-i="12"]');pg.click('#cb [data-i="28"]');pg.wait_for_timeout(400);ok('chess: silent when it is off',L(pg)==[]);pg.click('#pv .snd');pg.wait_for_timeout(300);pg.click('#px');pg.wait_for_timeout(100);ok('let go after a card game too',ty(pg)=='auto' and get(pg,'__c')==get(pg,'__q'));pg.context.close()
     # the timer: silent and without "playback" while it runs, heard when the time is up, then the loudspeaker is let go and the next tap opens it again
     c=b.new_context(viewport={'width':390,'height':664},locale='sv-SE',has_touch=True);c.add_init_script(SPY);pg=c.new_page();pg.on('pageerror',lambda e:err.append(str(e)));pg.clock.install();pg.goto(U);pg.evaluate("()=>{window.__o=0;let o=BaseAudioContext.prototype.createOscillator;BaseAudioContext.prototype.createOscillator=function(){window.__o++;return o.call(this)}}")
     g=pg.locator('.sv .g[data-n="Uno"]');g.locator('>summary').click();g.locator('.w>summary').click();pg.clock.run_for(300);pg.locator('.mt [data-v=timer]').click();pg.click('#tg');pg.clock.run_for(5000);ok('timer: waits in silence',get(pg,'[__c,__q,__o,navigator.audioSession.type,__ty.length]')==[1,0,0,'auto',0])
@@ -72,9 +82,9 @@ with sync_playwright() as p:
     for w in(320,375,390):
         for l in('sv','en'):
             pg=ctx(w,568,'reduce');pg.click('[for=%s]'%l)
-            for g in('backgammon','yatzy','chess','liar','meyer','skc'):
+            for g in(['backgammon','yatzy','chess','liar','meyer','skc','skepp'] if w<375 else pg.evaluate("l=>[...new Set([...document.querySelectorAll('.'+l+' .pti')].map(b=>b.dataset.play))]",l)):
                 pg.click('.%s [data-play=%s]'%(l,g));pg.wait_for_timeout(50);r=pg.evaluate("()=>{let h=document.querySelector('#pv header'),o=[],p=-1;[...h.children].forEach(e=>{let r=e.getBoundingClientRect();if(r.left<p-.5||r.right>innerWidth||e.scrollWidth>e.clientWidth+1&&e.tagName!=='B'||e.tagName==='BUTTON'&&(r.width<43||r.height<43))o.push(e.id||e.className||e.tagName);p=r.right});return [o,h.getBoundingClientRect().height]}")
-                if r[0] or r[1]>60 or (g=='chess')!=(pg.locator('#pv .snd').count()==0):ok('header %d %s %s'%(w,l,g),False,r)
+                if r[0] or r[1]>60 or (g in('skepp','koden'))!=(pg.locator('#pv .snd').count()==0):ok('header %d %s %s'%(w,l,g),False,r)
                 if w==320 and g in('backgammon','liar'):pg.screenshot(path='/tmp/s_320_%s_%s.png'%(g,l))
                 pg.click('#px');pg.wait_for_timeout(50)
             pg.context.close()

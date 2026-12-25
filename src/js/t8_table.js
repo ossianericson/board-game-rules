@@ -8,9 +8,11 @@ mid(v)                    the middle of the table
 hand(v)                   the cards in hand, in order (handh(v): own HTML instead, or null). ok(v): those that can be tapped now, or null for no shading
 tap(c,v), foot(v), msg(v) a tapped card, the buttons, the line at the top
 hint(m,v)                 a tip: the move m in words, or {t: words, sel: cards to mark, x: what to put in T.x, k: data-b keys to put a ring round}. The cards of m in the hand get a ring anyway
+pill(v)                   when the button Tips is there, if not simply when there is more than one move
 count                     false: no number of cards at the others, or a function (v,i) that says for whom
 nofoot                    true when there are seldom buttons: the space goes to the cards
-snd(move)                 true for the moves that roll dice in a cup, ['start'] is a new game: gives the sound button and the sound
+snd(move)                 for games with dice: true for the moves that shake the cup. ['start'] is a new game
+fx(move)                  what a move sounds like, when it is not as in KFX: [kind of sound (SND.fx), how many], a kind, or '' for silent
 end(v)                    {t: title, rows: [[seat, text, points this deal, total]], s: text below}. After a deal and after the game
 wait(v)                   pause before the next move of the table or a computer player, in ms
 T.trick, T.trump, T.laytap, T.trickwait and T.trickmsg are the parts of a trick game.
@@ -39,7 +41,8 @@ T.act=function(m){if(s.ph==='spel'&&s.t)return false;note='';if(!G.play(s,m,rnd)
 function tip(){if(!s||s.ph!=='spel'||s.t)return;var v=G.view(s,0),m=G.cpu(v,1,rnd),q=(o.hint?o.hint(m,v):null)||{t:X('play ','lägg ')+T.mini([].concat(m[1]))},e,c;if(typeof q==='string')q={t:q};T.sel=(q.sel||[]).slice();T.x=q.x||{};note=tipt(q.t);draw();note='';
 c=q.nocards?[]:T.sel.length?T.sel:[].concat(m[1]);
 tiprings(c.filter(function(x){return v.h[0].indexOf(x)>-1}).map(function(x){return pq('#ko-h [data-k="'+x+'"]')}).concat((q.k||[]).map(function(k){return pq('[data-b="'+k+'"]')})))}
-function heard(m){if(o.snd&&o.snd(m)&&(!o.wait||o.wait(vw)>99))SND.hits(SND.cup())}
+function heard(m,v){if(o.wait&&s.ph==='spel'&&s.t&&o.wait(vw)<99)return;if(o.snd){if(o.snd(m))SND.hits(SND.cup());return}
+var q=o.fx?o.fx(m):null,k,n,i;if(q==null)q=KFX[m[0]]||'';k=Array.isArray(q)?q[0]:q;n=Array.isArray(q)?q[1]:Array.isArray(m[1])&&k==='card'?m[1].length:1;if(!k)return;if(k==='mix'){SND.pack(7);return}for(i=0;i<Math.min(n,4);i++)SND.fx(k,v||1,i*.07)}
 T.draw=draw;
 function store(){psave(s.ph==='slut'?null:s)}
 function put(k,h){if(old[k]===h)return;old[k]=h;var e=pq('#ko-'+k);if(e)e.innerHTML=h}
@@ -53,11 +56,11 @@ function draw(){if(!pq('#ko')){old={};pq('#pb').innerHTML='<div id="ko" class="k
 vw=G.view(s,0);var v=vw,over=v.ph!=='spel';pq('#ko').className='k-'+id+' n'+(v.n-1)+(over?' over':'')+(o.nofoot?' nf':'');put('o',seats(v));put('m',over?table(v):o.mid(v));
 put('y','<span class="ko-me'+(v.t===0&&!over?' cu':'')+'"><b>'+T.nm(0)+'</b> '+(o.seat?o.seat(v,0):'')+'</span><span>'+(o.mine?o.mine(v):o.did(v,0)||'')+'</span>');put('h',over?'':hand(v));
 put('f',v.ph==='klar'?T.btn('ny',o.nextt?o.nextt():X('Next deal','Nästa giv'),function(){T.act(['ny'])},'go'):over?T.btn('slut',X('Play again','Spela igen'),again,'go'):v.t===0?o.foot(v):o.idle?o.idle(v):'');
-msg(note||(over?'':o.msg(v)+(v.t===0&&(!o.pill||o.pill(v))&&G.legal(v).length>1?tipb():'')));fitk(v,over)}
+msg(note||(over?'':o.msg(v)+(v.t===0&&(o.pill?o.pill(v):G.legal(v).length>1)?tipb():'')));fitk(v,over)}
 /* shrink the cards until everything fits. The size is kept during a deal, so that the table does not jump */
 var K=1,KG='';function fitk(v,over){var e=pq('#ko'),k,g=v.gv+(over?'e':'');if(g!==KG){KG=g;K=1}k=K;for(;;){e.style.setProperty('--k',k);e.classList.toggle('ti',k<.93);if(e.scrollHeight<=e.clientHeight+1||k<.52)break;k-=.06}K=k}
 function click(e){var b=e.target.closest('[data-b],[data-k]'),k;if(!b||!pq('#ko')||!pq('#ko').contains(b)&&!pq('#pf').contains(b)){/* a tap on the table hurries the computer players */if(!b&&e.target.closest&&e.target.closest('#ko')&&s&&s.ph==='spel'&&s.t!==0&&T.hurry)T.hurry();return}if(b.disabled)return;tipoff();k=b.getAttribute('data-b');if(k){if(H[k])H[k]();return}if(s.ph!=='spel')return;if(s.t){T.no(X('Wait for your turn','Vänta på din tur'));return}note='';o.tap(+b.getAttribute('data-k'),vw,b)}
-function step(){var v,m;note='';if(s.t<0)m=['go'];else{v=G.view(s,s.t);m=G.cpu(v,s.lv,rnd)}if(!G.play(s,m,rnd)&&!G.play(s,m=G.legal(s)[0],rnd))return;store();go();heard(m)}
+function step(){var v,m;note='';if(s.t<0)m=['go'];else{v=G.view(s,s.t);m=G.cpu(v,s.lv,rnd)}if(!G.play(s,m,rnd)&&!G.play(s,m=G.legal(s)[0],rnd))return;store();go();heard(m,s.t<0||m[0]==='go'?.7:.8)}
 function go(){var k=++tk,done=false;draw();if(s.ph==='slut'){later(1500,function(){if(k===tk)finish()});return}if(s.ph!=='spel'||s.t===0)return;function f(){if(done||k!==tk)return;done=true;step()}T.hurry=f;later(o.wait?o.wait(vw):900,f)}
 function finish(){var e=o.end(vw),r=e.rank;if(!r)return;pend(e.win,'<ol class="ord">'+r.map(function(q){return '<li><b>'+q[0]+'</b><span>'+(typeof q[1]==='number'?T.nm(q[1]):q[1])+'</span><em>'+q[2]+'</em></li>'}).join('')+'</ol>'+(e.last?'<p>'+e.last+'</p>':''),'',again)}
 function again(){begin(s.o)}
@@ -75,7 +78,9 @@ T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('Yo
 T.trickwait=function(v){return v.t<0?1500:850};
 T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is thinking …','tänker …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
 T.taken=function(k){return k+(k===1?X(' trick',' stick'):X(' tricks',' stick'))};
-o=make(T);PG[id]={tip:tip,kort:id!=='uno'&&!o.nokort,snd:!!o.snd,n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
+o=make(T);PG[id]={tip:tip,kort:id!=='uno'&&!o.nokort,snd:1,n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
+/* what the moves sound like in most games: p play, s throw, m lay out, d draw, t take the pile, go = the trick is taken, ny and start = a new deal */
+var KFX={p:'card',s:'card',m:'card',d:'slide',t:'sweep',go:'sweep',ny:'mix',start:'mix'};
 /* common choices */
 function kchips(a,b){return[['n',['Computer players','Datorspelare'],(function(){var r=[];for(var i=a;i<=b;i++)r.push([i,''+i]);return r})(),Math.min(b,3)],KLV]}
 var KLV=plevel([0,1],0);
