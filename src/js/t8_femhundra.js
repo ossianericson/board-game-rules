@@ -1,7 +1,7 @@
 kbord('femhundra',function(T){var G=SP.femhundra;
 function name(g){function r(p){return T.rank((p-1)%13)}return g.k==='r'?r(g.lo)+'–'+r(g.hi)+SU[g.z]+'\uFE0E':T.rank(g.z)+g.c.map(function(c){return SU[csu(c)]+'\uFE0E'}).join('')}
-function chip(g,k,on){var h,z=g.k==='r'?(g.z===1||g.z===2?' rd':''):'';h=g.k==='r'?name(g):T.rank(g.z)+' '+g.c.map(function(c){return '<i class="'+(crd(c)?'rd':'bk')+'">'+SU[csu(c)]+'\uFE0E</i>'}).join('');return '<button type="button" class="fh-g'+z+(on?' ok':'')+(T.x.n===k?' ks-v':'')+'" data-b="g'+k+'" aria-label="'+name(g)+'">'+h+'</button>'}
-function small(c,b,k){return '<button type="button" class="fh-d'+(crd(c)?' rd':'')+(k||'')+'" data-b="'+b+'" aria-label="'+T.cname(c)+'">'+T.rank(c)+'<i>'+SU[csu(c)]+'\uFE0E</i></button>'}
+function chip(g,k,on){var h,z=g.k==='r'?(g.z===1||g.z===2?' rd':''):'';h=g.k==='r'?name(g):T.rank(g.z)+' '+g.c.map(function(c){return '<i class="fz'+csu(c)+' '+(crd(c)?'rd':'bk')+'">'+SU[csu(c)]+'\uFE0E</i>'}).join('');return '<button type="button" class="fh-g'+(g.k==='r'?' fz'+g.z:'')+z+(on?' ok':'')+(T.x.n===k?' ks-v':'')+'" data-b="g'+k+'" aria-label="'+name(g)+'">'+h+'</button>'}
+function small(c,b,k){return '<button type="button" class="fh-d fz'+csu(c)+(crd(c)?' rd':'')+(k||'')+'" data-b="'+b+'" aria-label="'+T.cname(c)+'">'+T.rank(c)+'<i>'+SU[csu(c)]+'\uFE0E</i></button>'}
 function me(v){return G.plan(v.h[0],[])}
 function adds(v,a){return v.md.map(function(g,k){return[G.putall(KO.cp(g),a,0),k]}).filter(function(q){return q[0]&&!G.why(v,['a',a,q[1]])})}
 return{n:['500 rummy','Femhundra'],fe:'#234a63',chips:[['n',['Computer players','Datorspelare'],[[1,'1'],[2,'2'],[3,'3']],2],['g',['Play to','Spela till'],[[0,['One deal','En giv']],[250,'250'],[500,'500']],250],KLV],opt:function(x){return{n:x.n+1,lv:x.l,gl:x.g}},

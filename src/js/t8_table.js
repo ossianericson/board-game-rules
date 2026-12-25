@@ -23,9 +23,9 @@ T.face=function(c){return o.face?o.face(c):kf(c%54)};T.cname=function(c){return 
 T.red=function(c){return !o.face&&crd(c%54)};
 T.card=function(c,k,st){return c<0?T.back(k):'<i class="gc'+(T.red(c)?' rd':'')+' '+(o.cls?o.cls(c):'')+' '+(k||'')+'" role="img" aria-label="'+T.cname(c)+'"'+(st?' style="'+st+'"':'')+'>'+T.face(c)+'</i>'};
 T.back=function(k){return '<i class="gc dn '+(k||'')+'" role="img" aria-label="'+X('face down','nedvänt')+'"></i>'};
-T.mini=function(a){return a.map(function(c){return '<span class="ko-m'+(T.red(c)?' rd':'')+(o.minik?' '+o.minik(c):'')+'">'+(o.minic?o.minic(c):RKX(c)+SU[csu(c%54)]+'\uFE0E')+'</span>'}).join(' ')};
+T.mini=function(a){return a.map(function(c){return '<span class="ko-m'+(T.red(c)?' rd':'')+(o.minik?' '+o.minik(c):o.face?'':' fz'+csu(c%54))+'">'+(o.minic?o.minic(c):RKX(c)+SU[csu(c%54)]+'\uFE0E')+'</span>'}).join(' ')};
 function RKX(c){var r=c%54%13;return L()&&r===10?'Kn':L()&&r===11?'D':RK[r]}T.rank=RKX;
-T.suit=function(x){return '<span class="ko-m'+(x===1||x===2?' rd':'')+'">'+SU[x]+'\uFE0E</span>'};
+T.suit=function(x){return '<span class="ko-m fz'+x+(x===1||x===2?' rd':'')+'">'+SU[x]+'\uFE0E</span>'};
 T.suitn=function(x){return X(['spades','hearts','diamonds','clubs'][x],['spader','hjärter','ruter','klöver'][x])};
 T.btn=function(k,t,f,c,dis){H[k]=f;return '<button type="button" data-b="'+k+'" class="'+(c||'')+'"'+(dis?' disabled':'')+'>'+t+'</button>'};
 T.no=function(t){note=t;draw();var k=tk;later(2600,function(){if(k===tk&&note===t){note='';draw()}})};
@@ -67,7 +67,7 @@ T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('Yo
 T.trickwait=function(v){return v.t<0?1500:850};
 T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is playing …','spelar …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
 T.taken=function(k){return k+(k===1?X(' trick',' stick'):X(' tricks',' stick'))};
-o=make(T);PG[id]={n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
+o=make(T);PG[id]={kort:id!=='uno',n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
 /* common choices */
 function kchips(a,b){return[['n',['Computer players','Datorspelare'],(function(){var r=[];for(var i=a;i<=b;i++)r.push([i,''+i]);return r})(),Math.min(b,3)],KLV]}
 var KLV=['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Normal','Normal']]],0];
