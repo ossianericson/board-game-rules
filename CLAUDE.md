@@ -122,6 +122,7 @@ Four in a row, Nine men's morris, checkers and five in a row (asked for by Ossia
 - **Four in a row** (`fyra`): checked against Wikipedia and general knowledge of the game. Own look: sand-colored grid, orange and purple. Never call it Connect Four or use its blue, red and yellow. Normal looks at 150,000 positions a move at most (about 0.2 s on a computer).
 - **Nine men's morris** (`kvarn`): checked against Wikipedia and a printed rule sheet (Noris). A man in a mill may only be taken when all are in mills. Chosen by Claude because the sources do not say: two mills with one move take one man, and a draw after the same position three times or 50 moves in a row without a man taken. That three men may move anywhere is a choice, on from the start. Normal avoids going round in circles when it is not behind.
 - **Checkers** (`dam`): English draughts on 8 × 8, checked against Wikipedia and ludoteka.com. The number of positions after 1–7 moves agrees with the published figures (`test_dam.js`). A king that goes any distance is a choice, off from the start: it may land on any empty square behind the captured man, and a captured man is taken off at once. Chosen by Claude: a draw after the same position three times or 40 moves each without a capture or a man's move. The app only allows legal moves and marks the men that can move.
+- **Five in a row** (`luffar`): 15 × 15 squares and the first cross in the middle, as described by Svenska Luffarschackförbundet (renju.se), checked against Wikipedia. Three in a row on 3 × 3 is a choice. Chosen by Claude: more than five in a row also wins, and no other limits for the player who starts. The squares are about 25 px wide on a phone, so a finger slides with lines that show the square and the mark is made when it lets go (`wire`). A click without a pointer (screen reader, tests) works too. Easy looks one move ahead and now and then misses a three. Normal finds wins with fours in a row (`fours`) and searches three moves ahead among the best squares, about 0.1 s on a computer. In three in a row Normal never loses, which the test tries in every way.
 
 ## Card games against the computer
 
@@ -318,7 +319,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the queue above, i
 1. Fyra i rad (Four in a row): 1–2 players: klart
 2. Kvarn (Nine men's morris): 1–2 players: klart
 3. Damspel (Checkers): 1–2 players, 8×8: klart
-4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice
+4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice: klart
 5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die
 6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships
 7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer

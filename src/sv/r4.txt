@@ -1237,3 +1237,27 @@ Hoppa över motståndarens brickor och slå alla. Det här är den vanliga versi
 - Behåll brickor på din bakersta rad så länge du kan, så att ingen får dam där.
 - Håll dig i mitten. En bricka vid kanten kan bara gå åt ett håll.
 - Ge bort en bricka om du kan slå två i gengäld.
+
+# Five in a row|2 spelare · 5–20 min
+## I korthet
+Få **fem** egna märken i rad på rutat papper innan den andra får det.
+## Förberedelser
+- Använd rutat papper, eller en spelplan med **15 × 15** rutor. Den ena ritar **kryss**, den andra **ringar**.
+- Kryss börjar, med det första märket i mitten.
+## Din tur
+Rita **ett** märke i valfri tom ruta. Märken flyttas eller suddas aldrig.
+## Slut
+- Först med **5** i rad vinner: vågrätt, lodrätt eller snett. I appen räknas också fler än 5.
+- Är planen full och ingen har vunnit blir det oavgjort.
+- Byt vem som börjar i nästa parti, för det är en fördel att börja.
+## Hot
+- **Fyra med en öppen ände:** den andra måste stoppa genast.
+- **Fyra med båda ändar öppna** går inte att stoppa.
+- **Tre med båda ändar öppna** måste besvaras, annars blir det en öppen fyra.
+- Två hot med samma märke brukar vinna, för bara det ena går att stoppa.
+## Tre i rad
+- Samma spel på **3 × 3** rutor, där 3 i rad vinner.
+- Det blir oavgjort när båda spelar bra. Det passar små barn och är klart på en minut.
+## Bestäm innan ni börjar
+- Är papperet utan gräns, eller 15 × 15 rutor?
+- Räknas 6 i rad? I en del former av spelet gäller bara precis 5.

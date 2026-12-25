@@ -210,6 +210,30 @@ A player who has only **3** men left may move to **any** empty point. Agree befo
 - Do not only make mills while setting. Think about being able to move afterwards.
 - **Double mill:** when one man closes a mill each time it moves back and forth, you take a man every turn.
 
+# Five in a row|classic|#3d64a0|2 players · 5–20 min|https://www.renju.se/
+## At a glance
+Get **five** of your own marks in a row on squared paper before the other player does.
+## Setup
+- Use squared paper, or a board with **15 × 15** squares. One player draws **crosses**, the other **noughts**.
+- Crosses start, with the first mark in the middle.
+## Your turn
+Draw **one** mark in any empty square. Marks are never moved or removed.
+## End
+- The first with **5** in a row wins: sideways, up and down or slanting. In the app more than 5 count too.
+- If the board is full and nobody has won, it is a draw.
+- Change who starts in the next game, since it is an advantage to start.
+## Threats
+- **Four with one open end:** the other player must block at once.
+- **Four with both ends open** cannot be stopped.
+- **Three with both ends open** must be answered, or it becomes an open four.
+- Two threats with the same mark usually win, since only one can be blocked.
+## Three in a row
+- The same game on **3 × 3** squares, where 3 in a row wins.
+- It is a draw when both play well. It suits small children, and is over in a minute.
+## Agree before you start
+- Is the paper without limits, or 15 × 15 squares?
+- Do 6 in a row count? In some forms of the game only exactly 5 do.
+
 # Mahjong for two|classic|#1d5c4f|2 players · 20–30 min a hand · Chinese style|https://sloperama.com/mjfaq/mjfaq13b.html
 ## At a glance
 Take and discard tiles until you have **four sets and a pair**. Mahjong is made for four, so there is no single official two-player game. This is a common Chinese-style version. Tick a variant above for others.

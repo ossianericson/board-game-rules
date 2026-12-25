@@ -46,7 +46,7 @@ with sync_playwright() as p:
     heads=lambda:[pg.locator('.sv .pgg h3:visible').all_inner_texts(),pg.locator('.sv .pti:visible b').all_inner_texts()]
     q=lambda s:pg.fill('.sv input[type=search]',s)
     q('roulette');ck('search one group',heads(),[['Casinospel'],['Roulette']])
-    q('schack');ck('search small games',heads(),[['Småspel'],['Kinaschack','Schack']]);pg.screenshot(path='/tmp/o_search.png')
+    q('schack');ck('search small games',heads(),[['Småspel'],['Kinaschack','Luffarschack','Schack']]);pg.screenshot(path='/tmp/o_search.png')
     q('sandmask');ck('no tile, no headings',[heads(),pg.locator('.sv .pcat').is_visible()],[[[],[]],False])
     q('');ck('all back',[len(x) for x in heads()],[4,N])
     # the rules are folded: only headings. Searching unfolds them, and afterwards they fold again
