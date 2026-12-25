@@ -1166,3 +1166,21 @@ Den som först når **121** vinner direkt, även mitt i spelet. Ett kortare spel
 - Lämna inte summan på 5 eller 21. En tia ger då 15 eller 31.
 - Börja med en 4:a eller lägre. Då kan ingen få 15 direkt.
 - Den bästa handen som finns ger 29.
+
+# Four in a row|2 spelare · 5–10 min
+## I korthet
+Släpp brickor i ett stående rutnät. Först med **fyra i rad** vinner.
+## Förberedelser
+- Rutnätet har **7 kolumner** och **6 rader**.
+- Var och en har 21 brickor i sin egen färg. Lotta vem som börjar, och turas sedan om.
+- På papper ritar ni rutnätet och fyller i ringar nerifrån.
+## Spelet
+- Släpp en bricka i en kolumn som inte är full. Den faller till den lägsta tomma platsen.
+- Turas om. Man får inte stå över.
+## Slut
+- Fyra egna i en linje vinner direkt: **vågrätt, lodrätt eller snett**. Fler än fyra går också bra.
+- Är rutnätet fullt och ingen har fyra blir det oavgjort.
+## Planera
+- Mittkolumnen är med i flest linjer. Börja där.
+- Leta efter två hot på en gång. Motståndaren kan bara stoppa ett.
+- Titta på platsen precis **ovanför** innan du släpper en bricka. Där kan motståndaren spela härnäst.

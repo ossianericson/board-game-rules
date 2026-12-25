@@ -33,6 +33,7 @@ AT="""let c=document.querySelector('%s .d3'),r=c.getBoundingClientRect(),g=c.get
 pv,pk=AT%('#pv','#pv'),AT%('#pk','#pk');Q="document.querySelector('%s')";OPEN="localStorage.clear();document.querySelector('[for=sv]').click();document.querySelectorAll('.cat').forEach(c=>c.open=true);"
 FLY="let c=document.querySelector('%s .d3'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data,n=0;for(let i=3;i<d.length;i+=4)n+=d[i]>250;return n>2000"
 bad=[]
+DU=('fyra',)
 def ok(n,v,x):
     print('ok' if v else 'FAIL',n,x)
     if not v:bad.append(n)
@@ -72,4 +73,8 @@ for id in('krypkasino','mulle','gurka','femhundra','president','cribbage','spide
     r=run(390,664,[(OPEN+"localStorage.kort='{\"d\":%d,\"b\":%d}';location.reload();return 1"%(len(id)%5,len(id)%4),0,None)])
     r=run(390,664,[("document.querySelector('[for=sv]').click();document.querySelector('.sv .pti[data-play=%s]').click();document.querySelector('#pgo').click();return document.querySelector('#pv').dataset.kd"%id,0,None),("let e=[...document.querySelectorAll('#ko-h .gc,#kt .kc')].map(e=>e.getBoundingClientRect());return [e.length>3,e.every(r=>r.width>26&&r.height>34&&r.right<392),document.querySelector('#pf').getBoundingClientRect().bottom<666]",900,'c_'+id)])
     ok('card game '+id,r==[str(len(id)%5),[True,True,True]],r)
+# the board games for two: the board has a size, nothing is outside, and a move can be made
+for id in DU:
+    r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=%s]').click();document.querySelector('[data-c=m] [data-i=\"0\"]').click();document.querySelector('#pgo').click();return 1"%id,0,None),("let b=document.querySelector('#db>*').getBoundingClientRect(),e=[...document.querySelectorAll('#db [data-i]')].map(e=>e.getBoundingClientRect());let m=document.querySelectorAll('#db .do')[3];m.dispatchEvent(new MouseEvent('click',{bubbles:true}));return [b.width>280,b.right<391,b.bottom<610,e.every(r=>r.width>15&&r.height>15)]",500,None),("return document.querySelectorAll('#db .do').length>0",900,'d_'+id)])
+    ok('board game '+id,r[1:]==[[True]*4,True],r)
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)

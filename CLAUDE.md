@@ -116,6 +116,11 @@ Card deck (`KD` in `t8_shell.js`, asked for by Ossian on 25 December 2026): "Kor
 
 Full screen (`fs...` in `t8_shell.js`, asked for by Ossian on 25 December 2026 as an option, only if it works): a button in the start panel of every game where the browser has the Fullscreen API (Android, iPad, computers). Safari on iPhone does not have it, checked in December 2026 (caniuse: partial, iPad only), so there the panel instead says how to put the page on the Home Screen, where it opens without the address bar (`display: standalone` in the manifest). Nothing is shown when it is opened from there. Closing a game leaves full screen. That saved games do not follow from Safari to the Home Screen is general knowledge. Tests: `test_full.py`.
 
+### Board games for two
+
+Four in a row, Nine men's morris, checkers and five in a row (asked for by Ossian on 25 December 2026) share one screen, `t8_duel.js` (`dbord`), and one search, `t7_duel.js` (`SD`, `sdbest`). What a game gives them is listed at the top of the two files. Two people, or one against the computer (Easy, Normal); the players change places after each game; Undo goes back to the latest move by a person. `--h` is the height of the board area. Everything that can be used has the class `do` and a `data-i`. Tests: `duellib.js` (whole games, odd moves refused, Normal beats Easy) and `duellib.py` (screen), one `test_<id>.js` and `.py` per game, and the list `DU` in `test_webkit.py`.
+- **Four in a row** (`fyra`): checked against Wikipedia and general knowledge of the game. Own look: sand-colored grid, orange and purple. Never call it Connect Four or use its blue, red and yellow. Normal looks at 150,000 positions a move at most (about 0.2 s on a computer).
+
 ## Card games against the computer
 
 One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
@@ -308,7 +313,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 
 Asked for by Ossian on 25 December 2026, to be done **after** the queue above, in this order, one commit per game, without asking between them.
 
-1. Fyra i rad (Four in a row): 1–2 players
+1. Fyra i rad (Four in a row): 1–2 players: klart
 2. Kvarn (Nine men's morris): 1–2 players
 3. Damspel (Checkers): 1–2 players, 8×8
 4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice

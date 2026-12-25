@@ -73,6 +73,24 @@ From / to, using your own numbering.
 - Doubling: many players take with a **25%** chance or better, and drop below it.
 - Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
 
+# Four in a row|classic|#2b6a80|2 players · 5–10 min|https://en.wikipedia.org/wiki/Connect_Four
+## At a glance
+Drop discs in a standing grid. First with **four in a row** wins.
+## Setup
+- The grid has **7 columns** and **6 rows**.
+- Each player has 21 discs in a color of their own. Draw who starts, then take turns to start.
+- On paper you draw the grid and fill in circles from the bottom.
+## Play
+- Drop one disc in a column that is not full. It falls to the lowest empty place.
+- Take turns. You may not pass.
+## End
+- Four of your own in a line wins at once: **sideways, up or slanting**. More than four is fine too.
+- If the grid is full and nobody has four, it is a draw.
+## Plan ahead
+- The middle column is part of the most lines. Start there.
+- Look for two threats at once. Your opponent can only stop one.
+- Before you drop a disc, look at the place just **above** it. That is where your opponent can play next.
+
 # Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
 ## At a glance
 Sow the balls round the board and collect as many as you can in your own **store**, the big bowl. Most balls at the end wins. The game is also called Kalah or Mancala.

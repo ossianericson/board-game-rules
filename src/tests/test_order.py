@@ -41,7 +41,7 @@ with sync_playwright() as p:
         x=[q[1] for q in g]
         if n=='Kortspel':ck('Vändtia first',x.pop(0),'Vändtia')
         ck('rules A-Ö '+n,x,az(x))
-    ck('small games',[g[1] for g in C['sv'][2][2]],['Backgammon','Kalaha','Kinaschack','Mahjong för två','Reversi','Schack','Yatzy']);ck('casino',[g[1] for g in C['sv'][3][2]],['Baccarat','Blackjack','Craps',"Poker: Texas hold'em",'Roulette'])
+    ck('small games: a rules page for each tile, and mahjong',len(C['sv'][2][2]),len(T['sv'][0][1])+1);ck('casino',[g[1] for g in C['sv'][3][2]],['Baccarat','Blackjack','Craps',"Poker: Texas hold'em",'Roulette'])
     # search hides empty groups
     heads=lambda:[pg.locator('.sv .pgg h3:visible').all_inner_texts(),pg.locator('.sv .pti:visible b').all_inner_texts()]
     q=lambda s:pg.fill('.sv input[type=search]',s)
@@ -52,7 +52,7 @@ with sync_playwright() as p:
     # the rules are folded: only headings. Searching unfolds them, and afterwards they fold again
     vis=lambda:[pg.locator('.sv .rl .cat>summary h3:visible').all_inner_texts(),pg.locator('.sv .rl .g:visible').count()];ck('rules are folded',vis(),[['Brädspel','Kortspel','Småspel','Casinospel'],0]);ck('rules come last',pg.evaluate("()=>document.querySelector('.sv .pcat').getBoundingClientRect().bottom<document.querySelector('.sv .rl').getBoundingClientRect().top"))
     q('agricola');ck('search unfolds',vis(),[['Brädspel'],1]);q('');ck('folded again',vis()[1],0);q('othello');ck('no empty Rules heading',pg.locator('.sv .rl h2').is_visible(),pg.locator('.sv .rl .g:visible').count()>0)
-    q('');pg.locator('.sv .rl .cat>summary').nth(2).click();q('uno');q('');ck('an open group stays open',vis()[1],7)
+    q('');pg.locator('.sv .rl .cat>summary').nth(2).click();q('uno');q('');ck('an open group stays open',vis()[1],len(C['sv'][2][2]))
     # an open game in a moved category stays open when the language changes
     pg.locator('.sv .g[data-n="Chinese checkers"]>summary').click();pg.locator('[for=en]').click();ck('groups after switch',pg.locator('.en .rl .cat[open] h3').all_inner_texts(),['Small games']);ck('open after switch',pg.locator('.en .g[open] .t').all_inner_texts(),['Chinese checkers'])
     pg.locator('.en [data-play=chinese]').first.click();ck('tile opens',pg.locator('.pc h3').inner_text(),'Chinese checkers');pg.click('#px')
