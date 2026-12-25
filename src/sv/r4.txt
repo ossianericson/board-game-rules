@@ -1346,3 +1346,30 @@ Hitta en hemlig kod genom att gissa och dra slutsatser av svaren. Det är ett ga
 ## Planera
 - Börja med två av en symbol och två av en annan.
 - Gissa koder som stämmer med alla svar hittills. Då hinner du nästan alltid.
+
+# Dominoes|2–4 spelare · 15–30 min
+## I korthet
+Lägg brickor med lika tal ände mot ände och bli av med dina först. Det här är det vanliga spelet med en rad och två ändar.
+## Förberedelser
+- Ett set har **28** brickor, med varje par av tal från **0** till **6** en gång.
+- Blanda dem med baksidan upp. Är ni 2 eller 3 tar ni **7** var, är ni 4 tar ni **6** var.
+- Resten är talongen, med baksidan upp. Ställ dina brickor så att ingen annan ser dem.
+- Lotta vem som börjar. Sedan går starten vidare åt vänster för varje giv.
+## Din tur
+- Lägg en bricka mot en **ände** av raden, så att talen som möts är lika.
+- **Dubblar** läggs tvärs över raden, men den har ändå bara två ändar.
+- Kan du **inte** lägga drar du brickor tills du kan. De sista **2** brickorna ligger alltid kvar i talongen. Passar inget då får du passa.
+## Slut på given
+- Given är slut när någon har lagt sin sista bricka, eller när **ingen** kan lägga.
+- Alla räknar prickarna på brickorna de har kvar. Lägst vinner och får de andras prickar, minus sina egna.
+- Delar två på lägst får ingen poäng.
+- Spela till **100** poäng när ni är 2 och till **61** när ni är 3 eller 4, eller som ni vill.
+## Bestäm innan ni börjar
+- Utan att dra: den som inte kan lägga passar direkt. Ta då **5** brickor var när ni är 3 eller 4.
+- Många börjar med den högsta dubbeln i stället för att lotta.
+- En del drar alla brickor, även de sista 2.
+- Får man dra fast man kan lägga? Appen säger nej.
+## Planera
+- Bli av med tunga brickor och dubblar tidigt.
+- Märk vilka tal de andra inte kan lägga, och vänd ändarna mot dem.
+- Spara brickor med många olika tal.

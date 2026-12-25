@@ -101,6 +101,33 @@ Jump over your opponent's men and capture them all. This is the common version o
 - Stay in the middle. A man at the edge can only go one way.
 - Give away one man if you can capture two in return.
 
+# Dominoes|classic|#2c6a5f|2–4 players · 15–30 min|https://www.pagat.com/domino/line/draw.html
+## At a glance
+Lay tiles with matching numbers end to end and get rid of yours first. This is the ordinary game with a line and two ends.
+## Setup
+- A set has **28** tiles, with every pair of numbers from **0** to **6** once.
+- Mix them face down. With 2 or 3 players take **7** each, with 4 players **6** each.
+- The rest is the stock, face down. Keep your tiles so that nobody else sees them.
+- Draw lots for who starts. After that the lead goes to the left for each deal.
+## Your turn
+- Lay one tile against one **end** of the line, so that the numbers that meet are the same.
+- **Doubles** are laid across the line, but it still has only two ends.
+- If you **cannot** play, draw tiles until you can. The last **2** tiles always stay in the stock. If nothing fits then, you pass.
+## End of the deal
+- The deal ends when somebody has laid their last tile, or when **nobody** can play.
+- Everybody counts the pips on the tiles they have left. The lowest wins and gets the others' pips, less their own.
+- If two share the lowest, nobody scores.
+- Play to **100** points with 2 players and to **61** with 3 or 4, or as you like.
+## Agree before you start
+- Without drawing: whoever cannot play passes at once. Then take **5** tiles each with 3 or 4 players.
+- Many start with the highest double instead of drawing lots.
+- Some draw all the tiles, the last 2 included.
+- May you draw although you can play? The app says no.
+## Plan ahead
+- Get rid of heavy tiles and doubles early.
+- Notice which numbers the others cannot play, and turn the ends to those.
+- Keep tiles with many different numbers.
+
 # Ludo|classic|#a8641f|2–4 players · 30–60 min|https://en.wikipedia.org/wiki/Ludo
 ## At a glance
 Roll the die, get your four men round the board and home, and knock out whoever is in the way. These are the usual Swedish rules, for the game called Fia med knuff.

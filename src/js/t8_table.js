@@ -67,7 +67,7 @@ T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('Yo
 T.trickwait=function(v){return v.t<0?1500:850};
 T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is playing …','spelar …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
 T.taken=function(k){return k+(k===1?X(' trick',' stick'):X(' tricks',' stick'))};
-o=make(T);PG[id]={kort:id!=='uno',n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
+o=make(T);PG[id]={kort:id!=='uno'&&!o.nokort,n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
 /* common choices */
 function kchips(a,b){return[['n',['Computer players','Datorspelare'],(function(){var r=[];for(var i=a;i<=b;i++)r.push([i,''+i]);return r})(),Math.min(b,3)],KLV]}
 var KLV=['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Normal','Normal']]],0];

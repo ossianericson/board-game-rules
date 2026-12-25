@@ -197,6 +197,8 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 
 
 
+- **Dominoes** (`domino`): uses the card table although it is a small game, so `SP.domino`, `kbord` and the card tests. Rules from pagat.com (draw and block dominoes), compared with Wikipedia, Jaques and Masters of Games: 28 tiles, 7 each, or 6 with four players, the last two tiles stay in the stock, the fewest pips win the others' pips less their own, a shared lowest gives nobody anything. Without drawing 7 or 5 each. Chosen by Claude: no drawing when a tile can be played (pagat allows it), the first starter is drawn, goals one deal, 61 and 100 with 61 as standard. The line bends on its own (`arm` in `t8_domino.js`) and the first tile stays in the middle. Yellow edge = the ends, blue = the latest tile. Everyone remembers which numbers a player has shown to lack (`no`). `nokort` hides the choice of card deck.
+
 ## Score sheets with their own screen
 
 Most games use the fields in `SC`. A game that needs more gives `SC` a `draw` function: `'Name':{draw:fn}`. Players hold real cards, so the app never deals or shows hands.
@@ -334,7 +336,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the queue above, i
 5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die: klart
 6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships: klart
 7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer: klart
-8. Domino (Dominoes): against 1–3 computer players
+8. Domino (Dominoes): against 1–3 computer players: klart
 9. Tiotusen (Ten thousand, dice): 1–6 seats, each a person or the computer, 3D dice
 10. Chess against the computer: Easy, Normal and Hard. Chess exists, but only for two people
 

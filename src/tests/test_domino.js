@@ -1,0 +1,16 @@
+// Dominoes: rules, whole games, computer players
+const fs=require('fs'),path=require('path'),J=f=>fs.readFileSync(path.join(__dirname,'../js',f),'utf8'),T=require('./cardlib.js'),{SP,KO,DO}=new Function(['t7_cards.js','t7_tricks.js','t7_roll.js','t7_domino.js'].map(J).join('\n')+';return {SP,KO,DO}')(),G=SP.domino,{eq}=T,R=T.rng(3);
+const id=t=>{const a=[+t[0],+t[1]].sort();return DO.all.find(c=>DO.A[c]===a[0]&&DO.B[c]===a[1])},C=t=>t.trim()?t.trim().split(' ').map(id):[];
+eq('28 tiles, 168 pips',[DO.all.length,DO.pips(DO.all)],[28,168]);
+const S=(h,o)=>{const s=G.start(Object.assign({n:h.length,lv:1,gl:61,dw:1},o),R);s.h=h.map(C);const u=KO.flat(s.h);s.st=DO.all.filter(c=>!u.includes(c));s.t=s.fs=0;return s},p=(s,t,k=1)=>G.play(s,['p',[id(t)],k],R);
+eq('dealt',[[2,1],[3,1],[4,1],[2,0],[3,0],[4,0]].map(([n,dw])=>{const s=G.start({n,dw,gl:0,lv:0},R);return[s.h[0].length,s.st.length]}),[[7,14],[7,7],[6,4],[7,14],[5,13],[5,8]]);
+let s=S(['63 11 20','34 66 20'.replace('20','50'),'12']);p(s,'63');eq('ends',G.ends(s),[3,6]);eq('fits',G.legal(s).map(m=>m[2]),[0,1]);eq('wrong end',p(s,'34',1),false);p(s,'34',0);eq('grows to the left',[G.ends(s),s.ln.map(q=>q.slice(1))],[[4,6],[[4,3],[3,6]]]);
+eq('cannot play: must draw',G.legal(s),[['d']]);eq('not pass',G.play(s,['x'],R),false);const n=s.st.length;s.st[n-1]=s.st.splice(s.st.indexOf(id('55')),1,s.st[n-1])[0];G.play(s,['d'],R);eq('still in turn',[s.t,s.h[2].length,s.no[2]],[2,2,[4,6]]);s.st=s.st.slice(0,2);eq('the last two stay',G.legal(s),[['x']]);eq('no drawing now',G.play(s,['d'],R),false);
+s=S(['63 11','30 22','50 44'],{dw:0});p(s,'63');eq('must play when possible',G.play(s,['x'],R),false);p(s,'30',0);p(s,'50',0);eq('pass',G.legal(s),[['x']]);G.play(s,['x'],R);G.play(s,['x'],R);G.play(s,['x'],R);eq('stopped: lowest pips',[s.cu,s.pp,s.gp,s.ph],['stopp',[2,4,8],[10,0,0],'klar']);
+s=S(['63','30 22','50 44'],{dw:0,gl:0});p(s,'63');eq('out',[s.cu,s.gp,s.ph],['ut',[20,0,0],'slut']);
+s=S(['63 11','30 20','50 44'],{dw:0});s.h[0]=C('11');s.h[1]=C('20');s.t=1;s.ln=[[id('63'),6,3]];s.ps=0;for(let i=0;i<3;i++)G.play(s,['x'],R);eq('shared lowest: nobody',s.gp,[0,0,0]);
+s=S(['33 31','11']);p(s,'33');eq('double: only one end to choose',G.sides(s,id('31')),[0]);
+KO.NS=10;let sum=0;T.games('Dominoes',G,KO,{games:300,opt:g=>({n:2+g%3,lv:1,gl:g%4?61:0,dw:g%2}),rand:5,cap:4000,swapEvery:6,keep:s=>{for(let i=1;i<s.ln.length;i++)if(s.ln[i][1]!==s.ln[i-1][2])return'the line does not match';for(const q of s.ln)if([q[1],q[2]].sort().join()!==[DO.A[q[0]],DO.B[q[0]]].join())return'wrong numbers';for(let i=0;i<s.n;i++)if(i!==s.t&&s.ph==='spel'&&s.h[i].some(c=>s.no[i].some(x=>DO.has(c,x))))return'wrong about what is missing';if(s.ph!=='spel'&&s.cu==='stopp'&&s.h.some(h=>h.some(c=>G.sides(s,c).length)))return'stopped too early';return''}});
+KO.NS=80;{const t=Date.now();let n=0,m=0;for(let g=0;g<6;g++){s=G.start({n:2+g%3,lv:1,gl:61,dw:1},R);while(s.ph!=='slut'){const q=Date.now();n++;G.play(s,s.ph==='klar'?['ny']:G.cpu(G.view(s,s.t),1,R),R);m=Math.max(m,Date.now()-q)}}console.log('time per move',((Date.now()-t)/n).toFixed(1),'ms, longest',m)}
+KO.NS=30;for(const n of[2,3,4])for(const dw of[0,1])T.strength(`Dominoes ${n}${dw?'':' without drawing'}`,G,{games:240,opt:()=>({n,lv:1,gl:61,dw}),won:T.high,fair:1/n});
+T.done('Dominoes');

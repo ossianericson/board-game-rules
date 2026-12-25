@@ -81,7 +81,7 @@ SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
 CAT={'Small games':'Småspel','Casino games':'Casinospel','Board games':'Brädspel','Card games':'Kortspel'}
-NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack','Code breaker':'Knäck koden','Sea battle':'Sänka skepp','Ludo':'Fia med knuff','Five in a row':'Luffarschack','Checkers':'Damspel',"Nine men's morris":'Kvarn','Four in a row':'Fyra i rad','Spider':'Spindelharpan','500 rummy':'Femhundra'}
+NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack','Dominoes':'Domino','Code breaker':'Knäck koden','Sea battle':'Sänka skepp','Ludo':'Fia med knuff','Five in a row':'Luffarschack','Checkers':'Damspel',"Nine men's morris":'Kvarn','Four in a row':'Fyra i rad','Spider':'Spindelharpan','500 rummy':'Femhundra'}
 H=[];XC=[]
 def exps(gi,g):
     inp=[];sec=[]
@@ -104,7 +104,7 @@ def wbox(t,c=''):
 def pcat():
     return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{sum(len(q[2]) for q in picker.PLAY)}</span></summary>'+''.join(f'<div class="pgg"><h3>{q[1] if SV else q[0]}</h3><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in q[2])+'</div></div>' for q in picker.PLAY)+'</details>'
 def pbt(t):
-    i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Baccarat':'baccarat','Craps':'craps','Chinese checkers':'chinese','Kalaha':'kalaha','Reversi':'reversi','Chess':'chess','Yatzy':'yatzy','FreeCell':'freecell','Spider':'spider','Four in a row':'fyra',"Nine men's morris":'kvarn','Checkers':'dam','Five in a row':'luffar','Ludo':'fia','Sea battle':'skepp','Code breaker':'koden'}.get(t)
+    i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Baccarat':'baccarat','Craps':'craps','Chinese checkers':'chinese','Kalaha':'kalaha','Reversi':'reversi','Chess':'chess','Yatzy':'yatzy','FreeCell':'freecell','Spider':'spider','Four in a row':'fyra',"Nine men's morris":'kvarn','Checkers':'dam','Five in a row':'luffar','Ludo':'fia','Sea battle':'skepp','Code breaker':'koden','Dominoes':'domino'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
 # card lookup, filled by t8_lookup.js
 def kbox(t): return f'<div class="kx" data-kx="{html.escape(t)}"></div>' if t in CARDS else ''
