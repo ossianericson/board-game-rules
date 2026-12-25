@@ -1,6 +1,6 @@
 from cardlib import Test,C
 from pw import pmt
-T=Test('bridge','Bridge',open=1,sets=[dict(g=0,l=1),dict(g=1,l=0)],mid=40)
+T=Test('bridge','Bridge',same=['trick'],open=1,sets=[dict(g=0,l=1),dict(g=1,l=0)],mid=40)
 B=lambda t:{'p':0,'x':-1,'xx':-2}.get(t) if t in('p','x','xx') else (int(t[0])-1)*5+'cdhsn'.index(t[1])+1
 FULL=['As Ks Qs 7s 5s 8h 4h Kd Qd 6d Ac 8c 3c','Kh Qh 5h 2h Ts 8s 4d 3d 2d Qc Jc 5c 2c','Js 9s 6s 2s 9h 7h 3h Ad Jd 5d Kc 6c 4c','Ah Jh Th 6h 4s 3s Td 9d 8d 7d Tc 9c 7c']
 def st(h=FULL,**k):

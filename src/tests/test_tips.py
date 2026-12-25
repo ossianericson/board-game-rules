@@ -26,16 +26,17 @@ with sync_playwright() as p:
         if g=='golf':pg.click('.pc [data-c=n] button')
         if pg.locator('#pgo').count():pg.click('#pgo')
     # plays on until a tip is offered
-    def wait(pg,g,n=160):
+    def wait(pg,g,n=420):
         for i in range(n):
             if pg.locator('#pm .tipb').count():return True
             if g=='blackjack' and pg.locator('#pf .go').count():pg.locator('#pf .go').first.click()
             for q in ROLL:
                 e=pg.locator(q)
                 if e.count() and e.is_enabled() and not re.search('Hoppa|Skip',e.inner_text()):e.click();break
-            if i%12==11 and not pg.locator('#pm .tipb').count():# nothing to choose between: do the only thing there is
-                e=pg.locator('#ko-f .go,#ko-h .gc:not(.ej):not([disabled]),#fi .do')
-                if e.count() and e.first.is_enabled():e.first.dispatch_event('click')
+            if i%12==11 and not pg.locator('#pm .tipb').count():# nothing to choose between, or the game is over: do the only thing there is
+                for q in('#pag:visible','#pgo:visible','#ko-f .go','#hqq-n:visible','#hqq-e:visible','#ko-h .gc:not(.ej):not([disabled])','#fi .do'):
+                    e=pg.locator(q)
+                    if e.count() and e.first.is_enabled():e.first.dispatch_event('click');break
             pg.wait_for_timeout(50)
         return False
     save=lambda pg,g:pg.evaluate("g=>JSON.stringify(JSON.parse(localStorage.getItem('play')||'{}')[g])",g)
