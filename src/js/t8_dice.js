@@ -38,7 +38,7 @@ function draw(go){if(!pq('#tb')||tbcur!==T)build();var c=cpuT(),over_=s.ph==='sl
 pq('.tt-l').className='tt-l n'+s.n;pq('.tt-l').innerHTML=s.P.map(function(p,i){var r=o.row(s,i);return '<div class="'+(i===s.t&&!over_?'cu':'')+(o.out&&o.out(s,i)?' ej':'')+'">'+(o.bar?'<i style="width:'+Math.max(0,Math.min(100,100*o.bar(s,i)))+'%;background:'+C[p.c][2]+'"></i>':'')+'<span>'+dot(p.c)+esc(p.cpu?X('Computer','Datorn'):T.nm(i))+'</span><small>'+r[0]+'</small><b>'+r[1]+'</b></div>'}).join('');
 t=o.mid(s,busy);if(pq('.tb-m').innerHTML!==t)pq('.tb-m').innerHTML=t;
 t=c?s.P.every(function(p){return p.cpu})?X('Skip to the end','Hoppa till slutet'):X('Skip ahead','Hoppa fram'):B[0]?B[0][0]:X('Roll','Slå');if(g.innerHTML!==t)g.innerHTML=t;g.disabled=over_||!c&&(busy||!!s.w||!B[0]||!!B[0][2]);t=B[1]?B[1][0]:'';if(z.innerHTML!==t)z.innerHTML=t;z.hidden=!B[1];z.disabled=over_||busy||!!s.w||!B[1]||!!B[1][2];
-msg(over_?'':note||(busy?T.B(s.t)+X(' rolls …',' slår …'):s.w?o.wtxt(s):c?T.B(s.t)+' '+X('is thinking …','tänker …'):(s.n>1?T.B(s.t)+' ':'')+o.msg(s)));
+msg(over_?'':note||(busy?T.B(s.t)+X(' rolls …',' slår …'):s.w?o.wtxt(s):c?T.B(s.t)+' '+X('is thinking …','tänker …'):T.B(s.t)+' '+o.msg(s)));
 var E=pqa('.tt-d .die');E.forEach(function(e,i){var d_=D[i]||{};e.hidden=!!d_.gone;e.setAttribute('aria-label',d_.blank?X('not rolled','inte slagen'):o.dl?o.dl(s,i):d_.f+1);if(o.tapd)e.setAttribute('aria-pressed',!!d_.mk)});
 D3.show(pq('.d3'),E.map(function(e,i){var d_=D[i];return d_&&!d_.gone?{el:e,f:d_.f,set:d_.set||'d6',S:d_.S||D6S,bg:DW,fg:DK,mk:d_.mk?'#ffd54a':'',tk:!!d_.tk&&!busy,blank:!!d_.blank}:null}).filter(function(x){return x}),go)}
 T.draw=function(){draw()};

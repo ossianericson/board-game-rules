@@ -417,3 +417,5 @@ Asked for by Ossian on 25 December 2026, to be done **after** the three queues a
 8. Threes: the lowest sum wins: klart
 9. Pokertärningar (Poker dice): klart
 10. Sic Bo: beside craps and roulette, three 3D dice: klart
+
+The fourth queue is done. The whole suite (WebKit included) ran on commit e00dcb6, with all ten games, on 25 December 2026. One test failed, `test_mexico.py`: it read a line that is shown for only a moment with reduced motion. That check, and the same kind of check in `test_pokert.py`, now run at normal speed. After that run one thing was changed in the app: the line at the top of the dice games shows the name also when you play alone. The screen tests of the seven games on that screen and `test_offline.py` passed on the changed version; the whole suite was not run again.
