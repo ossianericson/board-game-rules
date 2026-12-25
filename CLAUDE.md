@@ -223,6 +223,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 - Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
 - **Chrome is not Safari.** The 3D dice were first published invisible on Ossian's iPhone, although all tests passed: in Safari a box inside a `<button>` with `width:100%` and `aspect-ratio` gets the size 0. Give such a box a size of its own (`--dw`), and run `test_webkit.py`. New screens should be looked at there too.
+- Never run `test_webkit.py` twice at the same time: the two share saved data and disturb each other. Tried on 25 December 2026: three runs alone passed, two at once failed.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
 - Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `CAS`, `SND`, `D3`, `ya`, `bac`, `cra`, `KNM`, `KLV`, `kchips`, CSS `kx`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
@@ -268,6 +269,6 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): klart
 9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): klart
 
-All nine are done. The whole test suite passed on the final version on 25 December 2026. The run after step 5 was cut off when the cloud session closed (no failures up to Chinese checkers), so the final run covers it. `test_small.py` does not include baccarat and craps: their sizes are tested in `test_casino.py`.
+All nine are done. The whole test suite (65 test files) passed on the final version on 25 December 2026. The run after step 5 was cut off at Chinese checkers when the cloud session closed. Its only failures were two in `test_webkit.py`, because that test ran twice at once (see Traps). The final run covers it. `test_small.py` does not include baccarat and craps: their sizes are tested in `test_casino.py`.
 
 Left for Ossian to look at on the real cards: Ark Nova Marine Worlds 131, 227 and 250, Terraforming Mars P01, P50, P80 and P82.
