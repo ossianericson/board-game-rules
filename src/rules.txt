@@ -449,12 +449,12 @@ Hide your ships on squared paper and guess where the other player's are. The fir
 - Each player draws two grids of **10 × 10** squares, with letters across and numbers down. One is for your own ships, the other for your shots.
 - Do not let the other player see your paper.
 - Draw five ships in straight lines, across or down, never slanting:
-| Ship | Squares |
-| Carrier | 5 |
-| Battleship | 4 |
-| Cruiser | 3 |
-| Submarine | 3 |
-| Destroyer | 2 |
+| Ship | Squares
+| Carrier | 5
+| Battleship | 4
+| Cruiser | 3
+| Submarine | 3
+| Destroyer | 2
 ## Your turn
 1. Say a square, such as **B7**.
 2. The other player answers **miss**, **hit** or **sunk**. A ship is sunk when all its squares have been hit.
@@ -481,14 +481,14 @@ Roll six dice, lay points aside and choose: stop, or roll the rest and risk ever
 4. If a roll gives **no** points, you lose everything from this turn.
 - If all 6 dice have given points, you may roll all 6 again and go on collecting in the same turn.
 ## Points
-| Dice | Points |
-| One 1 | 100 |
-| One 5 | 50 |
-| Three 1s | 1000 |
-| Three of another number | 100 × the number |
-| Four, five or six of a kind | doubled for each one more |
-| Three pairs | 1500 |
-| 1, 2, 3, 4, 5, 6 | 2000 |
+| Dice | Points
+| One 1 | 100
+| One 5 | 50
+| Three 1s | 1000
+| Three of another number | 100 × the number
+| Four, five or six of a kind | doubled for each one more
+| Three pairs | 1500
+| 1, 2, 3, 4, 5, 6 | 2000
 - Example: three 4s give **400**, four 4s give **800** and five 4s give **1600**.
 - Only dice from the **same** roll count together. A pair of 2s that you had before does not become three of a kind.
 ## Getting started

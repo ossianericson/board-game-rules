@@ -1299,12 +1299,12 @@ Göm dina skepp på rutat papper och gissa var den andras ligger. Först att sä
 - Var och en ritar två rutnät med **10 × 10** rutor, med bokstäver åt sidan och siffror neråt. Det ena är för dina egna skepp, det andra för dina skott.
 - Låt inte den andra se ditt papper.
 - Rita fem skepp i raka linjer, vågrätt eller lodrätt, aldrig snett:
-| Skepp | Rutor |
-| Hangarfartyg | 5 |
-| Slagskepp | 4 |
-| Kryssare | 3 |
-| Ubåt | 3 |
-| Jagare | 2 |
+| Skepp | Rutor
+| Hangarfartyg | 5
+| Slagskepp | 4
+| Kryssare | 3
+| Ubåt | 3
+| Jagare | 2
 ## Din tur
 1. Säg en ruta, till exempel **B7**.
 2. Den andra svarar **bom**, **träff** eller **sänkt**. Ett skepp är sänkt när alla dess rutor är träffade.
@@ -1384,14 +1384,14 @@ Slå sex tärningar, lägg undan poäng och välj: stanna, eller slå resten och
 4. Ger ett slag **inga** poäng förlorar du allt från den här turen.
 - Har alla 6 tärningarna gett poäng får du slå alla 6 igen och fortsätta samla i samma tur.
 ## Poäng
-| Tärningar | Poäng |
-| En 1:a | 100 |
-| En 5:a | 50 |
-| Tre 1:or | 1000 |
-| Tre av ett annat tal | 100 × talet |
-| Fyra, fem eller sex lika | dubbelt för varje till |
-| Tre par | 1500 |
-| 1, 2, 3, 4, 5, 6 | 2000 |
+| Tärningar | Poäng
+| En 1:a | 100
+| En 5:a | 50
+| Tre 1:or | 1000
+| Tre av ett annat tal | 100 × talet
+| Fyra, fem eller sex lika | dubbelt för varje till
+| Tre par | 1500
+| 1, 2, 3, 4, 5, 6 | 2000
 - Exempel: tre 4:or ger **400**, fyra 4:or ger **800** och fem 4:or ger **1600**.
 - Bara tärningar från **samma** slag räknas ihop. Ett par 2:or som du hade sedan tidigare blir inte tretal.
 ## Komma igång
