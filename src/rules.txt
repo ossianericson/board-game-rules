@@ -1987,6 +1987,47 @@ If you break up a hand that has scored, show it first.
 ## Plan ahead
 - In the last swap, a high card in a suit you can keep is worth more than a small pair: 5 points for the last trick.
 
+# Cribbage|classic|#7a5a22|2 players · 20–30 min|https://www.pagat.com/adders/crib6.html
+## At a glance
+An old English game for two about finding points in your cards: fifteens, pairs and runs. First to **121** wins. It is usually kept on a board with pegs, but paper works too.
+## Setup
+- Cut the cards. The lower one deals first. After that you take turns.
+- Deal **6 cards** each.
+- Each player puts **2 cards** face down in the **crib**. The four cards belong to the dealer and are counted last.
+- The other player cuts the pack, and the dealer turns up the top card: the **start card**. If it is a jack, the dealer gets **2**.
+## The play
+- The player who did not deal starts. Take turns to lay one card in front of you and say the total. Face cards are 10, ace is 1.
+- The total may never go over **31**. If you cannot play you say "go", and the other goes on alone as long as possible.
+- Then start again from 0. The one who did not lay the last card begins.
+| In the play | Points
+| The total is exactly 15 | 2
+| The total is exactly 31 | 2
+| Same rank as the card before: pair | 2
+| Three in a row of the same rank | 6
+| Four in a row of the same rank | 12
+| The last 3 or more cards make a run, in any order | 1 a card
+| Last card, if it is not 31 | 1
+## Counting the hands
+Take up your four cards again. The start card counts with every hand.
+| In the hand | Points
+| Every way to make 15 | 2
+| Each pair | 2
+| Run of 3 or more | 1 a card
+| All four cards in one suit | 4
+| The start card too | 5
+| Jack in the same suit as the start card | 1
+1. The player who did not deal counts first.
+2. Then the dealer.
+3. Last the dealer counts the **crib**. It must have all **5** cards in one suit to get points for that.
+A card may be used many times. 7, 8, 8, 9 and start card 6 give 3 fifteens, one pair and two runs of 4: 16 points.
+## End
+Whoever reaches **121** first wins at once, even in the middle of the play. A shorter game goes to 61.
+## Plan ahead
+- Is the crib yours? Put a pair or a 5 there. Otherwise something that does not fit together, like a king and an ace.
+- Do not leave the total at 5 or 21. A ten then gives 15 or 31.
+- Start with a 4 or lower. Then nobody can make 15 at once.
+- The best hand there is gives 29.
+
 # 500 rummy|classic|#2a6a8f|2–4 players, up to 8 possible · 30–60 min|https://www.pagat.com/rummy/500rum.html
 ## At a glance
 Rummy where you get points for everything you **lay out**, and may take cards from far down among the discards. First to **500** wins.

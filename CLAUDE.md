@@ -171,6 +171,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 
 - **Femhundra** (`femhundra`, 500 rummy in English): checked against pagat.com and bicyclecards.com: 7 cards, 13 for two, take a card further down with all above it and lay it out at once, points for everybody's own cards on the table, minus the hand, 500. Played without jokers (a variant on pagat) and without calling "Rummy!", both only in the rules. As on pagat the top discard need not be laid out, but may not be thrown the same turn. Chosen by Claude: a tie at the goal means another deal, goals 0, 250 and 500 with 250 as standard, the hand shows finished groups first with a colored line, groups on the table are written short ("4–7♠"). Normal does not guess hidden cards: it weighs points now, chances (`hope`) and what a thrown card gives the others (`danger`), and remembers cards that others have taken from the pile.
 - **President** (`president`): checked against pagat.com and bicyclecards.com, which agree on the play: 3 lowest, 2 highest, as many cards of a higher rank, passing does not shut you out, the last to play leads. The exchange of 2 and 1 cards is from Wikipedia and Board Game Arena; pagat has 1 card. Choices: 2 and 1, 1 or none, and that an equal rank is enough. Chosen by Claude: a 2 ends the round at once when higher is needed, one point for each player beaten, the Swedish titles (luffare, viceluffare), 1, 5 or 10 deals, the best cards are given away by the app. Only in the rules: a single 2 beats everything, four of a kind turns the order round. What two players exchange is not shown to the others.
+- **Cribbage** (`cribbage`): checked against pagat.com and Wikipedia, which agree. Two players, six cards, to 61 or 121. The app counts all hands (`count`) and the play (`peg`); the test checks the average of random hands and that 19, 25, 26 and 27 never happen, both well-known facts. "Go" is said by the app: a player who cannot play is passed over. Not built: muggins (taking points the other missed), double points for a skunk, three and four players. Chosen by Claude: the deal starts with a random dealer, and the hands are shown one at a time with a button. Normal tries every pair for the crib against all start cards.
 
 ## Score sheets with their own screen
 
@@ -293,7 +294,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire: klart
 5. Femhundra (500 rummy): rules page and playable: klart
 6. President: rules page and playable: klart
-7. Cribbage: rules page and playable
+7. Cribbage: rules page and playable: klart
 8. A choice of card deck (how the cards look), shared by all card games
 9. A button that hides everything except the game. Only an option, and only if it works on an iPhone: Ossian does not want the app rebuilt for it
 

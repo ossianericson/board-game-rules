@@ -1125,3 +1125,44 @@ Med 3 spelare finns inga vice. Med 5 eller fler är de i mitten medborgare. Ett 
 - Bli av med låga ensamma kort tidigt, medan andra också har låga kort.
 - Spara en 2:a eller ett ess för att ta över när du har få kort kvar.
 - Dela inte ett par eller tretal utan anledning.
+
+# Cribbage|2 spelare · 20–30 min
+## I korthet
+Ett gammalt engelskt spel för två om att hitta poäng i sina kort: femton, par och följder. Först till **121** vinner. Man brukar räkna på ett bräde med pinnar, men papper går också bra.
+## Förberedelser
+- Kupera. Den med lägst kort ger först. Sedan turas ni om.
+- Dela ut **6 kort** var.
+- Var och en lägger **2 kort** nedvända i **kribban**. De fyra korten hör till givaren och räknas sist.
+- Den andra kuperar leken, och givaren vänder upp det översta kortet: **startkortet**. Är det en knekt får givaren **2**.
+## Spelet
+- Den som inte gav börjar. Lägg ett kort i taget framför er och säg summan. Klädda kort är 10, ess är 1.
+- Summan får aldrig gå över **31**. Kan du inte lägga säger du "go", och den andra fortsätter ensam så länge det går.
+- Börja sedan om från 0. Den som inte lade sista kortet börjar.
+| I spelet | Poäng
+| Summan är precis 15 | 2
+| Summan är precis 31 | 2
+| Samma valör som kortet före: par | 2
+| Tre i rad av samma valör | 6
+| Fyra i rad av samma valör | 12
+| De sista 3 eller fler korten är en följd, i vilken ordning som helst | 1 per kort
+| Sista kortet, om det inte blir 31 | 1
+## Räkna händerna
+Ta upp dina fyra kort igen. Startkortet räknas med i varje hand.
+| På handen | Poäng
+| Varje sätt att få 15 | 2
+| Varje par | 2
+| Följd på 3 eller fler | 1 per kort
+| Alla fyra korten i samma färg | 4
+| Även startkortet | 5
+| Knekt i samma färg som startkortet | 1
+1. Den som inte gav räknar först.
+2. Sedan givaren.
+3. Sist räknar givaren **kribban**. Där måste alla **5** korten ha samma färg för att ge poäng för det.
+Ett kort får användas många gånger. 7, 8, 8, 9 och startkortet 6 ger 3 femton, ett par och två följder på 4: 16 poäng.
+## Slut
+Den som först når **121** vinner direkt, även mitt i spelet. Ett kortare spel går till 61.
+## Planera
+- Är kribban din? Lägg ett par eller en 5:a där. Annars något som inte passar ihop, som en kung och ett ess.
+- Lämna inte summan på 5 eller 21. En tia ger då 15 eller 31.
+- Börja med en 4:a eller lägre. Då kan ingen få 15 direkt.
+- Den bästa handen som finns ger 29.
