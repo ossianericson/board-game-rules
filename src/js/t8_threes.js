@@ -1,0 +1,13 @@
+/* Threes on the shared screen (t8_dice.js). T.sel = dice marked to keep */
+tbord('threes',function(T){var G=TS.threes;function free(s){return s.K.filter(function(k){return !k}).length}function mark(){return[0,1,2,3,4].map(function(i){return T.sel.indexOf(i)>-1?1:0})}
+return{n:['Threes','Threes'],fe:'#3c3a6e',max:6,chips:[['r',['Rounds','Rundor'],[[3,'3'],[5,'5'],[10,'10']],5]],opt:function(x){return{rn:x.r}},
+help:['<ul><li><b>Lowest wins.</b> Ones are 1, twos 2 and so on, but a <b>3 is worth nothing</b>. So threes are best.</li><li>Roll five dice. Tap the dice you want to <b>keep</b>, at least one after each roll.</li><li>Roll the rest, keep at least one again, and go on until you have kept all five.</li><li>What you have kept cannot be rolled again.</li><li>The lowest total after all rounds wins.</li></ul>','<ul><li><b>Lägst vinner.</b> Ettor är 1, tvåor 2 och så vidare, men en <b>3 är värd noll</b>. Treor är alltså bäst.</li><li>Slå fem tärningar. Tryck på dem du vill <b>behålla</b>, minst en efter varje slag.</li><li>Slå resten, behåll minst en igen, och fortsätt tills du har behållit alla fem.</li><li>Det du har behållit får inte slås om.</li><li>Lägst summa efter alla rundor vinner.</li></ul>'],
+row:function(s,i){return[s.L[i]==null?'':'+'+s.L[i],s.T[i]]},
+mid:function(s,b){var m=T.sel.reduce(function(t,i){return t+G.pt(s.D[i])},0);return '<p class="tb-r">'+X('Round ','Runda ')+(Math.min(s.rd,s.rn-1)+1)+X(' of ',' av ')+s.rn+'</p><div class="gr-p"><small>'+X('Kept','Behållet')+'</small><b>'+(G.sum(s)+(b?0:m))+'</b><small>'+X('3 counts as 0','3 räknas som 0')+'</small></div>'},
+dice:function(s){return s.D.map(function(v,i){return{f:v-1,tk:!s.q||s.K[i],mk:T.sel.indexOf(i)>-1}})},dl:function(s,i){return s.D[i]+(s.K[i]?X(', kept',', behållen'):'')},
+tapd:function(i,s){if(!s.q||s.K[i])return;var k=T.sel.indexOf(i);if(k>-1)T.sel.splice(k,1);else T.sel.push(i);T.draw()},
+did:function(m,s){if(s.q&&!s.w&&free(s)===1&&!s.P[s.t].cpu)T.sel=[s.K.indexOf(0)]},
+btn:function(s){if(!s.q)return[[X('Roll','Slå'),['r']]];var l=free(s)-T.sel.length;return[[!T.sel.length?X('Keep at least one','Behåll minst en'):l?X('Keep and roll ','Behåll och slå ')+l:X('Keep','Behåll'),['h',mark()],!T.sel.length]]},
+msg:function(s){return !s.q?X('to roll','ska slå'):X('chooses what to keep','väljer vad som ska behållas')},wtxt:function(s){return T.B(s.t)+X(' gets ',' får ')+'<b>'+G.sum(s)+'</b>'},
+show:function(m,s){if(m[0]!=='h')return false;T.sel=[0,1,2,3,4].filter(function(i){return m[1][i]});return true},
+end:function(s){return T.rank(s.T,1)},rec:function(s){return['.'+s.rn,s.T[0],1,s.T[0]+X(' points',' poäng')]}}});

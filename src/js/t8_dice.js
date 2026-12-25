@@ -9,6 +9,7 @@ dice(s)                   one {f: side 0-5, mk, tk, blank, S, set} per die, or n
 btn(s)                    [[text, move or function, disabled], ...]: the first is the white one
 msg(s), wtxt(s)           what the person can do, and what happened when s.w is set
 show(m,s)                 marks what the computer is about to do in T.sel, returns true if there is something to see
+stxt(s), did(m,s)          what is said after somebody stops, and what to do after any move (marks to keep)
 end(s)                    [[place, seat, text], ...]. rec(s): for one player [key, value, 1 when low is best, text, text for a record value]
 T has: s() the state, sel (marked things), x, act(move), draw(), nm(i) name, B(i) bold name, no(text), num(n), rank(totals, low).
 The dice and the new state are saved before the dice move. */
@@ -23,15 +24,15 @@ function build(){tbcur=T;pq('#pb').innerHTML='<div id="tb" class="b-'+id+'"><div
 pq('.tt-d').onclick=function(e){var b=e.target.closest('[data-i]');if(b&&free()&&o.tapd){note='';o.tapd(+b.getAttribute('data-i'),s)}};pq('.tb-m').onclick=function(e){var b=e.target.closest('[data-q]');if(b&&!b.disabled&&free()&&o.tapq){note='';o.tapq(b.getAttribute('data-q'),s)}};pq('#pb').onclick=function(e){if(!e.target.closest('button')&&HR&&(cpuT()||s.w))HR()};
 pq('#tb-g').onclick=function(){if(cpuT())skip();else press(0)};pq('#tb-s').onclick=function(){if(!cpuT())press(1)}}
 function free(){return !busy&&s.ph==='spel'&&!s.w&&!cpuT()}
-function press(k){if(!free())return;var b=o.btn(s)[k];if(!b||b[2])return;if(typeof b[1]==='function')b[1]();else T.act(b[1])}
+function press(k){if(!free())return;note='';var b=o.btn(s)[k];if(!b||b[2])return;if(typeof b[1]==='function')b[1]();else T.act(b[1])}
 T.act=function(m){if(!free())return false;return doit(m)};
 T.no=function(t){note=t;draw();later(2600,function(){if(note===t){note='';draw()}})};
-function doit(m){note='';if(!G.play(s,m,rnd))return false;T.sel=[];T.x={};HR=null;store();if(s.ro&&m[0]!=='n'){busy=true;draw({ids:s.ro,toss:1,done:land(ptok)})}else{draw();after()}return true}
+function doit(m){var q=m[0]==='s'&&o.stxt?o.stxt(s):'';note='';if(!G.play(s,m,rnd))return false;T.sel=[];T.x={};HR=null;note=q;if(o.did)o.did(m,s);store();if(s.ro&&m[0]!=='n'){busy=true;draw({ids:s.ro,toss:1,done:land(ptok)})}else{draw();after()}return true}
 function land(k){return function(){if(k!==ptok||!PC)return;busy=false;draw();after()}}
 /* waits ms, or until the person taps the table */
 function wait(ms,f){var on=true,g=function(){if(!on)return;on=false;HR=null;f()};HR=g;later(calm()?Math.min(ms,ms>1500?500:60):ms,g)}
-function after(){if(s.ph==='slut'){later(calm()?200:900,over);return}if(s.w){wait(o.pause?o.pause(s):1900,function(){doit(['n'])});return}if(cpuT())wait(s.ro?800:700,step)}
-function step(){var m=G.cpu(s,s.P[s.t].lv,rnd);if(o.show&&o.show(m,s)){draw();wait(950,function(){doit(m)||doit(G.legal(s)[0])})}else doit(m)||doit(G.legal(s)[0])}
+function after(){if(s.ph==='slut'){later(calm()?200:900,over);return}if(s.w){wait(o.pause?o.pause(s):1900,function(){doit(['n'])});return}if(cpuT())wait(note?1300:s.ro?800:700,step)}
+function step(){note='';var m=G.cpu(s,s.P[s.t].lv,rnd);if(o.show&&o.show(m,s)){draw();wait(950,function(){doit(m)||doit(G.legal(s)[0])})}else doit(m)||doit(G.legal(s)[0])}
 function skip(){ptok++;busy=false;note='';HR=null;T.sel=[];while(cpuT())G.play(s,G.cpu(s,s.P[s.t].lv,rnd),rnd);s.ro=null;store();draw();after()}
 function draw(go){if(!pq('#tb')||tbcur!==T)build();var c=cpuT(),over_=s.ph==='slut',D=o.dice?o.dice(s):s.D.map(function(v){return{f:v-1}}),B=over_||c?[]:o.btn(s),g=pq('#tb-g'),z=pq('#tb-s'),t;
 pq('.tt-l').className='tt-l n'+s.n;pq('.tt-l').innerHTML=s.P.map(function(p,i){var r=o.row(s,i);return '<div class="'+(i===s.t&&!over_?'cu':'')+(o.out&&o.out(s,i)?' ej':'')+'">'+(o.bar?'<i style="width:'+Math.max(0,Math.min(100,100*o.bar(s,i)))+'%;background:'+C[p.c][2]+'"></i>':'')+'<span>'+dot(p.c)+esc(p.cpu?X('Computer','Datorn'):T.nm(i))+'</span><small>'+r[0]+'</small><b>'+r[1]+'</b></div>'}).join('');

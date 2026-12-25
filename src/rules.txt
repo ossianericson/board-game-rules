@@ -435,6 +435,34 @@ The loser pays **double** the points. Experienced players often need at least **
 - Discard lone winds and dragons first.
 - Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
 - Every tile you claim shows your plan. Claim only when it really helps.
+# Mexico|1950|#a8522f|2–6 players · 10–15 min|https://en.wikipedia.org/wiki/Mexico_(game)
+## Goal
+Do not have the lowest throw. The last one with lives left wins.
+## You need
+- **2** dice.
+- Everybody has **5** lives. Matches, coins or a die in front of you will do.
+## What the dice are worth
+The higher die is the tens. 4 and 6 are **64**.
+| Best first | |
+| Mexico | 21 |
+| Pairs | 66 · 55 · 44 · 33 · 22 · 11 |
+| The rest | 65 · 64 · 63 · 62 · 61 · 54 · 53 · 52 · 51 · 43 · 42 · 41 · 32 · 31 |
+## A round
+- The first player may roll up to **3** times, and stops when he or she likes. Only the **last roll** counts, not the best one.
+- The others may use **as many rolls as the first one did**, or fewer.
+- The one with the lowest throw loses **1** life, and begins the next round.
+- If several are lowest, they roll **1** time each. The lowest of them loses.
+## Mexico
+- When somebody throws **21**, losing the round costs **2** lives.
+- If the first player gets it, the next one decides how many rolls the others get.
+## End
+Without lives you are out. The last one left wins.
+## Tips
+- If you are first with a good throw, stop at once. Then nobody else gets a second try.
+- If you are not the lowest, stop. You do not win anything by having the best throw.
+## Variants
+The rules differ from table to table. Agree on ties and on what Mexico costs. A common start is 6 lives, shown on a die.
+
 # Mia|1800|#2f6284|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Mia_(game)
 ## Goal
 Lie well, and see through the others. The last one with lives left wins. The game is also called **Meyer**.
@@ -469,6 +497,34 @@ Nothing beats **21**. When somebody says Mia you have two choices:
 - **Little Mia:** 31 is the second best, just below 21. Common in Denmark.
 - **The same is enough:** you may say the same as the last player.
 - **3 lives** for a quicker game.
+
+# Poker dice|1880|#8a3044|2–6 players · 10–15 min|https://en.wikipedia.org/wiki/Poker_dice
+## Goal
+Throw a better poker hand than the others.
+## You need
+- **5** poker dice with **9, 10, jack, queen, king and ace**. Ordinary dice work too: let 1 be 9, 2 be 10, and so on up to 6, the ace.
+## A turn
+- Roll all five dice. You may then roll as many of them as you like, **2** more times.
+- You may stop earlier. The hand you have after your last roll counts.
+## The hands
+| Best first | Example |
+| Five of a kind | A A A A A |
+| Four of a kind | K K K K 9 |
+| Full house | A A A 9 9 |
+| Straight | 10 J Q K A or 9 10 J Q K |
+| Three of a kind | 10 10 10 A 9 |
+| Two pairs | A A K K 9 |
+| One pair | Q Q A K 10 |
+| Nothing | A K Q J 9 |
+- If two have the same kind, the ranks that make the hand decide first, and then the other dice.
+## Rounds
+- The best hand wins the round. The first to win **3** rounds wins the game.
+- Take turns to begin. Being last is good, because then you know what you have to beat.
+## Tips
+- After three rolls most players have at least three of a kind.
+- Do not chase a straight unless you lack only one die.
+## Variants
+- In some homes the straight beats the full house, because it is rarer. In older rules straights do not count at all.
 
 # Reversi|classic|#2c6e47|2 players · about 20 min|https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english
 ## At a glance
@@ -560,6 +616,32 @@ Fold down as many tiles as you can. What still stands counts against you, so **l
 - **Always 2 dice:** you may never roll just one.
 - **Two tiles at most:** each roll may be split on no more than 2 tiles. This is not in the app.
 
+# Ship, captain, crew|1950|#25698c|2–6 players · 10 min|https://en.wikipedia.org/wiki/Ship,_captain,_and_crew
+## Goal
+Find a ship, a captain and a crew, in that order, and bring home as much cargo as you can.
+## You need
+- **5** dice, and paper to keep score.
+## A turn
+You have up to **3** rolls.
+1. First you need a **6**, the ship. Lay it aside.
+2. Then a **5**, the captain. Lay it aside.
+3. Then a **4**, the crew. Lay it aside.
+- They may come in the same roll, but never in the wrong order. A 5 is no good until you have a 6.
+- The two dice that are left are the **cargo**. Their sum is your points, 2 to 12.
+- If you have rolls left you may roll the cargo again. Then you must roll **both** dice, and the new roll counts even if it is worse.
+| Roll | You may lay aside |
+| 6 5 4 3 1 | all three, cargo 4 |
+| 6 4 4 2 1 | only the 6 |
+| 5 5 4 3 2 | nothing |
+## Points
+- With ship, captain and crew you get the cargo. Without, you get **0**.
+- Play 5 rounds. The highest total wins.
+## Tips
+- Two dice give 7 on average. With one roll left you should try again with 6 or less.
+- If you are last you know what you have to beat.
+## Variants
+- **One round:** the highest cargo wins at once. If it is a tie, those players roll again.
+
 # Sea battle|classic|#1f5f7d|2 players · 15–30 min|https://en.wikipedia.org/wiki/Battleship_(game)
 ## At a glance
 Hide your ships on squared paper and guess where the other player's are. The first to sink the whole fleet wins.
@@ -588,6 +670,31 @@ The first to sink all **5** ships wins.
 - When you hit, fire at the squares beside it until the ship is sunk.
 - When you search, leave gaps. While the smallest ship has 2 squares, every second square is enough.
 - Do not put all your ships along the edges.
+
+# Threes|1950|#54529a|2–6 players · 10 min|https://gamerules.com/rules/threes-away/
+## Goal
+Get as **few** points as you can.
+## You need
+- **5** dice, and paper to keep score.
+## A turn
+- Roll all the dice. Lay aside **at least one**, and more if you like.
+- Roll the rest. Lay aside at least one again. Go on until all five are laid aside.
+- A die that is laid aside may not be rolled again.
+## Points
+- Every die counts what it shows, but a **3 counts as 0**.
+- Add up the five dice. The best is 0, with five threes, and the worst is 30.
+| Dice | Points |
+| 3 3 1 2 3 | 3 |
+| 3 1 1 4 6 | 12 |
+## End
+Play **5** rounds and add up. The lowest total wins.
+## Tips
+- Always keep threes, and nearly always ones.
+- A 2 is worth keeping most of the time. Do not lay aside a 4, 5 or 6 unless you have to.
+- With the best play you get about 6 points a turn.
+## Variants
+- **Highest wins:** play it the other way round. Threes still count as 0.
+- In some homes every 3 has to be kept.
 
 # Ten thousand|classic|#96502f|1–6 players · 20–40 min|https://en.wikipedia.org/wiki/Dice_10000
 ## At a glance

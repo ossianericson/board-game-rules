@@ -1,0 +1,5 @@
+// Threes: keeping, points, the average, whole games
+const T=require('./tslib.js'),G=T.load('t7_threes.js').threes,R=T.rng(5),{eq}=T,seq=a=>()=>a.shift()-1;
+let s=G.start({n:2,rn:1},()=>0);G.play(s,['r'],seq([3,3,1,6,5]));eq('at least one',G.play(s,['h',[0,0,0,0,0]],R),false);G.play(s,['h',[1,1,1,0,0]],seq([2,3]));eq('the rest again',[s.D,s.ro],[[3,3,1,2,3],[3,4]]);eq('not twice',G.play(s,['h',[1,0,0,1,1]],R),false);G.play(s,['h',[0,0,0,1,1]],R);G.play(s,['n'],R);eq('threes are nothing',s.T,[3,0]);
+const e=G.table();eq('one die',e[1].toFixed(4),(18/6).toFixed(4));{let N=60000,s=G.start({n:1,rn:N},R);while(s.ph!=='slut')G.play(s,G.cpu(s,1,R),R);console.log('average',e[5].toFixed(3),(s.T[0]/N).toFixed(3));T.near('average',s.T[0]/N,e[5],.05);s=G.start({n:1,rn:20000},R);while(s.ph!=='slut')G.play(s,G.cpu(s,0,R),R);console.log('Easy',(s.T[0]/20000).toFixed(2))}
+T.games('Threes',G,{games:2000,opt:g=>({n:1+g%6,rn:[3,5,10][g%3]})});for(const n of[2,4])T.strength('Threes '+n,G,{games:6000,opt:{n,rn:5}});T.done('Threes');

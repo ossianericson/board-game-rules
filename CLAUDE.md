@@ -162,6 +162,10 @@ Asked for by Ossian on 25 December 2026. What they share is written first in eac
 - **Shut the box** (`box`): checked against Wikipedia and Board Game Arena. Any number of tiles, one die when 7, 8 and 9 are down (a choice; other sources allow it when 6 or less is left), what is left is the score. Tiles 1–12 is a choice. Chosen by Claude: 1, 3 or 5 rounds added up, the app greys tiles that cannot be part of the sum. Normal has worked out the average of every position (`table`): 11.0 left on average, against 20.4 for Easy, and all tiles down in 9.8 % of the turns.
 - **Pig** (`gris`, Grisen): checked against Wikipedia. To 100 or 50, one or two dice (then a single 1 costs the turn and two 1s cost everything). Normal stops at about 21, later when behind, and never stops when somebody is within 29 points of the goal. That is the simple rule from Wikipedia, not the perfect one. It wins 74 % against one Easy with one die, 61 % with two. Big Pig is only in the rules.
 - **Meyer** (`meyer`, Mia in English): on the card table (`SP.meyer`), only against the computer, because the dice are secret. Checked against Wikipedia (Mia): more than the last claim, as good as said or better is true, 21 costs the doubter two lives, or one for giving up without looking, the player after the loser begins. Choices: 3 or 6 lives, 31 second highest (Little Meyer, common in Denmark), the same is enough. Chosen by Claude: a false 21 costs the liar one life (as at Wikipedia; doubling it is a variant there), passing the cup on without looking is not built. When somebody gives up the dice are not shown. Normal judges how likely a claim is and when to lie; it wins 88 % against one Easy, 67 % against three.
+- **Ship, captain, crew** (`skc`): checked against Wikipedia and Bicycle. 6, 5 and 4 in that order, laid aside by the app, cargo rolled as a pair, 0 without all three, three rolls. Chosen by Claude: 5 rounds added up (the sources play one round), 1 and 10 are choices, a tie is shared. Normal stops at about 8, or at what it needs when it is last. There is little to decide, so it wins only 62 % against one Easy.
+- **Mexico** (`mexico`): checked against Wikipedia, whatdowedoallday.com and an app's rules. The first player decides how many rolls everyone gets, the last roll counts, the loser begins. When the first one throws 21 the next one decides, as at Wikipedia. Sources differ, so chosen by Claude: 21 always means two lives and never more, whoever threw it, players who tie for last roll once each, 5 or 3 lives. Normal wins 66 % against one Easy.
+- **Threes** (`threes`): checked against gamerules.com (Threes Away) and whatdowedoallday.com, where every 3 must be kept. Here that is free, which makes no difference in practice. Not built: highest wins, and the rule at some tables that 30 is worth −30. Normal has worked out the average (6.25 a turn, Easy 10.2).
+- **Poker dice** (`pokert`): checked against Wikipedia and Board Game Arena: three rolls, full house above straight, two straights, the ranks of the hand decide before the other dice. Our own look: pale colors and A K Q J 10 9 (Swedish A K D Kn). Chosen by Claude: rounds won to 1, 3 or 5, a tie gives both a point, taking turns to begin. Normal works out the chance to win the round against what has been thrown and what others usually get (`usual`): 56 % against one Easy, because luck decides most.
 
 ## Card games against the computer
 
@@ -404,9 +408,9 @@ Asked for by Ossian on 25 December 2026, to be done **after** the three queues a
 2. Shut the Box: quick, alone on the phone: klart
 3. Pig (Grisen): one question only, dare you roll again?: klart
 4. Meyer (Mia): lie and call, quicker than Liar's Dice: klart
-5. Ship, Captain, Crew: chase 6, 5 and 4 in the right order
+5. Ship, Captain, Crew: chase 6, 5 and 4 in the right order: klart
 6. Balut: more tactics than Yatzy
-7. Mexico: quick rounds, the worst roll loses a life
-8. Threes: the lowest sum wins
-9. Pokertärningar (Poker dice)
+7. Mexico: quick rounds, the worst roll loses a life: klart
+8. Threes: the lowest sum wins: klart
+9. Pokertärningar (Poker dice): klart
 10. Sic Bo: beside craps and roulette, three 3D dice

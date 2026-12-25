@@ -42,6 +42,10 @@ NOTE["Liar's dice"]=('s','Alla slår en tärning. Högst börjar.','Everyone rol
 NOTE['Shut the box']=('s','Alla slår två tärningar. Högst börjar.','Everyone rolls two dice. The highest starts.')
 NOTE['Pig']=('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.')
 NOTE['Mia']=('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.')
+NOTE['Ship, captain, crew']=('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.')
+NOTE['Mexico']=('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.')
+NOTE['Threes']=('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.')
+NOTE['Poker dice']=('s','Alla slår en tärning. Högst börjar.','Everyone rolls a die. The highest starts.')
 NOTE['Fyrmanswhist']=('d',*D1)
 for g in ('Canasta','Chicago','Kasino','Plump',"Poker: Texas hold'em"): NOTE[g]=('d',*D1)
 NOTE['Bridge']=('d','Lotta vem som ger först. Givaren bjuder först.','Draw who deals first. The dealer also bids first.')
@@ -157,6 +161,18 @@ kan grymta mest övertygande|can grunt most convincingly''',
 'Mia':'''har det bästa pokeransiktet|has the best poker face
 blev senast avslöjad med en lögn|was the last to be caught lying
 heter något på M|has a name that starts with M''',
+'Ship, captain, crew':'''har senast varit ute på sjön|has been out at sea most recently
+kan flest knopar|knows the most knots
+har sett flest piratfilmer|has seen the most pirate films''',
+'Mexico':'''tål starkast mat|can take the spiciest food
+har varit närmast Mexiko|has been closest to Mexico
+åt senast tacos|was the last to eat tacos''',
+'Threes':'''har en trea i sitt telefonnummer|has a three in their phone number
+är tredje barnet|is a third child
+har minst fickpengar på sig|is carrying the least cash''',
+'Poker dice':'''bluffar mest till vardags|bluffs the most in everyday life
+har senast spelat poker|was the last to play poker
+har kung, dam eller knekt i sitt namn|has king, queen or jack in their name''',
 'Reversi':'''har mest svart på sig|is wearing the most black
 förlorade förra partiet|lost the last game
 senast ändrade sig|most recently had a change of mind''',
@@ -258,7 +274,7 @@ CSS='''.w>summary small{display:block;line-height:1.25;font-weight:400;font-size
 .fwg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}.fwg.n{grid-template-columns:repeat(7,1fr);gap:6px}#pk .fwg button,#pk .nm button{min-height:46px;min-width:44px;padding:4px;border:1px solid var(--mut);border-radius:4px;background:none;overflow-wrap:anywhere;line-height:1.2}#pk .fwg.n button{min-width:0}#pk .fwg [aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
 #pk .fwr{display:grid;grid-template-columns:22px 1fr auto auto;gap:10px;align-items:center;width:100%;min-height:50px;padding:6px 4px;border:0;border-bottom:1px solid var(--ln);background:none;text-align:left;line-height:1.25}.fwr span{min-width:0;overflow-wrap:anywhere}.fwr small{display:block;color:var(--mut);font-size:14px}#pk .fwr em{margin:0;min-width:58px;text-align:right}#pk .fwr[aria-current=true]{background:var(--th)}
 '''
-JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t3_fyrman.js','t3_bismarck.js','t3_bridge.js','t3_canasta.js','t4_round.js','t6_sound.js','t6_dice3d.js','t6_dice.js','t7_logic.js','t7_yatzy.js','t7_bgnet.js','t7_casino.js','t7_holdem.js','t7_bismarck.js','t7_bridge.js','t7_cards.js','t7_vandatta.js','t7_uno.js','t7_vandtia.js','t7_sjon.js','t7_tricks.js','t7_whist.js','t7_hearts.js','t7_plump.js','t7_fyrman.js','t7_bismarck2.js','t7_chicago.js','t7_kasino.js','t7_gin.js','t7_skitgubbe.js','t7_canasta.js','t7_bridge2.js','t7_roll.js','t7_kryp.js','t7_mulle.js','t7_gurka.js','t7_spider.js','t7_femhundra.js','t7_president.js','t7_cribbage.js','t7_duel.js','t7_fyra.js','t7_kvarn.js','t7_dam.js','t7_luffar.js','t7_fia.js','t7_skepp.js','t7_koden.js','t7_domino.js','t7_tio.js','t7_chess.js','t7_pat.js','t7_pyramid.js','t7_tripeaks.js','t7_yukon.js','t7_golfpat.js','t7_skorpion.js','t7_rovare.js','t7_canfield.js','t7_idioten.js','t7_liar.js','t7_box.js','t7_gris.js','t7_meyer.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t8_chinese.js','t8_kalaha.js','t8_blackjack.js','t8_roulette.js','t8_casino.js','t8_holdem.js','t8_table.js','t8_vandatta.js','t8_uno.js','t8_vandtia.js','t8_sjon.js','t8_whist.js','t8_hearts.js','t8_plump.js','t8_fyrman4.js','t8_bismarck2.js','t8_chicago.js','t8_kasino.js','t8_gin.js','t8_skitgubbe.js','t8_canasta.js','t8_bridge2.js','t8_lookup.js','t8_kryp.js','t8_mulle.js','t8_gurka.js','t8_femhundra.js','t8_president.js','t8_cribbage.js','t8_duel.js','t8_fyra.js','t8_kvarn.js','t8_dam.js','t8_luffar.js','t8_fia.js','t8_skepp.js','t8_koden.js','t8_domino.js','t8_tio.js','t8_pat.js','t8_pyramid.js','t8_tripeaks.js','t8_yukon.js','t8_golfpat.js','t8_skorpion.js','t8_rovare.js','t8_canfield.js','t8_idioten.js','t8_liar.js','t8_dice.js','t8_box.js','t8_gris.js','t8_meyer.js','t5_play.js'))
+JS=''.join(open('js/'+f,encoding='utf8').read() for f in ('t1_core.js','t2_timer.js','t3_score.js','t3_fyrman.js','t3_bismarck.js','t3_bridge.js','t3_canasta.js','t4_round.js','t6_sound.js','t6_dice3d.js','t6_dice.js','t7_logic.js','t7_yatzy.js','t7_bgnet.js','t7_casino.js','t7_holdem.js','t7_bismarck.js','t7_bridge.js','t7_cards.js','t7_vandatta.js','t7_uno.js','t7_vandtia.js','t7_sjon.js','t7_tricks.js','t7_whist.js','t7_hearts.js','t7_plump.js','t7_fyrman.js','t7_bismarck2.js','t7_chicago.js','t7_kasino.js','t7_gin.js','t7_skitgubbe.js','t7_canasta.js','t7_bridge2.js','t7_roll.js','t7_kryp.js','t7_mulle.js','t7_gurka.js','t7_spider.js','t7_femhundra.js','t7_president.js','t7_cribbage.js','t7_duel.js','t7_fyra.js','t7_kvarn.js','t7_dam.js','t7_luffar.js','t7_fia.js','t7_skepp.js','t7_koden.js','t7_domino.js','t7_tio.js','t7_chess.js','t7_pat.js','t7_pyramid.js','t7_tripeaks.js','t7_yukon.js','t7_golfpat.js','t7_skorpion.js','t7_rovare.js','t7_canfield.js','t7_idioten.js','t7_liar.js','t7_box.js','t7_gris.js','t7_meyer.js','t7_skc.js','t7_mexico.js','t7_threes.js','t7_pokert.js','t8_shell.js','t8_cards.js','t8_yatzy.js','t8_board.js','t8_multi.js','t8_chinese.js','t8_kalaha.js','t8_blackjack.js','t8_roulette.js','t8_casino.js','t8_holdem.js','t8_table.js','t8_vandatta.js','t8_uno.js','t8_vandtia.js','t8_sjon.js','t8_whist.js','t8_hearts.js','t8_plump.js','t8_fyrman4.js','t8_bismarck2.js','t8_chicago.js','t8_kasino.js','t8_gin.js','t8_skitgubbe.js','t8_canasta.js','t8_bridge2.js','t8_lookup.js','t8_kryp.js','t8_mulle.js','t8_gurka.js','t8_femhundra.js','t8_president.js','t8_cribbage.js','t8_duel.js','t8_fyra.js','t8_kvarn.js','t8_dam.js','t8_luffar.js','t8_fia.js','t8_skepp.js','t8_koden.js','t8_domino.js','t8_tio.js','t8_pat.js','t8_pyramid.js','t8_tripeaks.js','t8_yukon.js','t8_golfpat.js','t8_skorpion.js','t8_rovare.js','t8_canfield.js','t8_idioten.js','t8_liar.js','t8_dice.js','t8_box.js','t8_gris.js','t8_meyer.js','t8_skc.js','t8_mexico.js','t8_threes.js','t8_pokert.js','t5_play.js'))
 CSS+='''.biss{display:flex;gap:6px;margin:0 0 12px}.biss div{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border:1px solid var(--ln);border-radius:4px}.biss .on{border-color:var(--ink);background:var(--th)}.biss span:not(.dot){max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}.biss b{font:700 28px/1.1 "Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif}
 .bish{scroll-margin:170px 0 0}.bisk{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}#pk .bisk button{min-height:56px;padding:6px 8px;border:1px solid var(--mut);border-radius:4px;background:none;text-align:left;line-height:1.25}#pk .bisk button:last-child:nth-child(odd){grid-column:span 2}.bisk b,.bisk small{display:block}.bisk small{font-size:13px}#pk .bisk [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .bisl .fl{display:flex;align-items:center;gap:10px}.bisl .fl .dot{margin:0}.bisl .fl span:not(.dot){min-width:0;overflow-wrap:anywhere}.bisl .bisa{font-style:italic;color:var(--mut)}#pk .bistb button{min-height:44px;padding:0;border:0;background:none;text-align:left;white-space:normal}.bistb td{vertical-align:middle}.bistb small{display:block;color:var(--mut)}.bistb .on{background:var(--th)}.bisq{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:15px}#bisr{margin-bottom:4px}
@@ -296,11 +312,15 @@ PLAY=[
     ('kvarn', '#7d5a36', 'Nine men’s morris', 'Kvarn', '1–2 players', '1–2 spelare', 'mill morris kvarnspel brickor'),
     ('liar', '#8a3f63', 'Liar’s dice', 'Liar’s Dice', '1 against 1–5 computers', '1 mot 1–5 datorer', 'perudo dudo bluff dice tärningar lögn bägare cup'),
     ('luffar', '#3d64a0', 'Five in a row', 'Luffarschack', '1–2 players', '1–2 spelare', 'gomoku renju tic-tac-toe tre i rad three in a row kryss ringar'),
+    ('mexico', '#a8522f', 'Mexico', 'Mexico', '2–6, people or computer', '2–6, personer eller datorn', 'dice tärningar 21 mex liv lives'),
     ('meyer', '#2f6284', 'Mia', 'Meyer', '1 against 1–5 computers', '1 mot 1–5 datorer', 'bluff dice tärningar mäxchen ljuga lie mia meyer'),
+    ('pokert', '#8a3044', 'Poker dice', 'Pokertärningar', '2–6, people or computer', '2–6, personer eller datorn', 'poker dice tärningar kung dam knekt ess'),
     ('reversi', '#2c6e47', 'Reversi', 'Reversi', 'like Othello, 1–2 players', 'som Othello, 1–2 spelare', 'othello'),
     ('chess', '#44525d', 'Chess', 'Schack', '1–2 players', '1–2 spelare', 'computer dator schackdator'),
     ('box', '#7a4f2a', 'Shut the box', 'Shut the Box', '1–4, good on your own', '1–4, bra ensam', 'dice tärningar brickor tiles canoga klappern stäng lådan'),
+    ('skc', '#25698c', 'Ship, captain, crew', 'Skepp, kapten, besättning', '1–6, people or computer', '1–6, personer eller datorn', '6 5 4 654 dice tärningar last cargo ship captain and crew destroyer'),
     ('skepp', '#1f5f7d', 'Sea battle', 'Sänka skepp', '1 player', '1 spelare', 'battleships battleship ships fartyg skepp'),
+    ('threes', '#54529a', 'Threes', 'Threes', '1–6, people or computer', '1–6, personer eller datorn', 'treor tre dice tärningar lägst lowest threes away'),
     ('tiotusen', '#96502f', 'Ten thousand', 'Tiotusen', '1–6, people or computer', '1–6, personer eller datorn', 'farkle 10000 dice tärningar zilch'),
     ('yatzy', '#8a5a12', 'Yatzy', 'Yatzy', '1–6, people or computer', '1–6, personer eller datorn', 'dice tärningar yahtzee'),
 ]),
