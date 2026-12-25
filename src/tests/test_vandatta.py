@@ -1,11 +1,12 @@
 from cardlib import Test,C,U
+from pw import pmt
 T=Test('vandatta','Vändåtta',sets=[dict(n=2,r=0,l=1),dict(n=0,r=1,l=0),dict(n=3,r=1,l=1)])
 def st(h,top,**k):
     H=[C(x) for x in h];dc=C(top);u=sum(H,[])+dc;s=dict(ver=1,n=len(h),lv=1,R=1,gv=1,D=len(h)-1,to=[0]*len(h),h=H,dc=dc,st=[c for c in range(52) if c not in u],su=dc[-1]//13,la=[None]*len(h),kv=[0]*len(h),dr=0,pa=0,ag=0,w=-1,gp=None,lft=None,t=0,ph='spel',o=dict(n=len(h)-1,r=1,l=1));s.update(k);return s
 def extra(t):
     pg=t.pg;card=lambda c:pg.click('.ko-h [data-k="%d"]'%C(c)[0]);foot=lambda:[x for x in pg.locator('#ko-f button').all_inner_texts()]
     t.put(st(['5s 9h 9s 2d 8c Ac','3c 4c 7d Kd'],'5h'));t.eq('lit cards',pg.locator('.ko-h .gc:not(.ej)').count(),3);t.shot('turn')
-    card('2d');t.eq('says why',pg.locator('#pm').inner_text(),'Måste vara samma färg eller valör');card('9h');t.eq('choose more',foot(),['Lägg 1 kort']);card('9s');t.shot('several');t.eq('two',foot(),['Lägg 2 kort']);pg.click('[data-b=lay]');t.eq('last suit',(t.S()['su'],t.S()['t']),(0,1))
+    card('2d');t.eq('says why',pmt(pg),'Måste vara samma färg eller valör');card('9h');t.eq('choose more',foot(),['Lägg 1 kort']);card('9s');t.shot('several');t.eq('two',foot(),['Lägg 2 kort']);pg.click('[data-b=lay]');t.eq('last suit',(t.S()['su'],t.S()['t']),(0,1))
     t.put(st(['5s 9h 8c Ac','3c 4c 7d Kd'],'5h'));card('8c');t.shot('suit');t.eq('four suits',len(foot()),4);pg.click('[data-b=s3]');t.eq('suit chosen',t.S()['su'],3);t.shot('eight')
     t.put(st(['5h Kc','3c 4c 7d Kd'],'2h'));t.eq('lappen shown',foot()[0],'Lappen!');pg.click('[data-b=lap]');card('5h');t.eq('said it',len(t.S()['h'][0]),1)
     t.put(st(['5h Kc','3c 4c 7d Kd'],'2h'));card('5h');t.eq('forgot it',len(t.S()['h'][0]),4)

@@ -1,5 +1,5 @@
 import os,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(5)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 def ck(n,a,b=True):print(n,'ok' if a==b else ['FAIL',a,'want',b])
@@ -16,7 +16,7 @@ with sync_playwright() as p:
     def tap(x,y):
         pg.evaluate("y=>{let n=document.querySelector('.rou-n').getBoundingClientRect(),s=document.querySelector('.rou-s');s.scrollTop+=n.top+y/13*n.height-s.getBoundingClientRect().top-s.clientHeight/2}",y)
         r=pg.locator('.rou-n').bounding_box();pg.mouse.click(r['x']+x/3*r['width'],r['y']+y/13*r['height'])
-    def done():pg.wait_for_selector('#re',timeout=12000);return pg.locator('#pm').inner_text().replace('\n',' ')
+    def done():pg.wait_for_selector('#re',timeout=12000);return pmt(pg).replace('\n',' ')
     for l in('en','sv'):
         pg.locator('[for=%s]'%l).click();g=pg.locator('.%s .g[data-n=Roulette]'%l);g.locator('>summary').click();print(l,g.locator('.s').count(),'sections',g.locator('.pbt').inner_text());g.evaluate("e=>e.querySelectorAll('.s').forEach(d=>d.open=true)");g.screenshot(path='/tmp/r_rules_%s.png'%l)
         g.locator('.w>summary').click();pg.wait_for_timeout(200);print('tools',pg.locator('#pk .mt').inner_text().replace('\n',' '));pg.click('#pk #spin');pg.wait_for_timeout(800);print(pg.locator('#pk .res').inner_text());g.locator('.w>summary').click();pg.wait_for_timeout(100);g.locator('>summary').click()

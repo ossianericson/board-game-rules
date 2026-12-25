@@ -2,6 +2,8 @@
 # Tests of the front page itself (test_order.py) use the real one. Without JavaScript a test has to tap the heading
 from playwright.sync_api import sync_playwright as real
 from playwright.sync_api import Browser
+# the line at the top of a game as text, without the button for tips
+def pmt(pg):return pg.evaluate("()=>{let b=document.querySelector('#pm .tipb'),t;if(b)b.style.display='none';t=document.querySelector('#pm').innerText;if(b)b.style.display='';return t.trimEnd()}")
 JS="document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('.cat').forEach(c=>c.open=true))"
 _ctx=Browser.new_context
 def new_context(self,**k):

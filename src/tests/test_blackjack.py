@@ -1,5 +1,5 @@
 import os,json,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(7)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 with sync_playwright() as p:
@@ -17,7 +17,7 @@ with sync_playwright() as p:
         cols=['red','blue','green','yellow'];s=dict(P=[{'n':n,'c':cols[i]} for i,n in enumerate(P)],S=1000,R=R,r=r,e=0,f='bet',ch=[chips]*len(P),bet=[bet]*len(P),sh=[1]*100+cards[::-1],D=[],H=[],t=0)
         pg.evaluate("s=>{let p=JSON.parse(localStorage.getItem('play')||'{}');p.blackjack=s;localStorage.setItem('play',JSON.stringify(p))}",s);pg.reload();pg.click('.sv [data-play=blackjack]');pg.wait_for_timeout(60)
     def act(a):pg.wait_for_selector('[data-a="%s"]:not([disabled])'%a,timeout=6000);pg.click('[data-a="%s"]'%a)
-    def done():pg.wait_for_selector('#jn,#je',timeout=20000);return pg.locator('#pm').inner_text()
+    def done():pg.wait_for_selector('#jn,#je',timeout=20000);return pmt(pg)
     # rules: both languages, search, button from the rules
     for l in('en','sv'):
         pg.locator('[for=%s]'%l).click();g=pg.locator('.%s .g[data-n=Blackjack]'%l);g.locator('>summary').click();print(l,g.locator('.s').count(),'sections',g.locator('.pbt').inner_text());g.locator('>summary').click()

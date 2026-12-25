@@ -1,6 +1,6 @@
 # Code breaker on screen: filling in, answers, whole games, leaving, language, sizes
 import os,json,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=0
 def eq(n,a,b):
@@ -26,8 +26,8 @@ with sync_playwright() as p:
     op();start(n=0,k=0,r=0,h=0);eq('ten rows, six symbols',(pg.locator('.kn-r').count(),pg.locator('.kn-k button').count()),(10,6));eq('fits start',pg.evaluate(FIT),[])
     put([0,0,1,2]);eq('cannot guess yet',pg.locator('#kn-g').is_disabled(),True);g([0,1,0,3]);eq('answer',pg.locator('.kn-r').nth(0).locator('.kn-p').get_attribute('aria-label'),'1 rätt plats, 2 fel plats');eq('dots',[pg.locator('.kn-r').nth(0).locator('i.%s'%c).count() for c in 'rh'],[1,2])
     pg.click('.kn-k [data-y="4"]');pg.click('.kn-k [data-y="5"]');pg.click('.no [data-i="0"]');pg.click('.kn-k [data-y="2"]');eq('changed a place',S()['c'],[2,5,None,None]);pg.click('.no [data-i="1"]');pg.click('.no [data-i="1"]');eq('tapped away',S()['c'],[2,None,None,None]);a=S();pg.click('#px');pg.reload();op();eq('comes back',S(),a);pg.click('#kn-c');eq('cleared',S()['c'],[None]*4)
-    g([0,1,0,3]);eq('not the same again',(len(S()['H']),pg.locator('#pm').inner_text()),(1,'Den har du redan provat.'));pg.click('#kn-c');g([4,4,4,4]);pg.screenshot(path='/tmp/koden_mid.png');g([0,0,1,2]);pg.wait_for_selector('.pc');eq('solved',pg.locator('.pc h3').inner_text(),'Du knäckte koden!');eq('best','Bäst hittills' in pg.locator('.pc').inner_text(),True);eq('not saved when over',S(),None);pg.screenshot(path='/tmp/koden_won.png');pg.click('#pno');eq('fits end',pg.evaluate(FIT),[]);pg.click('#px')
-    put([0,1,2,3],rep=0,hint=1);pg.click('.kn-k [data-y="4"]');pg.click('.kn-k [data-y="5"]');pg.click('.kn-k [data-y="4"]');eq('a symbol moves when it may come once',S()['c'],[None,5,4,None]);pg.click('#kn-c');g([0,1,4,5]);eq('how many fit',pg.locator('#pm').inner_text(),'12 koder passar fortfarande.');pg.click('#px')
+    g([0,1,0,3]);eq('not the same again',(len(S()['H']),pmt(pg)),(1,'Den har du redan provat.'));pg.click('#kn-c');g([4,4,4,4]);pg.screenshot(path='/tmp/koden_mid.png');g([0,0,1,2]);pg.wait_for_selector('.pc');eq('solved',pg.locator('.pc h3').inner_text(),'Du knäckte koden!');eq('best','Bäst hittills' in pg.locator('.pc').inner_text(),True);eq('not saved when over',S(),None);pg.screenshot(path='/tmp/koden_won.png');pg.click('#pno');eq('fits end',pg.evaluate(FIT),[]);pg.click('#px')
+    put([0,1,2,3],rep=0,hint=1);pg.click('.kn-k [data-y="4"]');pg.click('.kn-k [data-y="5"]');pg.click('.kn-k [data-y="4"]');eq('a symbol moves when it may come once',S()['c'],[None,5,4,None]);pg.click('#kn-c');g([0,1,4,5]);eq('how many fit',pmt(pg),'12 koder passar fortfarande.');pg.click('#px')
     for k in(dict(n=0,k=0,r=0,h=0),dict(n=1,k=1,r=0,h=1),dict(n=1,k=1,r=1,h=0)):
         op();start(**k);z=S();N,K=z['x']['n'],z['x']['k'];eq('the code is not on the page',pg.locator('.kn-r.an').count(),0);t=0
         while not pg.locator('.pc').count() and t<20:

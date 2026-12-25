@@ -1,6 +1,6 @@
 # Sea battle on screen: placing, aiming, whole games, leaving, language, sizes
 import os,json
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=0
 def eq(n,a,b):
@@ -37,11 +37,11 @@ with sync_playwright() as p:
         for i in range(1,7):pg.mouse.move(x0+(x1-x0)*i/6,y0+(y1-y0)*i/6)
         if shot:pg.screenshot(path='/tmp/skepp_%s.png'%shot)
         pg.mouse.up();pg.wait_for_timeout(30)
-    drag(81,99);eq('dragged',S()['a'][4],dict(p=98,d=0,l=2));drag(98,31,'bad');eq('not next to another',(S()['a'][4]['p'],pg.locator('#pm').inner_text()),(98,'Det får inte plats där.'))
+    drag(81,99);eq('dragged',S()['a'][4],dict(p=98,d=0,l=2));drag(98,31,'bad');eq('not next to another',(S()['a'][4]['p'],pmt(pg)),(98,'Det får inte plats där.'))
     pg.mouse.click(*pt('.sk-b',99));eq('turned, as near as it fits',S()['a'][4],dict(p=88,d=1,l=2));pg.mouse.click(*pt('.sk-b',41));eq('no room to turn',S()['a'][2]['d'] in(0,1),True)
     pg.click('#sk-r');eq('shuffled',S()['a']!=F,True);a=S();pg.click('#px');op();eq('placing is saved',S()['a'],a['a'])
     g=dict(a=[F,F],f=[[0]*100,[0]*100],t=0,touch=0,again=0);put(dict(ver=1,ph='g',x=dict(touch=0,again=0),lv=1,a=F,g=g,l=None,n=0,e=0))
-    pg.mouse.move(*pt('.big',55));pg.mouse.down();pg.mouse.move(*pt('.big',80));pg.screenshot(path='/tmp/skepp_aim.png');eq('nothing yet',sum(S()['g']['f'][1]),0);pg.mouse.up();pg.wait_for_timeout(20);eq('hit',S()['g']['f'][1][80],2);eq('says so','A9: träff!' in pg.locator('#pm').inner_text() or 'Datorn' in pg.locator('#pm').inner_text(),True)
+    pg.mouse.move(*pt('.big',55));pg.mouse.down();pg.mouse.move(*pt('.big',80));pg.screenshot(path='/tmp/skepp_aim.png');eq('nothing yet',sum(S()['g']['f'][1]),0);pg.mouse.up();pg.wait_for_timeout(20);eq('hit',S()['g']['f'][1][80],2);eq('says so','A9: träff!' in pmt(pg) or 'Datorn' in pmt(pg),True)
     pg.wait_for_function("()=>document.querySelector('#sk .do')");pg.mouse.move(*pt('.big',55));pg.mouse.down();pg.mouse.move(385,45);pg.mouse.up();eq('changed my mind',S()['g']['f'][1][55],0);pg.touchscreen.tap(*pt('.big',81));pg.wait_for_timeout(300);eq('sunk',S()['g']['f'][1][81],3);eq('one ship less',pg.locator('.sk-l .dn').inner_text(),'Jagare 2');pg.screenshot(path='/tmp/skepp_play.png');eq('fits playing',pg.evaluate(FIT),[])
     eq('the computer’s ships are not on the page',pg.evaluate("document.querySelectorAll('.big rect[rx=\"11\"]').length"),1)
     pg.click('#px');op();z=S();eq('comes back',z['g']['f'][1][81],3)

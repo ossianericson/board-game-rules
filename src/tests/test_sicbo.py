@@ -1,6 +1,6 @@
 # Sic bo on screen: bets, payments, same again, leaving in the middle, the end, four people, small phones, both languages
 import os,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(3)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=[]
@@ -20,14 +20,14 @@ with sync_playwright() as p:
     def put(pg,s,lang='sv'):
         if pg.locator('#px').count():pg.click('#px');pg.wait_for_timeout(50)
         pg.evaluate("a=>localStorage.setItem('play',JSON.stringify({sicbo:a}))",s);pg.reload();pg.click('.%s .pti[data-play=sicbo]'%lang);pg.wait_for_timeout(60)
-    K=lambda pg,k:pg.click('#cas [data-k="%s"]'%k);M=lambda pg,i:pg.click('#cas [data-m="%d"]'%i);pm=lambda pg:pg.inner_text('#pm').replace('\n',' ')
+    K=lambda pg,k:pg.click('#cas [data-k="%s"]'%k);M=lambda pg,i:pg.click('#cas [data-m="%d"]'%i);pm=lambda pg:pmt(pg).replace('\n',' ')
     pg=ctx();pg.click('.sv .pti[data-play=sicbo]');pg.click('#pgo');ok('no throw without a bet',pg.is_disabled('#rg'));K(pg,'s');K(pg,'s');K(pg,'m9');M(pg,1);K(pg,'n4');K(pg,'d5');K(pg,'t6');M(pg,2);K(pg,'c24');s=S(pg);ok('bets',s['b']==[{'s':20,'m9':10,'n4':10,'d5':10,'t6':10,'c24':10}] and s['ch']==[930],s['b']);ok('dots show where the other bets lie',pg.locator('.sib-m i').count()==3);pg.screenshot(path='/tmp/sicbo_two.png');pg.click('#ru');ok('undo','c24' not in S(pg)['b'][0]);M(pg,0);pg.click('#cas [data-v="500"]');K(pg,'b');K(pg,'b');ok('the chip shrinks when there is too little left for it',S(pg)['b'][0]['b']==600 and S(pg)['ch']==[340],pm(pg))
     ok('every bet has a place',pg.evaluate("()=>{let k=new Set();[0,1,2].forEach(i=>{document.querySelector('[data-m=\"'+i+'\"]').click();document.querySelectorAll('#cas [data-k]').forEach(e=>k.add(e.dataset.k))});return k.size}")==50)
     def throw(s,*D):
         put(pg,s);pg.evaluate(STEER,list(D));pg.click('#rg');pg.wait_for_timeout(80);pg.evaluate("window.__q=[]");return S(pg)
     s=throw(base(1,b=[{'s':50,'n2':10,'c24':10,'m8':20}],ch=[910]),2,2,4)
     ok('small, a number twice, two numbers and the sum',s['D']==[2,2,4] and s['ch']==[910+100+30+60+180] and s['b']==[{}] and s['r']==2 and s['hi']==[8],s['D'],s['ch']);ok('says it','8 små · +280' in pm(pg),pm(pg));ok('winners are marked',pg.eval_on_selector_all('#cas .wi','a=>a.map(e=>e.dataset.k)')==['s','m8']);pg.screenshot(path='/tmp/sicbo_won.png');pg.click('#rs');ok('same again',S(pg)['b']==[{'s':50,'n2':10,'c24':10,'m8':20}])
-    s=throw(base(3,b=[{'b':50,'x':10},{'t5':10,'d5':10},{}],ch=[940,980,1000]),5,5,5);ok('a triple',s['ch']==[940+310,980+1810+110,1000] and 'trippel' in pm(pg) and 'Anna +250 · Bo +1 900'.replace(' 900','\u00a0900') in pg.inner_text('#pm').replace('\n',' '),s['ch'],pm(pg))
+    s=throw(base(3,b=[{'b':50,'x':10},{'t5':10,'d5':10},{}],ch=[940,980,1000]),5,5,5);ok('a triple',s['ch']==[940+310,980+1810+110,1000] and 'trippel' in pm(pg) and 'Anna +250 · Bo +1 900'.replace(' 900','\u00a0900') in pmt(pg).replace('\n',' '),s['ch'],pm(pg))
     s=throw(base(2,b=[{'s':10},{}],ch=[0,990]),6,6,5);ok('out of chips: next player',s['a']==1 and pg.is_disabled('[data-p="0"]'))
     put(pg,base(1,b=[{'s':10}],h=[[[['s',10]]]],ch=[0],k=3,R=10,r=10,hi=[4]));pg.click('#rg');pg.wait_for_selector('#re');pg.click('#re');ok('ends after the rounds','Marker efter 10 rundor' in pg.inner_text('.pc') and S(pg) is None,pg.inner_text('.pc').replace('\n',' '));pg.click('#pno');pg.click('#re');ok('play again',S(pg)['ch']==[1000] and S(pg)['R']==10);pg.context.close()
     # leaving during the throw

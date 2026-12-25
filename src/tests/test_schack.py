@@ -1,6 +1,6 @@
 # Chess against the computer on screen: both colors, whole games, undo, draw offer, leaving while it thinks, language, sizes
 import os,json
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=0
 def eq(n,a,b):
@@ -38,7 +38,7 @@ with sync_playwright() as p:
         if len(seen)==2:break
     eq('both colors come',len(seen),2)
     put(fen('4k3/8/8/8/8/8/4P3/4K3 w'));tap('e2');tap('e4');ready();eq('answered',(len(S()['h']),S()['g']['w']),(2,True));pg.click('#cu_');eq('undo takes back both',(len(S()['h']),S()['g']['b'][sq('e2')],pg.locator('#cu_').is_disabled()),(0,'P',True))
-    pg.click('#cd_');eq('offer',pg.locator('#q1').inner_text(),'Erbjud remi');pg.click('#q1');eq('says no early',pg.locator('#pm').inner_text(),'Datorn vill spela vidare.');pg.click('#px')
+    pg.click('#cd_');eq('offer',pg.locator('#q1').inner_text(),'Erbjud remi');pg.click('#q1');eq('says no early',pmt(pg),'Datorn vill spela vidare.');pg.click('#px')
     put(fen('4k3/8/8/8/8/8/QQ2P3/4K3 w'),h=['[{"w":true},null]']*40);pg.click('#cd_');pg.click('#q1');pg.wait_for_selector('.pc h3');eq('says yes when it is behind',pg.locator('.pc h3').inner_text(),'Remi');pg.click('#pno');pg.click('#px')
     put(fen('6k1/5ppp/8/8/8/8/8/K3R3 w'),cpu=0,lv=2);pg.wait_for_selector('.pc h3');eq('it gives checkmate',pg.locator('.pc h3').inner_text()+' '+pg.locator('.pc p').inner_text(),'Datorn vinner! Schack matt');pg.screenshot(path='/tmp/schack_mate.png');pg.click('#pag');ready();eq('colors change places',[bool(x.get('cpu')) for x in S()['P']],[False,True]);pg.click('#px')
     for lv in(0,1):
@@ -50,6 +50,6 @@ with sync_playwright() as p:
             if n==60 and S():a=len(S()['h']);pg.click('#px');op();ready();eq('comes back',S() is None or len(S()['h'])>=a,True)
         eq('whole game, level %d'%lv,(r,S()),('end',None));print(pg.locator('.pc').inner_text().replace('\n',' ')[:80]);pg.click('#pno');pg.click('#px')
     # leaving while Hard thinks: the game waits, and goes on when it is opened again
-    t=ctx(m='no-preference');pg=t;op();put(fen('r1bq1rk1/pp2bppp/2n1pn2/3p4/2PP4/2N1BN2/PP3PPP/R2QKB1R w'),cpu=0,lv=2);pg.wait_for_timeout(200);eq('locked while it thinks',(pg.locator('#cu_').is_disabled(),pg.locator('#pm').inner_text()),(True,'Datorn tänker …'));pg.click('#px');z=S();pg.wait_for_timeout(1800);eq('nothing while closed',S(),z);op();ready();eq('then it moves',S()['g']['w'],False);pg.click('#px');pg.click('[for=en]');op('en');e=pg.locator('#pv').inner_text();eq('English',[w for w in('å','ä','ö','Dator','drar') if w in e],[]);pg.screenshot(path='/tmp/schack_en.png')
+    t=ctx(m='no-preference');pg=t;op();put(fen('r1bq1rk1/pp2bppp/2n1pn2/3p4/2PP4/2N1BN2/PP3PPP/R2QKB1R w'),cpu=0,lv=2);pg.wait_for_timeout(200);eq('locked while it thinks',(pg.locator('#cu_').is_disabled(),pmt(pg)),(True,'Datorn tänker …'));pg.click('#px');z=S();pg.wait_for_timeout(1800);eq('nothing while closed',S(),z);op();ready();eq('then it moves',S()['g']['w'],False);pg.click('#px');pg.click('[for=en]');op('en');e=pg.locator('#pv').inner_text();eq('English',[w for w in('å','ä','ö','Dator','drar') if w in e],[]);pg.screenshot(path='/tmp/schack_en.png')
     for w,h in((320,568),(375,553),(430,840),(844,390)):pg=ctx(w,h);op();start(m=1,l=0);ready();eq('fits %dx%d'%(w,h),pg.evaluate(FIT),0);pg.screenshot(path='/tmp/schack_w%dx%d.png'%(w,h))
     eq('errors',err,[]);b.close();print('schack problems',bad);raise SystemExit(1 if bad else 0)

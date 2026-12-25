@@ -1,5 +1,5 @@
 import os,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(11)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 C=lambda t:['shdc'.index(x[1])*13+'A23456789TJQK'.index(x[0]) for x in t.split()]
@@ -41,7 +41,7 @@ with sync_playwright() as p:
     pg.evaluate("()=>{let b=document.querySelector('[data-a=c]');b.click();b.click();b.click()}");eq('double tap',(S()['tot'][0],S()['t']),(20,1))
     # three pots, everyone all-in, through the page. The others are already in
     k=dict(ch=[400,0,0,600],b=[0,100,300,0],tot=[0,100,300,0],lb=[-1,100,300,-1],la=[None,['a',100],['a',300],None],cur=300,mr=200,f=[0,0,0,1],rz=3)
-    rig(['Qs Qh','As Ah','Ks Kh','2c 7d'],'3s 4h 8d 9c Jd',[400,100,300,600],**k);eq('call only',(pg.locator('[data-a=c]').inner_text(),pg.locator('[data-a=r]').is_disabled()),('Syna 300',True));pg.click('[data-a=c]');pg.wait_for_timeout(100);eq('cards shown',pg.locator('.hqp .gc:not(.dn)').count(),4);shot('allin');done();eq('pots',(S()['ch'],[q['a'] for q in S()['pots']],S()['pl']),([100,300,400,600],[300,400],[0,0,0,0]));shot('pots');fits('pots');print(pg.locator('.hqs').inner_text(),'|',pg.locator('#pm').inner_text())
+    rig(['Qs Qh','As Ah','Ks Kh','2c 7d'],'3s 4h 8d 9c Jd',[400,100,300,600],**k);eq('call only',(pg.locator('[data-a=c]').inner_text(),pg.locator('[data-a=r]').is_disabled()),('Syna 300',True));pg.click('[data-a=c]');pg.wait_for_timeout(100);eq('cards shown',pg.locator('.hqp .gc:not(.dn)').count(),4);shot('allin');done();eq('pots',(S()['ch'],[q['a'] for q in S()['pots']],S()['pl']),([100,300,400,600],[300,400],[0,0,0,0]));shot('pots');fits('pots');print(pg.locator('.hqs').inner_text(),'|',pmt(pg))
     # leave in the middle of an all-in, come back
     rig(['Qs Qh','As Ah','Ks Kh','2c 7d'],'3s 4h 8d 9c Jd',[400,100,300,600],**k);pg.click('[data-a=c]');pg.wait_for_timeout(1500);pg.click('#px');pg.reload();op();done();eq('resumed',S()['ch'],[100,300,400,600]);pg.click('#px');op();eq('resumed when done',pg.locator('#hqq-n').count(),1)
     # fold and skip

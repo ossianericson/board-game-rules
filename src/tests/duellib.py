@@ -1,6 +1,6 @@
 # Shared screen test for the board games for two on t8_duel.js. See test_fyra.py for how it is used
 import os,json
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 FIT="()=>{let o=[...document.querySelectorAll('#pb *,#pf *,#pm')].filter(e=>{let r=e.getBoundingClientRect();return r.width&&!e.closest('.nofit')&&(r.right>innerWidth+1||r.left<-1||r.bottom>innerHeight+1)}).slice(0,3).map(e=>e.className+' '+JSON.stringify(e.getBoundingClientRect()));let b=document.querySelector('#db>*').getBoundingClientRect(),f=document.querySelector('#pf').getBoundingClientRect(),m=document.querySelector('#pm').getBoundingClientRect();if(b.bottom>f.top+1||b.top<m.bottom-1)o.push('board over the buttons '+[b.top,b.bottom,m.bottom,f.top].map(Math.round));return o}"
 TAP="()=>{const a=[...document.querySelectorAll('#db .do')];if(document.querySelector('.pc'))return 'end';if(!a.length)return 'wait';a[Math.floor(Math.random()*a.length)].dispatchEvent(new MouseEvent('click',{bubbles:true}));return 'tap'}"
@@ -22,7 +22,7 @@ class Duel:
         s.pg.evaluate("([i,s])=>{let p=JSON.parse(localStorage.getItem('play')||'{}');p[i]=s;localStorage.setItem('play',JSON.stringify(p))}",[s.id,dict(dict(ver=1,g=g,P=[dict(n='Anna',c=s.o['cols'][0]),dict(n='Bo',c=s.o['cols'][1])],lv=1,x={},h=[],l=None,e=0),**k)]);s.pg.reload();s.open()
     def shot(s,n):s.pg.screenshot(path='/tmp/%s_%s.png'%(s.id,n))
     def tap(s,i):s.pg.locator('#db [data-i="%s"]'%i).dispatch_event('click');s.pg.wait_for_timeout(30)
-    def pm(s):return s.pg.locator('#pm').inner_text()
+    def pm(s):return pmt(s.pg)
     def fits(s,n):s.eq('fits '+n,s.pg.evaluate(FIT),[])
     def play(s,cap=1500,tap=None):
         for n in range(cap):

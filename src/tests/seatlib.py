@@ -1,6 +1,6 @@
 # Shared screen test for dice games with several seats, each a person or the computer (Ludo, Ten thousand). See test_fia.py for how it is used
 import os,json
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 FIT="()=>{let v=document.querySelector('#pf').getBoundingClientRect(),m=document.querySelector('#pm').getBoundingClientRect(),o=[...document.querySelectorAll('#pb *,#pf *,#pm')].filter(e=>{let r=e.getBoundingClientRect();return r.width&&!e.closest('.nofit')&&(r.right>innerWidth+1||r.left<-1||r.bottom>innerHeight+1)}).slice(0,3).map(e=>e.tagName+'.'+e.getAttribute('class')+' '+JSON.stringify(e.getBoundingClientRect()));let b=document.querySelector('#pb>*').getBoundingClientRect();[...document.querySelectorAll('#pb>*>*')].forEach(e=>{let r=e.getBoundingClientRect();if(r.height&&(r.bottom>v.top+1||r.top<m.bottom-1))o.push('over the buttons '+[r.top,r.bottom,m.bottom,v.top].map(Math.round))});return o}"
 SVW=['drar','Din','Välj','spelare ','slår','Ångra','å','ä','ö'];ENW=[' to ','your','Roll','Player','choose','the ']
@@ -23,7 +23,7 @@ class Seats:
         pg.click('#pgo');pg.wait_for_timeout(40)
     def put(s,st):s.pg.evaluate("([i,s])=>{let p=JSON.parse(localStorage.getItem('play')||'{}');p[i]=s;localStorage.setItem('play',JSON.stringify(p))}",[s.id,st]);s.pg.reload();s.open()
     def shot(s,n):s.pg.screenshot(path='/tmp/%s_%s.png'%(s.id,n))
-    def pm(s):return s.pg.locator('#pm').inner_text()
+    def pm(s):return pmt(s.pg)
     def fits(s,n):s.eq('fits '+n,s.pg.evaluate(FIT),[])
     def play(s,cap=6000):
         for n in range(cap):

@@ -3,7 +3,7 @@ var PG={},PST=load('play',{}),PSE=load('playSets',{}),pv=d.createElement('div'),
 if(!PST||typeof PST!=='object')PST={};if(!PSE||typeof PSE!=='object')PSE={};
 pv.id='pv';pv.hidden=true;pv.setAttribute('role','dialog');pv.setAttribute('aria-modal','true');d.body.appendChild(pv);
 function pq(s){return pv.querySelector(s)}function pqa(s){return [].slice.call(pv.querySelectorAll(s))}
-function psave(s){if(s)PST[PC.id]=s;else delete PST[PC.id];save('play',PST)}
+function psave(s){tipoff();if(s)PST[PC.id]=s;else delete PST[PC.id];save('play',PST)}
 function later(ms,f){var k=ptok;setTimeout(function(){if(k===ptok&&PC)f()},ms)}
 function pbtn(id,t,c){return '<button type="button" id="'+id+'" class="'+(c||'')+'">'+t+'</button>'}
 /* the look of the cards, the same in all card games. KD.d deck, KD.b back */
@@ -30,14 +30,17 @@ var s=PST[id],ok=false;if(s)try{ok=g.resume(cp(s))!==false}catch(e){ok=false}if(
 function playClose(){if(!PC)return;if(fson())fsgo(false);ptok++;SND.off();PC=null;pv.hidden=true;pv.innerHTML='';H.classList.remove('playing');ppush=false;scrollTo(0,pY);LAT.draw();try{history.scrollRestoration='auto'}catch(e){}}
 addEventListener('popstate',function(){if(PC)playClose()});
 addEventListener('keydown',function(e){if(e.key==='Escape'&&PC){if(!pq('#pp').hidden&&pq('#pno'))pq('#pno').click();else pq('#px').click()}});
-addEventListener('resize',function(){if(PC&&PC.g.layout)PC.g.layout()});
+addEventListener('resize',function(){tipoff();if(PC&&PC.g.layout)PC.g.layout()});
 d.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-play]');if(b)playOpen(b.getAttribute('data-play'))});
 function msg(t){var m=pq('#pm');if(m&&m.innerHTML!==t)m.innerHTML=t}
-function ppanel(h){var p=pq('#pp');p.innerHTML='<div class="pc">'+h+'</div>';p.hidden=false;p.scrollTop=0;return p}
+function ppanel(h){tipoff();var p=pq('#pp');p.innerHTML='<div class="pc">'+h+'</div>';p.hidden=false;p.scrollTop=0;return p}
 function ppoff(){var p=pq('#pp');if(p){p.hidden=true;p.innerHTML=''}}
 function pend(t,s,a,f){var p=ppanel('<h3>'+t+'</h3>'+(s||'')+pbtn('pag',a||X('Play again','Spela igen'),'go')+pbtn('pno',X('Look at the table','Titta på bordet'),'go2'));pq('#pag').onclick=function(){ppoff();f()};pq('#pno').onclick=ppoff;pq('#pag').focus({preventScroll:true});return p}
 /* set-up form. o: chips [[id,label,[[value,text]]]], names: number or function, duel */
 function pset(){var o=PC.g.set||{},s=PSE[PC.id]=PSE[PC.id]||{};(o.chips||[]).forEach(function(c){if(!c[2].some(function(v){return v[0]===s[c[0]]}))s[c[0]]=c[3]});return s}
+/* the whole rules page of a game, laid over the game so that nobody loses their place. A copy of its sections: the tools and the card lookup stay on the page itself */
+function rpage(id){var b=d.querySelector('main.'+(L()?'sv':'en')+' .g .pbt[data-play="'+id+'"]');return b&&b.closest('.g')}
+function rshow(can){var g=rpage(PC.id),y=pq('#pp').scrollTop,p;if(!g)return;p=ppanel('<h3>'+PC.g.n[L()]+'</h3><div class="rlp">'+[].map.call(g.querySelectorAll('.in>.m,.in>.s'),function(e){return e.outerHTML}).join('')+'</div><div class="pgs up">'+pbtn('pno',can?X('Keep playing','Fortsätt spela'):X('Close the rules','Stäng reglerna'),'go')+'</div>');pq('#pno').onclick=function(){if(can){ppoff();return}p.scrollTop=y;psetup(false);pq('#prl').focus({preventScroll:true})};pq('#pno').focus({preventScroll:true});return p}
 function pcount(s){var g=PC.g;return g.count?g.count(s):0}
 function pnames(n,cols){var u={},r=[];for(var i=0;i<n;i++){var q=last[i]||{},c=cols?cols[i]:q.c;if(!C[c]||u[c]||STD.indexOf(c)<0)c=STD.filter(function(x){return !u[x]&&(cols||last.every(function(l,j){return j<=i||l.c!==x}))})[0];u[c]=1;r.push({n:(PSE.names||[])[i]!=null?PSE.names[i]:q.n||'',c:c})}return r}
 function psetup(can){var g=PC.g,s=pset(),o=g.set||{};can=can&&!!PST[PC.id];
@@ -45,7 +48,7 @@ function psetup(can){var g=PC.g,s=pset(),o=g.set||{};can=can&&!!PST[PC.id];
 function edge(){var b=pq('.pgs'),n=b&&b.nextElementSibling;if(n)b.classList.toggle('up',n.getBoundingClientRect().top-b.getBoundingClientRect().bottom>6)}
 function draw(){var n=pcount(s),N=pnames(n,g.cols),h='<h3>'+g.n[L()]+'</h3>';(o.chips||[]).forEach(function(c){if(c[4]&&!c[4](s))return;h+='<p class="ph2">'+c[1][L()]+'</p><div class="chs" data-c="'+c[0]+'">'+c[2].map(function(v,i){return '<button type="button" data-i="'+i+'" aria-pressed="'+(v[0]===s[c[0]])+'">'+(Array.isArray(v[1])?v[1][L()]:v[1])+'</button>'}).join('')+'</div>'});
 if(n&&!(g.skip&&N.every(function(p,i){return g.skip(s,i)})))h+='<p class="ph2">'+(N.filter(function(p,i){return !(g.skip&&g.skip(s,i))}).length>1?X('Names (optional)','Namn (valfritt)'):X('Your name (optional)','Ditt namn (valfritt)'))+'</p>'+N.map(function(p,i){return g.skip&&g.skip(s,i)?'':'<label class="nm">'+dot(p.c)+'<input type="text" maxlength="16" autocomplete="off" data-n="'+i+'" value="'+esc(p.n)+'" placeholder="'+(g.pn?g.pn[i][L()]:cn(p.c))+'" aria-label="'+X('Name of player ','Namn på spelare ')+(i+1)+'"></label>'}).join('');
-var kx=pq('#kdx');/* always in sight, see .pgs in play.css */h+='<div class="pgs">'+pbtn('pgo',can?X('Start a new game','Starta nytt'):X('Start','Starta'),'go')+(can?pbtn('pno',X('Keep playing','Fortsätt spela'),'go2'):'')+'</div>'+fsbox()+(kdon(g,PC.id)?kdbox(kx&&kx.open):'')+(g.help?'<details class="hlp"'+(can?'':' open')+'><summary>'+X('How to play','Så spelar man')+'</summary>'+g.help[L()]+'</details>':'');/* a choice far down does not send you back to the top */var q=pq('#pp'),y=q.hidden?0:q.scrollTop;ppanel(h).scrollTop=y;q.onscroll=edge;edge();kdwire();if(pq('#fsb'))pq('#fsb').onclick=function(){var on=!fson();fsgo(on);if(on&&pq('#pno'))pq('#pno').click()};
+var kx=pq('#kdx');/* always in sight, see .pgs in play.css */h+='<div class="pgs">'+pbtn('pgo',can?X('Start a new game','Starta nytt'):X('Start','Starta'),'go')+(can?pbtn('pno',X('Keep playing','Fortsätt spela'),'go2'):'')+'</div><div class="pgx">'+(rpage(PC.id)?pbtn('prl',X('All the rules','Hela reglerna'),'go2'):'')+(fsok()?fsbox():'')+'</div>'+(fsok()?'':fsbox())+(kdon(g,PC.id)?kdbox(kx&&kx.open):'')+(g.help?'<details class="hlp"'+(can?'':' open')+'><summary>'+X('How to play','Så spelar man')+'</summary>'+g.help[L()]+'</details>':'');/* a choice far down does not send you back to the top */var q=pq('#pp'),y=q.hidden?0:q.scrollTop;ppanel(h).scrollTop=y;q.onscroll=edge;edge();kdwire();if(pq('#prl'))pq('#prl').onclick=function(){rshow(can)};if(pq('#fsb'))pq('#fsb').onclick=function(){var on=!fson();fsgo(on);if(on&&pq('#pno'))pq('#pno').click()};
 pqa('[data-c] button').forEach(function(b){b.onclick=function(){var k=b.parentNode.getAttribute('data-c');s[k]=o.chips.filter(function(c){return c[0]===k})[0][2][+b.getAttribute('data-i')][0];save('playSets',PSE);var i=b.getAttribute('data-i');draw();var e=pq('[data-c="'+k+'"] [data-i="'+i+'"]');if(e)e.focus({preventScroll:true})}});
 pqa('[data-n]').forEach(function(i){i.oninput=function(){PSE.names=PSE.names||last.map(function(p){return p.n});PSE.names[+i.getAttribute('data-n')]=i.value;save('playSets',PSE)}});
 pq('#pgo').onclick=function(){save('playSets',PSE);ppoff();ptok++;g.start(s,pnames(pcount(s),g.cols))};if(pq('#pno'))pq('#pno').onclick=ppoff}draw()}
@@ -58,8 +61,18 @@ function pwho(P,i){var p=P[i];return p.cpu?P.filter(function(q){return q.cpu}).l
 function pshort(P,i){return P[i].cpu&&!pone(P)?X('Computer','Datorn'):pwho(P,i)}
 /* the name as the first word of a sentence */
 function pfirst(P,i){var n=pwho(P,i);return pme(P,i)?X('You','Du'):P[i].cpu&&n==='Computer'?'The computer':esc(n)}
-/* whose turn it is, and t = what to do now */
-function pturn(P,i,t){return '<b>'+(pme(P,i)?X('Your turn','Din tur'):esc(pwho(P,i)))+'</b>'+(t?' · '+t:'')}
+/* whose turn it is, and t = what to do now. no = 1 when there is nothing to choose between, so no tip */
+function pturn(P,i,t,no){return '<b>'+(pme(P,i)?X('Your turn','Din tur'):esc(pwho(P,i)))+'</b>'+(t?' · '+t:'')+(pme(P,i)&&!no?tipb():'')}
+/* Tips: what level Normal would do with what the person can see, never more (a higher level if that is the opponent). A game that has them gives PG.id.tip, which finds the move, marks it with tiprings and says it with tipt. The button stands after "Your turn", and the whole line can be tapped */
+function tipb(){return PC&&PC.g.tip?' <button type="button" class="tipb">'+X('Hint','Tips')+'</button>':''}
+function tipt(t){return '<b>'+X('Hint','Tips')+'</b> · '+t}
+pv.addEventListener('click',function(e){if(!PC||!e.target.closest('#pm')||!pq('#pm .tipb'))return;msg(tipt(X('thinking …','tänker …')));later(30,function(){PC.g.tip()})});
+/* rings round what the tip is about. E: elements or places on the screen {left, top, width, height}, or [one of these, number to show]. They stay until the game goes on (psave) or something is laid over it */
+var tpk=0;function tipoff(){tpk++;var o=pq('#tpr');if(o)o.parentNode.removeChild(o)}
+function tiprings(E,again){tipoff();var k=tpk,o=d.createElement('div'),p=pv.getBoundingClientRect();o.id='tpr';o.setAttribute('aria-hidden','true');
+o.innerHTML=E.map(function(q){var a=Array.isArray(q)?q:[q],e=a[0],r,s;if(!e)return '';r=e.getBoundingClientRect?e.getBoundingClientRect():e;if(!r.width)return '';s=!e.getBoundingClientRect||e.ownerSVGElement?Math.abs(r.width-r.height)<4?'50%':'8px':'calc('+getComputedStyle(e).borderTopLeftRadius+' + 3px)';
+return '<i style="left:'+(r.left-p.left-4)+'px;top:'+(r.top-p.top-4)+'px;width:'+(r.width+8)+'px;height:'+(r.height+8)+'px;border-radius:'+s+'">'+(a[1]?'<u>'+a[1]+'</u>':'')+'</i>'}).join('');pv.appendChild(o);
+/* once more when the cards have come to rest */if(!again)later(260,function(){if(k===tpk)tiprings(E,1)})}
 /* something a player does: another "takes", you "take", in Swedish "tar". plain = nothing in bold */
 function psay(P,i,he,you,sv,plain){var n=pfirst(P,i);return(plain?n:'<b>'+n+'</b>')+' '+X(pme(P,i)?you:he,sv)}
 /* who begins, and for a person also what to do */

@@ -1,6 +1,6 @@
 # Yatzy with computer players on screen: seats, whole games, undo, leaving, skip ahead, language, six seats on small phones, offline file
 import os,json
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=[]
 def ok(n,v,*x):
@@ -52,5 +52,5 @@ with sync_playwright() as p:
         pg=ctx(w,h);op(pg,'h01h10');pg.evaluate("window.scrollTo(0,0)");pg.click('#pgo');pg.wait_for_timeout(120);ok('six seats %dx%d'%(w,h),not pg.evaluate(FIT),pg.evaluate(FIT));pg.screenshot(path='/tmp/yz_%d.png'%w);pg.context.close()
     pg=ctx();pg.click('[for=en]');op(pg,'h1','en');pg.click('#pgo');s=S(pg)
     if not s['P'][s['t']].get('cpu'):pg.click('#yr');pg.wait_for_timeout(50);pg.locator('tr.ok').first.click()
-    ok('English','The computer' in pg.inner_text('#pm') and pg.inner_text('#yf')=='Skip ahead',pg.inner_text('#pm'));pg.context.close()
+    ok('English','The computer' in pmt(pg) and pg.inner_text('#yf')=='Skip ahead',pmt(pg));pg.context.close()
 print('yatzy screen problems',bad,'errors',err);raise SystemExit(1 if bad or err else 0)

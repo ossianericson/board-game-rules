@@ -1,6 +1,6 @@
 # Shared screen test for the solitaires in PAT (t8_pat.js). See test_pyramid.py for how it is used
 import os
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 FIT="()=>{let v=document.getElementById('pb').getBoundingClientRect();return [...document.querySelectorAll('#pb *,#pf *,#pm')].filter(e=>{let r=e.getBoundingClientRect();return r.width&&!e.closest('.kc .kf>*')&&(r.right>innerWidth+1||r.left<-1||e.closest('#pb')&&(r.bottom>v.bottom+2||r.top<v.top-2))}).slice(0,3).map(e=>e.className+' '+JSON.stringify(e.getBoundingClientRect()))}"
 SVW=['Drag','Kvar','Tips','Ångra','å','ä','ö'];ENW=['Moves','Left','Hint','Undo','the ']
@@ -27,7 +27,7 @@ class Pat:
     def drag(s,c,t):
         f="c=>{let r=document.querySelector('.kc[data-k=\"'+c+'\"]').getBoundingClientRect();return [r.x+8,r.y+8]}";a=s.pg.evaluate(f,c);b=s.pg.evaluate(f,t) if isinstance(t,int) else (lambda r:[r['x']+8,r['y']+8])(s.pg.locator('.sl').nth(t[0]).bounding_box())
         s.pg.mouse.move(*a);s.pg.mouse.down();s.pg.mouse.move(b[0],b[1]+3,steps=6);s.pg.mouse.up();s.pg.wait_for_timeout(40)
-    def pm(s):return s.pg.locator('#pm').inner_text()
+    def pm(s):return pmt(s.pg)
     def shot(s,n):s.pg.screenshot(path='/tmp/%s_%s.png'%(s.id,n))
     def fits(s,n):s.eq('fits '+n,s.pg.evaluate(FIT),[])
     # follows the hints by tapping, n moves at most

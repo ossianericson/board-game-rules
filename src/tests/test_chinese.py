@@ -1,5 +1,5 @@
 import os,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(3)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=0
@@ -89,6 +89,6 @@ with sync_playwright() as p:
     # rules, search, English
     pg.click('#px');pg.locator('.sv input[type=search]').fill('stjärnhalma');ck('search',pg.locator('.sv .pti:visible b').all_inner_texts(),['Kinaschack']);pg.fill('.sv input[type=search]','')
     for l,nm in(('en','Chinese checkers'),('sv','Kinaschack')):
-        pg.locator('[for=%s]'%l).click();q=pg.locator('.%s .g[data-n="Chinese checkers"]'%l);ck('name '+l,q.locator('.t').inner_text(),nm);q.evaluate("e=>{e.open=true;e.querySelectorAll('.s')[1].open=true}");q.screenshot(path='/tmp/c_rules_%s.png'%l);ck('sections '+l,q.locator('.s').count(),7);q.locator('.pbt').click();ck('opens from the rules '+l,pg.locator('#pv').is_visible());print(pg.locator('#pm').inner_text());pg.click('#px')
+        pg.locator('[for=%s]'%l).click();q=pg.locator('.%s .g[data-n="Chinese checkers"]'%l);ck('name '+l,q.locator('.t').inner_text(),nm);q.evaluate("e=>{e.open=true;e.querySelectorAll('.s')[1].open=true}");q.screenshot(path='/tmp/c_rules_%s.png'%l);ck('sections '+l,q.locator('.s').count(),7);q.locator('.pbt').click();ck('opens from the rules '+l,pg.locator('#pv').is_visible());print(pmt(pg));pg.click('#px')
     ck('errors',err,[])
 raise SystemExit(1 if bad else 0)

@@ -54,6 +54,11 @@ function jshoe(R){var a=[],i,j,t;for(i=0;i<52*JD;i++)a.push(i%52);for(i=a.length
 function jcan(s){var h=s.f==='play'&&s.H[s.t];if(!h||h.x)return{};var two=h.c.length===2,pay=s.ch[h.p]>=h.b;return{h:true,s:true,d:two&&pay,p:two&&pay&&h.c[0]%13===h.c[1]%13&&s.H.filter(function(q){return q.p===h.p}).length<4}}
 function jdeal(s,R){if(s.sh.length<78)s.sh=jshoe(R);s.H=[];s.D=[];s.bet.forEach(function(b,i){if(b>0){s.ch[i]-=b;s.H.push({p:i,c:[],b:b})}});for(var k=0;k<2;k++){s.H.forEach(function(h){h.c.push(s.sh.pop())});s.D.push(s.sh.pop())}
 s.H.forEach(function(h){if(jbj(h.c))h.x=1});s.t=0;s.f=jbj(s.D)?'bank':'play';return s}
+/* basic strategy for six decks where the dealer stands on every 17: h hit, s stand, d double, p split */
+function jtip(s){var c=jcan(s),h=s.H[s.t],q=jsum(h.c),t=q.t,u=jval(s.D[0]),r=h.c[0]%13+1;function I(a,b){return u>=a&&u<=b}
+if(c.p&&(r===1||r===8||(r===2||r===3||r===7)&&I(2,7)||r===4&&I(5,6)||r===6&&I(2,6)||r===9&&(I(2,6)||I(8,9))))return 'p';
+if(q.s)return c.d&&t>12&&(t<15&&I(5,6)||(t===15||t===16)&&I(4,6)||(t===17||t===18)&&I(3,6))?'d':t>18||t===18&&u<9?'s':'h';
+if(c.d&&(t===11&&u<11||t===10&&u<10||t===9&&I(3,6)))return 'd';return t>16||t>12&&u<7||t===12&&I(4,6)?'s':'h'}
 function jact(s,a){var h=s.H[s.t];if(!jcan(s)[a])return false;if(a==='s'){h.x=1;return true}
 if(a==='p'){var n={p:h.p,c:[h.c.pop()],b:h.b,sp:1},A=n.c[0]%13===0;s.ch[h.p]-=h.b;h.sp=1;h.c.push(s.sh.pop());n.c.push(s.sh.pop());s.H.splice(s.t+1,0,n);[h,n].forEach(function(q){if(A||jsum(q.c).t===21)q.x=1});return true}
 if(a==='d'){s.ch[h.p]-=h.b;h.b*=2;h.d=1}h.c.push(s.sh.pop());if(h.d||jsum(h.c).t>20)h.x=1;return true}

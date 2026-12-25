@@ -1,6 +1,6 @@
 # Baccarat and craps on screen: bets, payments, leaving in the middle, the end, four people, small phones, both languages, rules pages
 import os,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(3)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=[]
@@ -27,12 +27,12 @@ with sync_playwright() as p:
     c=lambda *v:[x-1 if x else 12 for x in v]
     def shoe(*v):return [0]*30+c(*v)[::-1]
     def play(*v,**k):put(pg,'baccarat',base(1,sh=shoe(*v),**k));pg.click('#rg');pg.wait_for_selector('#rn,#re',timeout=9000);return S(pg,'baccarat')
-    s=play(2,2,3,2,6,5,b=[{'b':100,'p':20}],ch=[880]);ok('banker wins, 5 % kept',s['ch']==[880+195] and 'Bank vinner 9–1' in pg.inner_text('#pm').replace('\n',' '),pg.inner_text('#pm'),s['ch']);ok('six cards shown',pg.locator('.bac-h .gc').count()==6);pg.screenshot(path='/tmp/bac_res.png')
+    s=play(2,2,3,2,6,5,b=[{'b':100,'p':20}],ch=[880]);ok('banker wins, 5 % kept',s['ch']==[880+195] and 'Bank vinner 9–1' in pmt(pg).replace('\n',' '),pmt(pg),s['ch']);ok('six cards shown',pg.locator('.bac-h .gc').count()==6);pg.screenshot(path='/tmp/bac_res.png')
     pg.click('#rn');pg.click('#rs');ok('same again',S(pg,'baccarat')['b']==[{'b':100,'p':20}])
-    s=play(8,2,0,3,9,b=[{'p':20}],ch=[980]);ok('natural',s['ch']==[1020] and 'direkt' in pg.inner_text('#pm') and pg.locator('.bac-h .gc').count()==4)
+    s=play(8,2,0,3,9,b=[{'p':20}],ch=[980]);ok('natural',s['ch']==[1020] and 'direkt' in pmt(pg) and pg.locator('.bac-h .gc').count()==4)
     s=play(3,4,4,3,b=[{'t':20,'b':20,'p':40}],ch=[920]);ok('tie pays 8 to 1 and gives the rest back',s['ch']==[920+180+20+40],s['ch'])
     # leaving while the cards are turned gives the same cards
-    pg.context.close();pg=ctx(m='no-preference');pg.click('.sv [data-play=baccarat]');pg.click('#pgo');K(pg,'p');pg.click('#rg');pg.wait_for_timeout(1300);n=pg.locator('.bac-h .gc').count();d=S(pg,'baccarat')['d'];ok('one card at a time',0<n<4,n);ok('and no result before the last',not pg.locator('.bac-h.wi').count() and 'vinner' not in pg.inner_text('#pm'));pg.click('#px');pg.reload();pg.click('.sv [data-play=baccarat]');ok('same cards after leaving',S(pg,'baccarat')['d']==d);pg.click('#rk');ok('show all',pg.locator('#rn').count()==1 and pg.locator('.bac-h .gc').count()==len(d['p'])+len(d['b']));ch=S(pg,'baccarat')['ch'];pg.click('#px');pg.reload();pg.click('.sv [data-play=baccarat]');ok('paid once',S(pg,'baccarat')['ch']==ch);pg.click('#re');ok('end','Marker efter 1 runda' in pg.inner_text('.pc') and S(pg,'baccarat') is None,pg.inner_text('.pc').replace('\n',' '));pg.context.close()
+    pg.context.close();pg=ctx(m='no-preference');pg.click('.sv [data-play=baccarat]');pg.click('#pgo');K(pg,'p');pg.click('#rg');pg.wait_for_timeout(1300);n=pg.locator('.bac-h .gc').count();d=S(pg,'baccarat')['d'];ok('one card at a time',0<n<4,n);ok('and no result before the last',not pg.locator('.bac-h.wi').count() and 'vinner' not in pmt(pg));pg.click('#px');pg.reload();pg.click('.sv [data-play=baccarat]');ok('same cards after leaving',S(pg,'baccarat')['d']==d);pg.click('#rk');ok('show all',pg.locator('#rn').count()==1 and pg.locator('.bac-h .gc').count()==len(d['p'])+len(d['b']));ch=S(pg,'baccarat')['ch'];pg.click('#px');pg.reload();pg.click('.sv [data-play=baccarat]');ok('paid once',S(pg,'baccarat')['ch']==ch);pg.click('#re');ok('end','Marker efter 1 runda' in pg.inner_text('.pc') and S(pg,'baccarat') is None,pg.inner_text('.pc').replace('\n',' '));pg.context.close()
     # --- craps: known throws. The dice come from Math.random or crypto, so the state is set just before and rnd is steered
     STEER="d=>{window.__q=d.map(x=>x-1);const o=crypto.getRandomValues.bind(crypto);crypto.getRandomValues=a=>{if(window.__q.length){a[0]=window.__q.shift();return a}return o(a)};const m=Math.random;Math.random=()=>window.__q.length?(window.__q.shift()+.5)/6:m()}"
     pg=ctx()
@@ -42,16 +42,16 @@ with sync_playwright() as p:
         pg.evaluate("window.__q=[]");return S(pg,'craps')
     s=throw(crap(1,b=[{'pass':50}],ch=[950]),4,4);
     if s['D']!=[4,4]:ok('dice can be steered in the test',False,s['D'])
-    ok('a point',s['pt']==8 and s['b']==[{'pass':50}] and 'blir poängen' in pg.inner_text('#pm') and pg.locator('.cra-n .on').inner_text().split()[0]=='POÄNG',pg.inner_text('#pm').replace('\n',' '))
-    K(pg,'pass');ok('says why Pass is closed','före första kastet' in pg.inner_text('#pm') and S(pg,'craps')['b']==[{'pass':50}]);pg.click('#cas [data-v="100"]');K(pg,'odds');K(pg,'odds');K(pg,'odds');ok('odds at most five times on 8',S(pg,'craps')['b'][0]['odds']==200 and 'högst 5' in pg.inner_text('#pm'),S(pg,'craps')['b'],pg.inner_text('#pm').replace('\n',' '));pg.click('#cas [data-v="10"]');K(pg,'p6');K(pg,'field');s=S(pg,'craps');ok('a chip of 10 is 12 on 6',s['b'][0]['p6']==12 and s['b'][0]['field']==10);pg.screenshot(path='/tmp/cra_bets.png')
-    s2=throw(s,2,6);ok('point made: pass, odds 6 to 5, field lost, 6 stays',s2['ch'][0]==s['ch'][0]+100+440 and s2['b']==[{'p6':12}] and s2['pt']==0 and s2['r']==2 and 'Poängen!' in pg.inner_text('#pm') and '+280' in pg.inner_text('#pm'),s2['ch'],pg.inner_text('#pm').replace('\n',' '))
+    ok('a point',s['pt']==8 and s['b']==[{'pass':50}] and 'blir poängen' in pmt(pg) and pg.locator('.cra-n .on').inner_text().split()[0]=='POÄNG',pmt(pg).replace('\n',' '))
+    K(pg,'pass');ok('says why Pass is closed','före första kastet' in pmt(pg) and S(pg,'craps')['b']==[{'pass':50}]);pg.click('#cas [data-v="100"]');K(pg,'odds');K(pg,'odds');K(pg,'odds');ok('odds at most five times on 8',S(pg,'craps')['b'][0]['odds']==200 and 'högst 5' in pmt(pg),S(pg,'craps')['b'],pmt(pg).replace('\n',' '));pg.click('#cas [data-v="10"]');K(pg,'p6');K(pg,'field');s=S(pg,'craps');ok('a chip of 10 is 12 on 6',s['b'][0]['p6']==12 and s['b'][0]['field']==10);pg.screenshot(path='/tmp/cra_bets.png')
+    s2=throw(s,2,6);ok('point made: pass, odds 6 to 5, field lost, 6 stays',s2['ch'][0]==s['ch'][0]+100+440 and s2['b']==[{'p6':12}] and s2['pt']==0 and s2['r']==2 and 'Poängen!' in pmt(pg) and '+280' in pmt(pg),s2['ch'],pmt(pg).replace('\n',' '))
     pg.click('#rt');ok('take down',S(pg,'craps')['b']==[{}] and S(pg,'craps')['ch'][0]==s2['ch'][0]+12)
-    s=throw(crap(3,pt=5,b=[{'pass':10},{'dont':20},{'p5':10,'p9':10}],ch=[990,980,980]),3,4);ok('seven: next shooter',s['t']==1 and s['ch']==[990,1020,980] and s['b']==[{},{},{}] and 'Bo gör första kastet' in pg.inner_text('#pm'),pg.inner_text('#pm').replace('\n',' '));pg.screenshot(path='/tmp/cra_out.png')
+    s=throw(crap(3,pt=5,b=[{'pass':10},{'dont':20},{'p5':10,'p9':10}],ch=[990,980,980]),3,4);ok('seven: next shooter',s['t']==1 and s['ch']==[990,1020,980] and s['b']==[{},{},{}] and 'Bo gör första kastet' in pmt(pg),pmt(pg).replace('\n',' '));pg.screenshot(path='/tmp/cra_out.png')
     s=throw(crap(1,b=[{'dont':20,'field':10}],ch=[970]),6,6);ok('12: Don’t pass back, field three times',s['ch']==[970+20+40],s['ch'])
     s=throw(crap(1,pt=9,b=[{'p4':10,'p10':50}],ch=[940]),2,2,5,5);ok('numbers pay and stay',s['ch']==[940+18+90] and s['b']==[{'p4':10,'p10':50}],s['ch'])
     s=throw(crap(1,R=1,b=[{'pass':1000}],ch=[0]),1,1);ok('out of chips',pg.locator('#re').count()==1);pg.click('#re');ok('the bank won','Banken vann' in pg.inner_text('.pc') and S(pg,'craps') is None,pg.inner_text('.pc').replace('\n',' '));pg.click('#pag');ok('play again',S(pg,'craps')['ch']==[1000]);pg.context.close()
     # leaving in the middle of a throw
-    pg=ctx(m='no-preference');pg.click('.sv [data-play=craps]');pg.click('#pgo');K(pg,'pass');pg.click('#rg');pg.wait_for_timeout(400);ok('waits for the dice',pg.is_disabled('#rg') and 'kastar' in pg.inner_text('#pm') and pg.locator('#cas button:not(:disabled)').count()==0);pg.screenshot(path='/tmp/cra_throw.png');s=S(pg,'craps');pg.click('#px');pg.wait_for_timeout(60);pg.click('.sv [data-play=craps]');z=S(pg,'craps');ok('same throw after leaving',z['D']==s['D'] and z['ch']==s['ch'] and z['k']==1);pg.wait_for_timeout(2700);ok('and paid once',S(pg,'craps')==z);pg.context.close()
+    pg=ctx(m='no-preference');pg.click('.sv [data-play=craps]');pg.click('#pgo');K(pg,'pass');pg.click('#rg');pg.wait_for_timeout(400);ok('waits for the dice',pg.is_disabled('#rg') and 'kastar' in pmt(pg) and pg.locator('#cas button:not(:disabled)').count()==0);pg.screenshot(path='/tmp/cra_throw.png');s=S(pg,'craps');pg.click('#px');pg.wait_for_timeout(60);pg.click('.sv [data-play=craps]');z=S(pg,'craps');ok('same throw after leaving',z['D']==s['D'] and z['ch']==s['ch'] and z['k']==1);pg.wait_for_timeout(2700);ok('and paid once',S(pg,'craps')==z);pg.context.close()
     # random play, whole games with four people
     for g in('baccarat','craps'):
         pg=ctx();pg.click('.sv [data-play=%s]'%g);pg.click('#pp [data-c=n] [data-i="3"]');pg.click('#pp [data-c=r] [data-i="0"]');pg.click('#pgo');pg.evaluate("window.T0=setTimeout;window.setTimeout=(f,m)=>T0(f,Math.min(m,4));0");n=0;w=[]

@@ -1,5 +1,5 @@
 import os
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 import random
 random.seed(5)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
@@ -47,7 +47,7 @@ with sync_playwright() as p:
     print('bg loops',n);out()
     # chess: scripted scholar's mate, promotion, illegal move
     op('chess',('m',0),('v',1));pg.fill('[data-n="0"]','Lisa');pg.click('#pgo');sq=lambda s:(8-int(s[1]))*8+'abcdefgh'.index(s[0]);tap=lambda s:pg.click('#cb [data-i="%d"]'%sq(s))
-    tap('a1');print('stuck',pg.locator('#pm').inner_text());tap('e2');print('dots',pg.locator('#cb .ok').count());pg.screenshot(path='/tmp/h_chess.png');fits('chess');tap('e5');print('illegal',pg.locator('#pm').inner_text());
+    tap('a1');print('stuck',pmt(pg));tap('e2');print('dots',pg.locator('#cb .ok').count());pg.screenshot(path='/tmp/h_chess.png');fits('chess');tap('e5');print('illegal',pmt(pg));
     for a,z in [('e2','e4'),('e7','e5'),('d1','h5'),('b8','c6'),('f1','c4'),('g8','f6')]:tap(a);tap(z)
     pg.click('#cu_');tap('g8');tap('f6');out();pg.click('.sv [data-play=chess]');pg.wait_for_timeout(60);tap('h5');tap('f7');pg.wait_for_timeout(1100);print('chess',pg.locator('.pc').inner_text().replace('\n',' '));pg.screenshot(path='/tmp/h_mate.png');pg.click('#pag')
     for a,z in [('a2','a4'),('b7','b5'),('a4','b5'),('a7','a6'),('b5','a6'),('c8','b7'),('a6','b7'),('h7','h6'),('b7','a8')]:tap(a);tap(z)

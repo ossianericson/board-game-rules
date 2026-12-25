@@ -7,5 +7,6 @@ mid:function(v){var q=G.sum(v);return '<div class="ko-tm"><div class="ko-i"><spa
 ok:function(v){return v.bt?null:G.lawful(v)},tap:function(c,v){if(v.bt)T.no(X('Bid first','Bjud först'));else T.laytap(c,v)},
 nextt:function(){return X('Next round','Nästa runda')},
 foot:function(v){var o='',b;if(!v.bt)return '';for(b=0;b<=v.nk;b++)(function(b){o+=T.btn('n'+b,''+b,function(){T.act(['n',b])},'ko-nb',!G.bidok(v,b))})(b);return '<div class="ko-ns">'+o+'</div>'},
+hint:function(m){return m[0]==='n'?{t:X('bid ','bjud ')+m[1],k:['n'+m[1]],nocards:1}:null},
 msg:function(v){return v.bt?v.t?'<b>'+T.nm(v.t)+'</b> '+X('is bidding …','bjuder …'):'<b>'+X('Your bid','Ditt bud')+'</b>':T.trickmsg(v)},wait:function(v){return v.bt?900:T.trickwait(v)},
 end:function(v){var r=T.rank_(v.to),k={t:X('Round ','Runda ')+v.gv+X(' is over',' är slut'),head:['',X('Bid','Bud'),X('Took','Tog'),X('Points','Poäng'),X('Total','Totalt')],rows:v.to.map(function(x,i){return[i,v.bd[i],v.tn[i],v.gp[i]||'<b class="pl-p" role="img" aria-label="plump"></b>','<b>'+x+'</b>']}),s:v.ph==='slut'?'':X('Next round: ','Nästa runda: ')+cards(Math.abs(v.mx-v.gv-1)+1)};if(v.ph==='slut'){k.win=T.winner(r);k.rank=r.map(function(q){return[q[0],q[1],q[2]+' p']})}return k}}});

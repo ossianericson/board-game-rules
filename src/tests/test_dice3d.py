@@ -1,6 +1,6 @@
 # 3D dice on screen: drawn where their buttons are, right result, leaving during a roll, small phones
 import os
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=[]
 def ok(n,v,*x):
@@ -43,7 +43,7 @@ with sync_playwright() as p:
     two=four=0
     for i in range(40):
         turn();y=pg.evaluate("document.querySelector('#pb svg').getBoundingClientRect().height");pg.click('#br');pg.wait_for_timeout(120)
-        if i==0:ok('says who rolls',' slår.' in pg.inner_text('#pm'));pg.wait_for_timeout(280);pg.screenshot(path='/tmp/3_bgroll.png')
+        if i==0:ok('says who rolls',' slår.' in pmt(pg));pg.wait_for_timeout(280);pg.screenshot(path='/tmp/3_bgroll.png')
         X="document.querySelector('.bd .die').getBoundingClientRect().x";x=pg.evaluate(X);n=pg.locator('.bd .die').count();s=S(pg,'backgammon');pg.wait_for_selector('#bk_');l=lab(pg,'.bd .die');a=pg.evaluate(AT,'#pv')
         if n!=2 or l!=(s['d']*2 if s['d'][0]==s['d'][1] else s['d']) or len(l)==2 and (y!=pg.evaluate("document.querySelector('#pb svg').getBoundingClientRect().height") or x!=pg.evaluate(X)):ok('roll %d'%i,False,n,s['d'],l)
         if len(l)==4:

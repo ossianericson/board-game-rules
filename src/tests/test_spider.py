@@ -1,6 +1,6 @@
 # Spider: screen, taps, drag, undo, stock, a whole game to the end, phones
 import os
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20');bad=0
 def eq(n,a,b):
     global bad
@@ -22,7 +22,7 @@ with sync_playwright() as p:
     s=S();c=pg.locator('.sl').nth(18).bounding_box();pg.mouse.click(c['x']+9,c['y']+9);pg.wait_for_timeout(60);eq('ten new cards',[len(S()['p'][18]),[len(a) for a in S()['p'][:10]]],[40,[7]*4+[6]*6]);pg.click('#ku');eq('undo a deal',S()['p'],s['p'])
     # rank r of suit s in pack k is k*52+s*13+r
     put([[12,11,10,9],[8],[26+7],[-7,40+13]],n=4);tap(8);eq('one suit first',S()['p'][:2],[[12,11,10,9,8],[]]);pg.click('#ku');tap(33);eq('mixed suits are allowed',S()['p'][1],[8,33]);tap(8);eq('but do not move together',S()['p'][1],[8,33]);pg.click('#ku');eq('undo',S()['p'][2],[33])
-    put([[12,11,10,9],[8],[26+7],[-7,53]],n=4);pg.mouse.click(*[(lambda r:(r['x']+9,r['y']+9))(pg.locator('.sl').nth(18).bounding_box())][0]);pg.wait_for_timeout(60);eq('few cards left: a column may be empty',len(S()['p'][3]),3);put([[12,11,10,9],[8],[33],[-7,53],[1,14,27,40]]);n=len(S()['p'][18]);pg.mouse.click(*[(lambda r:(r['x']+9,r['y']+9))(pg.locator('.sl').nth(18).bounding_box())][0]);pg.wait_for_timeout(60);eq('no column may be empty',[pg.locator('#pm').inner_text(),len(S()['p'][18])],['Lägg först ett kort i varje tom kolumn',n])
+    put([[12,11,10,9],[8],[26+7],[-7,53]],n=4);pg.mouse.click(*[(lambda r:(r['x']+9,r['y']+9))(pg.locator('.sl').nth(18).bounding_box())][0]);pg.wait_for_timeout(60);eq('few cards left: a column may be empty',len(S()['p'][3]),3);put([[12,11,10,9],[8],[33],[-7,53],[1,14,27,40]]);n=len(S()['p'][18]);pg.mouse.click(*[(lambda r:(r['x']+9,r['y']+9))(pg.locator('.sl').nth(18).bounding_box())][0]);pg.wait_for_timeout(60);eq('no column may be empty',[pmt(pg),len(S()['p'][18])],['Lägg först ett kort i varje tom kolumn',n])
     # a finished suit goes away, and the card below is turned up
     put([[-20]+list(range(12,0,-1)),[0],[53]],n=1);tap(0);eq('a whole suit is put away',[len(S()['p'][10]),S()['p'][0]],[13,[19]]);pg.wait_for_timeout(200);pg.screenshot(path='/tmp/spider_suit.png');pg.click('#ku');eq('undo it',[len(S()['p'][10]),len(S()['p'][0])],[0,13])
     # drag

@@ -13,6 +13,7 @@ hand:function(v){return v.h[0].slice().sort(function(a,b){return rk(a)-rk(b)||a-
 ok:function(v){return T.sel.length?T.sel:null},
 tap:function(c,v){T.sel=T.sel.indexOf(c)>-1?[]:same(v,rk(c));T.draw()},
 foot:function(v){if(!T.sel.length)return '';var r=rk(T.sel[0]),o='',i;for(i=1;i<v.n;i++)(function(i){o+=T.btn('p'+i,T.nm(i),function(){T.act(['f',i,r])},'sj-f',!v.h[i].length)})(i);return '<div class="ko-ns">'+o+'</div>'},
+hint:function(m,v){return{t:X('ask ','fråga ')+T.nm(m[1])+X(' for ',' efter ')+many(m[2]),sel:same(v,m[2]),k:['p'+m[1]],nocards:1}},
 msg:function(v){if(v.t)return '<b>'+T.nm(v.t)+'</b> '+X('is thinking …','tänker …');if(T.sel.length)return X('Who do you ask for ','Vem frågar du efter ')+'<b>'+many(rk(T.sel[0]))+'</b>?';return '<b>'+(v.lq&&v.lq.a===0?X('You go again','Du fortsätter'):X('Your turn','Din tur'))+'</b> · '+X('tap a card','tryck på ett kort')},
 wait:function(v){return v.lq?2100:1000},
 end:function(v){var b=v.bk.map(function(x){return x.length}),r=T.rank_(b);return{t:X('All fours are down','Alla fyrtal ligger ute'),rows:r.map(function(q){return[q[1],bk(v.bk[q[1]])||'–','<b>'+q[2]+'</b>']}),win:T.winner(r),rank:r.map(function(q){return[q[0],q[1],q[2]+(q[2]===1?X(' four',' fyrtal'):X(' fours',' fyrtal'))]})}}}});

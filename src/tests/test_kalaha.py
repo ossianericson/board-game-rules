@@ -1,5 +1,5 @@
 import os,json,random
-from pw import sync_playwright
+from pw import sync_playwright,pmt
 random.seed(3)
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 with sync_playwright() as p:
@@ -34,9 +34,9 @@ with sync_playwright() as p:
         if k==6:pg.screenshot(path='/tmp/k_setup.png')
         pg.click('#pgo');pg.wait_for_timeout(40);ck('start %d'%k,sorted(set(board())),[0,k]);fits('start %d'%k);pg.click('#px');pg.wait_for_timeout(60);pg.evaluate("localStorage.removeItem('play')");pg.reload()
     # rules on screen
-    rig([6]*6+[0]+[6]*6+[0]);tap(7);print('wrong side:',pg.locator('#pm').inner_text());tap(0);rest();ck('extra turn',[board(),S()['t']],[[0,7,7,7,7,7,1]+[6]*6+[0],0]);print(pg.locator('#pm').inner_text());pg.screenshot(path='/tmp/k_extra.png')
-    tap(0);print('empty bowl:',pg.locator('#pm').inner_text());pg.click('#kau');ck('undo',[board(),S()['t'],pg.locator('#kau').is_disabled()],[[6]*6+[0]+[6]*6+[0],0,True])
-    rig([2,1,0,4,0,0,20,0,0,5,3,0,1,0]);tap(0);rest();b0=board();ck('capture',[b0[:7],b0[9],S()['t']],[[0,2,0,4,0,0,24],5,1]);print(pg.locator('#pm').inner_text())
+    rig([6]*6+[0]+[6]*6+[0]);tap(7);print('wrong side:',pmt(pg));tap(0);rest();ck('extra turn',[board(),S()['t']],[[0,7,7,7,7,7,1]+[6]*6+[0],0]);print(pmt(pg));pg.screenshot(path='/tmp/k_extra.png')
+    tap(0);print('empty bowl:',pmt(pg));pg.click('#kau');ck('undo',[board(),S()['t'],pg.locator('#kau').is_disabled()],[[6]*6+[0]+[6]*6+[0],0,True])
+    rig([2,1,0,4,0,0,20,0,0,5,3,0,1,0]);tap(0);rest();b0=board();ck('capture',[b0[:7],b0[9],S()['t']],[[0,2,0,4,0,0,24],5,1]);print(pmt(pg))
     rig([0,0,0,0,0,1,30,2,0,0,0,0,4,30]);tap(5);pg.wait_for_selector('#pag');print('end:',pg.locator('.pc').inner_text().replace('\n',' '));ck('sweep',[board()[6],board()[13],S()],[37,35,None]);pg.click('#pno');pg.click('#kau');ck('undo after the end',[board()[5],S()['e']],[1,0]);tap(5);pg.wait_for_selector('#pag');pg.click('#pag');pg.wait_for_timeout(40);ck('again',[sorted(set(board())),S()['t']],[[0,6],1])
     rig([0,0,0,0,0,1,35,0,0,0,0,0,1,35]);tap(5);pg.wait_for_selector('#pag');print('37-35:',pg.locator('.pc p').inner_text())
     rig([6]*6+[0]+[6]*6+[0],names=('<img src=x>','B'*16));ck('escaped',pg.locator('#ka img').count(),0);fits('long names')
