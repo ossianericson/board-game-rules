@@ -62,7 +62,7 @@ def body(ls):
             while i<len(ls) and ls[i][0]=='|':
                 rows.append([c.strip() for c in ls[i][1:].split('|')]);i+=1
             n=len(rows[0]);assert all(len(r)==n for r in rows),rows
-            wide=' class="num"' if n>=5 or all(len(c)<9 for r in rows for c in r) else ''
+            wide=' class="num'+(' fst' if any(re.search(r'[^\W\d_].* ',r[0]) for r in rows) else '')+'"' if n>=5 or all(len(c)<9 for r in rows for c in r) else ''
             out.append(f'<div class="tw"><table{wide}><tr>'+''.join(f'<th>{inl(c)}</th>' for c in rows[0])+'</tr>'+''.join('<tr>'+''.join(f'<td>{inl(c)}</td>' for c in r)+'</tr>' for r in rows[1:])+'</table></div>')
         elif l.startswith('- '):
             out.append('<ul>')
@@ -163,7 +163,7 @@ summary:focus-visible{outline:3px solid #4c8dff;outline-offset:2px}
 table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35}
 th,td{text-align:left;vertical-align:top;padding:7px 9px 7px 6px;border-bottom:1px solid var(--ln)}
 th{background:var(--th);font-weight:600}.num{font-variant-numeric:tabular-nums}.num td,.num th{white-space:nowrap;padding-left:4px;padding-right:4px;font-size:14px}
-.num td:last-child{white-space:normal;min-width:44px}
+.num td:last-child{white-space:normal;min-width:44px}.fst td:first-child,.fst th:first-child{white-space:normal}@media(max-width:380px){th,td{padding-left:4px;padding-right:5px}.num td,.num th{padding-left:3px;padding-right:3px}}
 svg{width:100%;height:auto;display:block;margin-bottom:6px}.b .cap{font-size:15px;color:var(--mut)}
 .src{margin:14px 0 0;font-size:15px}a{color:inherit;text-underline-offset:3px}
 input[type=search]{display:none;width:100%;font:inherit;padding:12px 14px;margin:0 0 12px;border:1px solid var(--mut);border-radius:4px;background:var(--pg);color:var(--ink)}

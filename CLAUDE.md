@@ -59,6 +59,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/tests/duellib.*`, `patlib.*`, `seatlib.py` | Shared tests for the board games for two, the solitaires, and the dice games with several seats (`tslib.js` and `tblib.py` for those in `TS`) |
 | `src/tests/test_webkit.py` | The dice in WebKit, the engine of Safari. All other screen tests run in Chrome only. What to install is at the top of the file |
 | `src/tests/test_tips.py` | Tips and the whole rules in every game, on three phone sizes |
+| `src/tests/test_tables.py` | That every table in the rules fits an iPhone (375 and 390 px) in both languages, with all expansions ticked |
 | `src/tests/test_same.py` | That all games speak the same way and that Start is in sight, on four phone sizes |
 | `src/tests/cardlib.js`, `cardlib.py` | The shared logic test and screen test for the card games |
 
@@ -319,7 +320,24 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - The picture is used where the repo differs: 265 gives no appeal, 278 gives 4 appeal, 2 conservation points and 1 reputation, 275 and 278 need 6 reputation.
 - **Only one source** (a player's article): the new 131 (3, 2 and 1 large animals) and 250 (sea animal icon, 2 water spaces). **Not found:** what differs on 227, and the card says so. **Assumed:** that the numbers are unchanged on 009, 101, 102, 207, 208, 225, 226, 261 and 262, where only an icon was changed. Ossian should look at the real cards.
 - 134–139: the magnifier is read as "turn up cards until one has the icon, the rest go under the deck". Whether bear or petting zoo may be chosen on 014 is not known.
-- The rulebook lists 7 special universities, a shop text says 6, so the rules page gives no number.
+- Universities: the rulebook lists 7. That is the general one on the board and 6 with an animal icon, which also agrees with a shop text that says 6.
+
+## Expansions
+
+Step 7 of queue number five, 25 December 2026: 26 of 33 overviews in `exp.txt` are now real rules (`~` is gone). Written in own words from what the sources say, read as summaries through a tool, not word for word.
+
+- **Power Grid:** the publisher's sheets (riograndegames.com), for the maps in both the old and the Recharged edition where both exist. France and the deck sheets are also compared with rulespal.com. The table gives only the **start prices**: the refill numbers are on the card for each map and could not be read, so the text sends you there. **Not certain:** in Baden-Württemberg, that Step 2 begins at 9, 6 or 5 cities (the sheet for Quebec and Baden-Württemberg does not say clearly which map it means) and its start prices, which were not found, nor those of Brazil. The text says so. **Assumed:** in Benelux the lowest plant is removed *as well as* the usual one that goes under the deck, since the sheet says that Step 3 then comes sooner.
+- **Power Grid, new decks:** "Set 1" and "Set 2" are the names used here. How Set 2 is used alone was not found.
+- **The Stock Companies:** only the main game, from the rulebook alone. In which order the companies act was not clear, so the text only says that the share values set it.
+- **Robo Rally:** no rule sheet for the boxes from Renegade was found. Written from a review of them (geeksundergrace.com) and the rules from the 1990s (rulespal.com for Grand Prix and Radioactive, thealexandrian.net), and every section says so. **Assumed:** "destroyed" is a reboot, "turn" is a robot's go in one register, water slows once per card. The review says neither what a crusher does nor how much a ledge hurts.
+- **Carcassonne 7 and 8:** Rio Grande's sheet from 2008 for the catapult, and a player's blog for who gets the points in Catch, because the sheet shows that only in pictures. Hans im Glück's sheet from 2023 for bridges, castles and bazaars. That the meeple stays on the castle until it scores is general knowledge.
+- **Concordia:** Rio Grande's sheets, read at rulespal.com and riograndegames.com. Solitaria has three levels, not four as the page said before.
+- **Wingspan Americas:** wingspan.rulepop.com and misutmeeple.com, which agree. −3 to 10 on the tracks is from wargamer.com.
+- **Ark Nova:** the 20 special action cards are from the same repo as the cards (`public/locales/en/common.json`), compared with two players' articles at note.com, which agree on nearly all. The rest of Marine Worlds is from the rulebook at rulespal.com. Maps 9 to 14 are only from the repo, and 11 to 14 have just one line each there.
+- **Terraforming Mars, four maps:** only from the game's code (terraforming-mars/terraforming-mars, commit 7db87a4). The names are written without the prefixes that the code uses.
+- **Maxi Yatzy:** general knowledge. The number of rows (20) and the bonus (84, four of each) agree with it.
+- **Still overviews:** Agricola Through the Seasons and the three for Conan (no source looked up), Dune: Imperium Conspiracy: Overthrow in both games (the box comes out in December 2026, no rulebook looked up again), and Milestones & Awards with Automa for Terraforming Mars.
+- A map or an expansion of its own is a section of its own, so that you tick only what lies on the table. The tick is saved by the **English title**: a changed title loses it.
 
 ## Traps
 
@@ -344,7 +362,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Known gaps
 
-- Some expansions are marked "overview": only what changes, not every rule.
+- Seven expansions are still marked "overview", see "Expansions".
 - Assumed: Quacks bonus die has 1 point on two sides. Pandemic Hinterlands die has four colors and two blanks.
 - From general knowledge: some player colors (Carcassonne, Dune, Power Grid, Terraforming Mars, Robo Rally robots).
 - Backgammon: how strong Hard is for a person is not known. It wins about two games of three against Normal. The match chances `BME` are the usual published table, written from general knowledge. `src/tests/tune_backgammon.js` tunes the weights of Easy and Normal, `src/tests/train_backgammon.c` trains Hard.
@@ -464,4 +482,4 @@ All 64 games were opened and looked at on 390 × 664, and the 24 on the card tab
 4. **Lära sig medan man spelar:** "Tips" in every game against the computer, what level Normal would do with the same view (now only the solitaires, and something like it in Canasta, Femhundra, Kasino and Mulle), and a button from a game to its whole rules page: klart, see "Tips" under "Playable games"
 5. ~~Minnas hur det gick: won and lost for each game and level, and a backup to a file.~~ Not chosen.
 6. **Ljud och rörelse i fler spel:** cards and chips get sounds from the same collection as the dice, and the pieces in the board games glide instead of jumping: klart, see "Cards, chips and pieces are heard too" under "Playable games"
-7. **Riktiga regler för expansionerna:** 33 sections are only overviews (`~` in `exp.txt`): Power Grid 10 of 10 and Robo Rally 6 of 6 first, then the others: not started
+7. **Riktiga regler för expansionerna:** 33 sections were only overviews (`~` in `exp.txt`): Power Grid 10 of 10 and Robo Rally 6 of 6 first, then the others: klart, 26 of the 33, see "Expansions". Also: every table in the rules now fits an iPhone without scrolling sideways

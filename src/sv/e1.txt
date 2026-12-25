@@ -31,19 +31,62 @@ Du får inte bygga, sätta staket eller plöja på en myr eller skog.
 - Bra sätt att dela ut: draft. Ta 7 av varje sort, behåll ett, skicka resten åt vänster, upprepa.
 - Vissa korttexter hänvisar till andra expansioner. Byt kort du inte kan använda.
 ## Through the Seasons
-En liten expansion där rundorna följer årstiderna och ändrar vad vissa handlingar ger. Använd texten på dess egna delar. Jag har inga kontrollerade regler för den här.
+En liten expansion där rundorna följer årstiderna och ändrar vad vissa handlingar ger. Följ texten på dess egna delar. Reglerna är inte kontrollerade och står därför inte här.
 
 # Ark Nova
 ## Marine Worlds
-- Blanda in de nya zookorten, slutpoängskorten och bonusbrickorna. Byt ut de grundkort som finns i ny version.
-- Använd den nya tavlan för Association.
-- **Handlingskort:** det finns fyra alternativa versioner av varje. Spelarna draftar i början och byter ut **två** av sina vanliga handlingskort.
-- **Havsdjur** bor i akvarier, ett nytt specialhägn som måste byggas intill vatten.
-- **Revdjur** har en korallsymbol. När du spelar ett utlöser du förmågan hos **alla** revdjur i din park, i valfri ordning.
-- **Fjärde universitetet:** välj ett av de särskilda, med en forskningssymbol och en djursymbol.
-Kostnaden för akvarier, vågsymbolen och varje alternativt handlingskort förklaras i expansionens häfte.
+**Förberedelser**
+- Blanda in de nya zookorten, slutpoängskorten och bonusbrickorna. Byt ut de **18 grundkort** som finns i ny version. ”Slå upp ett kort” visar vilka.
+- Använd den nya tavlan för Association, med det allmänna universitetet på den och de 6 med en djursymbol bredvid. Lägg en slumpad bonusbricka i slutet av ryktesspåret.
+- **Drafta handlingskort:** alla får 3 särskilda. Behåll 1 och skicka 2 åt vänster, behåll 1 av dem och skicka 1. Släng 1 av dina 3, så att du har 2 av olika slag. De ersätter dina vanliga. Animals börjar på plats 1.
+**Havsdjur**
+- De bor i **akvarier**: ett litet på 2 rutor och ett stort på 5. Du får ha ett av varje, för det vanliga priset 2 per ruta, intill vatten. Sida I av Build räcker.
+- Några kan också bo någon annanstans, och några behöver sten intill akvariet. Det står på kortet.
+- **Revdjur** har en korallsymbol. När du spelar ett använder du förmågan hos **alla** revdjur i din park, i valfri ordning.
+- **Våg:** när ett kort med en våg vänds upp i displayen slänger ni det första kortet i raden och fyller på. Inte under förberedelserna.
+**De nya universiteten**
+- Ligger det allmänna universitetet kvar på tavlan får du ta ett med en djursymbol i stället. Du får 1 forskningssymbol och 1 av det djuret, och letar i leken efter ett kort med den symbolen.
+- Du får bara ha ett av dem. Det allmänna är sedan borta till nästa paus, så ingen annan kan ta ett dessförinnan.
+**De särskilda handlingskorten**
+**Animals**
+| Kort | Sida I | Sida II
+| Villkor | Med styrka 5: spela bara 1 djur och strunta i ett av dess villkor | Från styrka 3
+| Jägare | Inga djur på handen efteråt? Visa den, vänd upp 4 kort och behåll 1 djur | Vänd upp 6
+| Rabatt | Det första djuret kostar 2 mindre | I stället: betala 2 mer för ett djur och få 1 attraktion, en gång för varje
+| Märk | Märk efteråt ett djur i displayen. Det kommer till dig om det slängs, och ger dig 2 pengar om någon tar det | Också 1 rykte när du spelar ett märkt djur
+**Build**
+| Kort | Sida I | Sida II
+| Paviljong | En paviljong till, för 3 | För 2
+| Kiosk | En kiosk till, för 3 | För 2
+| +1 | Storlek upp till X+1 | Också flera likadana vanliga hägn
+| Terräng | Betala 2 för att bygga på 1 ruta sten eller vatten | Få 2 för det i stället
+**Cards**
+| Kort | Sida I | Sida II
+| Behåll | Behåll alla kort du drar | Samma sak
+| Gräv | Först, en gång: byt 1 kort i displayen, eller släng 1 från handen och dra 1 | Två gånger
+| Snap | Snap från styrka 3 | Från styrka 2, och 2 kort med styrka 5
+| Smart | Betala efteråt 2 för att lägga valfritt av dina fem kort på plats 1 | Gratis
+**Association**
+| Kort | Sida I | Sida II
+| Förråd | Partnerzoon tas ur förrådet, även ett du redan har | Universitet också
+| Anställ | Med styrka 5: få en ny medarbetare i stället för att stödja ett projekt | Skicka en extra, så kräver uppgiften 2 mindre styrka. Går flera gånger
+| X | Få 1 X-markör om uppgiften kräver mindre styrka än du har | En donation kostar 1 mindre för varje X-markör du har
+| Igen | Med styrka 5: flytta kortet till plats 1 och gör något annat i stället | I stället för en donation: ta 1 kort från leken eller inom ditt ryktesområde
+**Sponsors**
+| Kort | Sida I | Sida II
+| X | Byt också 1 X-markör mot 5 pengar, eller tvärtom | Eller betala endera för 1 rykte
+| Pengar | 3 till när handlingen ger pengar | 5 till
+| Sälj | Släng också 1 sponsor för 4 pengar | Valfritt kort, för 4 pengar eller för att spela en sponsor som 2 nivåer lägre
+| Display | Släng också 1 sponsor för att ta en i displayen | Väljer du pausen: släng 1 kort för att spela en sponsor för lika många pengar som dess nivå
 ## Kartpaket
 Nya kartor med egna bonusar och varsin särskild förmåga. Inga andra regler ändras. Dela ut två kartor var och behåll en, eller låt alla välja.
+| Karta | Dess förmåga
+| 9 Geographical Zoo | Fem områden, ett för varje världsdel, med en markör i varje. Sätt ett djur från den världsdelen i ett hägn som åtminstone delvis ligger där, och byt markören mot en av de 5 bonusarna. Den sista markören ger också 1 naturvårdspoäng
+| 10 Rescue Station | Dess bonus: byt 1 kort i displayen, eller släng 1 från handen och dra 1. Är kortet ett djur får du skjuta in det under kartans överkant. Då räknas dess symboler i din park, men det gör inget mer. Högst 3, och inga klappdjur
+| 11 Caves | Dess bonus: lägg undan ett kort från handen under ditt anteckningsblock. Ta tillbaka det när du vill. Varje undanlagt kort ger 2 pengar i varje paus
+| 12 Artificial Intelligence | Dess bonus: täck den lägsta styrkan som är öppen, men aldrig 3:an. Ett kort där får nästa öppna styrka
+| 13 Drawing Board | Täck ett helt område och ta dess bonus, direkt och i varje paus
+| 14 Lagoon | Dess bonus: leta upp en sponsor som är en person och ta den på handen. Det gör du också en gång vid start
 
 # Brass: Birmingham
 ## Introduktionsspel
@@ -93,12 +136,28 @@ Det här är den kortare varianten från regelboken.
 - **Rövare (Robber):** samma för den längsta vägen. 1 poäng per färdig väg.
 - **Greve (Count):** ger din bricka poäng till andra men inte till dig får du ställa en meeple i staden Carcassonne. Därifrån kan den gå med i en del när den räknas, om inte greven är i det kvarteret.
 ## 7. The Catapult
-Marknadsbrickor startar en runda där ni kastar trämarkörer på bordet: slå omkull meeplar, byt en, eller få **5 poäng** för bäst sikte eller en bra lyra. Reglerna för varje markör finns i lådan.
+12 brickor visar en **marknad**. Varje spelare har fyra markörer, en av varje sort.
+- När turen med en marknadsbricka är slut blir det en runda med katapulten. Den som lade brickan väljer en av de fyra sorterna och kastar först. De andra kastar samma sort, medurs. Ett kast var, och sedan tar ni tillbaka era markörer.
+- **Slå ut:** varje meeple som rörs går hem, även dina egna, och även en som träffas av en annan meeple.
+- **Förförelse:** markören måste bli liggande på brickorna. Du får byta den närmaste meeplen från en annan spelare mot en av dina, från ditt förråd eller från brädet. Den andra går hem.
+- **Mål:** sikta på marknadsbrickan. Markören som hamnar närmast ger **5 poäng**. Är två lika nära får båda 5.
+- **Fånga:** lägg mätstickan mitt emellan dig och spelaren till vänster. Du kastar och den spelaren fångar. Fångas den, eller når den inte förbi stickan, får fångaren **5 poäng**. Annars får du 5. Fortsätt tills alla har kastat.
+- Reglerna säger inte var katapulten ska stå. Bestäm det först.
 ## 8. Bridges, Castles & Bazaars
-- **Bro:** för en väg över ett fält, så att en bricka kan passa där den annars inte gör det.
-- **Slott:** en färdig stad på två brickor kan bli ett slott i stället för att ge poäng. Det får sedan samma poäng som nästa del som blir färdig i närheten.
-- **Basar:** dra en bricka per spelare och auktionera ut dem för poäng.
-De exakta talen finns på expansionens blad.
+Varje spelare har 3 broar och 3 slott, eller 2 av varje med 5–6 spelare.
+**Bro**
+- När du har lagt en bricka får du ställa en bro på den, eller på en bricka intill. Båda ändarna ska stå på fält, rakt mitt emot varandra. En bro per bricka, och den står kvar.
+- Den för en väg över brickan och räknas som en bricka i den vägen. Det som ligger under delas inte. Står bron på brickan du just lade får din meeple stå på den.
+**Slott**
+- När din bricka gör klart en stad på **två brickor** med din meeple i får du ställa ett slott där i stället för att ta de 4 poängen. Meeplen står kvar tills slottet har gett poäng.
+- Det ger poäng när något i närheten blir färdigt: på dess egna två brickor eller de två längs varje sida, sex totalt. Du får lika många poäng som den delen ger. Den första räknas, och du får inte vänta på en bättre.
+- Ett slott som inte har gett poäng vid slutet ger 0. För bönder är ett slott värt 4 i stället för 3.
+**Basar**
+- När turen med en basarbricka är slut vänder ni upp en bricka per spelare. Hoppa över det om det finns färre brickor kvar än spelare.
+- Spelaren till vänster väljer en av dem och nämner ett bud i poäng. De andra, medurs, bjuder högre eller passar, en gång var.
+- Den som valde brickan bestämmer nu: **köp** den och betala det högsta budet till den som lade det, eller **sälj** den till den spelaren för lika mycket. Bjöd ingen annan betalar du ditt eget bud till ingen.
+- Den som har fått en bricka är ute ur auktionen. Nästa spelare väljer nästa bricka. Den sista spelaren får den sista brickan gratis.
+- Sedan lägger ni brickorna i tur och ordning, med meeplar och poäng som vanligt. En ny basar bland dem startar ingen auktion. Dina poäng får gå under 0.
 ## 9. Hills & Sheep
 - **Kulle:** lägg en nedvänd bricka under den. En meeple på en kulle **vinner vid lika**.
 - **Herde:** ställ den på ett fält och dra en fårmarkör. När du bygger ut fältet drar du en till eller räknar flocken: **1 poäng per får**. En **varg** tar hela flocken.
@@ -174,7 +233,10 @@ Använd hur många forumkort du vill på en tur. Du får inte använda ett mitt 
 - Ta bort stadsbrickorna "D". Börja med en landkolonist i Lutetia. Nya börjar också där.
 - Sjökolonisten väntar i Medelhavet. Den kommer in när du bygger i någon av de 6 ankarstäderna, i den staden.
 - Seine är en sjölinje. Den streckade linjen till Londinium kostar 1 steg och du kan inte stanna på den.
-**Corsica:** reglerna finns bara på bladet i lådan.
+**Corsica**
+- Ta bort stadsbrickorna "C". Börja med en landkolonist och en sjökolonist i Aleria. Nya börjar också där.
+- Den som tar in mynt med en Prefect får **2 till**.
+- En trång karta med 20 städer i 8 provinser, bäst för två eller tre.
 ## Kartor: Aegyptus / Creta
 **Aegyptus**
 - Ta bort brickorna "B". Börja i Memphis.
@@ -190,11 +252,49 @@ Använd hur många forumkort du vill på en tur. Du får inte använda ett mitt 
 - Landkolonister korsar havet på dina egna skepp, 1 steg för varje. De får inte stanna där.
 **Cyprus:** börja i Antiochia. Nya kolonister börjar också där.
 ## Kartor: Roma / Sicilia
-- **Roma:** lägger till ett skeppsspår med bonusar.
-- **Sicilia:** Etna kan få utbrott, vilket påverkar produktion och byggen i de tre provinserna runt om. En vulkanbricka dras när en Tribune spelas.
-Jag kunde inte öppna hela regelboken, så använd den i lådan.
+**Roma**
+- Börja med en landkolonist på den ovala rutan till vänster om det gröna kvarteret och en sjökolonist i **Ostia**. Nya börjar också där. Den lilla kartan visar var stadsbrickorna ska ligga.
+- Landkolonister lämnar aldrig staden. Deras första steg går genom en av de fyra portarna.
+- **Sjökolonister** går bara framåt på skeppsspåret. En flytt kostar 1 steg hur långt den än går. Var och en får flyttas en gång per tur, de får dela ruta, och bara en får gå in i Byzantium per tur.
+- Ljusblå rutor ger mynt eller varor. I Alexandria och Antiochia väljer du varan.
+- **Carthago och Athenae:** du får bygga ett hus där för vanligt pris. De räknas som 2 provinser till för Saturnus och Venus, och husen räknas för specialister.
+- **Byzantium:** välj en gud och räkna poängen för ett av dess kort direkt. Märk guden med ett hus. Har någon annan redan ett hus där får du hälften, avrundat uppåt. Varje gud en gång per spelare.
+- Architect: flytta, ta bonusar, bygg och sist Byzantium. Prefect: bara de 7 kvarteren producerar, och den som tar in mynt får flytta en sjökolonist framåt.
+**Sicilia**
+- Börja i **Syracusae**. Nya kolonister börjar också där. Använd de runda bonusmarkörerna med blågrå baksida.
+- På vulkanöversikten lägger ni de 3 särskilda bonusmarkörerna i rad 2 och de 3 för ”bygg inte” i rad 3.
+- Gör en nedvänd hög av de 12 vulkanbrickorna med en provins och några neutrala. Dra några före start och lägg ut dem. Neutrala läggs undan.
+| Spelare | 2 | 3 | 4 | 5
+| Neutrala brickor i högen | 0 | 3 | 6 | 9
+| Dra före start | 3 | 2 | 1 | 0
+- **Tribune:** när du har tagit tillbaka dina kort drar du en vulkanbricka och tar dess bonus. En neutral slängs. En provins läggs på den första lediga raden i sin kolumn. Är brickorna slut blandar ni de 9 neutrala.
+| Rad | Från och med nu i den provinsen
+| 1 | Ingenting ändras
+| 2 | Att producera ger ingen bonusvara, men markören vänds ändå till mynt
+| 3 | Ingen får bygga där
+| 4 | Inget produceras där, inte heller av specialister
+- Kolonister flyttas som vanligt. Ni kan också spela utan vulkanen.
 ## Solitaria
-Ensam eller två mot den automatiska spelaren Contrarius. Han har egna kort och tärningar och fyra nivåer. Han bygger först i nya provinser och tomma städer. Hela hans tur finns i häftet.
+Ensam mot **Contrarius**, som varken har varor eller mynt. Spela ett kort som vanligt. Sedan svarar han på det.
+- Använd korten från Solitaria: blanda I och II, lägg I ovanpå II och vänd upp 7 till salu.
+- Han får sina 5 kort uppvända, den första specialisten som är till salu, 15 hus och 6 kolonister.
+- Du får de turkosa korten, 6 mynt och resten som vanligt.
+| Du spelar | Contrarius
+| Architect | Den blå tärningen säger vilket kort till salu han tar
+| Prefect | Du producerar: 1 poäng för varje hus han har i provinsen, minst 1. Du tar in mynt: 2 poäng
+| Mercator | Bygger ett hus, och den svarta tärningen säger vilken sorts stad. Sedan producerar den provinsen. Har den redan gjort det? Då vänds alla markörer tillbaka om minst 3 visar mynt
+| Colonist | Den röda tärningen: en kolonist, eller det första kortet till salu. Du tar mynt: 2 poäng
+| Tribune | Bygger ett hus för sin bästa specialist. Sedan den röda tärningen
+| Senator, Consul | Bygger ett hus, och den vita tärningen säger vilken sorts stad
+| Specialist | 3 poäng
+| Diplomat | Du kopierar ett av hans uppvända kort. Han svarar på det kortet, och det vänds ner
+- **Var han bygger:** inom räckhåll för sina kolonister, först i en tom stad, sedan i en ny provins, sedan i bokstavsordning. Kan han inte bygga ställer han ut en kolonist.
+- **Slut:** som vanligt. Avslutar han spelet spelar du ett kort till, och han svarar inte. Alla hans kort räknas, nedvända eller inte. Vid lika avgör Concordia-kortet.
+| Nivå | Han börjar med | Du börjar på
+| Standard | 1 land- och 1 sjökolonist i huvudstaden | 20 poäng
+| Veteran | Ett hus i den mest värdefulla staden intill huvudstaden med en kolonist på linjen dit, och en kolonist vid den näst bästa staden | 10 poäng
+| Expert | Som Standard, och ett hus vid 10, 20, 30, 40 och 50 på poängspåret. Han bygger det när han kommer dit | 0 poäng
+- **Två spelare** kan vara ett lag mot honom, med ett eget häfte, eller mötas med honom som tredje spelare, som bara svarar på den andra spelarens kort.
 
 # Dune: Imperium
 ## Rise of Ix

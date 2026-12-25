@@ -88,35 +88,164 @@ En spelare spelar **mot** de andra, med lila kuber och dold förflyttning.
 
 # Power Grid
 ## Karta: Frankrike / Italien
-- **Frankrike:** kärnkraft kommer tidigare och det finns mer uran. Paris är ett stort, billigt område. I en utgåva tas kraftverk 11 bort och kraftverk 13 börjar på marknaden, så läs bladet i lådan.
-- **Italien:** mer sopor, mindre kol och olja. Bränslet kan ta slut.
-Använd påfyllningstabellen som hör till kartan.
+| Lägsta pris | Kol | Olja | Sopor | Uran
+| Frankrike | 1 | 3 | 6 | 5
+| Italien | 3 | 4 | 5 | 14
+Det lägsta priset för varje bränsle vid start. Fyll alla rutor därifrån och uppåt. Sedan gäller påfyllningstabellen som hör till kartan.
+**Frankrike**
+- Ta bort kraftverk 13. Lägg kraftverk **11** överst i leken i stället, så att kärnkraften kommer tidigt. I utgåvan Recharged ligger det i den första marknaden, med 7 andra kraftverk som har en stickpropp på baksidan.
+- **Paris** är tre städer utan kostnad mellan dem. Spela med regionen där det ligger.
+**Italien**
+- När någon har köpt kraftverk **39** fylls det inte på mer uran. Det som är kvar får köpas. Köper ingen 39 ändras ingenting.
 ## Karta: Benelux / Centraleuropa
-- **Benelux:** fler ekoverk och mer olja, mindre kol. Kraftverken byts ut snabbare och steg 3 kommer tidigare.
-- **Centraleuropa:** gott om kol och begränsad kärnkraft. Wien ger rabatt på sopor.
+| Lägsta pris | Kol | Olja | Sopor | Uran
+| Benelux | 3 | 1 | 7 | 14
+| Centraleuropa | 1 | 3 | 7 | 8
+Det lägsta priset för varje bränsle vid start. Fyll alla rutor därifrån och uppåt. Sedan gäller påfyllningstabellen som hör till kartan.
+**Benelux**
+- Är det lägsta kraftverket i den framtida marknaden ett **ekoverk**? Då är det också till salu, så det finns 5 att välja på.
+- Varje runda i steg 1 och 2: ta också bort det lägsta kraftverket ur spelet och dra ett nytt. Då kommer steg 3 tidigare.
+**Centraleuropa**
+- **Kärnkraftverk** är bara för den som har en stad i Ungern, Tjeckien eller Slovakien. Ingen annan får bjuda ut ett eller vara med och bjuda.
+- Med **Wien** i ditt nätverk kostar varje sopbit 1 mindre för dig, men den blir aldrig gratis.
 ## Karta: Kina / Korea
-- **Kina:** de flesta kraftverk kommer i nummerordning, så du kan planera.
-- **Korea:** två bränslemarknader, nord och syd. Köp bara från **en per tur**. Nord har inget uran.
+| Lägsta pris | Kol | Olja | Sopor | Uran
+| Kina | 5 | 5 | 7 | –
+| Korea, nord | 1 | 3 | 7 | –
+| Korea, syd | 1 | 3 | 7 | 14
+Det lägsta priset för varje bränsle vid start (– betyder inget). Fyll alla rutor därifrån och uppåt. Sedan gäller påfyllningstabellen som hör till kartan.
+**Kina:** de flesta kraftverk kommer i nummerordning.
+| Spelare | Lämna de här kraftverken i lådan
+| 2–3 | 3, 4, 9, 11, 16, 18, 20, 24, 30, 33, 46
+| 4 | 3, 4, 11, 18, 24, 33, 46
+| 5–6 | 3, 4, 33
+- Leken: 5 till 30 i ordning överst, sedan 31 till 35 blandade med kortet Step 3, sist 36 till 50 blandade.
+- Det finns **ingen framtida marknad**. I runda 1 vänder ni upp ett kraftverk per spelare. Alla köper ett.
+- Sedan har marknaden ett kraftverk mindre än antalet spelare, eller 2 med två spelare. Ett sålt kraftverk ersätts inte förrän i byråkratin.
+- Byråkratin i steg 1 och 2: vänd upp 1 nytt kraftverk med 2–3 spelare, 2 med 4–5 och 3 med 6. Vänd upp fler om marknaden ändå är för liten.
+- Låga kraftverk ligger kvar även när någon har fler städer. När steg 2 börjar byter ni ut det lägsta en gång.
+- Steg 3 börjar när kortet dras. Ta bort det och det lägsta kraftverket. Sedan ligger det alltid 4 kraftverk framme.
+**Korea**
+- Två bränslemarknader. Välj **en** varje runda och köp allt där. Det spelar ingen roll var dina städer ligger.
+- Räcker bränslet inte till båda? Fyll på nord först.
 ## Karta: Brasilien / Spanien & Portugal
-- **Brasilien:** sopor räknas som biogas och är vanligt. Annat bränsle är ont om.
-- **Spanien & Portugal:** tillgången på bränsle ändras mellan stegen.
+**Brasilien**
+- Sopor kallas biogas här och är vanligt. Annat bränsle är det ont om. Startpriserna står på kartans blad.
+- Efter den första marknaden, 3 till 10, tar ni ur de andra sopverken ur leken. Ta sedan bort slumpade kraftverk som vanligt, så att inget sopverk lämnar spelet.
+- Blanda in sopverken igen. Lägg 13 överst i leken och **14** direkt under.
+**Spanien & Portugal**
+- Vid start fylls kol från pris 1, olja från 3, sopor från 6 och uran från 5.
+- Lägg undan kraftverk 18, 22 och 27. När steg 2 börjar lägger ni dem överst i leken med 18 först.
+- Inget nytt uran kommer i steg 1, men mycket i steg 2.
+- Den som bara har städer i Portugal får varken bjuda ut eller köpa **kärnkraftverk**.
 ## Karta: Ryssland / Japan
-- **Ryssland:** dyra anslutningar och färre kraftverk att bjuda på.
-- **Japan:** du får starta två skilda nätverk, med regler för var.
+| Lägsta pris | Kol | Olja | Sopor | Uran
+| Ryssland | 3 | 1 | – | 6
+| Japan | 2 | 4 | 6 | 12
+Det lägsta priset för varje bränsle vid start (– betyder inget). Fyll alla rutor därifrån och uppåt. Sedan gäller påfyllningstabellen som hör till kartan.
+**Ryssland**
+- Ta bort kraftverk 6 och 14. I utgåvan Recharged tar ni också bort 6, 8 eller 4 slumpade kraftverk med ett uttag på baksidan för 2, 3 eller 4 spelare, och använder inte rabattbrickan.
+- Marknaden har bara **6 kraftverk**, och de 3 lägsta är till salu.
+- Från runda 2: när den första spelaren passar utan att bjuda ut ett kraftverk byts det lägsta ut.
+- När steg 3 börjar tar ni bort kortet och det lägsta kraftverket. De 4 som är kvar är alla till salu.
+**Japan**
+- Du får bygga **två skilda nätverk**. Vart och ett börjar i Fukuoka, Kobe, Osaka, Sapporo, Tokyo eller Yokohama.
+- I första rundan får du bygga 2 hus bara om de startar var sitt nätverk.
+- De här sex städerna har två platser som kostar 10. Den tredje, för 20, öppnar i steg 3. Som vanligt har du högst ett hus i varje stad.
+- Finns det ingen ledig plats kvar att börja på? Då får du nöja dig med ett nätverk.
+- Några små städer har bara två platser: 10 och 15, eller 15 och 20 från steg 2.
 ## Karta: Quebec / Baden-Württemberg
-- **Quebec:** ekoverk gynnas.
-- **Baden-Württemberg:** turordningen bestäms efter auktionen, före bränsleköpen.
+**Quebec**
+- Vid start fylls kol och olja från pris 2, sopor från 7 och uran från 14.
+- Lägg kraftverk 13, 18 och 22 överst i leken, med 13 först.
+- Med 2–4 spelare är **ekoverk** inte med bland dem som tas bort slumpvis.
+- Ett ekoverk ligger kvar på marknaden tills någon köper det eller har så många städer.
+- I byråkratin läggs ett ekoverk aldrig under leken. Ta det näst högsta i stället.
+**Baden-Württemberg**
+- **Auktionen kommer först** i varje runda. Turordningen bestäms efter den.
+- Säljs inget kraftverk tar ni bort de två lägsta och drar två nya.
+- Städer utanför delstaten, till exempel Strasbourg, öppnar i steg 2, för 15 eller 20.
+- Steg 2 börjar troligen vid 9 städer med 2 spelare, 6 med 3–5 och 5 med 6. Kolla det och startpriserna på bladet i lådan.
 ## Karta: Nordeuropa / Storbritannien & Irland
-- **Nordeuropa:** byter in egna kraftverkskort.
-- **Storbritannien & Irland:** ingen förbindelse mellan öarna, så du får betala för att starta ett andra nätverk. Kärnkraft är begränsad.
+| Lägsta pris | Kol | Olja | Sopor | Uran
+| Nordeuropa | 3 | 3 | 5 | 7
+| Brittiska öarna | 1 | 3 | 5 | –
+Det lägsta priset för varje bränsle vid start (– betyder inget). Fyll alla rutor därifrån och uppåt. Sedan gäller påfyllningstabellen som hör till kartan.
+**Nordeuropa**
+- Det finns 12 nya kraftverk, två för varje region: Danmark, Norge, södra Sverige, norra Sverige, Finland och Baltikum. Använd dem som hör till era regioner. De ersätter de gamla kraftverken med samma nummer.
+- **Kärnkraftverk** är bara för den som har en stad i Sverige, Finland eller Baltikum.
+**Storbritannien & Irland**
+- Den som bara har städer i republiken Irland får inte ha **kärnkraftverk**.
+- Du får starta ett **andra nätverk** på den andra ön, i vilken ledig stad som helst, för 20 extra. Alla dina städer räknas ihop.
+- Lägg två kraftverk under kortet Step 3, så att det ligger trea nerifrån.
+- Steg 2 börjar vid 7 städer, eller 6 med 6 spelare, eller när alla städer som går att använda har ett hus.
 ## Karta: Australien / Indien
-- **Australien:** bygg utan sammanhängande nätverk, mot en fast hög kostnad för att gå in i ett nytt område. Kärnkraftverk blir gruvor som säljer uran.
-- **Indien:** hur mycket bränsle du får köpa är begränsat i steg 1 och 2. Bygger alla för snabbt kollapsar nätet och inkomsten sjunker.
+| Lägsta pris | Kol | Olja | Sopor | Uran
+| Australien | 1 | 3 | 4 | –
+| Indien | 1 | 2 | 2 | 6
+Det lägsta priset för varje bränsle vid start (– betyder inget). Fyll alla rutor därifrån och uppåt. Sedan gäller påfyllningstabellen som hör till kartan.
+**Australien**
+- Ta bort kraftverk 17. Regionerna ni väljer behöver inte hänga ihop.
+- Du får bygga i **vilken stad som helst**. Betala den tryckta anslutningen eller 20, och sedan huset. Melbourne och Sydney är två städer var, utan kostnad emellan.
+- Kärnkraftverken är **urangruvor**. De säljs i samma auktion men försörjer inga städer. En gruva är inte ett av dina 3 kraftverk, men dess nummer räknas för turordningen.
+- Efter inkomsten säljer ni uran, sista spelaren först. Varje gruva ger så många bitar som antalet städer den visar, alla till det högsta lediga priset på uranmarknaden. Exempel: 5 bitar för 4 ger 20.
+- Lägg sedan en bit per gruva på de dyraste lediga rutorna, så att priset sjunker för nästa spelare. Sälj även i sista rundan. Bladet säger hur många bitar som tas bort igen.
+- När steg 3 börjar kostar allt bränsle 2 mer: flytta de 6 billigaste bitarna av varje sort upp till 9 och 10.
+**Indien**
+- Ta bort kraftverk 11. Använd bara 8 bitar uran.
+- Köp bränsle **en bit i taget**, sista spelaren först, varv efter varv tills du passar. I steg 1 är bara priserna 1 till 3 öppna, i steg 2 upp till 5.
+- Sopverk förbrukar 1 mer än det som är tryckt. De lagrar inte mer än vanligt.
+- Bangalore, Mumbai och Delhi är två städer var, utan kostnad emellan.
+- **Elnätet kollapsar** om ni tillsammans bygger mer än dubbelt så många hus på en runda som ni är spelare, alltså från 5 hus med 2 spelare. Då får alla 3 mindre per stad i inkomst. Händer det i sista rundan spelar ni även den byråkratin.
 ## Nya kraftverkslekar
-Ersätter eller läggs till originalleken. Flera kartor kräver då att vissa kraftverk tas bort eller placeras, så läs kartans blad.
-## The Robots / Stock Companies
-- **Robots:** en automatisk spelare byggd av slumpade brickor, en för varje fas. Följ brickan för fasen. Bra för 2 spelare.
-- **Stock Companies:** spelarna köper aktier i elbolagen i stället för att äga ett. Har en egen regelbok.
+Två lekar har kommit ut, här kallade Set 1 och Set 2.
+- **Bara Set 1:** kraftverk 1 till 8 är den första marknaden. Ta ur kraftverk 11 och kortet Step 3, blanda resten och lägg Step 3 underst och 11 överst.
+- **Gamla leken och Set 1 ihop:** ta ur 17, 18 och kortet Step 3 ur den gamla leken. Blanda alla kraftverk upp till 8 och vänd upp dem ett i taget. Det första av varje nummer läggs undan, det andra går till marknaden. 1 och 2 finns bara en gång och används. Gör likadant med alla nummer senare i spelet.
+- **En stor lek:** lägg till de nya kraftverken 46, 50, 52, 54, 57 och 60 till den gamla leken. Av två lika nummer är det med + högst.
+- **Er egen blandning:** välj ett kraftverk av varje nummer.
+**Vad som ändras på kartorna.** Fyll upp den första marknaden med slumpade kraftverk med stickpropp på baksidan. En karta som inte står här har inga ändringar.
+| Karta | Set 1 | Set 2
+| Tyskland, Italien: stoppar uranet | 38 | 37
+| Frankrike: ta bort | 10 | 11
+| Frankrike: i första marknaden | 8 | 13
+| Kina, 2–3 spelare: ta bort | 1, 2, 8, 12, 15, 22, 27, 28, 32, 36, 42 | 3, 6, 10, 13, 17, 18, 25, 26, 31, 34, 35
+| Kina, 4 spelare: ta bort | 1, 2, 8, 15, 27, 32, 36 | 3, 6, 13, 17, 26, 31, 35
+| Kina, 5–6 spelare: ta bort | 1, 2, 32 | 3, 6, 31
+| Brasilien: i första marknaden | 6 | 5, 14
+| Brasilien: undan medan kraftverk tas bort, sedan in igen | 21, 27, 33, 42 | 16, 19, 26, 39
+| Spanien & Portugal: överst när steg 2 börjar | 15, 16, 26 | 17, 24, 28
+| Ryssland: ta bort | 6, 21 | 5, 14
+| Quebec: i första marknaden | 11, 15, 16 | 11
+| Quebec: överst i leken | – | 17, 24
+| Australien: ta bort | 19 | 21
+| Indien: ta bort | 8 | 13
+## The Robots
+Automatiska spelare, bra för två personer.
+- För varje robot drar ni en bricka ur var och en av de fem högarna: första staden, köp av kraftverk, köp av bränsle, bygge och en särskild förmåga.
+- Två personer tar varsin robot och ställer i ordning för 4 spelare, eller delar på en och ställer i ordning för 3.
+- En robot har pengar, kraftverk och en plats i turordningen som alla andra.
+- **Auktion:** brickan säger vilket kraftverk den vill ha och hur högt den går. Den höjer med 1 i taget, bjuder aldrig mer än den har och aldrig på ett kraftverk som är lägre än dess lägsta.
+- **Bränsle:** brickan säger om den köper precis så det räcker eller så mycket den kan lagra.
+- **Bygge:** en stad i taget, alltid med den billigaste anslutningen, så många som brickan tillåter. Dra lott mellan städer som kostar lika mycket.
+- **Inkomst:** den försörjer de städer som ger mest.
+- **Den särskilda förmågan** är en av dessa: börjar med 100 Elektro, är alltid sist i turordningen, betalar halva priset för kraftverk (avrundat nedåt), betalar alltid 10 för ett hus, bygger rundans första stad gratis, eller får betalt som för en stad till.
+## The Stock Companies
+Ni äger **aktier**, och bolagen bygger. Den rikaste vinner, räknat i pengar och aktier till deras värde.
+| Spelare | 2 | 3 | 4 | 5–6
+| Pengar vid start | 300 | 200 | 150 | 120
+- Det finns 5 bolag, eller 6 med 6 spelare, med 9 aktier var. En ny aktie kostar 40 i grönt och lila, 30 i rött och gult, 20 i blått och svart.
+- Spela en aktierunda och sedan två affärsrundor, om och om igen. Spelet slutar efter den femte affärsrundan.
+- **Aktierunda:** på din tur köper du 1 aktie eller startar 1 bolag, och säljer så många du vill, eller passar. Köp och sälj aldrig samma bolag i en runda.
+- **Starta ett bolag:** dess första aktie räknas som 2 och kostar dubbla priset. Du blir direktör och väljer den första staden. Bolaget betalar 10 för det huset.
+- **Köp:** betala vad aktien är värd nu. Så länge bolaget har aktier kvar får det priset för en ny. Ingen får äga mer än halva bolaget.
+- **Sälj:** från den andra aktierundan, till banken, för vad aktien är värd. Efter försäljningen sjunker värdet med 10. Banken får äga högst halva bolaget.
+- Den som har flest aktier är direktör. I slutet av aktierundan stiger ett bolag med 10 om spelarna äger hela.
+- **Affärsrunda:** varje bolag spelar som en spelare i det vanliga spelet, med egna pengar, och direktören bestämmer. Aktievärdena ger ordningen.
+- Ett nytt bolag måste köpa ett kraftverk. Det första budet är högst 5 över numret, och ingen höjer med mer än 5.
+- **Inkomst:** 20, plus 10 för varje stad det försörjer. Direktören delar antingen ut den, vilket ger 1 per aktie för varje 10 och höjer värdet med 10, eller låter bolaget behålla den.
+- Inget bränsle fylls på i den första affärsrundan. Använd sedan tabellen för 5 spelare, eller för 6 med 6.
+- I steg 1 och 2 läggs de två högsta kraftverken under leken varje runda. När steg 2 och 3 börjar byter ni ut de två lägsta. Steg 2 börjar vid 7 städer, eller 6 med 6 spelare.
+- Regelboken har också två varianter som ligger närmare det vanliga spelet.
 
 # Puerto Rico
 ## Nya byggnader
@@ -200,21 +329,52 @@ Varje patients egen förmåga står på dess kort. Börja utan Herb Witches och 
 
 # Robo Rally: 30th Anniversary
 ## Chaos & Carnage
-Tre dubbelsidiga banor och 5 uppgraderingar.
-- **Krossar:** farliga bara i de register som visas på dem.
-- **Teleportörer:** flyttar en robot förbi hinder till en annan ruta.
-- **Slumpgivare:** gör ditt nästa drag till en fråga om tur.
-Lägg de 5 uppgraderingarna i leken. Exakt när allt händer står på expansionens blad.
+Tre dubbelsidiga banor och 5 uppgraderingar till leken.
+- **Kross:** arbetar bara i de register som visas på den, efter kugghjulen och före lasrarna. En robot som står där krossas och startar om.
+- **Teleportör:** står du på en när ditt kort flyttar dig hamnar du **2 rutor längre** bort än kortet säger och hoppar över allt däremellan. Att vrida går som vanligt. Är rutan upptagen flyttar du som om det inte fanns någon teleportör. Move back: kom överens först, för de gamla reglerna säger olika.
+- **Slumpgivare:** står du på en när korten visas går ditt kort i det registret till slänghögen. Spela det översta kortet i din lek i stället.
+Efter en recension av lådan och de äldre reglerna för samma delar. Säger bladet i din låda något annat gäller bladet.
 ## Wet & Wild
-Tre dubbelsidiga banor och 5 uppgraderingar med vattentema. Vatten ändrar hur robotar rör sig. Se expansionens blad.
+Tre dubbelsidiga banor och 5 uppgraderingar till leken.
+- **Vatten:** ett kort som tar dig ut ur en vattenruta flyttar dig **1 ruta mindre**. Move 1 och Move back gör då ingenting. Att vrida och att bli knuffad går som vanligt.
+- **Ström:** för dig 1 ruta, som ett grönt band.
+- **Avlopp:** ett hål. Du startar om.
+- **Avsats:** du kan åka ner över den men aldrig upp. Nerifrån är den en vägg. De äldre reglerna ger 2 skada för fallet.
+- **Ramp:** att åka upp kostar **1 ruta extra**. Stannar du på rampen glider du ner 1 ruta igen och knuffar den som står där. Att åka ner kostar inget.
+- **Kross:** arbetar bara i de register som visas på den, efter kugghjulen och före lasrarna. En robot som står där krossas och startar om.
+Efter en recension av lådan och de äldre reglerna för samma delar. Säger bladet i din låda något annat gäller bladet.
 ## Thrills & Spills
-Tre dubbelsidiga banor och 5 uppgraderingar. Nytt: **eldkastare, oljefläckar och portaler**. Se expansionens blad för var och en.
+Tre dubbelsidiga banor och 5 uppgraderingar till leken.
+- **Olja:** du kan inte stanna på den. Du glider vidare åt samma håll tills du är av oljan eller något står i vägen, även när någon knuffar dig. Ett kort som börjar på olja flyttar dig **1 ruta mindre**. Att vrida går som vanligt.
+- **Eldkastare:** brinner bara i de register som visas på den. Att köra in i en ger 1 skada, och att stanna där 1 till.
+- **Portal:** kör in i en och du kommer ut ur den andra med samma färg. Fortsätt sedan med rutorna du har kvar. Är den andra upptagen händer inget.
+Efter en recension av lådan och de äldre reglerna för samma delar. Säger bladet i din låda något annat gäller bladet.
 ## Turn & Burn
-Nytt: **chop shops, repulsorfält och falluckor**, och 5 uppgraderingar. Se expansionens blad för var och en.
+Tre dubbelsidiga banor och 5 uppgraderingar till leken.
+- **Repulsorfält:** kör in i ett och du kastas rakt bort från det, så många rutor som ditt kort säger. Resten av ditt drag går förlorat. Knuffar någon in dig räknas deras kort, och deras drag slutar också. Lasrar stannar vid fältet.
+- **Fallucka:** ett hål, men bara i de register som visas på den. Den som står på den då eller kör över den startar om. I de andra registren är den golv.
+- **Chop shop:** slutar du din tur där väljer du en sak: ta 1 energi, dra en uppgradering, eller byt en permanent uppgradering mot den översta i leken.
+- **Avsats:** du kan åka ner över den men aldrig upp. Nerifrån är den en vägg. De äldre reglerna ger 2 skada för fallet.
+- **Ramp:** att åka upp kostar **1 ruta extra**. Stannar du på rampen glider du ner 1 ruta igen och knuffar den som står där. Att åka ner kostar inget.
+- **Portal:** kör in i en och du kommer ut ur den andra med samma färg. Fortsätt sedan med rutorna du har kvar. Är den andra upptagen händer inget.
+- **Olja:** du kan inte stanna på den. Du glider vidare åt samma håll tills du är av oljan eller något står i vägen, även när någon knuffar dig. Ett kort som börjar på olja flyttar dig **1 ruta mindre**. Att vrida går som vanligt.
+Efter en recension av lådan och de äldre reglerna för samma delar. Säger bladet i din låda något annat gäller bladet.
 ## Contamination
-Nytt: **strålning, radioaktivt avfall och enkelriktade väggar**, och 5 uppgraderingar. Se expansionens blad för var och en.
+Tre dubbelsidiga banor och 5 uppgraderingar till leken.
+- **Strålning:** saktar inte ner dig, men slutar du där får du 1 skada. I de äldre reglerna bara i slutet av rundan.
+- **Radioaktivt avfall:** slutar du där får du 1 skada, men du får också ta 1 energi eller installera den översta uppgraderingen i leken gratis.
+- **Radioaktivt avlopp:** ett hål. Du startar om.
+- **Enkelriktad vägg:** en vägg för robotar och lasrar från den röda sidan. Från den gröna sidan finns den inte.
+- **Fallucka:** ett hål, men bara i de register som visas på den. Den som står på den då eller kör över den startar om. I de andra registren är den golv.
+- **Eldkastare:** brinner bara i de register som visas på den. Att köra in i en ger 1 skada, och att stanna där 1 till.
+- **Portal:** kör in i en och du kommer ut ur den andra med samma färg. Fortsätt sedan med rutorna du har kvar. Är den andra upptagen händer inget.
+- **Teleportör:** står du på en när ditt kort flyttar dig hamnar du **2 rutor längre** bort än kortet säger och hoppar över allt däremellan. Att vrida går som vanligt. Är rutan upptagen flyttar du som om det inte fanns någon teleportör. Move back: kom överens först, för de gamla reglerna säger olika.
+- **Chop shop:** slutar du din tur där väljer du en sak: ta 1 energi, dra en uppgradering, eller byt en permanent uppgradering mot den översta i leken.
+Efter en recension av lådan och de äldre reglerna för samma delar. Säger bladet i din låda något annat gäller bladet.
 ## Master Builder
-Små banor på 6×6 rutor och lösa golvrutor för att bygga en egen bana. Ingen ändring i hur en runda spelas. Bestäm före start om banan går att klara.
+- Banor på 6×6 rutor. Lägg dem ovanpå en stor bana eller bredvid.
+- Lösa golvbitar för enstaka rutor, till exempel en laser eller en bit band. Lägg dem där ni vill.
+- Det finns inga nya delar, och rundorna spelas som vanligt. Bestäm före start om banan går att klara.
 
 # Terraforming Mars
 ## Ordning efter produktionen (alla expansioner)
@@ -296,8 +456,63 @@ Slutar spelet i steg 1 hoppar ni över resten.
 | Desert settler | Brickor på de fyra nedersta raderna
 | Estate dealer | Brickor intill hav
 | Benefactor | TR
-## Andra kartor och tillägg
-- **Utopia & Cimmeria, Amazonis & Vastitas:** nya kartor med egna milstolpar och utmärkelser, tryckta på brädet. Grundregler.
+## Karta: Utopia Planitia
+| Milstolpe | Du behöver
+| Land specialist | 3 specialbrickor, de bruna
+| Pioneer | 4 kolonier
+| Trader | 3 sorters resurser på kort
+| Smith | 6 stål- och titanproduktion tillsammans
+| Researcher | 4 vetenskapsmärken
+| Award (utmärkelse) | Flest / mest
+| Suburbian | Brickor längs kartans kant
+| Investor | Jordmärken
+| Botanist | Växtproduktion
+| Incorporator | Kort som kostar 10 eller mindre, inga händelser
+| Metropolist | Städer
+## Karta: Terra Cimmeria
+- Rutan med en koloni: betala **5 M€** extra och lägg en koloni. Den används bara med Colonies, och bara om du kan lägga en.
+| Milstolpe | Du behöver
+| Planetologist | 2 jordmärken, 2 Venusmärken och 2 Jupitermärken
+| Architect | 3 stadsmärken
+| Coastguard | 3 brickor intill hav
+| Forester | 3 växtproduktion
+| Fundraiser | 12 M€-produktion
+| Award (utmärkelse) | Flest / mest
+| Electrician | Energimärken
+| Founder | Brickor intill specialbrickor
+| Mogul | Produktion av alla slag utom M€
+| Zoologist | Djur och mikrober
+| Forecaster | Kort med krav
+## Karta: Vastitas Borealis
+- Rutan med en termometer: betala **4 M€** extra för att använda den. Den höjer också temperaturen 1 steg. Två rutor ger en delegat, med Turmoil.
+| Milstolpe | Du behöver
+| Agronomist | 4 växtmärken
+| Spacefarer | 4 rymdmärken
+| Geologist | 3 brickor på eller intill vulkanområden
+| Engineer | 10 energi- och värmeproduktion tillsammans
+| Farmer | 5 djur och mikrober på kort
+| Award (utmärkelse) | Flest / mest
+| Traveller | Jupiter- och jordmärken
+| Landscaper | Brickor i en sammanhängande grupp
+| Highlander | Brickor som inte ligger intill hav
+| Promoter | Spelade händelser
+| Blacksmith | Stål- och titanproduktion
+## Karta: Amazonis Planitia
+- En större karta som tar längre tid att bli klar med: **11 hav, +14 °C och 18 % syre**, och med Venus Next 3 steg till på 1 % efter 30 %.
+- 7 % syre ger ett kort och 11 % höjer temperaturen 1 steg.
+| Milstolpe | Du behöver
+| Terran | 5 jordmärken
+| Landshaper | 1 stad, 1 grönyta och 1 specialbricka
+| Merchant | 3 av varje resurs kvar när du har betalat för milstolpen
+| Sponsor | 3 kort som kostar 20 eller mer
+| Lobbyist | Alla dina 7 delegater i partierna
+| Award (utmärkelse) | Flest / mest
+| Collector | Sorters resurser, på din tavla och på kort
+| Innovator | Spelade kort, även händelser
+| Constructor | Kolonier och städer tillsammans
+| Manufacturer | Stål- och värmeproduktion
+| Physicist | Vetenskaps- och rymdmärken
+## Milestones & Awards, Automa
 - **Milestones & Awards:** dra slumpade brickor för milstolpar och utmärkelser i stället för dem på kartan.
 - **Automa:** en automatisk motståndare för ensamspel, med egen regelbok.
 
@@ -327,12 +542,28 @@ Slutar spelet i steg 1 hoppar ni över resten.
 - **Två spelare agerar samtidigt**, en från varje grupp. Visaren visar vems tur det är.
 - Målen räknas över hela bordet på den särskilda måltavlan.
 ## Americas Expansion
-- Lägger till 111 fåglar, plus **kolibrier** i en gemensam trädgård.
-- Lägg överlägget till vänster på din spelplan. När du använder en miljö kan det utlösa kolibrier.
-- Varje kolibrisort flyttar dig uppåt på sitt eget spår. Högre är värt mer i slutet, och varje sort kan ha ett rundmål.
-- **Nektar** är en joker för mat. Utan Oceania går den inte förlorad i slutet av rundan, och den går tillbaka till förrådet när den används. Med Oceania gäller Oceanias regler.
+Lägger till 111 fåglar, och **kolibrier** i en gemensam trädgård.
+**Förberedelser**
+- Vänd upp 5 kolibrier i trädgården och lägg leken bredvid.
+- Varje spelare: överlägget till vänster om spelplanen, ett spår med 5 markörer på startrutorna, och en slumpad kolibri på platsen vid gräsmarken.
+**Din tur**
+- När du tar mat, lägger ägg eller drar kort slutar du på miljöns plats för kolibrier. Du måste använda den.
+- **Platsen är tom:** ta en kolibri från trädgården eller överst i leken, lägg den där och ta belöningen nere till vänster på kortet.
+- **Platsen är upptagen:** lägg tillbaka kolibrin i trädgården, oftast ovanpå en annan. Flytta en markör uppåt 1 steg, för gruppen som hör till den du lade tillbaka eller till den som hamnar under.
+- Hamnar markören på en kolibri använder du en valfri kolibriplats en gång till. En markör högst upp står kvar, och du flyttar en annan i stället.
+- Du får inte ta den du just lade tillbaka.
+| Belöning | Du får
+| Kort | 1 fågelkort från leken
+| Nektar | 1 nektar
+| Ägg | 1 ägg på en av dina fåglar
+| Rad | Det som dess rad i trädgården visar: 1 mat, 1 ägg eller 1 kort
+| Steg | En valfri markör 1 steg uppåt
+- Fyll tomma platser i trädgården efter varje tur. I slutet av rundan byter ni alla 5.
+**Poäng och nektar**
+- I slutet ger varje markör talet bredvid den, från −3 till 10. De nya målen kan också gälla spåren.
+- Kolibrier räknas som fåglar, till exempel för namn på bonuskort, men har inga poäng, ingen kostnad, inga ägg och ingen förmåga.
+- **Nektar** är en joker för mat. Utan Oceania går den inte förlorad i slutet av rundan, och den går tillbaka till förrådet när den används. Med Oceania gäller Oceanias regler, och överläggets nektarsida ska vara uppåt.
 - Med duettkartan från Asia lägger kolibrier inga markörer.
-Poängen per spår står på expansionens egen tavla.
 
 # Backgammon
 ## Nackgammon
@@ -470,10 +701,17 @@ Finns bara i vissa lådor. Alla är jokrar, så du väljer också färg.
 - **Egna kort (Customizable):** skriv en egen regel med blyerts. Bestäm före start hur många ni använder, 1 till 3. De ger 50 i nyare officiella regler.
 
 # Yatzy
-## Maxiyatzy
-- **6 tärningar** och 20 rader. Nya är bland annat tre par, två tretal, femtal och full stege 1-2-3-4-5-6.
-- Bonusen är 100 poäng vid 84 eller mer.
-- Många sparar slag de inte använder till senare turer.
+## Maxi Yatzy
+**6 tärningar** och 20 rader. I övrigt som vanligt: högst 3 slag per tur, och en rad att fylla.
+| Ny eller ändrad rad | Poäng
+| Bonus vid 84 eller mer i ettor till sexor | 100
+| Tre par | Summan av de 6 tärningarna
+| Femtal | Summan av de 5 tärningarna
+| Full stege, 1-2-3-4-5-6 | 21
+| Villa: två tretal | Summan av de 6 tärningarna
+| Torn: fyrtal och ett par | Summan av de 6 tärningarna
+| Maxi Yatzy: sex lika | 100
+- Många sparar slag de inte använder till en senare tur.
 ## Tvingad ordning
 - Fyll raderna uppifrån och ner: först ettor, sedan tvåor och så vidare till yatzy.
 - Bonusen ges oftast vid 42 i stället för 63, alltså två av varje tal.

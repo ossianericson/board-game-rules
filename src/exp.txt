@@ -26,24 +26,67 @@ You cannot build, fence or plow on a moor or forest tile.
 **Scoring**
 - Horses: 1 point each, no limit. No horses: −1.
 - Moor and forest spaces count as used.
-## Extra card decks~
+## Extra card decks
 - Decks with new occupations and minor improvements change no rules. Mix them in, or play with one deck at a time.
 - Good way to deal: draft. Take 7 of each type, keep one, pass the rest left, repeat.
 - Some card texts refer to other expansions. Swap any card you cannot use.
 ## Through the Seasons~
-A small expansion where rounds follow the seasons and change what some actions give. Use the text on its own components; I have no checked rules for it here.
+A small expansion where rounds follow the seasons and change what some actions give. Follow the text on its own parts. Its rules have not been checked, so they are not here.
 
 # Ark Nova
-## Marine Worlds~
-- Shuffle in the new zoo cards, final scoring cards and bonus tiles. Swap the base cards that have an updated version.
-- Use the new association board.
-- **Action cards:** there are four alternative versions of each. Players draft at the start and replace **two** of their standard action cards.
-- **Sea animals** live in aquariums, a new special enclosure that must be built next to water.
-- **Reef dwellers** carry a coral icon. When you play one, trigger the ability of **every** reef dweller in your zoo, in the order you like.
-- **Fourth university:** choose one of the special ones, with a research icon and one animal icon.
-Aquarium costs, the wave icon and each alternative action card are explained in the expansion booklet.
-## Zoo map packs~
-New maps with their own bonuses and one special ability each. No other rules change. Deal two maps each and keep one, or let everyone choose.
+## Marine Worlds
+**Setup**
+- Shuffle in the new zoo cards, final scoring cards and bonus tiles. Swap the **18 base cards** that have a new version. The card lookup shows which.
+- Use the new board for Association, with the general university on it and the 6 with an animal icon beside it. Put a random bonus tile at the end of the reputation track.
+- **Draft action cards:** everyone gets 3 special ones. Keep 1 and pass 2 to the left, keep 1 of those and pass 1. Throw away 1 of your 3, so that you have 2 of different kinds. They replace your ordinary ones. Animals starts in slot 1.
+**Sea animals**
+- They live in **aquariums**: a small one of 2 spaces and a large one of 5. You may have one of each, at the usual price of 2 per space, beside water. Side I of Build is enough.
+- Some can also live elsewhere, and some need rock beside the aquarium. The card says so.
+- **Reef dwellers** have a coral icon. When you play one, use the ability of **every** reef dweller in your zoo, in the order you like.
+- **Wave:** when a card with a wave is turned up in the display, throw away the first card of the row and fill up. Not during setup.
+**The new universities**
+- If the general university is still on the board, you may take one with an animal icon instead. You get 1 research icon and 1 of that animal, and look through the deck for a card with it.
+- You may have only one of these. The general one is then gone until the next break, so nobody else can take one before that.
+**The special action cards**
+**Animals**
+| Card | Side I | Side II
+| Condition | At strength 5: play only 1 animal and ignore one of its conditions | From strength 3
+| Hunter | No animals in your hand afterwards? Show it, turn up 4 cards and keep 1 animal | Turn up 6
+| Discount | The first animal costs 2 less | Instead: pay 2 more for an animal and get 1 appeal, once for each
+| Mark | Afterwards, mark an animal in the display. It comes to you if it is thrown away, and gives you 2 money if somebody takes it | Also 1 reputation when you play a marked animal
+**Build**
+| Card | Side I | Side II
+| Pavilion | One pavilion more, for 3 | For 2
+| Kiosk | One kiosk more, for 3 | For 2
+| +1 | Size up to X+1 | Also several of the same standard enclosure
+| Terrain | Pay 2 to build on 1 rock or water space | Get 2 for it instead
+**Cards**
+| Card | Side I | Side II
+| Keep | Keep all the cards you draw | The same
+| Digging | First, once: change 1 card in the display, or throw away 1 from your hand and draw 1 | Twice
+| Snap | Snap from strength 3 | From strength 2, and 2 cards at strength 5
+| Clever | Afterwards, pay 2 to put any action card in slot 1 | For free
+**Association**
+| Card | Side I | Side II
+| Supply | Partner zoos come from the supply, also one you already have | Universities too
+| Hire | At strength 5: hire a new worker instead of supporting a project | Each extra worker you send makes a task need 2 less strength
+| X | Get 1 X-token if the task needs less strength than you have | A donation costs 1 less for each X-token you have
+| Again | At strength 5: move this card to slot 1 and take another action instead | Instead of a donation, take 1 card from the deck or within your reputation range
+**Sponsors**
+| Card | Side I | Side II
+| X | Also swap 1 X-token for 5 money, or the other way round | Or pay either for 1 reputation
+| Money | 3 more when the action gives money | 5 more
+| Sell | Also throw away 1 sponsor for 4 money | Any card, for 4 money or to play a sponsor as 2 levels lower
+| Display | Also throw away 1 sponsor to take one from the display | If you choose the break: throw away 1 card to play a sponsor for as much money as its level
+## Zoo map packs
+New maps with bonuses of their own and one special ability each. No other rules change. Deal two maps each and keep one, or let everyone choose.
+| Map | Its ability
+| 9 Geographical Zoo | Five areas, one for each continent, with a marker in each. Put an animal from that continent in an enclosure that lies at least partly there, and swap the marker for one of the 5 bonuses. The last marker also gives 1 conservation point
+| 10 Rescue Station | Its bonus: change 1 card in the display, or throw away 1 from your hand and draw 1. If the card is an animal you may slide it under the top of your map. Its icons then count in your zoo, but it does nothing else. At most 3, and no petting zoo animals
+| 11 Caves | Its bonus: store a card from your hand under your notepad. Take it back when you like. Each stored card gives 2 money in every break
+| 12 Artificial Intelligence | Its bonus: cover the lowest strength that is open, but never the 3. A card there gets the next open strength
+| 13 Drawing Board | Cover a whole area and take its bonus, at once and in every break
+| 14 Lagoon | Its bonus: find a sponsor that is a person and take it into your hand. You also do this once at the start
 
 # Brass: Birmingham
 ## Introductory game
@@ -92,13 +135,29 @@ This is the shorter variant from the rulebook.
 - **King:** goes to whoever completes the largest city so far. End: 1 point per completed city on the board.
 - **Robber:** the same for the longest road. 1 point per completed road.
 - **Count:** if your tile scores points for others but none for you, you may put a meeple in the city of Carcassonne. From there it can join a feature when that is scored, unless the count is in that quarter.
-## 7. The Catapult~
-Fair tiles start a round of throwing wooden tokens at the table: knock meeples off, swap one, or score **5 points** for the best aim or a good catch. Each token's rule is in the box.
-## 8. Bridges, Castles & Bazaars~
-- **Bridge:** carries a road over a field, so a tile can fit where it otherwise would not.
-- **Castle:** a finished two-tile city can become a castle instead of scoring. It then scores the same points as the next feature completed close by.
-- **Bazaar:** draw one tile per player and auction them for points.
-The exact numbers are on the expansion sheet.
+## 7. The Catapult
+12 tiles show a **fair**. Each player has four tokens, one of each kind.
+- When the turn with a fair tile is over there is a round with the catapult. Whoever placed the tile chooses one of the four kinds and throws first. The others throw the same kind, clockwise. One throw each, and then you take your tokens back.
+- **Knock out:** every meeple that is touched goes home, your own too, and also one that is hit by another meeple.
+- **Seduction:** the token must stay on the tiles. You may swap the nearest meeple of another player for one of yours, from your supply or from the board. The other one goes home.
+- **Target:** aim at the fair tile. The token that ends up nearest gives **5 points**. If two are equal, both get 5.
+- **Catch:** lay the measuring stick halfway between you and the player on your left. You throw and they catch. They get **5 points** if they catch it or if it falls short of the stick. If not, you get 5. Go on until everyone has thrown.
+- The rules do not say where the catapult stands. Agree on that first.
+## 8. Bridges, Castles & Bazaars
+Each player has 3 bridges and 3 castles, or 2 of each with 5–6 players.
+**Bridge**
+- When you have placed a tile you may put a bridge on it, or on a tile next to it. Both ends must rest on field, straight across from each other. One bridge per tile, and it stays there.
+- It carries a road over the tile and counts as one tile of that road. What lies under it is not divided. If the bridge is on the tile you just placed, your meeple may stand on it.
+**Castle**
+- When your tile completes a city of **two tiles** with your meeple in it, you may put a castle there instead of taking the 4 points. The meeple stays until the castle has scored.
+- It scores when something close by is completed: on its own two tiles or the two along each side, six in all. You get as many points as that feature gives. The first one counts, and you may not wait for a better one.
+- A castle that has not scored at the end gives 0. For farmers a castle is worth 4 instead of 3.
+**Bazaar**
+- When the turn with a bazaar tile is over, turn up one tile per player. Skip this if there are fewer tiles left than players.
+- The player on the left chooses one of them and names a bid in points. The others, clockwise, bid more or pass, once each.
+- Whoever chose the tile now decides: **buy** it and pay the highest bid to the one who made it, or **sell** it to that player for the same number. If nobody else made a bid, you pay your own to nobody.
+- Whoever has a tile is out of the auction. The next player chooses the next tile. The last player gets the last tile for free.
+- Then you place the tiles in turn, with meeples and points as usual. A new bazaar among them starts no auction. Your points may go below 0.
 ## 9. Hills & Sheep
 - **Hill:** put a face-down tile under it. A meeple on a hill **wins ties**.
 - **Shepherd:** place in a field, then draw a sheep token. When you extend that field, draw another or score the flock: **1 point per sheep**. A **wolf** loses the flock.
@@ -169,12 +228,15 @@ Use as many forum cards as you like in a turn. You cannot use one in the middle 
 - Start with a land colonist in Basilia and a sea colonist in Colonia Agrippina. New ones go there too.
 - Sea colonists follow **rivers**, give **2 steps** each and may share a line.
 - **Castles:** put 10 bonus markers on them. With a Tribune, a land colonist beside one takes 1 marker and 1 of that good. No houses on castles.
-## Maps: Gallia / Corsica~
+## Maps: Gallia / Corsica
 **Gallia**
 - Remove the "D" city tokens. Start with a land colonist in Lutetia. New ones go there too.
 - The sea colonist waits in the Mediterranean. It enters when you build in one of the 6 anchor cities, in that city.
 - The Seine is a sea line. The dashed line to Londinium costs 1 step and you cannot stop on it.
-**Corsica:** its rules are only on the sheet in the box.
+**Corsica**
+- Remove the "C" city tokens. Start with a land colonist and a sea colonist in Aleria. New ones go there too.
+- Whoever collects coins with a Prefect gets **2 more**.
+- A tight map with 20 cities in 8 provinces, best for two or three.
 ## Maps: Aegyptus / Creta
 **Aegyptus**
 - Remove the "B" tokens. Start in Memphis.
@@ -189,12 +251,50 @@ Use as many forum cards as you like in a turn. You cannot use one in the middle 
 - Remove the "B" tokens. No capital. Start with **2 sea colonists** between the islands and 4 at home.
 - Land colonists cross the sea on your own ships, 1 step for each. They cannot stop there.
 **Cyprus:** start in Antiochia. New colonists go there too.
-## Maps: Roma / Sicilia~
-- **Roma:** adds a ship track with bonuses.
-- **Sicilia:** Mount Etna can erupt, which affects producing and building in the three provinces around it. A volcano tile is drawn when a Tribune is played.
-I could not open the full rulebook, so use the one in the box.
-## Solitaria~
-Solo or two against the automatic player Contrarius. He uses his own cards and dice and has four levels. He builds in new provinces and empty cities first. His full turn is in the booklet.
+## Maps: Roma / Sicilia
+**Roma**
+- Start with a land colonist on the oval space left of the green quarter and a sea colonist in **Ostia**. New ones go there too. The small map shows where the city tokens go.
+- Land colonists never leave the city. Their first step goes through one of the four gates.
+- **Sea colonists** only go forward on the ship track. A move costs 1 step however far it goes. Each may move once per turn, they may share a space, and only one may enter Byzantium per turn.
+- Light blue spaces give coins or goods. In Alexandria and Antiochia you choose the good.
+- **Carthago and Athenae:** you may build a house there at the usual price. They count as 2 more provinces for Saturnus and Venus, and the houses count for specialists.
+- **Byzantium:** choose a god and score one of its cards at once. Mark the god with a house. If somebody else has a house there you get half, rounded up. Each god once per player.
+- Architect: move, take bonuses, build, and last Byzantium. Prefect: only the 7 quarters produce, and whoever collects coins may move a sea colonist forward.
+**Sicilia**
+- Start in **Syracusae**. New colonists go there too. Use the round bonus markers with a blue-grey back.
+- On the volcano overview, put the 3 special bonus markers in row 2 and the 3 for “no building” in row 3.
+- Make a face-down pile of the 12 volcano tiles with a province and some neutral ones. Draw a few before the start and place them. Neutral ones are laid aside.
+| Players | 2 | 3 | 4 | 5
+| Neutral tiles in the pile | 0 | 3 | 6 | 9
+| Draw before the start | 3 | 2 | 1 | 0
+- **Tribune:** when you have taken back your cards, draw a volcano tile and take its bonus. A neutral one is thrown away. A province goes in the first free row of its column. With no tiles left, shuffle the 9 neutral ones.
+| Row | From now on in that province
+| 1 | Nothing changes
+| 2 | Producing gives no bonus good, but the marker is still flipped to coins
+| 3 | Nobody may build there
+| 4 | Nothing is produced there, not by specialists either
+- Colonists move as usual. You can also play without the volcano.
+## Solitaria
+Alone against **Contrarius**, who has no goods and no coins. Play a card as usual. Then he reacts to it.
+- Use the Solitaria cards: shuffle I and II, lay I on top of II and turn up 7 for sale.
+- He gets his 5 cards face up, the first specialist for sale, 15 houses and 6 colonists.
+- You get the turquoise cards, 6 coins and the rest as usual.
+| You play | Contrarius
+| Architect | The blue die says which card for sale he takes
+| Prefect | You produce: 1 point for each of his houses in the province, at least 1. You take coins: 2 points
+| Mercator | Builds a house, and the black die says what kind of city. Then that province produces. Has it done so already? Then all markers are flipped back if at least 3 show coins
+| Colonist | The red die: a colonist, or the first card for sale. You take coins: 2 points
+| Tribune | Builds a house for his best specialist. Then the red die
+| Senator, Consul | Builds a house, and the white die says what kind of city
+| Specialist | 3 points
+| Diplomat | You copy one of his face-up cards. He reacts to that card, and it is turned down
+- **Where he builds:** within reach of his colonists, first in an empty city, then in a new province, then by the alphabet. If he cannot build he places a colonist.
+- **End:** as usual. If he ends the game you play one more card, and he does not react. All his cards count, turned down or not. In a tie, the Concordia card decides.
+| Level | He starts with | You start at
+| Standard | 1 land and 1 sea colonist in the capital | 20 points
+| Veteran | A house in the most valuable city beside the capital with a colonist on the line to it, and a colonist at the next best city | 10 points
+| Expert | As Standard, and a house at 10, 20, 30, 40 and 50 on the score track. He builds it when he gets there | 0 points
+- **Two players** can be a team against him, with a booklet of its own, or meet each other with him as a third player who reacts only to the second player's cards.
 
 # Dune: Imperium
 ## Rise of Ix
@@ -498,36 +598,165 @@ One player plays **against** the others, with purple cubes and hidden movement.
 - **Superbug:** a purple disease you **cannot treat**. Cure it, build vaccine factories, and carry doses out. One dose clears one city. Win by curing all 5 and removing every purple cube. Requires Quarantines.
 
 # Power Grid
-## Map: France / Italy~
-- **France:** nuclear starts earlier and there is more uranium. Paris is one large, cheap area. In one edition plant 11 is removed and plant 13 starts in the market, so read the sheet in the box.
-- **Italy:** more garbage, less coal and oil. Fuel can run out.
-Use the refill table printed for the map.
-## Map: Benelux / Central Europe~
-- **Benelux:** more eco plants and oil, less coal. Plants turn over faster and Step 3 comes sooner.
-- **Central Europe:** plenty of coal and limits on nuclear plants. Vienna gives a garbage discount.
-## Map: China / Korea~
-- **China:** most plants come up in number order, so you can plan ahead.
-- **Korea:** two fuel markets, north and south. Buy from only **one per turn**. The north has no uranium.
-## Map: Brazil / Spain & Portugal~
-- **Brazil:** garbage counts as biogas and is common. Other fuel is scarce.
-- **Spain & Portugal:** fuel supply shifts between steps.
-## Map: Russia / Japan~
-- **Russia:** expensive connections and fewer plants to bid on.
-- **Japan:** you may start two separate networks, with rules on where.
-## Map: Quebec / Baden-Württemberg~
-- **Quebec:** eco plants are favoured.
-- **Baden-Württemberg:** turn order is set after the auction, before buying fuel.
-## Map: N. Europe / UK & Ireland~
-- **Northern Europe:** swaps in its own plant cards.
-- **UK & Ireland:** no link between the islands, so you may pay to start a second network. Nuclear plants are limited.
-## Map: Australia / India~
-- **Australia:** build without a connected network, for a fixed high cost to enter a new area. Nuclear plants become mines that sell uranium.
-- **India:** the fuel you can buy is limited in Steps 1 and 2. If everyone builds too fast, the grid fails and income drops.
-## New power plant decks~
-Replaces or joins the original deck. Several maps then need certain plants removed or placed, so check the sheet for your map.
-## The Robots / Stock Companies~
-- **Robots:** an automatic player built from random tiles, one for each phase. Follow the tile for that phase. Good for 2 players.
-- **Stock Companies:** players invest in shares of the power companies instead of owning one. It has its own rulebook.
+## Map: France / Italy
+| Lowest price | Coal | Oil | Garbage | Uranium
+| France | 1 | 3 | 6 | 5
+| Italy | 3 | 4 | 5 | 14
+The lowest price of each fuel at the start. Fill every space from there up. After that, use the refill table printed for the map.
+**France**
+- Remove plant 13. Put plant **11** on top of the deck instead, so that nuclear power comes early. In the Recharged edition it lies in the first market, with 7 other plants that have a plug on the back.
+- **Paris** is three cities with no cost between them. Play with the region it lies in.
+**Italy**
+- Once somebody has bought plant **39**, no more uranium is filled up. What is left may still be bought. If nobody ever buys 39, nothing changes.
+## Map: Benelux / Central Europe
+| Lowest price | Coal | Oil | Garbage | Uranium
+| Benelux | 3 | 1 | 7 | 14
+| Central Europe | 1 | 3 | 7 | 8
+The lowest price of each fuel at the start. Fill every space from there up. After that, use the refill table printed for the map.
+**Benelux**
+- Is the lowest plant in the future market an **eco plant**? Then it is for sale too, so there are 5 to choose from.
+- Each round in Steps 1 and 2, also remove the lowest plant from the game and draw a new one. That makes Step 3 come sooner.
+**Central Europe**
+- **Nuclear plants** are only for a player with a city in Hungary, the Czech Republic or Slovakia. Nobody else may offer one or bid for it.
+- With **Vienna** in your network each piece of garbage costs you 1 less, but never nothing.
+## Map: China / Korea
+| Lowest price | Coal | Oil | Garbage | Uranium
+| China | 5 | 5 | 7 | –
+| Korea, north | 1 | 3 | 7 | –
+| Korea, south | 1 | 3 | 7 | 14
+The lowest price of each fuel at the start (– means none). Fill every space from there up. After that, use the refill table printed for the map.
+**China:** most plants come up in number order.
+| Players | Leave these plants in the box
+| 2–3 | 3, 4, 9, 11, 16, 18, 20, 24, 30, 33, 46
+| 4 | 3, 4, 11, 18, 24, 33, 46
+| 5–6 | 3, 4, 33
+- Deck: 5 to 30 in order on top, then 31 to 35 shuffled with the Step 3 card, last 36 to 50 shuffled.
+- There is **no future market**. In round 1, turn up one plant per player. Everyone buys one.
+- After that the market holds one plant fewer than there are players, or 2 with two players. A sold plant is not replaced until bureaucracy.
+- Bureaucracy in Steps 1 and 2: turn up 1 new plant with 2–3 players, 2 with 4–5 and 3 with 6. Turn up more if the market is still short.
+- Low plants stay even when somebody has more cities. When Step 2 begins, replace the lowest one once.
+- Step 3 begins when its card is drawn. Remove it and the lowest plant. From then on there are always 4 plants.
+**Korea**
+- Two fuel markets. Choose **one** each round and buy everything there. It does not matter where your cities are.
+- Is there too little fuel to fill both? Fill the north first.
+## Map: Brazil / Spain & Portugal
+**Brazil**
+- Garbage is called biogas here and is common. Other fuel is scarce. The start prices are on the sheet for the map.
+- After the first market, 3 to 10, take the other garbage plants out of the deck. Then remove random plants as usual, so that no garbage plant leaves the game.
+- Shuffle the garbage plants back in. Put 13 on top of the deck and **14** right under it.
+**Spain & Portugal**
+- At the start coal is filled from price 1, oil from 3, garbage from 6 and uranium from 5.
+- Set plants 18, 22 and 27 aside. When Step 2 begins, put them on top of the deck with 18 first.
+- No new uranium comes in Step 1, but plenty in Step 2.
+- A player with cities only in Portugal may neither offer nor buy **nuclear plants**.
+## Map: Russia / Japan
+| Lowest price | Coal | Oil | Garbage | Uranium
+| Russia | 3 | 1 | – | 6
+| Japan | 2 | 4 | 6 | 12
+The lowest price of each fuel at the start (– means none). Fill every space from there up. After that, use the refill table printed for the map.
+**Russia**
+- Remove plants 6 and 14. In the Recharged edition, also remove 6, 8 or 4 random plants with a socket on the back for 2, 3 or 4 players, and leave out the discount token.
+- The market has only **6 plants**, and the 3 lowest are for sale.
+- From round 2: when the first player passes without offering a plant, the lowest one is replaced.
+- When Step 3 begins, remove its card and the lowest plant. The 4 that are left are all for sale.
+**Japan**
+- You may build **two separate networks**. Each one starts in Fukuoka, Kobe, Osaka, Sapporo, Tokyo or Yokohama.
+- In the first round you may build 2 houses only if they start one network each.
+- These six cities have two places that cost 10. The third, for 20, opens in Step 3. As usual you have one house at most in each city.
+- Is there no free place left to start in? Then you keep to one network.
+- Some small cities have only two places: 10 and 15, or 15 and 20 from Step 2.
+## Map: Quebec / Baden-Württemberg
+**Quebec**
+- At the start coal and oil are filled from price 2, garbage from 7 and uranium from 14.
+- Put plants 13, 18 and 22 on top of the deck, with 13 first.
+- With 2–4 players **eco plants** are not among those removed at random.
+- An eco plant stays in the market until somebody buys it or has that many cities.
+- In bureaucracy an eco plant never goes under the deck. Take the next highest instead.
+**Baden-Württemberg**
+- The **auction comes first** in each round. The turn order is set after it.
+- If no plant is sold, remove the two lowest and draw two new ones.
+- Cities outside the state, such as Strasbourg, open in Step 2, for 15 or 20.
+- Step 2 probably begins at 9 cities with 2 players, 6 with 3–5 and 5 with 6. Check this and the start prices on the sheet in the box.
+## Map: N. Europe / UK & Ireland
+| Lowest price | Coal | Oil | Garbage | Uranium
+| N. Europe | 3 | 3 | 5 | 7
+| UK & Ireland | 1 | 3 | 5 | –
+The lowest price of each fuel at the start (– means none). Fill every space from there up. After that, use the refill table printed for the map.
+**Northern Europe**
+- There are 12 new plants, two for each region: Denmark, Norway, Sweden South, Sweden North, Finland and the Baltic States. Use those of the regions you play in. They replace the old plants with the same numbers.
+- **Nuclear plants** are only for a player with a city in Sweden, Finland or the Baltic States.
+**UK & Ireland**
+- A player with cities only in the Republic of Ireland may not have **nuclear plants**.
+- You may start a **second network** on the other island, in any free city, for 20 extra. All your cities count together.
+- Put two plants under the Step 3 card, so that it lies third from the bottom.
+- Step 2 begins at 7 cities, or 6 with 6 players, or when every city that can be used has a house.
+## Map: Australia / India
+| Lowest price | Coal | Oil | Garbage | Uranium
+| Australia | 1 | 3 | 4 | –
+| India | 1 | 2 | 2 | 6
+The lowest price of each fuel at the start (– means none). Fill every space from there up. After that, use the refill table printed for the map.
+**Australia**
+- Remove plant 17. The regions you choose need not touch.
+- You may build in **any city**. Pay the printed connection or 20, and then for the house. Melbourne and Sydney are two cities each, with nothing to pay between them.
+- Nuclear plants are **uranium mines**. They are sold in the same auction but power no cities. A mine is not one of your 3 plants, but its number counts for the turn order.
+- After the income you sell uranium, last player first. Each mine gives as many pieces as the cities it shows, all at the highest free price on the uranium market. Example: 5 pieces at 4 give 20.
+- Then put one piece per mine on the dearest free spaces, so that the price falls for the next player. Sell in the last round too. The sheet says how many pieces are taken away again.
+- When Step 3 begins all fuel costs 2 more: move the 6 cheapest pieces of each kind up to 9 and 10.
+**India**
+- Remove plant 11. Use only 8 pieces of uranium.
+- Buy fuel **one piece at a time**, last player first, round the table until you pass. In Step 1 only prices 1 to 3 are open, in Step 2 up to 5.
+- Garbage plants burn 1 more than printed. They store no more than usual.
+- Bangalore, Mumbai and Delhi are two cities each, with nothing to pay between them.
+- **The grid fails** if all of you together build more than twice as many houses in a round as there are players, so from 5 houses with 2 players. Everybody then gets 3 less per city in income. If it happens in the last round, play that bureaucracy too.
+## New power plant decks
+Two decks have come out, here called Set 1 and Set 2.
+- **Set 1 alone:** plants 1 to 8 are the first market. Take out plant 11 and the Step 3 card, shuffle the rest, and put Step 3 at the bottom and 11 on top.
+- **Old deck and Set 1 together:** take 17, 18 and the Step 3 card out of the old deck. Shuffle all plants up to 8 and turn them up one by one. The first of each number is laid aside, the second goes to the market. 1 and 2 exist only once and are used. Do the same with every number later in the game.
+- **One big deck:** add the new plants 46, 50, 52, 54, 57 and 60 to the old deck. Of two equal numbers, the one with a + is higher.
+- **Your own mix:** choose one plant of each number.
+**What changes on the maps.** Fill up the first market with random plants with a plug on the back. A map that is not here has no changes.
+| Map | Set 1 | Set 2
+| Germany, Italy: ends the uranium | 38 | 37
+| France: remove | 10 | 11
+| France: in the first market | 8 | 13
+| China, 2–3 players: remove | 1, 2, 8, 12, 15, 22, 27, 28, 32, 36, 42 | 3, 6, 10, 13, 17, 18, 25, 26, 31, 34, 35
+| China, 4 players: remove | 1, 2, 8, 15, 27, 32, 36 | 3, 6, 13, 17, 26, 31, 35
+| China, 5–6 players: remove | 1, 2, 32 | 3, 6, 31
+| Brazil: in the first market | 6 | 5, 14
+| Brazil: aside while plants are removed, then back | 21, 27, 33, 42 | 16, 19, 26, 39
+| Spain & Portugal: on top when Step 2 begins | 15, 16, 26 | 17, 24, 28
+| Russia: remove | 6, 21 | 5, 14
+| Quebec: in the first market | 11, 15, 16 | 11
+| Quebec: on top of the deck | – | 17, 24
+| Australia: remove | 19 | 21
+| India: remove | 8 | 13
+## The Robots
+Automatic players, good for two people.
+- For each robot, draw one tile from each of the five piles: first city, buying plants, buying fuel, building, and one special ability.
+- Two people take one robot each and set up for 4 players, or share one and set up for 3.
+- A robot has money, plants and a place in the turn order like everyone else.
+- **Auction:** the tile says which plant it wants and how high it goes. It raises by 1 at a time, never bids more than it has, and never bids for a plant lower than its lowest.
+- **Fuel:** the tile says whether it buys just enough or as much as it can store.
+- **Building:** one city at a time, always with the cheapest connection, as many as the tile allows. Draw lots between cities that cost the same.
+- **Income:** it powers the cities that pay best.
+- **The special ability** is one of these: starts with 100 Elektro, is always last in the turn order, pays half for plants (rounded down), always pays 10 for a house, builds the first city of each round for free, or is paid as for one city more.
+## The Stock Companies
+You own **shares**, and the companies build. The richest wins, counting cash and shares at their value.
+| Players | 2 | 3 | 4 | 5–6
+| Start money | 300 | 200 | 150 | 120
+- There are 5 companies, or 6 with 6 players, with 9 shares each. A new share costs 40 in green and purple, 30 in red and yellow, 20 in blue and black.
+- Play one share round and then two business rounds, again and again. The game ends after the fifth business round.
+- **Share round:** on your turn, buy 1 share or start 1 company, and sell as many as you like, or pass. Never buy and sell the same company in one round.
+- **Start a company:** its first share counts as 2 and costs twice the price. You become president and choose the first city. The company pays 10 for that house.
+- **Buy:** pay what the share is worth now. As long as the company has shares left it gets the price of a new one. Nobody may own more than half of a company.
+- **Sell:** from the second share round, to the bank, for what the share is worth. After the sale its value falls by 10. The bank may own at most half of a company.
+- Whoever has the most shares is president. At the end of the share round a company rises by 10 if players own all of it.
+- **Business round:** each company plays like a player in the usual game, with its own money, and the president decides. The share values set the order.
+- A new company must buy a plant. The first bid is at most 5 above the number, and nobody raises by more than 5.
+- **Income:** 20, plus 10 for each city it powers. The president either shares it out, which gives 1 per share for every 10 and raises the value by 10, or lets the company keep it.
+- No fuel is filled up in the first business round. After that use the table for 5 players, or for 6 with 6.
+- In Steps 1 and 2 the two highest plants go under the deck each round. When Steps 2 and 3 begin, replace the two lowest. Step 2 begins at 7 cities, or 6 with 6 players.
+- The rulebook also has two variants that are closer to the usual game.
 
 # Puerto Rico
 ## New Buildings
@@ -610,22 +839,53 @@ Each patient's own power is on its card. Start without the Herb Witches, then co
 - Use **one** locoweed book, from either box.
 
 # Robo Rally: 30th Anniversary
-## Chaos & Carnage~
-Three double-sided boards and 5 upgrades.
-- **Crushers:** dangerous only in the registers shown on them.
-- **Teleporters:** move a robot past obstacles to another space.
-- **Randomizers:** make your next move a matter of luck.
-Add the 5 upgrades to the deck. The exact timing is on the expansion sheet.
-## Wet & Wild~
-Three double-sided boards and 5 upgrades with a water theme. Water changes how robots move through it. See the expansion sheet.
-## Thrills & Spills~
-Three double-sided boards and 5 upgrades. New: **flamers, oil slicks and portals**. See the expansion sheet for each.
-## Turn & Burn~
-New: **chop shops, repulsor fields and trap doors**, and 5 upgrades. See the expansion sheet for each.
-## Contamination~
-New: **radiation, radioactive waste and one-way walls**, and 5 upgrades. See the expansion sheet for each.
-## Master Builder~
-Small 6×6 boards and single-space floor tokens to design your own course. No change to how you play a round. Agree before the start whether a course can be finished.
+## Chaos & Carnage
+Three double-sided boards and 5 upgrades for the deck.
+- **Crusher:** works only in the registers shown on it, after the gears and before the lasers. A robot that stands there is crushed and reboots.
+- **Teleporter:** if you stand on one when your card moves you, you land **2 spaces further** than the card says and skip everything in between. Turning works as usual. If the space is taken, you move as if there were no teleporter. Move back: agree first, because the old rules differ.
+- **Randomizer:** if you stand on one when the cards are revealed, your card in that register goes to the discard pile. Play the top card of your deck instead.
+From a review of the box and the older rules for the same parts. If the sheet in your box says something else, follow the sheet.
+## Wet & Wild
+Three double-sided boards and 5 upgrades for the deck.
+- **Water:** a card that takes you out of a water space moves you **1 space less**. Move 1 and Move back then do nothing. Turning and being pushed work as usual.
+- **Current:** carries you 1 space, like a green conveyor.
+- **Drain:** a pit. You reboot.
+- **Ledge:** you can go down over it but never up. From below it is a wall. The older rules give 2 damage for the fall.
+- **Ramp:** going up costs **1 space extra**. If you stop on the ramp, you slide back down 1 space and push whoever is there. Going down costs nothing.
+- **Crusher:** works only in the registers shown on it, after the gears and before the lasers. A robot that stands there is crushed and reboots.
+From a review of the box and the older rules for the same parts. If the sheet in your box says something else, follow the sheet.
+## Thrills & Spills
+Three double-sided boards and 5 upgrades for the deck.
+- **Oil:** you cannot stop on it. You slide on the same way until you are off the oil or something stands in the way, also when somebody pushes you. A card that starts on oil moves you **1 space less**. Turning works as usual.
+- **Flamer:** burns only in the registers shown on it. Driving into one gives 1 damage, and stopping there 1 more.
+- **Portal:** drive into one and you come out of the other one of the same color. Then go on with the spaces you have left. If the other one is taken, nothing happens.
+From a review of the box and the older rules for the same parts. If the sheet in your box says something else, follow the sheet.
+## Turn & Burn
+Three double-sided boards and 5 upgrades for the deck.
+- **Repulsor field:** drive into one and you are thrown straight away from it, as many spaces as your card says. The rest of your move is lost. If somebody pushes you in, their card counts and their move ends too. Lasers stop at the field.
+- **Trap door:** a pit, but only in the registers shown on it. Whoever stands on it then or drives over it reboots. In the other registers it is floor.
+- **Chop shop:** if you end your turn there, choose one: take 1 energy, draw an upgrade, or swap a permanent upgrade for the top one in the deck.
+- **Ledge:** you can go down over it but never up. From below it is a wall. The older rules give 2 damage for the fall.
+- **Ramp:** going up costs **1 space extra**. If you stop on the ramp, you slide back down 1 space and push whoever is there. Going down costs nothing.
+- **Portal:** drive into one and you come out of the other one of the same color. Then go on with the spaces you have left. If the other one is taken, nothing happens.
+- **Oil:** you cannot stop on it. You slide on the same way until you are off the oil or something stands in the way, also when somebody pushes you. A card that starts on oil moves you **1 space less**. Turning works as usual.
+From a review of the box and the older rules for the same parts. If the sheet in your box says something else, follow the sheet.
+## Contamination
+Three double-sided boards and 5 upgrades for the deck.
+- **Radiation:** does not slow you down, but if you end there you take 1 damage. In the older rules only at the end of the round.
+- **Radioactive waste:** if you end there you take 1 damage, but you may also take 1 energy or install the top upgrade in the deck for free.
+- **Radioactive drain:** a pit. You reboot.
+- **One-way wall:** a wall for robots and lasers from the red side. From the green side it is not there.
+- **Trap door:** a pit, but only in the registers shown on it. Whoever stands on it then or drives over it reboots. In the other registers it is floor.
+- **Flamer:** burns only in the registers shown on it. Driving into one gives 1 damage, and stopping there 1 more.
+- **Portal:** drive into one and you come out of the other one of the same color. Then go on with the spaces you have left. If the other one is taken, nothing happens.
+- **Teleporter:** if you stand on one when your card moves you, you land **2 spaces further** than the card says and skip everything in between. Turning works as usual. If the space is taken, you move as if there were no teleporter. Move back: agree first, because the old rules differ.
+- **Chop shop:** if you end your turn there, choose one: take 1 energy, draw an upgrade, or swap a permanent upgrade for the top one in the deck.
+From a review of the box and the older rules for the same parts. If the sheet in your box says something else, follow the sheet.
+## Master Builder
+- Boards of 6×6 spaces. Lay them on top of a big board or beside it.
+- Loose pieces of floor for single spaces, for example a laser or a bit of conveyor. Put them where you like.
+- There are no new elements, and the rounds are played as usual. Agree before the start whether the course can be finished.
 
 # Terraforming Mars
 ## Order after production (all expansions)
@@ -707,8 +967,63 @@ If the game ends in step 1, skip the rest.
 | Desert settler | Tiles on the four bottom rows
 | Estate dealer | Tiles next to oceans
 | Benefactor | TR
-## Other maps and add-ons~
-- **Utopia & Cimmeria, Amazonis & Vastitas:** new maps with their own milestones and awards, printed on the board. Base rules.
+## Map: Utopia Planitia
+| Milestone | You need
+| Land specialist | 3 special tiles, the brown ones
+| Pioneer | 4 colonies
+| Trader | 3 kinds of resources on cards
+| Smith | 6 steel and titanium production together
+| Researcher | 4 science tags
+| Award | Most
+| Suburbian | Tiles along the edge of the map
+| Investor | Earth tags
+| Botanist | Plant production
+| Incorporator | Cards costing 10 or less, no events
+| Metropolist | Cities
+## Map: Terra Cimmeria
+- The space with a colony: pay **5 M€** extra and place a colony. It is only used with Colonies, and only if you can place one.
+| Milestone | You need
+| Planetologist | 2 Earth, 2 Venus and 2 Jovian tags
+| Architect | 3 city tags
+| Coastguard | 3 tiles next to oceans
+| Forester | 3 plant production
+| Fundraiser | 12 M€ production
+| Award | Most
+| Electrician | Power tags
+| Founder | Tiles next to special tiles
+| Mogul | Production of all kinds except M€
+| Zoologist | Animals and microbes
+| Forecaster | Cards with requirements
+## Map: Vastitas Borealis
+- The space with a thermometer: pay **4 M€** extra to use it. It also raises the temperature 1 step. Two spaces give a delegate, with Turmoil.
+| Milestone | You need
+| Agronomist | 4 plant tags
+| Spacefarer | 4 space tags
+| Geologist | 3 tiles on or next to volcanic areas
+| Engineer | 10 energy and heat production together
+| Farmer | 5 animals and microbes on cards
+| Award | Most
+| Traveller | Jovian and Earth tags
+| Landscaper | Tiles in one connected group
+| Highlander | Tiles that are not next to oceans
+| Promoter | Events played
+| Blacksmith | Steel and titanium production
+## Map: Amazonis Planitia
+- A larger map that takes longer to finish: **11 oceans, +14 °C and 18 % oxygen**, and with Venus Next 3 more steps of 1 % after 30 %.
+- 7 % oxygen gives a card and 11 % raises the temperature 1 step.
+| Milestone | You need
+| Terran | 5 Earth tags
+| Landshaper | 1 city, 1 greenery and 1 special tile
+| Merchant | 3 of every resource left when you have paid for the milestone
+| Sponsor | 3 cards costing 20 or more
+| Lobbyist | All your 7 delegates in the parties
+| Award | Most
+| Collector | Kinds of resources, on your board and on cards
+| Innovator | Cards played, events too
+| Constructor | Colonies and cities together
+| Manufacturer | Steel and heat production
+| Physicist | Science and space tags
+## Milestones & Awards, Automa~
 - **Milestones & Awards:** draw random milestone and award tiles instead of using the ones on the map.
 - **Automa:** an automatic opponent for solo games, with its own rulebook.
 
@@ -737,13 +1052,29 @@ If the game ends in step 1, skip the rest.
 - Split into two groups, each with its own birdfeeder and tray.
 - **Two players act at once**, one from each group. The dial shows whose turn it is.
 - Goals are scored across the whole table on the special goal board.
-## Americas Expansion~
-- Adds 111 birds, plus **hummingbirds** in a shared garden.
-- Put the overlay on the left of your mat. Using a habitat can then trigger hummingbirds.
-- Each hummingbird type moves you up its own track. Higher is worth more at the end, and each type can have a round goal.
-- **Nectar** is a wild food. Without Oceania it is not lost at the end of the round, and goes back to supply when spent. With Oceania, use the Oceania rules.
+## Americas Expansion
+Adds 111 birds, and **hummingbirds** in a shared garden.
+**Setup**
+- Turn up 5 hummingbirds in the garden and lay the deck beside it.
+- Each player: the overlay to the left of the mat, a track with 5 tokens on its start spaces, and a random hummingbird on the space at the grassland.
+**Your turn**
+- When you gain food, lay eggs or draw cards, you finish at that habitat's hummingbird space. You must use it.
+- **The space is empty:** take a hummingbird from the garden or from the top of the deck, put it there and take the reward at its bottom left.
+- **The space is taken:** put the hummingbird back in the garden, usually on top of another. Move a token up 1 step, for the group of the one you put back or of the one it covers.
+- If the token lands on a hummingbird, use any hummingbird space once more. A token at the top stays there, and you move another one instead.
+- You may not take the one you have just put back.
+| Reward | You get
+| Card | 1 bird card from the deck
+| Nectar | 1 nectar
+| Egg | 1 egg on one of your birds
+| Row | What its row in the garden shows: 1 food, 1 egg or 1 card
+| Step | Any token 1 step up
+- Fill empty spaces in the garden after each turn. At the end of the round, change all 5.
+**Points and nectar**
+- At the end each token gives the number beside it, from −3 to 10. The new goals can look at the tracks too.
+- Hummingbirds count as birds, for example for names on bonus cards, but have no points, cost, eggs or power.
+- **Nectar** is a wild food. Without Oceania it is not lost at the end of the round, and goes back to supply when spent. With Oceania, use the Oceania rules and turn the nectar side of the overlay up.
 - With Asia's duet map, hummingbirds do not place tokens.
-The points per track are on the expansion's own board.
 
 # Backgammon
 ## Nackgammon
@@ -881,10 +1212,17 @@ Only in some boxes. All are wild, so you also choose the color.
 - **Customizable cards:** write your own rule in pencil. Agree before you start on how many to use, 1 to 3. They score 50 in recent official rules.
 
 # Yatzy
-## Maxi Yatzy~
-- **6 dice** and 20 rows. New ones are three pairs, two three of a kinds, five of a kind and a full straight 1-2-3-4-5-6.
-- The bonus is 100 points at 84 or more.
-- Many save the rolls they do not use for later turns.
+## Maxi Yatzy
+**6 dice** and 20 rows. Otherwise as usual: up to 3 throws a turn, and one row to fill.
+| New or changed row | Points
+| Bonus at 84 or more in ones to sixes | 100
+| Three pairs | The sum of the 6 dice
+| Five of a kind | The sum of those 5 dice
+| Full straight, 1-2-3-4-5-6 | 21
+| Villa: twice three of a kind | The sum of the 6 dice
+| Tower: four of a kind and a pair | The sum of the 6 dice
+| Maxi Yatzy: six of a kind | 100
+- Many save the throws they do not use for a later turn.
 ## Forced order
 - Fill the rows from the top down: ones first, then twos, and so on to yatzy.
 - The bonus is usually given at 42 instead of 63, which is two of each number.
