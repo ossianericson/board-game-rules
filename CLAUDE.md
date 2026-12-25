@@ -48,6 +48,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t7_bridge.js` | Pure scoring for Bridge, tested by `test_bridge.js` |
 | `src/js/t7_cards.js`, `t7_<game>.js` | Pure logic for the card games against the computer, one object per game in `SP`. The functions every game has are listed at the top of `t7_cards.js` |
 | `src/js/t8_*.js` | Screens for the playable games. `t8_shell.js` is the frame |
+| `src/js/t8_latest.js` | The row "Senast" on the front page, tested by `test_latest.py` |
 | `src/js/t8_lookup.js` | Card lookup: the search box on a game's rules page |
 | `src/js/t8_table.js` | The card table shared by the card games in `SP`: other players, middle, own hand, buttons, results. What a game gives it is listed at the top |
 | `src/js/t7_duel.js`, `t8_duel.js` | Search and screen shared by the board games for two (`SD`) |
@@ -70,6 +71,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 
 Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order.py` checks it.
 
+0. "Latest / Senast", between the search and the tools, only when there is something to show: the four games and rules pages that were opened last. A saved game says "pågår" there and has a white dot on its tile. Asked for by Ossian on 25 December 2026. It has its own buttons (`.snt`, `data-sen`), so that a test that looks for `.pti` finds one tile only. The browser must not scroll by itself when a game is closed (`history.scrollRestoration` in `playOpen`).
 1. "Play here / Spela här", open: tiles for every game that can be played, in four groups: Small games, Solitaire / Patiens, Card games / Kortspel, Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone (11 of them).
 2. "Rules / Regler", last, folded from the start: Board games, Card games, Small games, Casino games (`KO` in `build.py`; the order in `rules.txt` does not matter). Board games come first because they cannot be played in the app. Swedish names are in `CAT` in `build.py`.
 
@@ -312,7 +314,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - **Chrome is not Safari.** The 3D dice were first published invisible on Ossian's iPhone, although all tests passed: in Safari a box inside a `<button>` with `width:100%` and `aspect-ratio` gets the size 0. Give such a box a size of its own (`--dw`), and run `test_webkit.py`. New screens should be looked at there too.
 - Never run `test_webkit.py` twice at the same time: the two share saved data and disturb each other. Tried on 25 December 2026: three runs alone passed, two at once failed.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `CAS`, `SND`, `DWV`, `SHK`, `D3`, `ya`, `bac`, `cra`, `KNM`, `KLV`, `kchips`, `TS`, `tbord`, `sib`, `dsv`, `dnm`, CSS `kx`, `tb`, `ld`, `my`, `bx`, `gr`, `skc`, `pk`, `bl`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `CAS`, `SND`, `DWV`, `SHK`, `LAT`, `D3`, `ya`, `bac`, `cra`, `KNM`, `KLV`, `kchips`, `TS`, `tbord`, `sib`, `dsv`, `dnm`, CSS `kx`, `tb`, `ld`, `my`, `bx`, `gr`, `skc`, `pk`, `bl`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
@@ -439,7 +441,7 @@ Ossian asked for a plan to refine what is there, no more games, and chose from i
 All 64 games were opened and looked at on 390 × 664, and the 24 on the card table were played to the end. That gave the list:
 
 1. **Putsa:** words broken in the middle in the small boxes of the other players (President, Uno, Vändåtta), the winner of Liar's dice is called "ute" when the game is over, "Summa" is cut off in Balut, the timer's sound is silenced in silent mode as the dice were, first person in the rules ("i versionen jag hittade": Power Grid France, Concordia Corsica, Brass): klart. "Passade" is now "Pass" and "Hoppades över" "Står över" in the small boxes. The timer asks for `playback` only while it sounds and then closes the loudspeaker, so that music from other apps is disturbed as little as possible (`hush` in `t2_timer.js`); that the music comes back by itself is not tried
-2. **Hitta snabbt:** a row "Senast" at the top with the four latest games or rules pages and "pågår" on those that are saved (Ossian has seen a picture of it), and the saved copy of the page shown at once, because `sw.js` always asks the net first, about 640 kB: not started
+2. **Hitta snabbt:** a row "Senast" at the top with the four latest games or rules pages and "pågår" on those that are saved (Ossian has seen a picture of it): klart. **Not asked for and not decided:** to show the saved copy of the page at once. `sw.js` always asks the net first, about 640 kB, which is slow on a bad connection, but then a new version is seen one visit later
 3. **Samma språk överallt:** "Din tur" when one person plays against the computer (now "Röd ska slå", "Spelare 2 drar"), one set of names for the levels (now Lätt/Normal, Lätt/Vanlig/Svår and Lätt/Medel/Svår), Start always in sight (now below the edge in 9 games on 390 × 664 and 18 on 375 × 553), the same headings on the nine dice pages as on the other rules pages: not started
 4. **Lära sig medan man spelar:** "Tips" in every game against the computer, what level Normal would do with the same view (now only the solitaires, and something like it in Canasta, Femhundra, Kasino and Mulle), and a button from a game to its whole rules page: not started
 5. ~~Minnas hur det gick: won and lost for each game and level, and a backup to a file.~~ Not chosen.
