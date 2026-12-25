@@ -138,6 +138,11 @@ Ludo and Ten thousand (asked for by Ossian on 25 December 2026): each seat is a 
 - **Sea battle** (`skepp`, Sänka skepp in Swedish): logic is `SKE` in `t7_skepp.js`, the screen is `t8_skepp.js`, CSS `sk-`. Only against the computer. Never called Battleship as a title, since that is Hasbro's trademark (only a ship and a search word). 10 × 10 and ships of 5, 4, 3, 3 and 2, checked against Wikipedia and several rule pages. Choices: ships may lie next to each other (off, as is common on paper), a hit gives another shot (off). Chosen by Claude: the app always says which ship was sunk, the starter is drawn, your fleet is kept for the next game. The computer only gets `view`: its own shots and which lengths are left. Easy fires at random and next to hits (about 65 shots to sink all), Normal counts how many ways the ships that are left can lie (about 40). The screen never holds the ships that have not been found.
 - **Code breaker** (`koden`, Knäck koden in Swedish): logic is `KOD` in `t7_koden.js`, the screen is `t8_koden.js`, CSS `kn-`. Never called Mastermind (only a search word). Rules checked against Wikipedia (Mastermind, Bulls and cows). Own look: eight symbols that differ in both shape and color, and the answer as a figure and dots. 4 or 5 symbols among 6 or 8, repeats or not, 10 guesses (12 with 5 symbols). Chosen by Claude: a choice that shows how many codes still fit, the same guess twice is refused, the best result is saved for each set of choices.
 
+### Solitaires from 25 December 2026
+
+Eight solitaires asked for by Ossian. The rules are one object each in `PAT` (`t7_pat.js` and `t7_<id>.js`), the screens `patgame(id, o)` in `t8_pat.js` and `t8_<id>.js`, on the same table as Klondike, FreeCell and Spider (`table` in `t8_cards.js`). What a game gives is listed at the top of the two files. Everything that changes lies in the piles and `s.x`, so Undo works by itself. Hints are used for taps too: a card goes where the hint says if there are several places. "No more moves" is shown when nothing can be done. Tests: `patlib.js` (deals, whole games by the hints and at random, no card lost) and `patlib.py` (screen, five sizes), one `test_<id>.js` and `.py` per game. Rules checked against Wikipedia and at least one more site.
+- **Pyramid** (`pyramid`): pairs from the pyramid, the card just turned up and the used cards, as at Wikipedia, which lets the two last also go together. Turning the stock over 0, 2 or any number of times is a choice; 2 is the standard, as at catsatcards.com, semicolon.com and Arkadium. Chosen by Claude: you win when the pyramid is gone ("relaxed" in the sources), and a card may not be taken together with a card it lies on. The hints alone win about 28 %.
+
 ## Card games against the computer
 
 One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
@@ -359,7 +364,7 @@ When everything is done: run the whole test suite, send the html file, and tell 
 
 Asked for by Ossian on 25 December 2026, to be done **after** the two queues above, in this order, one commit per game, without asking between them. All go under Solitaire / Patiens, with a rules page and playable, in Swedish and English, and the same demands as in the queue before (two sources, own words and design, tests, WebKit).
 
-1. Pyramiden (Pyramid): remove pairs that add up to 13
+1. Pyramiden (Pyramid): remove pairs that add up to 13: klart
 2. TriPeaks: take cards one step up or down. Fast, suits a phone
 3. Yukon: like Harpan but without a stock, and whole groups may be moved even when they are not in order
 4. Golfpatiens (Golf solitaire): clear the table one step at a time. Called so to keep it apart from the card game Golf

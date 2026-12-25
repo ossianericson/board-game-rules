@@ -1407,3 +1407,28 @@ De första poängen måste vara minst **1000** på en tur. Sedan får du stanna 
 - Risken att ett slag inte ger **något**: 2 av 3 med 1 tärning, 44 % med 2, 28 % med 3, 16 % med 4, 8 % med 5 och 2 % med 6.
 - Med bara 1 eller 2 tärningar kvar är det oftast bäst att stanna.
 - Du behöver inte lägga undan allt som ger poäng. En ensam 5:a kan vara bättre att slå om.
+
+# Pyramid|1 spelare · 5–10 min
+## I korthet
+Töm en pyramid av kort genom att ta bort par som blir **13** ihop.
+## Förberedelser
+- Blanda en kortlek. Lägg **28** kort med framsidan upp i en pyramid: 1 kort i första raden, 2 i den andra och så vidare till **7** i den sista.
+- Varje kort täcker delvis de två ovanför.
+- De andra 24 korten är talongen, med baksidan upp.
+## Vad korten är värda
+Ess är **1**, sifferkorten som de är, knekt är **11**, dam **12** och kung **13**. Färgen spelar ingen roll.
+## Spelet
+- Ta bort två fria kort som blir 13 ihop: dam och ess, knekt och 2, 10 och 3, 9 och 4, 8 och 5, 7 och 6.
+- En **kung** går bort ensam.
+- Ett kort i pyramiden är fritt när inget kort ligger på det.
+- Vänd upp **ett** kort i taget från talongen. Du får använda det med ett fritt kort i pyramiden, eller med det översta av de använda korten. Använder du det inte läggs det på de använda.
+- Det översta av de använda korten är alltid fritt.
+## När talongen är slut
+Vänd de använda korten och gå igenom dem igen, högst **2** gånger. Det här skiljer sig: en del gör det aldrig, andra hur ofta som helst.
+## Slut
+- Du vinner när hela pyramiden är borta.
+- Den strängaste regeln är att även talongen ska bort. Då går bara ungefär 1 spel av 50 att vinna.
+## Planera
+- Se efter vilka kort som ligger på sin egen partner, till exempel en 4:a långt under en 9:a.
+- Ta först par där båda korten ligger i pyramiden.
+- Ta kungar så fort de är fria.

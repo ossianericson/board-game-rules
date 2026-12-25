@@ -2731,6 +2731,31 @@ With 3 players there are no vices. With 5 or more, those in the middle are citiz
 - Keep a 2 or an ace to take over the lead when you have few cards left.
 - Do not split a pair or three without a reason.
 
+# Pyramid|classic|#8a6a35|1 player · 5–10 min|https://en.wikipedia.org/wiki/Pyramid_(solitaire)
+## At a glance
+Clear a pyramid of cards by taking away pairs that add up to **13**.
+## Setup
+- Shuffle one pack. Deal **28** cards face up in a pyramid: 1 card in the first row, 2 in the second, and so on to **7** in the last.
+- Each card partly covers the two above it.
+- The other 24 cards are the stock, face down.
+## What the cards count
+Ace is **1**, the number cards count as they are, jack is **11**, queen **12** and king **13**. Suits do not matter.
+## Play
+- Take away two free cards that add up to 13: queen and ace, jack and 2, 10 and 3, 9 and 4, 8 and 5, 7 and 6.
+- A **king** goes by itself.
+- A card in the pyramid is free when no card lies on it.
+- Turn up **one** card at a time from the stock. You may use it with a free card in the pyramid, or with the top card of the used cards. If you do not use it, it goes on the used cards.
+- The top card of the used cards is always free.
+## When the stock is empty
+Turn the used cards over and go through them again, at most **2** times. This differs: some never do it, others do it as often as they like.
+## End
+- You win when the whole pyramid is gone.
+- The strictest rule is that the stock has to go too. Then only about 1 game in 50 can be won.
+## Plan ahead
+- Look at which cards lie on their own partners, such as a 4 far below a 9.
+- Take pairs with both cards in the pyramid first.
+- Take kings as soon as they are free.
+
 # Skitgubbe|classic|#6b4f2a|3 players best, 2–4 possible · 20 min|https://www.pagat.com/beating/skitgubbe.html
 ## At a glance
 Two games in one. First **collect** good cards, then **get rid** of them. The last one with cards is the skitgubbe.
