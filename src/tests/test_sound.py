@@ -1,43 +1,76 @@
-# Dice sounds: off from the start, the choice is remembered, knocks when the dice land in Yatzy, backgammon and the dice tool, silence after leaving, and room for the button
-import os,math
+# Dice sounds: off from the start, the choice is remembered, one piece of sound for each roll in every dice game and the dice tool, silence after leaving.
+# And what Safari needs: heard in silent mode, only while dice are in sight, a new engine when the old one is dead. How the rolls sound is in test_sound.js
+import os
 from pw import sync_playwright
 U='file://'+os.path.abspath(os.path.join(os.path.dirname(__file__),'../../Board game rules.html')).replace(' ','%20')
 bad=[]
 def ok(n,v,*x):
     print('ok' if v else 'FAIL',n,*x)
     if not v:bad.append(n)
-# counts contexts, knocks with their time, and stops
-SPY="""window.__c=0;window.__s=[];window.__x=0;const A=window.AudioContext;window.AudioContext=class extends A{constructor(...a){super(...a);window.__c++;window.__k=this}};
-const o=AudioBufferSourceNode.prototype.start,q=AudioBufferSourceNode.prototype.stop;AudioBufferSourceNode.prototype.start=function(t){window.__s.push(+(t-this.context.currentTime).toFixed(3));window.__b=this.buffer;return o.call(this,t)};AudioBufferSourceNode.prototype.stop=function(...a){window.__x++;return q.apply(this,a)};"""
+# __c engines made, __q closed, __s what was played: [seconds, where it began, loudest], __x stops. An iPhone's audioSession, and engines that can be made sick: __st a false state, __stop a clock that stands still, __slow ms before it runs
+SPY="""window.__c=0;window.__q=0;window.__s=[];window.__x=0;window.__st=null;window.__stop=null;window.__slow=0;Object.defineProperty(navigator,'audioSession',{value:{type:'auto'},configurable:true});
+const A=window.AudioContext;window.AudioContext=class extends A{constructor(...a){super(...a);window.__c++;this.n=window.__c;this.b=performance.now();window.__k=this}
+get state(){return window.__st&&this.n<=window.__st[0]?window.__st[1]:performance.now()-this.b<window.__slow?'suspended':super.state}get currentTime(){return window.__stop&&this.n<=window.__stop?7:super.currentTime}resume(){return window.__st&&this.n<=window.__st[0]?new Promise(()=>{}):super.resume()}close(){window.__q++;return super.close()}};
+const o=AudioBufferSourceNode.prototype.start,q=AudioBufferSourceNode.prototype.stop;AudioBufferSourceNode.prototype.start=function(t,f){let m=0;this.buffer.getChannelData(0).forEach(v=>m=Math.max(m,Math.abs(v)));window.__s.push([+this.buffer.duration.toFixed(3),+(f||0).toFixed(3),+m.toFixed(2)]);return o.call(this,t,f||0)};AudioBufferSourceNode.prototype.stop=function(...a){window.__x++;return q.apply(this,a)};"""
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--autoplay-policy=user-gesture-required']);err=[]
-    def ctx(w=390,h=664,m='no-preference'):
-        c=b.new_context(viewport={'width':w,'height':h},locale='sv-SE',has_touch=True,reduced_motion=m);c.add_init_script(SPY);pg=c.new_page();pg.on('pageerror',lambda e:err.append(str(e)));pg.goto(U);return pg
+    def ctx(w=390,h=664,m='no-preference',l='sv-SE'):
+        c=b.new_context(viewport={'width':w,'height':h},locale=l,has_touch=True,reduced_motion=m);c.add_init_script(SPY);pg=c.new_page();pg.on('pageerror',lambda e:err.append(str(e)));pg.goto(U);return pg
     new=lambda pg:pg.evaluate("()=>{let s=window.__s;window.__s=[];return s}")
-    pg=ctx();pg.click('.sv [data-play=yatzy]');pg.click('#pgo');bt=pg.locator('#pv .snd');ok('off from the start',bt.get_attribute('aria-pressed')=='false' and bt.get_attribute('aria-label')=='Tärningsljud');pg.click('#yr');pg.wait_for_timeout(300);ok('silent, and nothing created',pg.evaluate('[__c,__s.length]')==[0,0]);pg.wait_for_selector('tr.ok')
-    bt.click();ok('on, with a knock to hear it',bt.get_attribute('aria-pressed')=='true' and len(new(pg))==3 and pg.evaluate("__c===1&&localStorage.getItem('snd')==='1'"));pg.wait_for_timeout(200);ok('running after the tap',pg.evaluate("__k.state")=='running');pg.screenshot(path='/tmp/s_yatzy.png')
-    pg.click('#yr');s=new(pg);ok('yatzy: knocks during the throw',5<=len(s)<=60 and 0<=min(s) and .3<max(s)<2.7 and s==sorted(s),len(s),s[:4],s[-1:]);pg.wait_for_timeout(200);x=pg.evaluate('__x');pg.click('#px');ok('silent after leaving',pg.evaluate('__x')>x);pg.wait_for_timeout(100)
-    a=pg.evaluate("()=>{let a=__b.getChannelData(0),m=0,e=0,l=0;a.forEach((v,i)=>{m=Math.max(m,Math.abs(v));e+=v*v;if(i>a.length*.9)l=Math.max(l,Math.abs(v))});return[m,Math.sqrt(e/a.length),l,__b.duration]}");ok('a short knock that dies away',.85<a[0]<=.91 and a[1]>.01 and a[2]<.06 and a[3]<.12,[round(v,3) for v in a])
+    get=lambda pg,x:pg.evaluate('()=>('+x+')')
+    ty=lambda pg:get(pg,'navigator.audioSession.type')
+    def rolled(pg,n,lo,hi):
+        pg.wait_for_timeout(120);s=new(pg);ok(n,len(s)==1 and lo<s[0][0]<hi and .4<s[0][2]<=.95 and s[0][1]<.1,s)
+    pg=ctx();pg.click('.sv [data-play=yatzy]');pg.click('#pgo');bt=pg.locator('#pv .snd');ok('off from the start',bt.get_attribute('aria-pressed')=='false' and bt.get_attribute('aria-label')=='Tärningsljud');pg.click('#yr');pg.wait_for_timeout(300);ok('silent, and nothing created',get(pg,'[__c,__s.length,navigator.audioSession.type]')==[0,0,'auto']);pg.wait_for_selector('tr.ok')
+    bt.click();rolled(pg,'on, with a roll to hear it',.4,1);ok('remembered, and heard in silent mode',bt.get_attribute('aria-pressed')=='true' and get(pg,"[__c,localStorage.getItem('snd'),__k.state]")==[1,'1','running'] and ty(pg)=='playback');pg.screenshot(path='/tmp/s_yatzy.png')
+    pg.click('#yr');rolled(pg,'yatzy',.7,2.8);x=get(pg,'__x');pg.click('#px');ok('silent after leaving, and the loudspeaker is let go',get(pg,'__x')>x and get(pg,'[__c,__q]')==[1,1] and ty(pg)=='auto');pg.wait_for_timeout(100)
+    pg.click('.sv [data-play=kvarn]');pg.click('#pgo');pg.wait_for_timeout(150);pg.click('#px');pg.wait_for_timeout(120);ok('nothing created where there are no dice',get(pg,'__c')==1 and ty(pg)=='auto')
     pg.reload();pg.click('.sv [data-play=backgammon]');pg.click('[data-c=m] [data-i="0"]');pg.click('#pgo');ok('remembered after a reload',pg.locator('#pv .snd').get_attribute('aria-pressed')=='true');pg.click('#bs')
-    pg.evaluate("s=>0",0);pg.click('#px');pg.wait_for_timeout(60);pg.evaluate("()=>{let a=JSON.parse(localStorage.play);a.backgammon.f='r';a.backgammon.d=null;a.backgammon.q=[];localStorage.play=JSON.stringify(a)}");pg.reload();pg.click('.sv [data-play=backgammon]');new(pg);pg.click('#br');s=new(pg);ok('backgammon: three knocks a die',len(s)in(5,6) and max(s)<1.5,s);pg.wait_for_selector('#bk_');pg.click('#px');pg.wait_for_timeout(60)
+    pg.click('#px');pg.wait_for_timeout(60);pg.evaluate("()=>{let a=JSON.parse(localStorage.play);a.backgammon.f='r';a.backgammon.d=null;a.backgammon.q=[];localStorage.play=JSON.stringify(a)}");pg.reload();pg.click('.sv [data-play=backgammon]');new(pg);pg.click('#br');rolled(pg,'backgammon',.9,1.6);pg.wait_for_selector('#bk_');pg.click('#px');pg.wait_for_timeout(60)
+    # engines that die. Each time the next tap has to give a new one that is heard
+    pg.click('.sv [data-play=gris]');pg.click('[data-c=n] [data-i="0"]');pg.click('#pgo');pg.wait_for_timeout(500)
+    def throw(n,new_):
+        c=get(pg,'__c');new(pg);pg.wait_for_function("()=>!document.querySelector('#tb-g').disabled&&!/Hoppa/.test(document.querySelector('#tb-g').textContent)",timeout=9000);pg.wait_for_timeout(350);pg.click('#tb-g');pg.wait_for_timeout(250);s=new(pg);ok(n,get(pg,'__c')==c+new_ and len(s)==1 and get(pg,'__k.state')=='running' and ty(pg)=='playback',get(pg,'__c')-c,s)
+    throw('a healthy engine is kept',0)
+    c=get(pg,'__c');pg.evaluate("c=>{window.__st=[c,'interrupted']}",c);throw('after a call: "interrupted"',1)
+    c=get(pg,'__c');pg.evaluate("c=>{window.__st=[c,'suspended']}",c);throw('does not wake up again',1)
+    c=get(pg,'__c');pg.evaluate("c=>{window.__st=null;window.__stop=c}",c);pg.wait_for_timeout(400);pg.click('#pm',force=True);throw('says "running" but the clock stands still',0 if get(pg,'__c')>c else 1);pg.evaluate("()=>{window.__stop=null}")
+    q=get(pg,'__q');pg.evaluate("()=>{Object.defineProperty(document,'hidden',{value:true,configurable:true});document.dispatchEvent(new Event('visibilitychange'))}");ok('let go when the page is hidden',get(pg,'__q')==q+1 and ty(pg)=='auto');pg.evaluate("()=>{delete document.hidden;document.dispatchEvent(new Event('visibilitychange'))}");ok('not started again without a tap',get(pg,'__q')==get(pg,'__c'))
+    pg.evaluate("()=>{window.__slow=300}");c=get(pg,'__c');new(pg);pg.wait_for_function("()=>!document.querySelector('#tb-g').disabled&&!/Hoppa/.test(document.querySelector('#tb-g').textContent)",timeout=9000);pg.click('#tb-g');pg.wait_for_timeout(600);s=new(pg);ok('a slow start joins the roll where it is',get(pg,'__c')==c+1 and len(s)==1 and .28<s[0][1]<.5,s);pg.evaluate("()=>{window.__slow=0}");pg.click('#px');pg.wait_for_timeout(100)
+    # the two games with a cup
+    pg.click('.sv [data-play=meyer]');pg.click('#pgo');pg.wait_for_timeout(300);new(pg);seen=[]
+    for i in range(60):
+        r=pg.locator('#ko-f [data-b=r]')
+        if r.count():new(pg);r.click();pg.wait_for_timeout(120);seen=new(pg);break
+        t=pg.locator('#ko-f [data-b=l],#ko-f [data-b=nx],#ko-f [data-b=a]')
+        if t.count():t.first.click()
+        else:pg.locator('#ko-m').click()
+        pg.wait_for_timeout(120)
+    ok('meyer: the cup is shaken',len(seen)==1 and .7<seen[0][0]<1 and seen[0][2]>.4,seen);pg.click('#px');pg.wait_for_timeout(80)
+    pg.click('.sv [data-play=liar]');new(pg);pg.click('#pgo');rolled(pg,"liar's dice: a new round",.7,1);pg.click('#px');pg.wait_for_timeout(80)
+    for g in('fia','tiotusen','box','skc','mexico','threes','pokert','balut','craps','sicbo'):
+        pg.click('.sv [data-play=%s]'%g);n=pg.locator('#pv .snd').count();pg.click('#px');pg.wait_for_timeout(50)
+        if n!=1:ok('the button in '+g,False,n)
+    ok('the button is in all dice games',True)
     def tool(pg,l='sv'):
         g=pg.locator('.%s .g[data-n="Uno"]'%l);g.locator('>summary').click();g.locator('.w>summary').click();pg.wait_for_timeout(150);pg.locator('.mt [data-v=dice]').click()
     tool(pg);ok('dice tool: same choice',pg.locator('#pk .snd').get_attribute('aria-pressed')=='true')
-    for u in(4,6,20):pg.click('#dt [data-v="%d"]'%u);new(pg);pg.click('#dr');s=new(pg);ok('dice tool T%d'%u,len(s)in(5,6),s);pg.wait_for_timeout(1500)
-    new(pg);pg.click('#dr');pg.wait_for_timeout(150);x=pg.evaluate('__x');pg.locator('.mt button').first.click();pg.wait_for_timeout(100);ok('silent after changing tab',pg.evaluate('__x')>x);pg.locator('.mt [data-v=dice]').click()
-    pg.click('#pk .snd');new(pg);pg.click('#dr');pg.wait_for_timeout(100);ok('off again',new(pg)==[] and pg.evaluate("localStorage.getItem('snd')")=='0');pg.screenshot(path='/tmp/s_tool.png');pg.reload();pg.click('.sv [data-play=yatzy]');ok('off is remembered too',pg.locator('#pv .snd').get_attribute('aria-pressed')=='false');pg.context.close()
-    # reduced motion: no roll to follow, one short knock
-    pg=ctx(m='reduce');pg.click('.sv [data-play=yatzy]');pg.click('#pgo');pg.click('#pv .snd');new(pg);pg.click('#yr');ok('reduced motion',len(new(pg))==3);pg.context.close()
-    # no sound in the browser at all: everything still works
-    c=b.new_context(viewport={'width':390,'height':664},locale='sv-SE');c.add_init_script("delete window.AudioContext;delete window.webkitAudioContext;window.AudioContext=undefined");pg=c.new_page();pg.on('pageerror',lambda e:err.append(str(e)));pg.goto(U);pg.click('.sv [data-play=yatzy]');pg.click('#pgo');pg.click('#pv .snd');pg.click('#yr');pg.wait_for_selector('tr.ok',timeout=4000);ok('works without audio',True);c.close()
+    for u in(4,6,20):pg.click('#dt [data-v="%d"]'%u);new(pg);pg.click('#dr');rolled(pg,'dice tool T%d'%u,.8,1.7);pg.wait_for_timeout(1500)
+    new(pg);pg.click('#dr');pg.wait_for_timeout(150);x=get(pg,'__x');pg.locator('.mt button').first.click();pg.wait_for_timeout(200);ok('silent after changing tab, and let go',get(pg,'__x')>x and get(pg,'__c')==get(pg,'__q') and ty(pg)=='auto');pg.locator('.mt [data-v=dice]').click()
+    pg.click('#pk .snd');new(pg);pg.click('#dr');pg.wait_for_timeout(150);ok('off again',new(pg)==[] and get(pg,"[localStorage.getItem('snd'),__c-__q,navigator.audioSession.type]")==['0',0,'auto']);pg.screenshot(path='/tmp/s_tool.png');pg.reload();pg.click('.sv [data-play=yatzy]');ok('off is remembered too',pg.locator('#pv .snd').get_attribute('aria-pressed')=='false');pg.context.close()
+    # reduced motion: no roll to follow, the dice land at once
+    pg=ctx(m='reduce');pg.click('.sv [data-play=yatzy]');pg.click('#pgo');pg.click('#pv .snd');pg.wait_for_timeout(120);new(pg);pg.click('#yr');rolled(pg,'reduced motion',.2,.6);pg.context.close()
+    # no sound in the browser at all, or one that refuses: everything still works
+    for n,s in(('without audio',"delete window.AudioContext;delete window.webkitAudioContext;window.AudioContext=undefined"),('with an engine that refuses',"window.AudioContext=class{constructor(){throw new Error('no')}}")):
+        c=b.new_context(viewport={'width':390,'height':664},locale='sv-SE');c.add_init_script(s);pg=c.new_page();pg.on('pageerror',lambda e:err.append(str(e)));pg.goto(U);pg.click('.sv [data-play=yatzy]');pg.click('#pgo');pg.click('#pv .snd');pg.click('#yr');pg.wait_for_selector('tr.ok',timeout=4000);ok('works '+n,True);c.close()
     # room in the header
     for w in(320,375,390):
         for l in('sv','en'):
             pg=ctx(w,568,'reduce');pg.click('[for=%s]'%l)
-            for g in('backgammon','yatzy','chess'):
+            for g in('backgammon','yatzy','chess','liar','meyer','skc'):
                 pg.click('.%s [data-play=%s]'%(l,g));pg.wait_for_timeout(50);r=pg.evaluate("()=>{let h=document.querySelector('#pv header'),o=[],p=-1;[...h.children].forEach(e=>{let r=e.getBoundingClientRect();if(r.left<p-.5||r.right>innerWidth||e.scrollWidth>e.clientWidth+1&&e.tagName!=='B'||e.tagName==='BUTTON'&&(r.width<43||r.height<43))o.push(e.id||e.className||e.tagName);p=r.right});return [o,h.getBoundingClientRect().height]}")
                 if r[0] or r[1]>60 or (g=='chess')!=(pg.locator('#pv .snd').count()==0):ok('header %d %s %s'%(w,l,g),False,r)
-                if w==320 and g=='backgammon':pg.screenshot(path='/tmp/s_320.png')
+                if w==320 and g in('backgammon','liar'):pg.screenshot(path='/tmp/s_320_%s_%s.png'%(g,l))
                 pg.click('#px');pg.wait_for_timeout(50)
             pg.context.close()
     ok('headers looked at',True)

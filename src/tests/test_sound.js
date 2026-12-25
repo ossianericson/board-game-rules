@@ -1,0 +1,20 @@
+// The dice sounds as numbers: how loud they are from a small loudspeaker, that they never break up, and that every knock comes when a die lands
+const fs=require('fs'),path=require('path'),J=f=>fs.readFileSync(path.join(__dirname,'../js',f),'utf8');
+const SND=new Function('load','save','X','d',J('t6_dicewav.js')+J('t6_sound.js')+';return SND')(()=>0,()=>{},a=>a,{});
+const D3=new Function('SND','calm','document','window',J('t6_dice3d.js')+';return D3')({stop(){},hits(){},hand:()=>[]},()=>false,{},{});
+let bad=0;const ok=(n,v,...x)=>{console.log(v?'ok':'FAIL',n,...x);if(!v)bad++};const R=24000;
+// as a phone plays it (little below 350 Hz) and as the ear hears it (A-weighting): the loudest eighth of a second, in dB
+function level(a){const n=1<<Math.ceil(Math.log2(a.length)),re=new Float64Array(n),im=new Float64Array(n);re.set(a);fft(re,im,1);for(let i=0;i<n;i++){const f=Math.max(1,Math.min(i,n-i)*R/n),w=1.2589*12194**2*f**4/((f*f+20.6**2)*Math.sqrt((f*f+107.7**2)*(f*f+737.9**2))*(f*f+12194**2)),p=1/Math.sqrt(1+(350/f)**8);re[i]*=w*p;im[i]*=w*p}fft(re,im,-1);let s=0,m=0;const k=R/8;for(let i=0;i<n;i++){const v=re[i]/n;s+=v*v;if(i>=k){const u=re[i-k]/n;s-=u*u}m=Math.max(m,s/k)}return 10*Math.log10(m+1e-12)}
+function fft(re,im,sg){const n=re.length;for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){[re[i],re[j]]=[re[j],re[i]];[im[i],im[j]]=[im[j],im[i]]}}for(let l=2;l<=n;l<<=1){const a=sg*2*Math.PI/l;for(let i=0;i<n;i+=l)for(let j=0;j<l/2;j++){const c=Math.cos(a*j),s=Math.sin(a*j),u=i+j,v=u+l/2,x=re[v]*c-im[v]*s,y=re[v]*s+im[v]*c;re[v]=re[u]-x;im[v]=im[u]-y;re[u]+=x;im[u]+=y}}}
+const peak=a=>a.reduce((m,v)=>Math.max(m,Math.abs(v)),0),dice=(n,s)=>Array.from({length:n},(_,k)=>({d:{q:[1,0,0,0],x:8,y:20,z:1,K:s?D3.kin(s):null},to:[8+(k-(n-1)/2)*2.8,20],f:k%4,txt:!!s}));
+// loudness of 1 ms at a time, and whether something new is heard just after t
+const env=a=>{const e=[];for(let i=0;i+24<=a.length;i+=24){let s=0;for(let j=0;j<24;j++)s+=a[i+j]**2;e.push(Math.sqrt(s/24))}return e};
+const rises=(e,t)=>{const k=Math.round(t*1000),b=Math.max(...e.slice(Math.max(0,k-4),Math.max(1,k-1)),1e-4);return Math.max(...e.slice(Math.max(0,k-1),k+4))>b*1.25};
+{let lo=9,hi=-99,pk=0,early=0,miss=0,n=0,nan=0,end=0,long=0;for(let i=0;i<300;i++){const s=[0,4,8,10,12,20][i%6],m=1+i%6,f=D3.hop(dice(m,s)),h=SND.hand(m).concat(f.hits),a=SND.blend(h),l=level(a),e=env(a);lo=Math.min(lo,l);hi=Math.max(hi,l);pk=Math.max(pk,peak(a));if(a.some(v=>v!==v))nan++;end=Math.max(end,Math.abs(a[a.length-1]));if(m===1)[0,2].forEach(k=>{n++;if(!rises(e,f.hits[k][0]))miss++});const t1=Math.min(...f.hits.map(x=>x[0]));if(Math.max(...SND.hand(m).map(x=>x[0]))>t1-.1)early++;if(a.length/R>1.75)long++}
+ok('rolled where they are: loud enough from a phone',lo>-28&&hi<-12,lo.toFixed(1),hi.toFixed(1),'dB');ok('never breaks up, ends in silence',pk<=.95&&!nan&&end<.001,pk.toFixed(2));ok('a knock when the die lands',miss===0,miss,'of',n);ok('the hand is quiet before the dice land',early===0);ok('over when the dice lie still',long===0)}
+{let lo=9,hi=-99,pk=0;for(let i=0;i<40;i++){const a=SND.blend(SND.hand(5).concat(D3.toss(dice(5),0,19,20).hits)),l=level(a);lo=Math.min(lo,l);hi=Math.max(hi,l);pk=Math.max(pk,peak(a))}ok('thrown over the table',lo>-24&&hi<-12&&pk<=.95,lo.toFixed(1),hi.toFixed(1),'dB',pk.toFixed(2))}
+{const c=SND.cup(),a=SND.blend(c),b=SND.blend(SND.land(5)),s=SND.blend([[0,.2,0]]),l=SND.blend([[0,1,0]]);ok('cup and all at once',a.length/R<1&&b.length/R<.5&&level(a)>-28&&level(b)>-22,level(a).toFixed(1),level(b).toFixed(1));ok('a hard knock is louder than a soft one',level(l)-level(s)>6,(level(l)-level(s)).toFixed(1),'dB');ok('nothing to play',SND.blend([]).length>0&&peak(SND.blend([]))===0)}
+{const x=[];for(let i=0;i<20;i++)x.push(Array.from(SND.blend([[0,.8,0]])).slice(0,400).map(v=>v.toFixed(3)).join());ok('knocks differ',new Set(x).size>15)}
+// off: nothing happens, also without a page
+ok('off from the start',SND.on()===false&&SND.hits([[0,1,0]])===0);
+console.log(bad?'FAIL '+bad:'sound ok');process.exit(bad?1:0);

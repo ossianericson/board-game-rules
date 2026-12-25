@@ -6,6 +6,7 @@ node test_holdem.js || exit 1
 node test_bismarck.js || exit 1
 node test_bridge.js || exit 1
 node test_dice3d.js || exit 1
+node test_sound.js || exit 1
 node test_yatzy.js || exit 1
 node test_backgammon.js || exit 1
 node test_casino.js || exit 1

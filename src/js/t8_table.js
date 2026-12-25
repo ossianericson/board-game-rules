@@ -8,6 +8,7 @@ mid(v)                    the middle of the table
 hand(v)                   the cards in hand, in order (handh(v): own HTML instead, or null). ok(v): those that can be tapped now, or null for no shading
 tap(c,v), foot(v), msg(v) a tapped card, the buttons, the line at the top
 nofoot                    true when there are seldom buttons: the space goes to the cards
+snd(move)                 true for the moves that roll dice in a cup, ['start'] is a new game: gives the sound button and the sound
 end(v)                    {t: title, rows: [[seat, text, points this deal, total]], s: text below}. After a deal and after the game
 wait(v)                   pause before the next move of the table or a computer player, in ms
 T.trick, T.trump, T.laytap, T.trickwait and T.trickmsg are the parts of a trick game.
@@ -31,7 +32,8 @@ T.btn=function(k,t,f,c,dis){H[k]=f;return '<button type="button" data-b="'+k+'" 
 T.no=function(t){note=t;draw();var k=tk;later(2600,function(){if(k===tk&&note===t){note='';draw()}})};
 /* gives the class once for each new key, so that a card only slides in when it is new */
 T.once=function(k,c){if(seen===k)return '';seen=k;return c};
-T.act=function(m){if(s.ph==='spel'&&s.t)return false;note='';if(!G.play(s,m,rnd))return false;T.sel=[];T.x={};store();go();return true};
+T.act=function(m){if(s.ph==='spel'&&s.t)return false;note='';if(!G.play(s,m,rnd))return false;T.sel=[];T.x={};store();go();heard(m);return true};
+function heard(m){if(o.snd&&o.snd(m)&&(!o.wait||o.wait(vw)>99))SND.hits(SND.cup())}
 T.draw=draw;
 function store(){psave(s.ph==='slut'?null:s)}
 function put(k,h){if(old[k]===h)return;old[k]=h;var e=pq('#ko-'+k);if(e)e.innerHTML=h}
@@ -49,11 +51,11 @@ msg(note||(over?'':o.msg(v)));fitk(v,over)}
 /* shrink the cards until everything fits. The size is kept during a deal, so that the table does not jump */
 var K=1,KG='';function fitk(v,over){var e=pq('#ko'),k,g=v.gv+(over?'e':'');if(g!==KG){KG=g;K=1}k=K;for(;;){e.style.setProperty('--k',k);e.classList.toggle('ti',k<.93);if(e.scrollHeight<=e.clientHeight+1||k<.52)break;k-=.06}K=k}
 function click(e){var b=e.target.closest('[data-b],[data-k]'),k;if(!b||!pq('#ko')||!pq('#ko').contains(b)&&!pq('#pf').contains(b)){/* a tap on the table hurries the computer players */if(!b&&e.target.closest&&e.target.closest('#ko')&&s&&s.ph==='spel'&&s.t!==0&&T.hurry)T.hurry();return}if(b.disabled)return;k=b.getAttribute('data-b');if(k){if(H[k])H[k]();return}if(s.ph!=='spel')return;if(s.t){T.no(X('Wait for your turn','Vänta på din tur'));return}note='';o.tap(+b.getAttribute('data-k'),vw,b)}
-function step(){var v,m;note='';if(s.t<0)m=['go'];else{v=G.view(s,s.t);m=G.cpu(v,s.lv,rnd)}if(!G.play(s,m,rnd)&&!G.play(s,G.legal(s)[0],rnd))return;store();go()}
+function step(){var v,m;note='';if(s.t<0)m=['go'];else{v=G.view(s,s.t);m=G.cpu(v,s.lv,rnd)}if(!G.play(s,m,rnd)&&!G.play(s,m=G.legal(s)[0],rnd))return;store();go();heard(m)}
 function go(){var k=++tk,done=false;draw();if(s.ph==='slut'){later(1500,function(){if(k===tk)finish()});return}if(s.ph!=='spel'||s.t===0)return;function f(){if(done||k!==tk)return;done=true;step()}T.hurry=f;later(o.wait?o.wait(vw):900,f)}
 function finish(){var e=o.end(vw),r=e.rank;if(!r)return;pend(e.win,'<ol class="ord">'+r.map(function(q){return '<li><b>'+q[0]+'</b><span>'+(typeof q[1]==='number'?T.nm(q[1]):q[1])+'</span><em>'+q[2]+'</em></li>'}).join('')+'</ol>'+(e.last?'<p>'+e.last+'</p>':''),'',again)}
 function again(){begin(s.o)}
-function begin(x){KG='';T.sel=[];T.x={};note='';seen='';s=G.start(o.opt(x),rnd);s.o=cp(x);store();go()}
+function begin(x){KG='';T.sel=[];T.x={};note='';seen='';s=G.start(o.opt(x),rnd);s.o=cp(x);store();go();heard(['start'])}
 /* places 1, 2, 2, 4 from totals. low: lowest wins */
 T.rank_=function(t,low){return t.map(function(x,i){return[1+t.filter(function(y){return low?y<x:y>x}).length,i,x]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]})};
 T.winner=function(r){var w=r.filter(function(q){return q[0]===1}).map(function(q){return q[1]});return w.length>1?T.list(w.map(T.nm))+X(' share the win',' delar segern'):w[0]===0?X('You win!','Du vinner!'):T.nm(w[0])+X(' wins',' vinner')};
@@ -67,7 +69,7 @@ T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('Yo
 T.trickwait=function(v){return v.t<0?1500:850};
 T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is playing …','spelar …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
 T.taken=function(k){return k+(k===1?X(' trick',' stick'):X(' tricks',' stick'))};
-o=make(T);PG[id]={kort:id!=='uno'&&!o.nokort,n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
+o=make(T);PG[id]={kort:id!=='uno'&&!o.nokort,snd:!!o.snd,n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
 /* common choices */
 function kchips(a,b){return[['n',['Computer players','Datorspelare'],(function(){var r=[];for(var i=a;i<=b;i++)r.push([i,''+i]);return r})(),Math.min(b,3)],KLV]}
 var KLV=['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Normal','Normal']]],0];
