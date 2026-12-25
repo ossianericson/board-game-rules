@@ -1032,3 +1032,27 @@ Vid **30** poäng är du ute: du har blivit en gurka. Ge igen tills bara en spel
 - Spara en 2:a eller 3:a till sista sticket, och några höga kort som låter dig behålla den tills dess.
 - Korten i mitten är de farliga. Spela dem medan de fortfarande kan slå något.
 - En spelare som lägger en 7:a utan att slå något har inget lägre. Kom ihåg det.
+
+# Spider|1 spelare · 10–30 min
+## I korthet
+En patiens med **två kortlekar**. Bygg följder från kung till ess i samma färg. Du väljer hur svår den är genom att spela med 1, 2 eller 4 färger.
+## Förberedelser
+- Blanda ihop två kortlekar: 104 kort.
+- Lägg **10 kolumner**: 6 kort i de fyra första, 5 i de andra. Bara det sista i varje är uppvänt.
+- De andra **50** korten är talongen.
+- Med riktiga kort spelar du med alla 4 färger. Vill du ha det lättare räknar du spader och klöver som en färg, och hjärter och ruter som den andra.
+## Spelet
+- Lägg ett kort på ett som är **ett högre**, oavsett färg: vilken 6:a som helst på vilken 7:a som helst.
+- Flera kort får flyttas ihop bara om de är en följd i **samma färg**.
+- När ett nedvänt kort ligger sist i en kolumn vänder du upp det.
+- En tom kolumn tar vilket kort som helst, eller en följd i samma färg.
+- En hel följd i samma färg, från **kung till ess**, läggs bort.
+## Talongen
+Lägg ut **10 nya kort**, ett uppvänt i varje kolumn. Ingen kolumn får vara tom då. Talongen räcker till **5** gånger.
+## Slut
+Du vinner när alla **8** följder är bortlagda.
+## Planera
+- Välj samma färg när du kan. En följd i blandade färger sitter fast.
+- Vänd upp de nedvända korten först, i de kortaste kolumnerna.
+- En tom kolumn är det bästa du har. Använd den för att sortera följder till rätt färg.
+- Gör allt du kan innan du lägger ut nya kort.

@@ -1,0 +1,12 @@
+// Spider: deal, moves, runs, and whole games by the hint
+const fs=require('fs'),path=require('path'),J=f=>fs.readFileSync(path.join(__dirname,'../js',f),'utf8'),T=require('./cardlib.js'),{eq}=T,R=T.rng(5);
+const L=new Function(J('t7_logic.js')+J('t7_spider.js')+';return {spf,spideal,spirun,spipick,spidrop,spidone,spican,spihint,cid,crk,csu}')();
+const mix=a=>{for(let i=a.length-1;i>0;i--){const j=R(i+1);[a[i],a[j]]=[a[j],a[i]]}return a},pack=()=>mix([...Array(104).keys()]);
+let p=L.spideal(pack());eq('deal',p.map(a=>a.length),[6,6,6,6,5,5,5,5,5,5,0,0,0,0,0,0,0,0,50]);eq('only the last is face up',p.slice(0,10).every(a=>a.every((c,i)=>(c>=0)===(i===a.length-1))),true);eq('all cards',new Set(p.flat().map(L.cid)).size,104);
+for(const n of[1,2,4]){const c={};for(let i=0;i<104;i++){const x=L.spf(i,n);c[x]=(c[x]||0)+1}eq('suits '+n,[Object.keys(c).length,[...new Set(Object.values(c))]],[13*n,[8/n]])}
+const e=()=>Array.from({length:19},()=>[]);p=e();p[0]=[-5,9,8,7+13,6+13];p[1]=[10];eq('runs',[L.spirun(p[0],4),L.spirun(p[0],1),L.spipick(p,0,2,4),L.spipick(p,0,2,1),L.spipick(p,0,0,1)],[3,1,false,true,false]);eq('drop',[L.spidrop(p,[9],1),L.spidrop(p,[8],1),L.spidrop(p,[8],2),L.spidrop(p,[9],10)],[true,false,true,false]);
+p[2]=[-3,...Array.from({length:13},(_,i)=>12-i)];eq('whole suit',L.spidone(p,4),2);p[2][5]+=13;eq('not in mixed suits',[L.spidone(p,4),L.spidone(p,1)],[-1,2]);
+eq('may deal',[L.spican(p),(p[18]=[-9],L.spican(p)),(p=L.spideal(pack()),L.spican(p))],[0,-1,1]);
+const clear=(p,n)=>{for(let i;(i=L.spidone(p,n))>=0;){let t=10;while(p[t].length)t++;const A=p[i];p[t]=A.splice(A.length-13);if(A.length&&A[A.length-1]<0)A[A.length-1]=L.cid(A[A.length-1])}};
+for(const n of[1,2,4]){let won=0,mv=0,bad=0;const G=150;for(let g=0;g<G;g++){p=L.spideal(pack());const seen=new Set();for(let k=0;k<700;k++){let h=L.spihint(p,n);if(!h)break;const key=JSON.stringify(p);if(seen.has(key)){if(L.spican(p)===1)h=[18,-1];else break}seen.add(key);if(h[1]<0){if(L.spican(p)!==1){bad++;break}for(let i=0;i<10&&p[18].length;i++)p[i].push(L.cid(p[18].pop()))}else{if(!L.spipick(p,h[0],h[1],n)||!L.spidrop(p,p[h[0]].slice(h[1]),h[2])||h[0]===h[2])bad++;const A=p[h[0]];p[h[2]]=p[h[2]].concat(A.splice(h[1]));if(A.length&&A[A.length-1]<0)A[A.length-1]=L.cid(A[A.length-1])}clear(p,n);mv++;if(new Set(p.flat().map(L.cid)).size!==104)bad++}if(p.slice(10,18).every(a=>a.length===13))won++}eq('hints are allowed, '+n,bad,0);console.log(n,'suits: the hints alone win',(100*won/G).toFixed(0),'%, moves a game',(mv/G).toFixed(0))}
+T.done('Spider');

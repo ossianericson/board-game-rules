@@ -26,11 +26,11 @@ with sync_playwright() as p:
     ck('every tile opens its game',bad,[])
     ck('tile count',[pg.locator('.%s .pcat summary span'%l).inner_text() for l in('sv','en')],[str(N)]*2)
     for n,t in T['sv']:x=[q[1] for q in t];ck('tiles A-Ö '+n,x,az(x))
-    ck('solitaire',[q[0] for q in T['sv'][1][1]],['freecell','klondike'])
+    ck('solitaire',[q[0] for q in T['sv'][1][1]],['freecell','klondike','spider'])
     # every game that can be played has a tile. Card games have a button in their rules too
     J=''.join(open(f,encoding='utf8').read() for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../js/t8_*.js')));P=set(re.findall(r'\bPG\.(\w+)=',J))|set(re.findall(r"kbord\('(\w+)'",J))
     KB={l:pg.evaluate("l=>[...document.querySelectorAll('main.'+l+' .cat:not(.pcat)')].flatMap(c=>c.querySelector('h3').textContent.match(/^(Kortspel|Card games)$/)?[...c.querySelectorAll('.pbt')].map(b=>b.dataset.play):[])",l) for l in('sv','en')}
-    ck('buttons same in both',KB['sv'],KB['en']);ck('every game is found',sorted(P-set(al)),[]);ck('card tiles have rules',sorted(KB['sv']),sorted([q[0] for q in T['sv'][2][1]]+['klondike','freecell']))
+    ck('buttons same in both',KB['sv'],KB['en']);ck('every game is found',sorted(P-set(al)),[]);ck('card tiles have rules',sorted(KB['sv']),sorted([q[0] for q in T['sv'][2][1]]+['klondike','freecell','spider']))
     for i in KB['sv']:pg.evaluate("i=>{document.querySelector('.sv .pbt[data-play='+i+']').closest('.g').open=true;document.querySelectorAll('.sv .cat').forEach(c=>c.open=true)}",i);pg.click('.sv .pbt[data-play=%s]'%i);pg.wait_for_timeout(80);ck('button opens '+i,pg.locator('#pv').is_visible(),True);pg.click('#px');pg.wait_for_timeout(60)
     pg.reload()
     # rules

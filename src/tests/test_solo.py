@@ -20,6 +20,8 @@ with sync_playwright() as p:
         for i in range(400):
             if pg.evaluate("()=>{let b=JSON.stringify(JSON.parse(localStorage.getItem('play')))[0];document.querySelector('#ku').click();return 0}"):pass
         pg.click('#px');pg.wait_for_timeout(100);assert pg.locator('#pv').is_hidden()
+    # the button Finish once clashed with the kalaha board and covered half the screen
+    pg.evaluate("()=>{let p=[...Array(13)].map(()=>[]);for(let s=0;s<4;s++)for(let r=0;r<13;r++)p[r<12?9+s:s].push(s*13+r);localStorage.setItem('play',JSON.stringify({klondike:{p,mv:3,o:{d:1},h:[],e:0}}))}");pg.reload();pg.click('.sv [data-play=klondike]');pg.wait_for_timeout(200);print('finish button',pg.locator('#kfin').bounding_box()['height']<60);pg.click('#kfin');pg.wait_for_timeout(1500);print('finished',pg.locator('.pc h3').inner_text());pg.click('#pno');pg.click('#px')
     # drag test
     pg.click('.sv [data-play=klondike]');pg.wait_for_timeout(200)
     # yatzy 2 players, whole game

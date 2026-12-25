@@ -63,7 +63,7 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 
 Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order.py` checks it.
 
-1. "Play here / Spela här", open: tiles for every game that can be played, in four groups: Small games, Solitaire / Patiens, Card games / Kortspel, Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone: Harpan and FreeCell.
+1. "Play here / Spela här", open: tiles for every game that can be played, in four groups: Small games, Solitaire / Patiens, Card games / Kortspel, Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone: Harpan, FreeCell and Spindelharpan.
 2. "Rules / Regler", last, folded from the start: Board games, Card games, Small games, Casino games (`KO` in `build.py`; the order in `rules.txt` does not matter). Board games come first because they cannot be played in the app. Swedish names are in `CAT` in `build.py`.
 
 - **A card game that can be played goes in three places:** a tile in `PLAY`, its rules page, and `CARDS` in `picker.py`, which gives the button "Play here in the app / Spela här i appen" in the rules.
@@ -80,7 +80,7 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, baccarat, craps, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
+Now there: Klondike, FreeCell, Spider, Yatzy, chess for two, Reversi, backgammon, Find pairs, six-card Golf, blackjack, baccarat, craps, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
 
 Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): asked for by Ossian on 24 December 2026 and chosen from a mockup. Yatzy throws the dice over the sheet (`toss`, real physics, usually 1.7 seconds, at most about 2.6). Backgammon and the dice tool roll them where they are (`hop`, about 1.3 seconds). All six-sided dice are 3D, those of Conan, Wingspan, Quacks, Carcassonne and Pandemic included, and so are D4, D8, D10, D12 and D20 (`kin` works out the shapes, `die_` draws them).
 - On D4–D20 the number that counts turns dark and large when the die has landed and the others turn pale. A D4 has no side up: the number belongs to the corner at the top, and is drawn large on the side facing the viewer. Opposite sides add up to one more than the number of sides, 6 and 9 are underlined from D10 up, and a D10 goes from 1 to 10. Chosen by Claude.
@@ -109,6 +109,8 @@ Chinese checkers: logic is `hx...` in `t7_logic.js`, the screen is `t8_chinese.j
 Texas hold'em: logic is `nlh...` in `t7_holdem.js` (state described at the top), the screen is `t8_holdem.js`, CSS prefix `hq`. One person (seat 0) against 1–5 computer players. No limit. All amounts are in tens; an odd ten in a split goes to the first winner left of the button. An all-in smaller than a full raise does not open the betting again for those who have acted, unless several together make a full raise. The button moves to the next player still in; with two left, whoever had the big blind gets the button. Unmatched bets go back before the pots are made. A side pot can have one owner left if the others in it folded. `nlhcpu` may only use its own cards, the board and the betting; a test swaps all hidden cards and expects the same move. Normal beats Easy in the test. When the person folds, the hand can be skipped to the end.
 
 Kalaha: logic is `kal...` in `t7_logic.js` (`kalsow` plays one move, `kalbest` is the computer), the screen is `t8_kalaha.js`. Ossian's rules: 3–6 balls, extra turn, capture of the last ball and the bowl opposite, and the player whose side is empty gets the balls left on the other side (as in Swedish rulebooks; the English rules let each keep their own). This also holds when a capture empties the other player's side. The screen shows the board `v` while balls are sown one at a time, but the finished move is saved at once. `test_logic.js` checks 20,000 random games against a separate referee. `test_kalaha.py` tests the screen.
+
+Spider: logic is `spi...` in `t7_spider.js`, the screen is the solitaire table in `t8_cards.js` (`table(o)`, shared with Klondike and FreeCell; `o.all` cards, `o.face` which card is shown). 1, 2 or 4 suits; one suit is all spades, two are spades and hearts. Checked against Wikipedia and solitaire.com: 54 + 50 cards, no empty column when new cards are dealt, a finished suit goes away by itself. Chosen by Claude: with fewer than ten cards on the table a column may be empty, no points, a tap goes to the same suit first. The hint only suggests moves that improve something. The hints alone win about one game of four with one suit. Tests: `test_spider.js`, `test_spider.py`.
 
 ## Card games against the computer
 
@@ -167,6 +169,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Mulle** (`mulle`): sources differ. Followed: kortspel.se, qort.se, pappahaj.se and pagat.com (Sassersson and Glimne). Two agree or more: 8 cards each and 8 on the table, builds of two cards, a mulle takes only the two cards and never from a build, aces, lillan and storan make a mulle at 14, 15 and 16 also from a build and are never laid in builds from the hand, 40 points in the packs. Chosen by Claude: nobody has to take (qort.se says one must), a build that is not locked can only be raised, not lowered (pappahaj.se), 1, 2 or 4 deals, two players or two pairs, an orange line under a card whose twin lies on the table. Points are kept per side (`seat % 2`).
 - **Gurka** (`gurka`): the Swedish rules on pagat.com, checked against gamerules.com, which agree: 6 cards, equal or higher than the highest card, or the lowest, the last of equal cards takes the trick, equal cards in the last trick all get the points, out at 30. Choices: only the card before has to be beaten (pagat says most Swedes play so now), the lowest card after an ace, 21 points, and the game ends when someone is out. Chosen by Claude: 3 to 6 players in the app, the highest card as standard, buying back in is only in the rules, and if the last players go out together the lowest total wins. Normal remembers that whoever could not beat a card has nothing lower (`lo`). When the person is out the deals go on by themselves and can be skipped.
 
+
 ## Score sheets with their own screen
 
 Most games use the fields in `SC`. A game that needs more gives `SC` a `draw` function: `'Name':{draw:fn}`. Players hold real cards, so the app never deals or shows hands.
@@ -223,6 +226,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 
 ## Traps
 
+- Ids inside a game are shared by the whole page's CSS: the button Finish in the solitaires was called `ka`, like the kalaha board, so it was drawn half a screen tall and the cards got too little room. It is now `kfin`.
 - `build.py` changes `</` to `<\/` in all scripts, so a regular expression that starts with `<` breaks. Write `/[<]/`.
 
 - Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
@@ -284,7 +288,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 1. Krypkasino: rules page and playable: klart
 2. Mulle: rules page and playable: klart
 3. Gurka: rules page and playable: klart
-4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire
+4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire: klart
 5. Femhundra (500 rummy): rules page and playable
 6. President: rules page and playable
 7. Cribbage: rules page and playable

@@ -2404,6 +2404,30 @@ In parts of Sweden, Vändtia is also called Skitgubbe. This is the other game.
 - In phase 1, high cards and trumps count, not the number of cards.
 - Losing a trick with two low cards on purpose is often right.
 
+# Spider|classic|#5a4a94|1 player · 10–30 min|https://en.wikipedia.org/wiki/Spider_(solitaire)
+## At a glance
+A solitaire with **two packs**. Build runs from king to ace in one suit. You choose how hard it is by playing with 1, 2 or 4 suits.
+## Setup
+- Shuffle two packs together: 104 cards.
+- Deal **10 columns**: 6 cards in the first four, 5 in the others. Only the last card in each is face up.
+- The other **50** cards are the stock.
+- With real cards you play with all 4 suits. For an easier game, let spades and clubs count as one suit, and hearts and diamonds as the other.
+## Play
+- Put a card on one that is **one higher**, whatever the suit: any 6 on any 7.
+- Several cards can be moved together only if they are a run in the **same suit**.
+- When a card face down is left at the end of a column, turn it up.
+- An empty column takes any card, or a run in one suit.
+- A complete run in one suit, from **king to ace**, is put away.
+## The stock
+Deal **10 new cards**, one face up on each column. No column may be empty when you do. The stock is enough for **5** times.
+## End
+You win when all **8** runs are put away.
+## Plan ahead
+- Choose the same suit when you can. A run in mixed suits is stuck.
+- Turn up the cards that are face down first, in the shortest columns.
+- An empty column is the best thing you have. Use it to sort runs into the right suit.
+- Do everything you can before you deal new cards.
+
 # Uno|1971|#b3202c|2–10 players · 15–30 min|https://service.mattel.com//instruction_sheets/GMM14-Eng.pdf
 ## At a glance
 Match the color, number or symbol and get rid of your cards first. Say **"Uno"** when you have one card left. First to **500 points** wins, or just play single rounds.
