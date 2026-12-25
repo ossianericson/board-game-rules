@@ -81,7 +81,7 @@ SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
 CAT={'Small games':'Småspel','Casino games':'Casinospel','Board games':'Brädspel','Card games':'Kortspel'}
-NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack','Spider':'Spindelharpan'}
+NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack','Spider':'Spindelharpan','500 rummy':'Femhundra'}
 H=[];XC=[]
 def exps(gi,g):
     inp=[];sec=[]

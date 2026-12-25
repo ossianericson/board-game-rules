@@ -1056,3 +1056,38 @@ Du vinner när alla **8** följder är bortlagda.
 - Vänd upp de nedvända korten först, i de kortaste kolumnerna.
 - En tom kolumn är det bästa du har. Använd den för att sortera följder till rätt färg.
 - Gör allt du kan innan du lägger ut nya kort.
+
+# 500 rummy|2–4 spelare, upp till 8 går · 30–60 min
+## I korthet
+Rummy där du får poäng för allt du **lägger ut**, och får ta kort långt ner bland de slängda. Först till **500** vinner.
+## Förberedelser
+- En kortlek med 52 kort. Är ni 5 eller fler tar ni två.
+- Dela ut **7 kort** var. Är ni 2 får ni **13** var.
+- Vänd upp ett kort. Det börjar raden med slängda kort, som ligger bredvid varandra så att alla ser dem. Resten är talongen.
+- Spelaren till vänster om givaren börjar.
+## Grupper
+- 3 eller 4 av **samma valör**.
+- 3 eller fler **i följd** i samma färg. Ett ess går under en 2:a eller över en kung, men inte båda i samma grupp.
+## Din tur
+1. **Ta** det översta kortet i talongen, **eller** ett av de slängda. Tar du ett längre ner får du också **alla kort ovanför**, och du måste lägga ut det du valde direkt.
+2. **Lägg ut** grupper om du vill. Du får också lägga till kort i grupper på bordet, både dina egna och andras.
+3. **Släng** ett kort. Tog du bara det översta slängda får du inte slänga just det.
+## Givens slut
+- Given är slut så fort någon inte har några kort kvar, med eller utan att slänga det sista.
+- Tar talongen slut får ni fortfarande ta slängda kort. När någon inte gör det är given slut.
+## Poäng
+| Kort | Poäng
+| 2–10 | Sitt värde
+| Knekt, dam, kung | 10
+| Ess | 15
+| Ess under en 2:a | 1
+- Räkna ihop allt **du** har lagt ut, även i andras grupper. Dra av korten du har kvar på handen. Du kan hamna under noll.
+- Spela tills någon har 500. Då vinner den med högst total.
+## Bestäm innan ni börjar
+- **Jokrar:** många spelar med två. De kan vara vilket kort som helst och är värda 15.
+- **"Rummy!":** slänger någon ett kort som passar på bordet får andra ropa och ta det. Det finns inte i appen.
+- Måste också det översta slängda kortet läggas ut direkt?
+## Planera
+- En stor hög är värd att ta även för en liten grupp. Korten du inte behöver nu kan bli grupper senare.
+- Titta på de slängda korten innan du slänger. Två av samma valör där gör den tredje farlig.
+- När någon har få kort kvar lägger du ut det du har och slänger höga kort.

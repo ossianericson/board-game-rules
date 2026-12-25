@@ -169,6 +169,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Mulle** (`mulle`): sources differ. Followed: kortspel.se, qort.se, pappahaj.se and pagat.com (Sassersson and Glimne). Two agree or more: 8 cards each and 8 on the table, builds of two cards, a mulle takes only the two cards and never from a build, aces, lillan and storan make a mulle at 14, 15 and 16 also from a build and are never laid in builds from the hand, 40 points in the packs. Chosen by Claude: nobody has to take (qort.se says one must), a build that is not locked can only be raised, not lowered (pappahaj.se), 1, 2 or 4 deals, two players or two pairs, an orange line under a card whose twin lies on the table. Points are kept per side (`seat % 2`).
 - **Gurka** (`gurka`): the Swedish rules on pagat.com, checked against gamerules.com, which agree: 6 cards, equal or higher than the highest card, or the lowest, the last of equal cards takes the trick, equal cards in the last trick all get the points, out at 30. Choices: only the card before has to be beaten (pagat says most Swedes play so now), the lowest card after an ace, 21 points, and the game ends when someone is out. Chosen by Claude: 3 to 6 players in the app, the highest card as standard, buying back in is only in the rules, and if the last players go out together the lowest total wins. Normal remembers that whoever could not beat a card has nothing lower (`lo`). When the person is out the deals go on by themselves and can be skipped.
 
+- **Femhundra** (`femhundra`, 500 rummy in English): checked against pagat.com and bicyclecards.com: 7 cards, 13 for two, take a card further down with all above it and lay it out at once, points for everybody's own cards on the table, minus the hand, 500. Played without jokers (a variant on pagat) and without calling "Rummy!", both only in the rules. As on pagat the top discard need not be laid out, but may not be thrown the same turn. Chosen by Claude: a tie at the goal means another deal, goals 0, 250 and 500 with 250 as standard, the hand shows finished groups first with a colored line, groups on the table are written short ("4–7♠"). Normal does not guess hidden cards: it weighs points now, chances (`hope`) and what a thrown card gives the others (`danger`), and remembers cards that others have taken from the pile.
 
 ## Score sheets with their own screen
 
@@ -289,7 +290,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 2. Mulle: rules page and playable: klart
 3. Gurka: rules page and playable: klart
 4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire: klart
-5. Femhundra (500 rummy): rules page and playable
+5. Femhundra (500 rummy): rules page and playable: klart
 6. President: rules page and playable
 7. Cribbage: rules page and playable
 8. A choice of card deck (how the cards look), shared by all card games
