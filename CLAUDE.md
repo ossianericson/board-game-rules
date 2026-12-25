@@ -483,3 +483,5 @@ All 64 games were opened and looked at on 390 × 664, and the 24 on the card tab
 5. ~~Minnas hur det gick: won and lost for each game and level, and a backup to a file.~~ Not chosen.
 6. **Ljud och rörelse i fler spel:** cards and chips get sounds from the same collection as the dice, and the pieces in the board games glide instead of jumping: klart, see "Cards, chips and pieces are heard too" under "Playable games"
 7. **Riktiga regler för expansionerna:** 33 sections were only overviews (`~` in `exp.txt`): Power Grid 10 of 10 and Robo Rally 6 of 6 first, then the others: klart, 26 of the 33, see "Expansions". Also: every table in the rules now fits an iPhone without scrolling sideways
+
+The fifth queue is done. The whole suite ran on the published version, commit 3f87fe8, on 25 December 2026: 84 screen tests, all logic tests and WebKit passed. Not tried on a real iPhone, and Claude cannot hear the sounds. **Not decided by Ossian:** to show the saved copy of the page at once (see step 2), and whether to look up the seven overviews that are left.
