@@ -471,6 +471,40 @@ The first to sink all **5** ships wins.
 - When you search, leave gaps. While the smallest ship has 2 squares, every second square is enough.
 - Do not put all your ships along the edges.
 
+# Ten thousand|classic|#96502f|1–6 players · 20–40 min|https://en.wikipedia.org/wiki/Dice_10000
+## At a glance
+Roll six dice, lay points aside and choose: stop, or roll the rest and risk everything. First to **10 000** wins. It is also called 10 000 or Farkle.
+## Your turn
+1. Roll all **6** dice.
+2. Lay aside **at least one** die that gives points.
+3. Stop and write down the points, or roll the dice that are left.
+4. If a roll gives **no** points, you lose everything from this turn.
+- If all 6 dice have given points, you may roll all 6 again and go on collecting in the same turn.
+## Points
+| Dice | Points |
+| One 1 | 100 |
+| One 5 | 50 |
+| Three 1s | 1000 |
+| Three of another number | 100 × the number |
+| Four, five or six of a kind | doubled for each one more |
+| Three pairs | 1500 |
+| 1, 2, 3, 4, 5, 6 | 2000 |
+- Example: three 4s give **400**, four 4s give **800** and five 4s give **1600**.
+- Only dice from the **same** roll count together. A pair of 2s that you had before does not become three of a kind.
+## Getting started
+Your first points must be at least **1000** in one turn. After that you may stop with as little as you like.
+## End
+- When somebody has **10 000** or more, the others get one more turn each.
+- The highest total wins.
+## Agree before you start
+- Points differ a lot from home to home. A straight can give 1000 to 3000, and four, five and six of a kind can give 1000, 2000 and 3000.
+- Do you need 1000 to get started, 500, or nothing?
+- Must you roll again when all 6 dice have given points?
+## Good to know
+- Chance that a roll gives **nothing**: 2 of 3 with 1 die, 44 % with 2, 28 % with 3, 16 % with 4, 8 % with 5 and 2 % with 6.
+- With only 1 or 2 dice left it is mostly best to stop.
+- You need not lay aside everything that gives points. A lone 5 may be better to roll again.
+
 # Yatzy|classic|#8a5a12|1 or more players · about 15 min for 2|https://en.wikipedia.org/wiki/Yatzy
 ## At a glance
 Roll five dice and fill the 15 rows of the score sheet, one each turn. Highest total wins.

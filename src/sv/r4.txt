@@ -1373,3 +1373,37 @@ Lägg brickor med lika tal ände mot ände och bli av med dina först. Det här 
 - Bli av med tunga brickor och dubblar tidigt.
 - Märk vilka tal de andra inte kan lägga, och vänd ändarna mot dem.
 - Spara brickor med många olika tal.
+
+# Ten thousand|1–6 spelare · 20–40 min
+## I korthet
+Slå sex tärningar, lägg undan poäng och välj: stanna, eller slå resten och riskera allt. Först till **10 000** vinner. Det kallas också 10 000 eller Farkle.
+## Din tur
+1. Slå alla **6** tärningarna.
+2. Lägg undan **minst en** tärning som ger poäng.
+3. Stanna och skriv upp poängen, eller slå tärningarna som är kvar.
+4. Ger ett slag **inga** poäng förlorar du allt från den här turen.
+- Har alla 6 tärningarna gett poäng får du slå alla 6 igen och fortsätta samla i samma tur.
+## Poäng
+| Tärningar | Poäng |
+| En 1:a | 100 |
+| En 5:a | 50 |
+| Tre 1:or | 1000 |
+| Tre av ett annat tal | 100 × talet |
+| Fyra, fem eller sex lika | dubbelt för varje till |
+| Tre par | 1500 |
+| 1, 2, 3, 4, 5, 6 | 2000 |
+- Exempel: tre 4:or ger **400**, fyra 4:or ger **800** och fem 4:or ger **1600**.
+- Bara tärningar från **samma** slag räknas ihop. Ett par 2:or som du hade sedan tidigare blir inte tretal.
+## Komma igång
+De första poängen måste vara minst **1000** på en tur. Sedan får du stanna på hur lite du vill.
+## Slut
+- När någon har **10 000** eller mer får de andra en tur till var.
+- Högst summa vinner.
+## Bestäm innan ni börjar
+- Poängen skiljer sig mycket från hem till hem. En stege kan ge 1000 till 3000, och fyra, fem och sex lika kan ge 1000, 2000 och 3000.
+- Krävs det 1000 för att komma igång, 500 eller inget?
+- Måste man slå igen när alla 6 tärningarna har gett poäng?
+## Bra att veta
+- Risken att ett slag inte ger **något**: 2 av 3 med 1 tärning, 44 % med 2, 28 % med 3, 16 % med 4, 8 % med 5 och 2 % med 6.
+- Med bara 1 eller 2 tärningar kvar är det oftast bäst att stanna.
+- Du behöver inte lägga undan allt som ger poäng. En ensam 5:a kan vara bättre att slå om.

@@ -1,0 +1,14 @@
+// Ten thousand: points, chances and the computer players
+const fs=require('fs'),path=require('path'),C=require('./cardlib.js'),{eq}=C,K=new Function(fs.readFileSync(path.join(__dirname,'../js/t7_tio.js'),'utf8')+';return TIO')(),R=C.rng(1);
+const P=t=>K.pts(t?[...t].map(Number):[]);eq('points',['1','5','11','55','15','2','222','111','555','666','1111','2222','11111','222222','111111','123456','223344','2233','222333','22233','1555','115','12','222233','114455','111115'].map(P),[100,50,200,100,150,0,200,1000,500,600,2000,400,4000,1600,8000,2000,1500,0,500,0,600,250,0,0,1500,4050]);
+eq('something to keep',['2346','234','223344','22334','2224','23466'].map(t=>K.any([...t].map(Number))),[false,false,true,false,true,false]);
+// chance of a throw without points, exactly: the published figures for Farkle with three pairs and a straight
+const bust=[1,2,3,4,5,6].map(n=>K.throws()[n].reduce((t,x)=>t+(x[1].some(q=>q)?0:x[0]),0));let ex=[];for(let n=1;n<7;n++){let b=0;for(let i=0;i<6**n;i++){const d=[];for(let k=i,j=0;j<n;j++,k=k/6|0)d.push(k%6+1);if(!K.any(d))b++}ex.push(b/6**n)}
+eq('chance of nothing, table against every throw',bust.map(x=>x.toFixed(9)),ex.map(x=>x.toFixed(9)));console.log('chance of nothing with 1-6 dice:',ex.map(x=>(100*x).toFixed(1)+' %').join(', '));eq('two of three with one die, 1 of 43 with six',[ex[0].toFixed(4),ex[5].toFixed(4)],['0.6667','0.0231']);
+const t0=Date.now(),T=K.table(0);K.table(1000);console.log('tables made in',Date.now()-t0,'ms. A turn is worth',T.G[6][0].toFixed(0),'points on average');
+// a turn as the screen plays it
+let bad=0;const turn=(tot,en,top,lv)=>{let n=6,p=0;for(;;){const d=Array.from({length:n},()=>1+R(6));if(!K.any(d))return 0;const a=K.cpu(d,p,{tot,en,top,lv},R),q=K.pts(d.filter((x,i)=>a.k[i]));if(!q||a.k.length!==n)bad++;p+=q;n-=a.k.reduce((x,y)=>x+y,0);if(!n)n=6;if(!a.go){if(!tot&&p<en||top&&tot+p<=top)bad++;return p}}};
+for(const lv of[0,1]){let s=0;for(let i=0;i<60000;i++)s+=turn(500,1000,0,lv);console.log(lv?'Normal':'Easy',(s/60000).toFixed(0),'points a turn');if(lv)eq('as worked out',Math.abs(s/60000-T.G[6][0])<12,true)}
+const game=(A,en,gl)=>{const n=A.length,T=A.map(()=>0);let fin=-1,t=R(n),k=0;while(t!==fin&&k++<5000){T[t]+=turn(T[t],en,fin<0?0:Math.max(...T),A[t]);if(T[t]>=gl&&fin<0)fin=t;t=(t+1)%n}if(k>4999)bad++;const m=Math.max(...T),w=T.map((x,i)=>x===m?i:-1).filter(i=>i>=0);return[w,k]};
+for(const[n,en,gl,min]of[[2,1000,10000,.6],[4,1000,10000,.33],[2,0,5000,.55]]){let w=0,k=0;for(let i=0;i<4000;i++){const g=game(Array.from({length:n},(_,j)=>j===i%n?1:0),en,gl);if(g[0].includes(i%n))w+=1/g[0].length;k+=g[1]}console.log(`Normal against Easy, ${n} players to ${gl}: ${(w/40).toFixed(0)} % (by luck ${(100/n).toFixed(0)} %), ${(k/4000/n).toFixed(0)} turns each`);eq('stronger '+n,w/4000>min,true)}
+eq('always a legal choice',bad,0);C.done('Ten thousand');

@@ -90,4 +90,7 @@ ok('code breaker',r==[1,[True,10,True,True,1]],r)
 # Dominoes: tiles in the hand and in the line have a size
 r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=domino]').click();document.querySelector('#pgo').click();return 1",0,None),("let q=[...document.querySelectorAll('.do-h .gc,.do-h svg')].map(e=>e.getBoundingClientRect()),m=document.querySelector('.do-m').getBoundingClientRect(),b=document.querySelector('.do-h .gc:not(.ej)');if(b)b.click();return [q.length,q.every(r=>r.width>28&&r.height>56&&r.right<391),m.height>110,document.querySelector('#pf').getBoundingClientRect().bottom<666]",1300,None),("let q=[...document.querySelectorAll('svg.do-m rect')].map(e=>e.getBoundingClientRect());return q.length>0&&q.every(r=>r.width>15&&r.height>15)",3000,'dom')])
 ok('dominoes',r==[1,[14,True,True,True],True],r)
+# Ten thousand: six dice are thrown and land where they should
+r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=tiotusen]').click();document.querySelector('#pgo').click();return 1",0,None),(pv,300,None),("document.querySelector('#tt-g').click();return 1",0,None),(FLY%'#pv',450,'tt1'),(pv,2900,'tt2')])
+ok('ten thousand',r[1]==[1]*6 and r[3]==True and set(r[4])<={1,.3} and len(r[4])==6,r)
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)
