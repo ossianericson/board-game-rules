@@ -73,6 +73,34 @@ From / to, using your own numbering.
 - Doubling: many players take with a **25%** chance or better, and drop below it.
 - Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
 
+# Checkers|classic|#8a4a32|2 players · 15–30 min|https://en.wikipedia.org/wiki/English_draughts
+## At a glance
+Jump over your opponent's men and capture them all. This is the common version on **8 × 8** squares, called checkers or English draughts.
+## Setup
+- Use only the **dark** squares. Each player has a dark square in the corner at their left hand.
+- Put **12 men** each on the dark squares in the three nearest rows.
+- The player with the **darker** men starts.
+## Moves
+- A man moves **one** step slantwise **forward** to an empty square.
+- **Capture:** jump over an opposing man next to yours to the empty square right behind it. Men capture forward only.
+- If the same man can capture again from there, it **must** go on in the same turn.
+- **You must capture** if you can. If there are several ways, choose any of them. It does not have to be the longest.
+## Kings
+- A man that reaches the last row becomes a king. Put a captured man on top. The turn ends there, even if the king could go on capturing.
+- A king moves and captures **one** step in all four slanting directions.
+- Many play that a king may go **any distance** and capture from afar. The app has that as a choice.
+## End
+- You win when your opponent has no men left, or cannot move.
+- It is a draw if you agree, or if nobody can win. The app calls a draw when the same position comes **3** times, or after **40** moves each without a capture or a man's move.
+## Agree before you start
+- How far may a king go?
+- In some countries men may also capture **backwards**.
+- Must you capture? Some play without it, but then the game loses much of its point.
+## Plan ahead
+- Keep men on your back row as long as you can, so that nobody gets a king there.
+- Stay in the middle. A man at the edge can only go one way.
+- Give away one man if you can capture two in return.
+
 # Four in a row|classic|#2b6a80|2 players · 5–10 min|https://en.wikipedia.org/wiki/Connect_Four
 ## At a glance
 Drop discs in a standing grid. First with **four in a row** wins.

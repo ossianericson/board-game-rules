@@ -33,7 +33,7 @@ AT="""let c=document.querySelector('%s .d3'),r=c.getBoundingClientRect(),g=c.get
 pv,pk=AT%('#pv','#pv'),AT%('#pk','#pk');Q="document.querySelector('%s')";OPEN="localStorage.clear();document.querySelector('[for=sv]').click();document.querySelectorAll('.cat').forEach(c=>c.open=true);"
 FLY="let c=document.querySelector('%s .d3'),d=c.getContext('2d').getImageData(0,0,c.width,c.height).data,n=0;for(let i=3;i<d.length;i+=4)n+=d[i]>250;return n>2000"
 bad=[]
-DU=('fyra','kvarn')
+DU=('fyra','kvarn','dam')
 def ok(n,v,x):
     print('ok' if v else 'FAIL',n,x)
     if not v:bad.append(n)

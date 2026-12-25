@@ -1209,3 +1209,31 @@ Den som bara har **3** brickor kvar får flytta till **vilken** tom punkt som he
 - Punkter där fyra linjer möts ger dig mest frihet.
 - Gör inte bara kvarnar när du sätter ut. Tänk på att kunna flytta sedan.
 - **Dubbelkvarn:** när en bricka stänger en kvarn varje gång den går fram och tillbaka tar du en bricka varje tur.
+
+# Checkers|2 spelare · 15–30 min
+## I korthet
+Hoppa över motståndarens brickor och slå alla. Det här är den vanliga versionen på **8 × 8** rutor, som på engelska heter checkers eller English draughts.
+## Förberedelser
+- Använd bara de **mörka** rutorna. Var och en har en mörk ruta i hörnet vid sin vänstra hand.
+- Ställ **12 brickor** var på de mörka rutorna i de tre närmaste raderna.
+- Den med de **mörkare** brickorna börjar.
+## Drag
+- En bricka går **ett** steg snett **framåt** till en tom ruta.
+- **Slå:** hoppa över en av motståndarens brickor intill din till den tomma rutan precis bakom. Brickor slår bara framåt.
+- Kan samma bricka slå igen därifrån **måste** den fortsätta i samma tur.
+- **Du måste slå** om du kan. Finns det flera sätt väljer du vilket som helst. Det behöver inte vara det längsta.
+## Damer
+- En bricka som når sista raden blir dam. Lägg en slagen bricka ovanpå. Turen slutar där, även om damen kunde ha fortsatt slå.
+- En dam går och slår **ett** steg i alla fyra sneda riktningar.
+- Många spelar att en dam får gå **hur långt som helst** och slå på avstånd. Appen har det som ett val.
+## Slut
+- Du vinner när motståndaren inte har några brickor kvar, eller inte kan flytta.
+- Det är oavgjort om ni kommer överens om det, eller om ingen kan vinna. Appen säger oavgjort när samma ställning kommer **3** gånger, eller efter **40** drag var utan slag eller brickdrag.
+## Bestäm innan ni börjar
+- Hur långt får en dam gå?
+- I en del länder får brickor också slå **bakåt**.
+- Måste man slå? En del spelar utan det, men då förlorar spelet mycket av sin poäng.
+## Planera
+- Behåll brickor på din bakersta rad så länge du kan, så att ingen får dam där.
+- Håll dig i mitten. En bricka vid kanten kan bara gå åt ett håll.
+- Ge bort en bricka om du kan slå två i gengäld.
