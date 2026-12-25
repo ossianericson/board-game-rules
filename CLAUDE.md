@@ -384,3 +384,18 @@ Asked for by Ossian on 25 December 2026, to be done **after** the two queues abo
 6. Fyrtio rövare (Forty thieves): two packs, hard: klart
 7. Canfield: a hard classic with a reserve pile: klart
 8. Idioten (Aces up): quick and simple, only the aces should be left: klart
+
+### Kö 25 december 2026, nummer fyra: tärningsspel
+
+Asked for by Ossian on 25 December 2026, to be done **after** the three queues above, in this order, one commit per game, without asking between them. Same demands as in queue number two: a rules page and playable, Swedish and English, Easy and Normal, two sources, own names and design, 3D dice, nothing hidden between people on one phone, tests, WebKit. 1–9 go under Small games, 10 under Casino games.
+
+1. Liar's Dice (Perudo): bluffing against the computer
+2. Shut the Box: quick, alone on the phone
+3. Pig (Grisen): one question only, dare you roll again?
+4. Meyer (Mia): lie and call, quicker than Liar's Dice
+5. Ship, Captain, Crew: chase 6, 5 and 4 in the right order
+6. Balut: more tactics than Yatzy
+7. Mexico: quick rounds, the worst roll loses a life
+8. Threes: the lowest sum wins
+9. Pokertärningar (Poker dice)
+10. Sic Bo: beside craps and roulette, three 3D dice
