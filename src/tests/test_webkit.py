@@ -69,7 +69,7 @@ for w,h in((390,664),(320,568)):
     r=run(w,h,[(OPEN+"let g=document.querySelector('.sv .g[data-n=\"Ark Nova\"]');g.open=true;let i=g.querySelector('.kx input');i.value='009';i.dispatchEvent(new Event('input'));i.scrollIntoView();return 1",0,None),("let k=document.querySelector('.sv .g[data-n=\"Ark Nova\"] .kx');return [k.querySelectorAll('.kx-c').length,[...k.querySelectorAll('.kx-q')].map(e=>e.textContent),[...k.querySelectorAll('.kx-c *')].filter(e=>e.getBoundingClientRect().right>innerWidth).length]",300,'k%d'%w)])
     ok('card lookup %d'%w,r[1]==[2,['Byts ut mot ett nytt kort i Marine Worlds','Ersätter kortet i grundspelet'],0],r)
 # the new card games: they open, the cards have a size, and the big deck and the dark one are drawn
-for id in('krypkasino','mulle','gurka','femhundra','president','cribbage','spider','pyramid','tripeaks','yukon','golfpat','skorpion'):
+for id in('krypkasino','mulle','gurka','femhundra','president','cribbage','spider','pyramid','tripeaks','yukon','golfpat','skorpion','rovare'):
     r=run(390,664,[(OPEN+"localStorage.kort='{\"d\":%d,\"b\":%d}';location.reload();return 1"%(len(id)%5,len(id)%4),0,None)])
     r=run(390,664,[("document.querySelector('[for=sv]').click();document.querySelector('.sv .pti[data-play=%s]').click();document.querySelector('#pgo').click();return document.querySelector('#pv').dataset.kd"%id,0,None),("let e=[...document.querySelectorAll('#ko-h .gc,#kt .kc')].map(e=>e.getBoundingClientRect());return [e.length>3,e.every(r=>r.width>26&&r.height>34&&r.right<392),document.querySelector('#pf').getBoundingClientRect().bottom<666]",900,'c_'+id)])
     ok('card game '+id,r==[str(len(id)%5),[True,True,True]],r)

@@ -146,6 +146,7 @@ Eight solitaires asked for by Ossian. The rules are one object each in `PAT` (`t
 - **Yukon** (`yukon`): 1, 6, 7, 8, 9, 10 and 11 cards, the last five face up, only a king in an empty column, as at Wikipedia and solitairebliss.com. The hints look up to four moves ahead for something that turns a card up, frees a card that is needed or goes to its suit (`PAT.look`), and win about 25 % alone.
 - **Golf solitaire** (`golfpat`, Golfpatiens): seven columns of five, 16 in the stock, strict rules from Wikipedia: no step between ace and king, nothing on a king. The hints win only about 1 % then, so the app begins with *easier* rules (ace and king together, queen on king, both variants at Wikipedia), where they win about 23 %. That is chosen by Claude. Nine holes are only in the rules.
 - **Scorpion** (`skorpion`, Skorpionen): 7 × 7 cards, three face down in the first four columns, three extra cards dealt once on the first three, build in one suit, a king in an empty column, as at Wikipedia, bvssolitaire.com and solitaire.com. Any card in an empty column (Wasp) is a choice. The runs stay in the columns, and the app sees by itself when all four are done. The hints win about 4 % alone, 45 % as Wasp.
+- **Forty thieves** (`rovare`, Fyrtio rövare): two packs, ten columns of four, one card at a time, down in the same suit, the stock once, as at Wikipedia and CBC. Choices that make it easier: runs in one suit move together (whatever the free places), and the stock may be turned over once. The hints win 0 % with the strict rules and 7 % with both choices; Wikipedia says that about 1 game in 10 is won.
 
 ## Card games against the computer
 
@@ -373,6 +374,6 @@ Asked for by Ossian on 25 December 2026, to be done **after** the two queues abo
 3. Yukon: like Harpan but without a stock, and whole groups may be moved even when they are not in order: klart
 4. Golfpatiens (Golf solitaire): clear the table one step at a time. Called so to keep it apart from the card game Golf: klart
 5. Skorpionen (Scorpion): a mix of Spider and Yukon: klart
-6. Fyrtio rövare (Forty thieves): two packs, hard
+6. Fyrtio rövare (Forty thieves): two packs, hard: klart
 7. Canfield: a hard classic with a reserve pile
 8. Idioten (Aces up): quick and simple, only the aces should be left

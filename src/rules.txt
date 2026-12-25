@@ -2400,6 +2400,34 @@ No trumps. Follow suit. Play to 13.
 - In play: lead your long suit until the others run out of it.
 - In nolo: get rid of high cards when someone else is already winning the trick.
 
+# Forty thieves|classic|#8a3347|1 player · 15–25 min|https://en.wikipedia.org/wiki/Forty_Thieves_(solitaire)
+## At a glance
+A hard solitaire with **two packs**. All the cards on the table are open, but you may move only one at a time. Also called Napoleon at St Helena.
+## Setup
+- Shuffle two packs together: 104 cards.
+- Deal **10 columns** with 4 cards each, all face up. Those are the 40 thieves.
+- The other **64** cards are the stock, face down.
+- Leave room for **8** suits above.
+## Play
+- Build **down in the same suit** on the columns: the 7 of hearts on the 8 of hearts.
+- Only the **last** card in a column may be moved, **one at a time**. A run cannot be moved together.
+- Any card may go in an empty column.
+- Build the 8 suits **up from ace to king** above the columns.
+## The stock
+- Turn up **one** card at a time. Play it, or put it on the used cards.
+- The top one of the used cards may always be played.
+- You go through the stock only **once**.
+## End
+You win when all **104** cards lie in their suits. With these rules that happens in about 1 game in 10.
+## Easier
+The app has two choices that make it easier:
+- Runs in one suit may be moved together.
+- The stock may be turned over **once**.
+## Plan ahead
+- Empty a column as early as you can. It is the key to the whole game.
+- Do not fill it again at once. Use it to get at a card you need.
+- Prefer moves on the table to turning up new cards.
+
 # Gin rummy|classic|#2e6b3e|2 players · 20–30 min|https://pagat.com/rummy/ginrummy.html
 ## At a glance
 Collect sets and runs in your hand. End the hand when your loose cards are worth **10 or less**. First to **100** wins.

@@ -1524,3 +1524,31 @@ Du vinner när du har **4** följder från kung till ess, var och en i samma fä
 - Vänd först upp de dolda korten i de första 4 kolumnerna.
 - Se upp för låsningar, till exempel en 5:a som ligger på 4:an i sin egen färg: flytta 5:an innan du täcker den.
 - Spara de tre extra korten tills du inte kan göra något annat.
+
+# Forty thieves|1 spelare · 15–25 min
+## I korthet
+En svår patiens med **två kortlekar**. Alla kort på bordet är öppna, men du får bara flytta ett i taget. Kallas också Napoleon på Sankt Helena.
+## Förberedelser
+- Blanda ihop två kortlekar: 104 kort.
+- Lägg **10 kolumner** med 4 kort i varje, alla med framsidan upp. Det är de 40 rövarna.
+- De andra **64** korten är talongen, med baksidan upp.
+- Lämna plats för **8** färger ovanför.
+## Spelet
+- Bygg **nedåt i samma färg** i kolumnerna: hjärter 7 på hjärter 8.
+- Bara det **sista** kortet i en kolumn får flyttas, **ett i taget**. En följd går inte att flytta ihop.
+- Vilket kort som helst får läggas i en tom kolumn.
+- Bygg de 8 färgerna **uppåt från ess till kung** ovanför kolumnerna.
+## Talongen
+- Vänd upp **ett** kort i taget. Spela det, eller lägg det på de använda korten.
+- Det översta av de använda korten får alltid spelas.
+- Du går igenom talongen bara **en gång**.
+## Slut
+Du vinner när alla **104** korten ligger i sina färger. Med de här reglerna händer det i ungefär 1 spel av 10.
+## Lättare
+Appen har två val som gör det lättare:
+- Följder i samma färg får flyttas ihop.
+- Talongen får vändas **en gång**.
+## Planera
+- Töm en kolumn så tidigt du kan. Det är nyckeln till hela spelet.
+- Fyll den inte direkt igen. Använd den för att komma åt ett kort du behöver.
+- Gör hellre drag på bordet än att vända upp nya kort.
