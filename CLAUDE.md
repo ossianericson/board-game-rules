@@ -251,6 +251,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - Bismarck: sources differ. Chosen as standard: 12 deals, forehand chooses after seeing the 4 open cards but not the hand (Wikibooks, Lyckans talisman, spelregler.org), goals 8-4-4 and 4-6-6, no duty to trump. Own trumps may be spades (Lyckans talisman; Wikibooks says no). Chosen by Claude because no source says: a tie is shared, and in Fixed order all three play one game before the next. About 60 minutes is an estimate.
 - Bridge: scores checked against law 77, Wikipedia and Swedish course material, zones against law 2 and Pagat. Chosen as standard: duplicate scoring and the zone order of numbered boards, as taught by Svenska Bridgeförbundet, with 4 deals. The older order (dealer's pair in deals 2 and 3) is a variant. Sources differ on when to open (12 high card points, or 13 with distribution); the text says about 12. Assumed: about 30 minutes, 6 points to answer, a tie is shared, the tips and common mistakes. "Never vulnerable" is a simplification by Claude.
 - The card games against the computer: what Claude has chosen or assumed is in "Notes per game" above. How strong Easy and Normal are for a person is not known; the tests only show that Normal beats Easy.
+- `test_small.py` failed once in about six runs on 24 December 2026: with some deals in bridge a card is 25.2 px wide at 375×553, just under the limit of 26. Bridge itself was not changed that day. Not looked into.
 - Not tested by Claude on a real iPhone.
 
 ## Next, asked for by Ossian and not built yet
@@ -266,3 +267,7 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 7. Cards for Terraforming Mars, one expansion at a time: Prelude, Venus Next, Colonies, Turmoil, Prelude 2, with corporations and preludes: klart
 8. Baccarat under Casino games, playable and with a rules page (added by Ossian the same evening, to be done after 1–7): klart
 9. Craps under Casino games, playable with the 3D dice and with a rules page (added at the same time): klart
+
+All nine are done. The whole test suite passed on the final version on 25 December 2026. The run after step 5 was cut off when the cloud session closed (no failures up to Chinese checkers), so the final run covers it. `test_small.py` does not include baccarat and craps: their sizes are tested in `test_casino.py`.
+
+Left for Ossian to look at on the real cards: Ark Nova Marine Worlds 131, 227 and 250, Terraforming Mars P01, P50, P80 and P82.
