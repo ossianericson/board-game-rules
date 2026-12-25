@@ -295,3 +295,29 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 7. Cribbage: rules page and playable
 8. A choice of card deck (how the cards look), shared by all card games
 9. A button that hides everything except the game. Only an option, and only if it works on an iPhone: Ossian does not want the app rebuilt for it
+
+### Kö 25 december 2026, nummer två: småspel
+
+Asked for by Ossian on 25 December 2026, to be done **after** the queue above, in this order, one commit per game, without asking between them.
+
+1. Fyra i rad (Four in a row): 1–2 players
+2. Kvarn (Nine men's morris): 1–2 players
+3. Damspel (Checkers): 1–2 players, 8×8
+4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice
+5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die
+6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships
+7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer
+8. Domino (Dominoes): against 1–3 computer players
+9. Tiotusen (Ten thousand, dice): 1–6 seats, each a person or the computer, 3D dice
+10. Chess against the computer: Easy, Normal and Hard. Chess exists, but only for two people
+
+For each game:
+- A rules page and playable, both under Small games, in Swedish and English. Chess has a rules page: update it if needed.
+- Levels Easy and Normal unless something else is said. A test shows that each level beats the one below.
+- The computer never uses hidden information. No hidden hands between people on the same phone.
+- Rules checked against two sources. What is unclear is decided by Claude and written down.
+- Own names and own design. No looks, logos or trademarks are copied.
+- Fetch `main`, build, test (WebKit too), publish and mark "klart". One game per commit.
+- A game that gets stuck is skipped, with the reason here, and the next one is taken.
+
+When everything is done: run the whole test suite, send the html file, and tell Ossian what is tested, assumed and uncertain.
