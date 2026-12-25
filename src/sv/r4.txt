@@ -1870,3 +1870,40 @@ Flest poäng vinner. Blir det lika avgör den högre summan.
 - Fyra kåkar är de lättaste poängen på papperet. Släng aldrig bort en.
 - I valfritt behöver du 25 i snitt. Spara den till bra tärningar, inte till dåliga.
 - Måste du skriva 0 är balut ofta bästa platsen.
+
+# Sic bo|1 eller fler spelare och en bank · valfri längd
+## I korthet
+Tre tärningar kastas samtidigt. Alla satsar på hur de landar, och alla insatser avgörs direkt. Spela med marker som inte är värda något.
+## En runda
+1. Alla lägger sina insatser.
+2. Banken skakar de tre tärningarna och visar dem.
+3. Banken betalar insatserna som vann och tar de andra.
+## Insatserna
+| Insats | Vinner när | Betalar
+| Små | summan är 4–10 | 1:1
+| Stora | summan är 11–17 | 1:1
+| Ett tal | det kommer på 1, 2 eller 3 tärningar | 1:1, 2:1 eller 3:1
+| Två tal | båda kommer upp | 5:1
+| En dubbel | minst 2 tärningar visar det talet | 10:1
+| Valfri trippel | alla 3 tärningar är lika | 30:1
+| En vald trippel | alla 3 tärningar visar det talet | 180:1
+- **Små och Stora förlorar på en trippel**, vad summan än är.
+## Summan
+Satsa på precis en summa. 3 och 18 går inte att välja, eftersom de är samma sak som en trippel.
+| Summa | Betalar
+| 4 eller 17 | 60:1
+| 5 eller 16 | 30:1
+| 6 eller 15 | 18:1
+| 7 eller 14 | 12:1
+| 8 eller 13 | 8:1
+| 9 eller 12 | 7:1
+| 10 eller 11 | 6:1
+## Bestäm innan ni börjar
+- Vilka är den minsta och den största insatsen?
+- Betalningen skiljer sig mellan kasinon. 6 och 15 kan betala 17:1, och 9 och 12 kan betala 6:1.
+- En del bord tar också insatser på udda eller jämn summa. Det finns inte i appen.
+## Bra att veta
+- Vad banken behåller i snitt: Små och Stora 2,8 %, ett tal 7,9 %, en summa 7,4 till 15,3 %, valfri trippel 13,9 %, en vald trippel 16,2 %, två tal 16,7 %, en dubbel 18,5 %.
+- Små och Stora är alltså de bästa insatserna, och inget på bordet är bra för dig i längden.
+- De tre tärningarna kan landa på 216 sätt. 10 och 11 kommer i 27 av dem var, 4 och 17 i 3 var.
+- Tärningarna har inget minne. En summa är aldrig på tur.

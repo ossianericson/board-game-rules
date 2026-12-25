@@ -1032,6 +1032,43 @@ With the zero:
 - The wheel has no memory. After five reds in a row, red is just as likely as before.
 - No betting system beats the wheel in the long run. Doubling after each loss only makes the losses rarer and bigger.
 
+# Sic bo|classic|#7a2a42|1 or more players and a bank · any length|https://en.wikipedia.org/wiki/Sic_bo
+## At a glance
+Three dice are thrown at once. Everybody bets on how they land, and every bet is settled at once. Play with chips that are worth nothing.
+## A round
+1. Everybody lays their bets.
+2. The bank shakes the three dice and shows them.
+3. The bank pays the bets that won and takes the others.
+## The bets
+| Bet | Wins when | Pays
+| Small | the sum is 4–10 | 1:1
+| Big | the sum is 11–17 | 1:1
+| One number | it comes on 1, 2 or 3 dice | 1:1, 2:1 or 3:1
+| Two numbers | both of them come up | 5:1
+| A double | at least 2 dice show that number | 10:1
+| Any triple | all 3 dice are the same | 30:1
+| A chosen triple | all 3 dice show that number | 180:1
+- **Small and Big lose on a triple**, whatever the sum is.
+## The sum
+Bet on exactly one sum. 3 and 18 cannot be chosen, because they are the same as a triple.
+| Sum | Pays
+| 4 or 17 | 60:1
+| 5 or 16 | 30:1
+| 6 or 15 | 18:1
+| 7 or 14 | 12:1
+| 8 or 13 | 8:1
+| 9 or 12 | 7:1
+| 10 or 11 | 6:1
+## Agree before you start
+- What are the smallest and largest bets?
+- The payments differ between casinos. 6 and 15 may pay 17:1, and 9 and 12 may pay 6:1.
+- Some tables also take bets on an odd or an even sum. That is not in the app.
+## Good to know
+- What the bank keeps on average: Small and Big 2.8%, one number 7.9%, a sum 7.4 to 15.3%, any triple 13.9%, a chosen triple 16.2%, two numbers 16.7%, a double 18.5%.
+- So Small and Big are the best bets, and nothing on the table is good for you in the long run.
+- The three dice can land in 216 ways. 10 and 11 come in 27 of them each, 4 and 17 in 3 each.
+- The dice have no memory. A sum is never due.
+
 @@ Board games
 
 # Agricola|2007|#8a5a12|1–5 players · 30 min each · original edition|https://ultraboardgames.com/agricola/game-rules.php

@@ -51,7 +51,8 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t7_duel.js`, `t8_duel.js` | Search and screen shared by the board games for two (`SD`) |
 | `src/js/t7_pat.js`, `t8_pat.js` | What the solitaires in `PAT` share. The table is `table` in `t8_cards.js` |
 | `src/js/t7_chess.js` | The computer player in chess |
-| `src/tests/duellib.*`, `patlib.*`, `seatlib.py` | Shared tests for the board games for two, the solitaires, and the dice games with several seats |
+| `src/js/t7_box.js`, `t8_dice.js` | The contract (`TS`) and the screen (`tbord`) shared by the dice games with several seats from queue number four |
+| `src/tests/duellib.*`, `patlib.*`, `seatlib.py` | Shared tests for the board games for two, the solitaires, and the dice games with several seats (`tslib.js` and `tblib.py` for those in `TS`) |
 | `src/tests/test_webkit.py` | The dice in WebKit, the engine of Safari. All other screen tests run in Chrome only. What to install is at the top of the file |
 | `src/tests/cardlib.js`, `cardlib.py` | The shared logic test and screen test for the card games |
 
@@ -73,7 +74,7 @@ Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order
 - **A card game that can be played goes in three places:** a tile in `PLAY`, its rules page, and `CARDS` in `picker.py`, which gives the button "Play here in the app / Spela här i appen" in the rules.
 - Searching unfolds the groups with a hit. When the search is cleared they go back to how they were.
 - Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the rules of the card games, but not among the tiles.
-- A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack, baccarat, craps and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
+- A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack, baccarat, craps, sic bo and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
 - Do not move rules into "Play here": that part is hidden without JavaScript.
 
 ## Playable games
@@ -84,7 +85,7 @@ Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, h
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
 
-Now there: Klondike, FreeCell, Spider and the eight solitaires below, Yatzy, chess for two or against the computer, the small games from 25 December 2026 (see below), Reversi, backgammon, Find pairs, six-card Golf, blackjack, baccarat, craps, Texas hold'em, roulette, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
+Now there: Klondike, FreeCell, Spider and the eight solitaires below, Yatzy, chess for two or against the computer, the small games from 25 December 2026 (see below), Reversi, backgammon, Find pairs, six-card Golf, blackjack, baccarat, craps, sic bo, Texas hold'em, roulette, the dice games in queue number four, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
 
 Dice in 3D (`D3` in `t6_dice3d.js`, how to call it is at the top of the file): asked for by Ossian on 24 December 2026 and chosen from a mockup. Yatzy throws the dice over the sheet (`toss`, real physics, usually 1.7 seconds, at most about 2.6). Backgammon and the dice tool roll them where they are (`hop`, about 1.3 seconds). All six-sided dice are 3D, those of Conan, Wingspan, Quacks, Carcassonne and Pandemic included, and so are D4, D8, D10, D12 and D20 (`kin` works out the shapes, `die_` draws them).
 - On D4–D20 the number that counts turns dark and large when the die has landed and the others turn pale. A D4 has no side up: the number belongs to the corner at the top, and is drawn large on the side facing the viewer. Opposite sides add up to one more than the number of sides, 6 and 9 are underlined from D10 up, and a D10 goes from 1 to 10. Chosen by Claude.
@@ -167,6 +168,7 @@ Asked for by Ossian on 25 December 2026. What they share is written first in eac
 - **Threes** (`threes`): checked against gamerules.com (Threes Away) and whatdowedoallday.com, where every 3 must be kept. Here that is free, which makes no difference in practice. Not built: highest wins, and the rule at some tables that 30 is worth −30. Normal has worked out the average (6.25 a turn, Easy 10.2).
 - **Poker dice** (`pokert`): checked against Wikipedia and Board Game Arena: three rolls, full house above straight, two straights, the ranks of the hand decide before the other dice. Our own look: pale colors and A K Q J 10 9 (Swedish A K D Kn). Chosen by Claude: rounds won to 1, 3 or 5, a tie gives both a point, taking turns to begin. Normal works out the chance to win the round against what has been thrown and what others usually get (`usual`): 56 % against one Easy, because luck decides most.
 - **Balut** (`balut`): the rules of the International Balut Federation as given at rulespal.com, playonlinedicegames.com and de.wikibooks.org, which agree on all rows and points (English Wikipedia describes a shorter kind with 7 turns). 28 turns, five of a kind is not a full house, a tie is decided by the sum. Jackpot Balut and betting are not built. Chosen by Claude: 1 to 4 players in the app, tap a row and then Write, so a wrong tap costs nothing; no Undo. Normal weighs what each row is worth in points at the end (`worth`, numbers tried out by simulation) and looks two rolls ahead: 8.8 points a game against 4.0 for Easy, and wins 80 % against one. Uses the table of hands in `TS.pokert`, so `t7_pokert.js` must be loaded.
+- **Sic bo** (`sicbo`, under Casino games): logic is `sib...` in `t7_sicbo.js` (50 bets, keys listed at the top), the screen is `t8_sicbo.js` with `CAS` like baccarat and craps, CSS `sib-`, 1 to 4 people at the same table. Payments from Solaire's list, compared with Wikipedia and gambling.com: sums 60, 30, 18, 12, 8, 7 and 6 to 1, double 10, any triple 30, chosen triple 180, two numbers 5, one number 1, 2 or 3. The test counts all 216 throws and compares with the published house edges (2.78 % to 18.5 %). Chosen by Claude: the sums, one number and two numbers are behind three tabs, so that the boxes are large enough for a finger, and a yellow dot shows where bets lie; no odd or even, no bets on three given numbers. The throw and the payments are saved before the dice roll.
 
 ## Card games against the computer
 
@@ -298,7 +300,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 - **Chrome is not Safari.** The 3D dice were first published invisible on Ossian's iPhone, although all tests passed: in Safari a box inside a `<button>` with `width:100%` and `aspect-ratio` gets the size 0. Give such a box a size of its own (`--dw`), and run `test_webkit.py`. New screens should be looked at there too.
 - Never run `test_webkit.py` twice at the same time: the two share saved data and disturb each other. Tried on 25 December 2026: three runs alone passed, two at once failed.
 - Do not redraw a button while others play (`#hqq-k` in hold'em): a tap that spans a redraw is lost on a phone.
-- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `CAS`, `SND`, `D3`, `ya`, `bac`, `cra`, `KNM`, `KLV`, `kchips`, CSS `kx`) and fetch `main` again just before the push.
+- Other chats add games at the same time. All scripts share one scope, so check that a new prefix is free (taken: `j`, `rou`, `hx`, `nlh`, `kal`, `fw`, `bis`, `brg`, `SP`, `KO`, `kbord`, `CAS`, `SND`, `D3`, `ya`, `bac`, `cra`, `KNM`, `KLV`, `kchips`, `TS`, `tbord`, `sib`, `dsv`, `dnm`, CSS `kx`, `tb`, `ld`, `my`, `bx`, `gr`, `skc`, `pk`, `bl`) and fetch `main` again just before the push.
 - Never add `<details>` inside the tools panel. The language switch matches them by position.
 - In score sheets, do not redraw when a name field loses focus. It swallows the next tap.
 - The search and the language switch in `build.py` depend on the order of `<details>` elements in both languages.
@@ -414,4 +416,4 @@ Asked for by Ossian on 25 December 2026, to be done **after** the three queues a
 7. Mexico: quick rounds, the worst roll loses a life: klart
 8. Threes: the lowest sum wins: klart
 9. Pokertärningar (Poker dice): klart
-10. Sic Bo: beside craps and roulette, three 3D dice
+10. Sic Bo: beside craps and roulette, three 3D dice: klart

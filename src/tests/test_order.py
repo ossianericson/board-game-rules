@@ -41,7 +41,7 @@ with sync_playwright() as p:
         x=[q[1] for q in g]
         if n=='Kortspel':ck('Vändtia first',x.pop(0),'Vändtia')
         ck('rules A-Ö '+n,x,az(x))
-    ck('small games: a rules page for each tile, and mahjong',len(C['sv'][2][2]),len(T['sv'][0][1])+1);ck('casino',[g[1] for g in C['sv'][3][2]],['Baccarat','Blackjack','Craps',"Poker: Texas hold'em",'Roulette'])
+    ck('small games: a rules page for each tile, and mahjong',len(C['sv'][2][2]),len(T['sv'][0][1])+1);ck('casino',[g[1] for g in C['sv'][3][2]],['Baccarat','Blackjack','Craps',"Poker: Texas hold'em",'Roulette','Sic Bo'])
     # search hides empty groups
     heads=lambda:[pg.locator('.sv .pgg h3:visible').all_inner_texts(),pg.locator('.sv .pti:visible b').all_inner_texts()]
     q=lambda s:pg.fill('.sv input[type=search]',s)
