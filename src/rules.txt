@@ -73,6 +73,52 @@ From / to, using your own numbering.
 - Doubling: many players take with a **25%** chance or better, and drop below it.
 - Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
 
+# Balut|1960|#2b6f86|2–4 players · 40–60 min|https://en.wikipedia.org/wiki/Balut_(game)
+## Goal
+Like Yatzy, but every row is filled in **four** times, and it is not the sum that wins but the **points**.
+## You need
+- **5** dice, and a sheet each with 7 rows and 4 places on each row.
+## A turn
+- Roll all five dice. Roll as many of them as you like again, **2** more times.
+- Then write the result in a free place on one of the rows. If it does not fit anywhere you have to write **0**.
+- Everybody has **28** turns.
+## The rows
+| Row | What you write |
+| Fours | the sum of the fours |
+| Fives | the sum of the fives |
+| Sixes | the sum of the sixes |
+| Straight | 1–5 gives 15, 2–6 gives 20 |
+| Full house | the sum of all dice |
+| Choice | the sum of all dice, whatever they are |
+| Balut | five of a kind: 20 and the sum of the dice |
+## Points
+When everything is filled in, count the points.
+| What | Points |
+| Fours, 52 or more in all | 2 |
+| Fives, 65 or more in all | 2 |
+| Sixes, 78 or more in all | 2 |
+| Four straights | 4 |
+| Four full houses | 3 |
+| Choice, 100 or more in all | 2 |
+| Each balut | 2 |
+Then you get points for the sum of everything:
+| Sum | Points |
+| below 300 | −2 |
+| 300–349 | −1 |
+| 350–399 | 0 |
+| 400–449 | 1 |
+| 450–499 | 2 |
+| 500–549 | 3 |
+| 550–599 | 4 |
+| 600–649 | 5 |
+| 650 or more | 6 |
+The most points win. If it is a tie, the higher sum decides.
+## Tips
+- 52 fours means 13 dice in 4 places. So one place with 4 dice is needed, and three with 3.
+- Four full houses are the easiest points on the sheet. Never throw one away.
+- For choice you need 25 on average. Save it for good dice, not for bad ones.
+- If you must write 0, balut is often the best place.
+
 # Checkers|classic|#8a4a32|2 players · 15–30 min|https://en.wikipedia.org/wiki/English_draughts
 ## At a glance
 Jump over your opponent's men and capture them all. This is the common version on **8 × 8** squares, called checkers or English draughts.

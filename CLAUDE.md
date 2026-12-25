@@ -166,6 +166,7 @@ Asked for by Ossian on 25 December 2026. What they share is written first in eac
 - **Mexico** (`mexico`): checked against Wikipedia, whatdowedoallday.com and an app's rules. The first player decides how many rolls everyone gets, the last roll counts, the loser begins. When the first one throws 21 the next one decides, as at Wikipedia. Sources differ, so chosen by Claude: 21 always means two lives and never more, whoever threw it, players who tie for last roll once each, 5 or 3 lives. Normal wins 66 % against one Easy.
 - **Threes** (`threes`): checked against gamerules.com (Threes Away) and whatdowedoallday.com, where every 3 must be kept. Here that is free, which makes no difference in practice. Not built: highest wins, and the rule at some tables that 30 is worth −30. Normal has worked out the average (6.25 a turn, Easy 10.2).
 - **Poker dice** (`pokert`): checked against Wikipedia and Board Game Arena: three rolls, full house above straight, two straights, the ranks of the hand decide before the other dice. Our own look: pale colors and A K Q J 10 9 (Swedish A K D Kn). Chosen by Claude: rounds won to 1, 3 or 5, a tie gives both a point, taking turns to begin. Normal works out the chance to win the round against what has been thrown and what others usually get (`usual`): 56 % against one Easy, because luck decides most.
+- **Balut** (`balut`): the rules of the International Balut Federation as given at rulespal.com, playonlinedicegames.com and de.wikibooks.org, which agree on all rows and points (English Wikipedia describes a shorter kind with 7 turns). 28 turns, five of a kind is not a full house, a tie is decided by the sum. Jackpot Balut and betting are not built. Chosen by Claude: 1 to 4 players in the app, tap a row and then Write, so a wrong tap costs nothing; no Undo. Normal weighs what each row is worth in points at the end (`worth`, numbers tried out by simulation) and looks two rolls ahead: 8.8 points a game against 4.0 for Easy, and wins 80 % against one. Uses the table of hands in `TS.pokert`, so `t7_pokert.js` must be loaded.
 
 ## Card games against the computer
 
@@ -409,7 +410,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the three queues a
 3. Pig (Grisen): one question only, dare you roll again?: klart
 4. Meyer (Mia): lie and call, quicker than Liar's Dice: klart
 5. Ship, Captain, Crew: chase 6, 5 and 4 in the right order: klart
-6. Balut: more tactics than Yatzy
+6. Balut: more tactics than Yatzy: klart
 7. Mexico: quick rounds, the worst roll loses a life: klart
 8. Threes: the lowest sum wins: klart
 9. Pokertärningar (Poker dice): klart

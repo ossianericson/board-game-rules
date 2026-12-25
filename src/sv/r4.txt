@@ -1824,3 +1824,49 @@ Slå en bättre pokerhand än de andra.
 - Jaga inte en stege om det fattas mer än en tärning.
 ## Varianter
 - I en del hem slår stegen kåken, eftersom den är ovanligare. I äldre regler räknas stegar inte alls.
+
+# Balut|2–4 spelare · 40–60 min
+## Mål
+Som Yatzy, men varje rad fylls i **fyra** gånger, och det är inte summan som vinner utan **poängen**.
+## Du behöver
+- **5** tärningar, och ett papper var med 7 rader och 4 platser på varje rad.
+## En tur
+- Slå alla fem tärningar. Slå om så många av dem du vill, **2** gånger till.
+- Skriv sedan resultatet på en ledig plats på en av raderna. Passar det ingenstans måste du skriva **0**.
+- Alla har **28** turer.
+## Raderna
+| Rad | Vad du skriver |
+| Fyror | summan av fyrorna |
+| Femmor | summan av femmorna |
+| Sexor | summan av sexorna |
+| Stege | 1–5 ger 15, 2–6 ger 20 |
+| Kåk | summan av alla tärningar |
+| Valfritt | summan av alla tärningar, vilka de än är |
+| Balut | fem lika: 20 och summan av tärningarna |
+## Poäng
+När allt är ifyllt räknar du poängen.
+| Vad | Poäng |
+| Fyror, 52 eller mer totalt | 2 |
+| Femmor, 65 eller mer totalt | 2 |
+| Sexor, 78 eller mer totalt | 2 |
+| Fyra stegar | 4 |
+| Fyra kåkar | 3 |
+| Valfritt, 100 eller mer totalt | 2 |
+| Varje balut | 2 |
+Sedan får du poäng för summan av allt:
+| Summa | Poäng |
+| under 300 | −2 |
+| 300–349 | −1 |
+| 350–399 | 0 |
+| 400–449 | 1 |
+| 450–499 | 2 |
+| 500–549 | 3 |
+| 550–599 | 4 |
+| 600–649 | 5 |
+| 650 eller mer | 6 |
+Flest poäng vinner. Blir det lika avgör den högre summan.
+## Tips
+- 52 i fyror betyder 13 tärningar på 4 platser. Det krävs alltså en plats med 4 tärningar och tre med 3.
+- Fyra kåkar är de lättaste poängen på papperet. Släng aldrig bort en.
+- I valfritt behöver du 25 i snitt. Spara den till bra tärningar, inte till dåliga.
+- Måste du skriva 0 är balut ofta bästa platsen.

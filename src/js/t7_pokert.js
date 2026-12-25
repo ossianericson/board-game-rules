@@ -23,4 +23,4 @@ if(!lv){/* Easy keeps what it has most of */if(kind(hand(d))>3)return['s'];m=6;f
 tables();s.v.forEach(function(x,i){if(i===s.t)return;if(x==null)q++;else m=Math.max(m,x)});U=usual();
 /* worth of a finished hand = chance to win the round, and a little for the hand itself, so that a lost round is still played on */V=HS.map(function(h){var p=h>m?1:h===m?.5:0,i,l=0;if(p&&q){for(i=0;i<U.length&&U[i][0]<h;i++)l=U[i][1]+U[i][2];if(U[i]&&U[i][0]===h)l+=U[i][2]/2;p*=Math.pow(l,q)}return p+h/1e9});
 b=back(V);if(s.r===1)b=back(b[0]);k=KP[b[1][HX[d.slice().sort().join('')]]].split('').map(Number);if(k.length===5)return['s'];return['r',d.map(function(x){var j=k.indexOf(x);if(j<0)return 1;k.splice(j,1);return 0})]}
-return{start:start,legal:legal,play:play,cpu:cpu,hand:hand,kind:kind,ranks:ranks,usual:usual,throws:throws}})();
+return{start:start,legal:legal,play:play,cpu:cpu,hand:hand,kind:kind,ranks:ranks,usual:usual,throws:throws,back:back,tab:function(){tables();return{HN:HN,HX:HX,KP:KP}}}})();
