@@ -16,6 +16,9 @@ with sync_playwright() as p:
         s=dict(p=piles+[[] for _ in range(19-len(piles))],mv=0,o=dict(n=n),h=[],e=0);s['p'][10:18]=k.get('f',[[] for _ in range(8)]);u={-x-1 if x<0 else x for a in s['p'] for x in a};s['p'][18]=[-c-1 for c in range(104) if c not in u];pg.evaluate("s=>localStorage.setItem('play',JSON.stringify({spider:s}))",s);pg.reload();op();pg.wait_for_timeout(250)
     at=lambda c:pg.evaluate("c=>{let r=document.querySelector('.kc[data-k=\"'+c+'\"]').getBoundingClientRect();return [r.x+9,r.y+6]}",c);tap=lambda c:(pg.mouse.click(*at(c)),pg.wait_for_timeout(60))
     eq('one button in the rules',pg.locator('.sv .g[data-n="Spider"] .pbt').count(),1);op();eq('setup',pg.locator('.pc h3').inner_text(),'Spindelharpan');pg.screenshot(path='/tmp/spider_setup.png');pg.click('#pgo');pg.wait_for_timeout(250);eq('one suit, easy',set(pg.evaluate("()=>[...document.querySelectorAll('.kt i')].map(e=>e.textContent)")),{'♠\ufe0e'});eq('104 cards',pg.locator('.kc').count(),104);pg.screenshot(path='/tmp/spider_start.png');eq('fits',pg.evaluate(FIT),[])
+    D=[S()['p']]
+    for _ in range(2):pg.click('#pn');pg.click('#pgo');pg.wait_for_timeout(120);D.append(S()['p'])
+    eq('shuffled: three deals differ, and none is in order',[D[0]!=D[1],D[1]!=D[2],any(sorted(abs(c) for c in x[18])==list(range(55,105)) for x in D)],[True,True,False])
     s=S();c=pg.locator('.sl').nth(18).bounding_box();pg.mouse.click(c['x']+9,c['y']+9);pg.wait_for_timeout(60);eq('ten new cards',[len(S()['p'][18]),[len(a) for a in S()['p'][:10]]],[40,[7]*4+[6]*6]);pg.click('#ku');eq('undo a deal',S()['p'],s['p'])
     # rank r of suit s in pack k is k*52+s*13+r
     put([[12,11,10,9],[8],[26+7],[-7,40+13]],n=4);tap(8);eq('one suit first',S()['p'][:2],[[12,11,10,9,8],[]]);pg.click('#ku');tap(33);eq('mixed suits are allowed',S()['p'][1],[8,33]);tap(8);eq('but do not move together',S()['p'][1],[8,33]);pg.click('#ku');eq('undo',S()['p'][2],[33])

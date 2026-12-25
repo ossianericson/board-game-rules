@@ -47,7 +47,7 @@ class Pat:
             s.b=p.chromium.launch();pg=s.pg=s.ctx()
             for l in('en','sv'):pg.locator('[for=%s]'%l).click();s.eq('button in the rules '+l,pg.locator('.%s .g[data-n="%s"] .pbt[data-play=%s]'%(l,s.key,s.id)).count(),1)
             s.open();s.eq('setup',pg.locator('.pc h3').inner_text(),s.sv);s.shot('setup');s.start();s.eq('cards',pg.locator('.kc').count(),s.all);s.shot('start');s.fits('start');a=S0=s.S()['p']
-            s.hints(12);z=s.S();s.eq('moves were made',bool(z and z['mv']>0),True)
+            pg.click('#pn');s.start();s.eq('shuffled',(S0!=s.S()['p'],[abs(c) for c in S0[0]+S0[1]+S0[2]]!=sorted(abs(c) for c in S0[0]+S0[1]+S0[2])),(True,True));S0=s.S()['p'];s.hints(12);z=s.S();s.eq('moves were made',bool(z and z['mv']>0),True)
             if z:
                 pg.click('#px');pg.reload();s.open();s.eq('same after reload',(s.S()['p'],s.S().get('x')),(z['p'],z.get('x')))
                 while pg.evaluate("()=>JSON.parse(localStorage.getItem('play'))[Object.keys(JSON.parse(localStorage.getItem('play')))[0]].h.length"):pg.click('#ku')
