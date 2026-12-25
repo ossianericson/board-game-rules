@@ -16,5 +16,6 @@ node test_dam.js || exit 1
 node test_luffar.js || exit 1
 node test_fia.js || exit 1
 node test_skepp.js || exit 1
+node test_koden.js || exit 1
 for g in vandatta uno vandtia sjon whist hearts plump fyrman4 bismarck2 chicago kasino gin skitgubbe canasta bridge2 kryp mulle gurka femhundra president cribbage; do node test_$g.js || exit 1; done
-for t in app order cards cards_ark start score fyrman bismarck bridge canasta_sheet timer dice dice3d sound webkit yatzy backgammon solo skepp fia luffar dam kvarn fyra spider blackjack roulette casino chinese kalaha holdem vandatta uno vandtia sjon whist hearts plump fyrman4 bismarck2 chicago kasino gin skitgubbe canasta bridge2 kryp mulle gurka femhundra president cribbage deck full small boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done
+for t in app order cards cards_ark start score fyrman bismarck bridge canasta_sheet timer dice dice3d sound webkit yatzy backgammon solo koden skepp fia luffar dam kvarn fyra spider blackjack roulette casino chinese kalaha holdem vandatta uno vandtia sjon whist hearts plump fyrman4 bismarck2 chicago kasino gin skitgubbe canasta bridge2 kryp mulle gurka femhundra president cribbage deck full small boards offline; do echo "== $t"; python3 test_$t.py || exit 1; done

@@ -132,6 +132,7 @@ Ludo and Ten thousand (asked for by Ossian on 25 December 2026): each seat is a 
 ### Sea battle and Code breaker
 
 - **Sea battle** (`skepp`, Sänka skepp in Swedish): logic is `SKE` in `t7_skepp.js`, the screen is `t8_skepp.js`, CSS `sk-`. Only against the computer. Never called Battleship as a title, since that is Hasbro's trademark (only a ship and a search word). 10 × 10 and ships of 5, 4, 3, 3 and 2, checked against Wikipedia and several rule pages. Choices: ships may lie next to each other (off, as is common on paper), a hit gives another shot (off). Chosen by Claude: the app always says which ship was sunk, the starter is drawn, your fleet is kept for the next game. The computer only gets `view`: its own shots and which lengths are left. Easy fires at random and next to hits (about 65 shots to sink all), Normal counts how many ways the ships that are left can lie (about 40). The screen never holds the ships that have not been found.
+- **Code breaker** (`koden`, Knäck koden in Swedish): logic is `KOD` in `t7_koden.js`, the screen is `t8_koden.js`, CSS `kn-`. Never called Mastermind (only a search word). Rules checked against Wikipedia (Mastermind, Bulls and cows). Own look: eight symbols that differ in both shape and color, and the answer as a figure and dots. 4 or 5 symbols among 6 or 8, repeats or not, 10 guesses (12 with 5 symbols). Chosen by Claude: a choice that shows how many codes still fit, the same guess twice is refused, the best result is saved for each set of choices.
 
 ## Card games against the computer
 
@@ -253,6 +254,7 @@ Canasta: logic is `canpts`, `canfirst` and `cansum` in `t7_logic.js`, the screen
 ## Traps
 
 - Ids inside a game are shared by the whole page's CSS: the button Finish in the solitaires was called `ka`, like the kalaha board, so it was drawn half a screen tall and the cards got too little room. It is now `kfin`.
+- Never put a short class name such as `g`, `p` or `w` on an element in a game: the rules pages use them (`.g` has a margin, which moved a whole board).
 - `build.py` changes `</` to `<\/` in all scripts, so a regular expression that starts with `<` breaks. Write `/[<]/`.
 
 - Tests import `sync_playwright` from `src/tests/pw.py`, which unfolds the rules on every page. `test_order.py` uses the real front page.
@@ -331,7 +333,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the queue above, i
 4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice: klart
 5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die: klart
 6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships: klart
-7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer
+7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer: klart
 8. Domino (Dominoes): against 1–3 computer players
 9. Tiotusen (Ten thousand, dice): 1–6 seats, each a person or the computer, 3D dice
 10. Chess against the computer: Easy, Normal and Hard. Chess exists, but only for two people

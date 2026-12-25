@@ -215,6 +215,32 @@ Agree before you start.
 - Use the others' pieces, and look at which ladders you leave open for them.
 - Fill the tip of the goal first, so the way in stays open.
 
+# Code breaker|classic|#5f4b8b|1–2 players · 10–15 min|https://en.wikipedia.org/wiki/Bulls_and_cows
+## At a glance
+Find a secret code by guessing and drawing conclusions from the answers. It is an old game for paper and pencil, also sold with colored pegs.
+## Setup
+- One player makes a secret code: **4** symbols in a row, chosen among **6**. The same symbol may come more than once.
+- The other one guesses, **10** times at most. In the app you guess, and the app makes the code.
+## Your turn
+1. Guess a whole code.
+2. The answer has two parts:
+- how many symbols are right and in the **right place**
+- how many are right but in the **wrong place**
+3. You are not told which symbols the answer is about.
+## Counting
+- Each symbol in the code counts only once.
+- Example: the code is A A B C and you guess A B A D. The first A is in the right place, and B and the second A are in the wrong place: **1** and **2**.
+## End
+- You win when the whole code is right.
+- With two people you change places, and the one who needs fewer guesses wins.
+## Variants
+- With **numbers** on paper: 4 different digits from 0 to 9. The game is then often called Bulls and cows.
+- Harder: **5** symbols among **8**, with 12 guesses.
+- Easier: no symbol comes twice.
+## Plan ahead
+- Start with two of one symbol and two of another.
+- Guess codes that agree with all the answers so far. Then you nearly always make it in time.
+
 # Nine men's morris|classic|#7d5a36|2 players · 10–20 min|https://en.wikipedia.org/wiki/Nine_men%27s_morris
 ## At a glance
 Get three men in a row, a **mill**, and remove your opponent's men one by one. One of the oldest board games there is.

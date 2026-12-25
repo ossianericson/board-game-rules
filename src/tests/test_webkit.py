@@ -84,4 +84,7 @@ ok('ludo',r[1]==[True]*5 and r[4]==[1],r)
 # Sea battle: both seas have a size, a shot is seen
 r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=skepp]').click();document.querySelector('#pgo').click();return document.querySelectorAll('.sk-s').length",0,None),("let r=document.querySelector('.sk-b').getBoundingClientRect();document.querySelector('#sk-o').click();return r.width>280&&r.bottom<600",300,'sk1'),("document.querySelector('#sk .do').dispatchEvent(new MouseEvent('click',{bubbles:true}));let q=[...document.querySelectorAll('.sk-b')].map(e=>e.getBoundingClientRect());return [q.length,q[0].width>250,q[1].width>100,q[0].bottom<=q[1].top,q[1].bottom<665]",2300,'sk2')])
 ok('sea battle',r==[5,True,[2,True,True,True,True]],r)
+# Code breaker: symbols have a size, a guess gets an answer
+r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=koden]').click();document.querySelector('#pgo').click();for(let i of[0,1,2,3])document.querySelector('.kn-k [data-y=\"'+i+'\"]').click();document.querySelector('#kn-g').click();return 1",0,None),("let q=[...document.querySelectorAll('.kn-k svg')].map(e=>e.getBoundingClientRect()),z=[...document.querySelectorAll('.kn-r')].map(e=>e.getBoundingClientRect());return [q.every(r=>r.width>40&&r.height>40),z.length,z[0].top>70,z[9].bottom<=q[0].top,document.querySelectorAll('.kn-r .kn-p b').length]",400,'kn')])
+ok('code breaker',r==[1,[True,10,True,True,1]],r)
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)

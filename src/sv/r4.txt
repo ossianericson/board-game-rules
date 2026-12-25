@@ -1320,3 +1320,29 @@ Först att sänka alla **5** skepp vinner.
 - När du träffar: skjut på rutorna bredvid tills skeppet är sänkt.
 - När du letar: lämna luckor. Så länge det minsta skeppet har 2 rutor räcker det med varannan ruta.
 - Lägg inte alla skepp längs kanterna.
+
+# Code breaker|1–2 spelare · 10–15 min
+## I korthet
+Hitta en hemlig kod genom att gissa och dra slutsatser av svaren. Det är ett gammalt spel för papper och penna, som också säljs med färgade pinnar.
+## Förberedelser
+- En spelare gör en hemlig kod: **4** symboler i rad, valda bland **6**. Samma symbol får komma flera gånger.
+- Den andra gissar, högst **10** gånger. I appen är det du som gissar, och appen gör koden.
+## Din tur
+1. Gissa en hel kod.
+2. Svaret har två delar:
+- hur många symboler som är rätt och på **rätt plats**
+- hur många som är rätt men på **fel plats**
+3. Du får inte veta vilka symboler svaret gäller.
+## Så räknas det
+- Varje symbol i koden räknas bara en gång.
+- Exempel: koden är A A B C och du gissar A B A D. Det första A:et är på rätt plats, och B och det andra A:et är på fel plats: **1** och **2**.
+## Slut
+- Du vinner när hela koden är rätt.
+- Är ni två byter ni plats, och den som behöver färre gissningar vinner.
+## Varianter
+- Med **siffror** på papper: 4 olika siffror från 0 till 9. På engelska heter det då ofta Bulls and cows.
+- Svårare: **5** symboler bland **8**, med 12 gissningar.
+- Lättare: ingen symbol kommer två gånger.
+## Planera
+- Börja med två av en symbol och två av en annan.
+- Gissa koder som stämmer med alla svar hittills. Då hinner du nästan alltid.
