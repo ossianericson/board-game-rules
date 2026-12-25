@@ -47,7 +47,7 @@ New maps with their own bonuses and one special ability each. No other rules cha
 
 # Brass: Birmingham
 ## Introductory game
-I found no official expansion for Brass: Birmingham. This is the shorter variant from the rulebook.
+This is the shorter variant from the rulebook.
 - Play the **canal era only**, then score it as usual.
 - Then add 1 point per £4 you hold, up to 15.
 - Add points equal to your income level. Negative income subtracts.
@@ -174,7 +174,7 @@ Use as many forum cards as you like in a turn. You cannot use one in the middle 
 - Remove the "D" city tokens. Start with a land colonist in Lutetia. New ones go there too.
 - The sea colonist waits in the Mediterranean. It enters when you build in one of the 6 anchor cities, in that city.
 - The Seine is a sea line. The dashed line to Londinium costs 1 step and you cannot stop on it.
-**Corsica:** I found no English rules for it. Use the sheet in the box.
+**Corsica:** its rules are only on the sheet in the box.
 ## Maps: Aegyptus / Creta
 **Aegyptus**
 - Remove the "B" tokens. Start in Memphis.
@@ -499,7 +499,7 @@ One player plays **against** the others, with purple cubes and hidden movement.
 
 # Power Grid
 ## Map: France / Italy~
-- **France:** nuclear starts earlier and there is more uranium. Paris is one large, cheap area. In the version I found, plant 11 is removed and plant 13 starts in the market.
+- **France:** nuclear starts earlier and there is more uranium. Paris is one large, cheap area. In one edition plant 11 is removed and plant 13 starts in the market, so read the sheet in the box.
 - **Italy:** more garbage, less coal and oil. Fuel can run out.
 Use the refill table printed for the map.
 ## Map: Benelux / Central Europe~

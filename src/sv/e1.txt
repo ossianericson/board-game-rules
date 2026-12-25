@@ -47,7 +47,7 @@ Nya kartor med egna bonusar och varsin särskild förmåga. Inga andra regler ä
 
 # Brass: Birmingham
 ## Introduktionsspel
-Jag hittade ingen officiell expansion till Brass: Birmingham. Det här är den kortare varianten från regelboken.
+Det här är den kortare varianten från regelboken.
 - Spela **bara kanalepoken** och räkna poäng som vanligt.
 - Lägg sedan till 1 poäng per £4 du har, högst 15.
 - Lägg till poäng lika med din inkomstnivå. Negativ inkomst dras av.
@@ -174,7 +174,7 @@ Använd hur många forumkort du vill på en tur. Du får inte använda ett mitt 
 - Ta bort stadsbrickorna "D". Börja med en landkolonist i Lutetia. Nya börjar också där.
 - Sjökolonisten väntar i Medelhavet. Den kommer in när du bygger i någon av de 6 ankarstäderna, i den staden.
 - Seine är en sjölinje. Den streckade linjen till Londinium kostar 1 steg och du kan inte stanna på den.
-**Corsica:** jag hittade inga regler på engelska. Använd bladet i lådan.
+**Corsica:** reglerna finns bara på bladet i lådan.
 ## Kartor: Aegyptus / Creta
 **Aegyptus**
 - Ta bort brickorna "B". Börja i Memphis.

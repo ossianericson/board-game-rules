@@ -16,10 +16,11 @@ function hand(n){var r=[],i,k=n<2?1:Math.min(6,2+n);for(i=0;i<k;i++)r.push([n<2?
 function land(n){var r=[],i;for(i=0;i<Math.min(n,5);i++)r.push([i*.05,.75,0],[i*.05+.03,.35,0],[i*.05+.085,.2,0]);return r}
 function turn(n,v){for(var r=[],i=0,t=0;i<Math.min(5,1+n);i++){r.push([t,(.35+.6*v)*(.7+Math.random()*.3),1]);t+=.013+Math.random()*.016}return r}
 function cup(){var r=[],t=0;while(t<.62){r.push([t,.35+.5*Math.abs(Math.sin(t*15))*(.6+.4*Math.random()),1,.8]);t+=.018+Math.random()*.03}r.push([.74,.95,0,.8],[.757,.5,1,.8],[.79,.3,1,.8]);return r}
-function kind(t){try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}}
+/* without t: back to normal, unless dice are in sight. The timer uses it too */
+function kind(t){try{if(navigator.audioSession)navigator.audioSession.type=t||(cx?'playback':'auto')}catch(e){}}
 function go_(){try{var p=cx.resume();if(p&&p.catch)p.catch(function(){})}catch(e){}}
 function stop(){no++;if(node){try{node.stop()}catch(e){}node=null}}
-function off(){stop();var c=cx;if(!c)return;cx=null;ck=null;try{var p=c.close();if(p&&p.catch)p.catch(function(){})}catch(e){}kind('auto')}
+function off(){stop();var c=cx;if(!c)return;cx=null;ck=null;try{var p=c.close();if(p&&p.catch)p.catch(function(){})}catch(e){}kind()}
 function wake(){if(!on)return;var t=performance.now(),l=ck;if(cx){if(cx.state==='running'){ck=[cx.currentTime,t];if(!l||t-l[1]<300||(ck[0]-l[0])*2000>t-l[1])return}else if(cx.state==='suspended'&&t-born<700)return go_();off()}
 var A=window.AudioContext||window.webkitAudioContext;if(!A)return;try{kind('playback');cx=new A();born=t;ck=null;go_()}catch(e){cx=null}}
 /* the engine needs a moment after the first tap. A roll that has begun by then is joined where it is, so that it still fits the movement */
@@ -31,4 +32,4 @@ function btn(c){return '<button type="button" class="snd '+(c||'')+'"><svg viewB
 function wire(e){var l=e.querySelectorAll('.snd');[].forEach.call(l,function(b){mark(b);b.onclick=function(){set(!on)}});if(l.length)wake()}
 function seen(){return [].some.call(d.querySelectorAll('.snd'),function(b){return b.getClientRects().length>0})}
 if(d.addEventListener){d.addEventListener('click',function(){if(!on)return;if(seen())wake();setTimeout(function(){if(cx&&!seen())off()},80)},true);d.addEventListener('visibilitychange',function(){if(d.hidden)off()});addEventListener('pagehide',off)}
-return{btn:btn,wire:wire,hits:hits,hand:hand,land:land,turn:turn,cup:cup,stop:stop,off:off,blend:blend,on:function(){return on}}})();
+return{btn:btn,wire:wire,hits:hits,hand:hand,land:land,turn:turn,cup:cup,stop:stop,off:off,kind:kind,blend:blend,on:function(){return on}}})();

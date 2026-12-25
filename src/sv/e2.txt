@@ -88,7 +88,7 @@ En spelare spelar **mot** de andra, med lila kuber och dold förflyttning.
 
 # Power Grid
 ## Karta: Frankrike / Italien
-- **Frankrike:** kärnkraft kommer tidigare och det finns mer uran. Paris är ett stort, billigt område. I versionen jag hittade tas kraftverk 11 bort och kraftverk 13 börjar på marknaden.
+- **Frankrike:** kärnkraft kommer tidigare och det finns mer uran. Paris är ett stort, billigt område. I en utgåva tas kraftverk 11 bort och kraftverk 13 börjar på marknaden, så läs bladet i lådan.
 - **Italien:** mer sopor, mindre kol och olja. Bränslet kan ta slut.
 Använd påfyllningstabellen som hör till kartan.
 ## Karta: Benelux / Centraleuropa
