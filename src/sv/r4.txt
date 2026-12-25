@@ -1577,3 +1577,25 @@ Källorna skiljer sig om vad som får flyttas mellan kolumnerna. Att flytta bara
 ## Planera
 - Bli av med reserven först. Så länge den finns är spelet svårt att vinna.
 - Flytta inte en kolumn bara för att det går. En tom kolumn tar ett kort från reserven, och det är det du vill.
+
+# Aces up|1 spelare · 2–4 min
+## I korthet
+Snabb och enkel: lägg bort kort tills bara de fyra essen är kvar.
+## Förberedelser
+- Blanda en kortlek. Lägg **4** kort med framsidan upp i en rad. De börjar fyra högar.
+- De andra 48 korten är talongen, med baksidan upp.
+## Spelet
+- Bara det **sista** kortet i varje hög räknas. Ess är **högst**.
+- Har två av dem **samma färg** lägger du bort det lägre. Fortsätt så länge det går.
+- En **tom** plats får fyllas med det sista kortet från vilken annan hög som helst. Gör det när det hjälper dig.
+- När det inte finns mer att göra lägger du **4** nya kort, ett på varje hög.
+## Slut
+- Spelet är slut när talongen är tom och inget mer går att lägga bort.
+- Du vinner om bara de **4 essen** är kvar. Det händer i ungefär 1 spel av 35.
+- Annars räknar du korten som är kvar och försöker slå det nästa gång.
+## Svårare
+Bara ett **ess** får läggas på en tom plats. Då går knappt 1 spel av 270 att vinna.
+## Planera
+- En tom plats är det enda du bestämmer över. Se efter vad som ligger under korten innan du väljer.
+- Flytta dit ett ess om det täcker många kort.
+- Fyll en tom plats innan du lägger nya kort.

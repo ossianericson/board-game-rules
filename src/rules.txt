@@ -2626,6 +2626,28 @@ When all cards are gone, whoever has most pairs wins. Alone, you try to finish i
 - Turn up a **new** card first. If you know its partner, take that one second.
 - Watch the others' cards as closely as your own.
 
+# Aces up|classic|#4a6a85|1 player · 2–4 min|https://en.wikipedia.org/wiki/Aces_Up
+## At a glance
+Quick and simple: throw away cards until only the four aces are left. Also called Idiot's delight.
+## Setup
+- Shuffle one pack. Deal **4** cards face up in a row. They begin four piles.
+- The other 48 cards are the stock, face down.
+## Play
+- Only the **last** card in each pile counts. The ace is **highest**.
+- If two of them have the **same suit**, throw away the lower one. Go on as long as you can.
+- An **empty** place may be filled with the last card of any other pile. Do that when it helps you.
+- When there is nothing more to do, deal **4** new cards, one on each pile.
+## End
+- The game is over when the stock is empty and nothing more can be thrown away.
+- You win if only the **4 aces** are left. That happens in about 1 game in 35.
+- Otherwise count the cards left and try to beat it next time.
+## Harder
+Only an **ace** may go in an empty place. Then hardly 1 game in 270 can be won.
+## Plan ahead
+- An empty place is the only thing you decide over. Look at what lies under the cards before you choose.
+- Move an ace there if it covers many cards.
+- Fill an empty place before you deal new cards.
+
 # Kasino|classic|#94601a|2–4 players · 20–30 min|https://pagat.com/fishing/nordic_casino.html
 ## At a glance
 Capture cards on the table with cards from your hand. This is the usual Swedish version, without building.
