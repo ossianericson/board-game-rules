@@ -1599,3 +1599,36 @@ Bara ett **ess** får läggas på en tom plats. Då går knappt 1 spel av 270 at
 - En tom plats är det enda du bestämmer över. Se efter vad som ligger under korten innan du väljer.
 - Flytta dit ett ess om det täcker många kort.
 - Fyll en tom plats innan du lägger nya kort.
+
+# Liar's dice|2–6 spelare · 15–30 min
+## Mål
+Var den sista som har tärningar kvar. Spelet går ut på att gissa, och på att **bluffa**.
+## Förberedelser
+- Alla får **5** tärningar och en bägare. Man kan vara två till sex.
+- Alla slår samtidigt och tittar på sina egna tärningar i hemlighet.
+## Bud
+- Ett bud säger hur många tärningar av ett tal det finns **minst, under alla bägare tillsammans**. "Fem fyror" stämmer om det finns 5 fyror eller fler.
+- Nästa spelare bjuder högre eller synar.
+- Högre är **fler tärningar**, av vilket tal som helst, eller **lika många tärningar av ett högre tal**.
+| Efter "4 treor" | |
+| 4 femmor | tillåtet |
+| 5 tvåor | tillåtet |
+| 4 tvåor | inte tillåtet |
+## Ettor är jokrar
+- **Ettor** räknas som talet i budet.
+- Du får byta till ettor med **hälften så många**, avrundat uppåt. Efter 5 treor kommer 3 ettor.
+- Från ettor tillbaka till ett annat tal krävs **dubbelt så många och en till**. Efter 3 ettor kommer 7 tvåor.
+- Ingen får börja med att bjuda ettor.
+## Syna
+- Tror du inte på budet säger du det. Alla lyfter sin bägare, och tärningarna räknas.
+- Finns det så många som budet säger, eller fler, förlorar **du** en tärning. Finns det färre förlorar den som bjöd.
+- Den som förlorade tärningen börjar nästa runda. Är den spelaren ute börjar nästa.
+## En tärning kvar
+Första gången en spelare bara har **1** tärning kvar spelas en särskild runda. Då är ettor inte jokrar, och talet i första budet får inte bytas. Rundan hoppas över när bara två spelare är kvar.
+## Tips
+- Med 5 tärningar var och fyra spelare finns 20 tärningar. Ungefär en tredjedel räknas för varje tal, om ettorna är med.
+- Dina egna tärningar är det enda du vet säkert. Bjud oftast på det du har.
+- Lyssna på buden: den som säger fyror har nog fyror.
+## Varianter
+- **Utan jokrar:** ettor är ett vanligt tal.
+- **Precis rätt:** du får säga att budet stämmer exakt. Gör det det får du tillbaka en tärning. Det finns inte i appen.

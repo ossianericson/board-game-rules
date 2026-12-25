@@ -81,7 +81,7 @@ SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
 CAT={'Small games':'Småspel','Casino games':'Casinospel','Board games':'Brädspel','Card games':'Kortspel'}
-NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack','Aces up':'Idioten','Canfield':'Canfield','Forty thieves':'Fyrtio rövare','Scorpion':'Skorpionen','Golf solitaire':'Golfpatiens','Yukon':'Yukon','TriPeaks':'TriPeaks','Pyramid':'Pyramiden','Ten thousand':'Tiotusen','Dominoes':'Domino','Code breaker':'Knäck koden','Sea battle':'Sänka skepp','Ludo':'Fia med knuff','Five in a row':'Luffarschack','Checkers':'Damspel',"Nine men's morris":'Kvarn','Four in a row':'Fyra i rad','Spider':'Spindelharpan','500 rummy':'Femhundra'}
+NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack',"Liar's dice":"Liar’s Dice",'Aces up':'Idioten','Canfield':'Canfield','Forty thieves':'Fyrtio rövare','Scorpion':'Skorpionen','Golf solitaire':'Golfpatiens','Yukon':'Yukon','TriPeaks':'TriPeaks','Pyramid':'Pyramiden','Ten thousand':'Tiotusen','Dominoes':'Domino','Code breaker':'Knäck koden','Sea battle':'Sänka skepp','Ludo':'Fia med knuff','Five in a row':'Luffarschack','Checkers':'Damspel',"Nine men's morris":'Kvarn','Four in a row':'Fyra i rad','Spider':'Spindelharpan','500 rummy':'Femhundra'}
 H=[];XC=[]
 def exps(gi,g):
     inp=[];sec=[]
@@ -104,7 +104,7 @@ def wbox(t,c=''):
 def pcat():
     return f'<details class="cat pcat" open><summary><h2>{T("Play here","Spela här")}</h2><span>{sum(len(q[2]) for q in picker.PLAY)}</span></summary>'+''.join(f'<div class="pgg"><h3>{q[1] if SV else q[0]}</h3><div class="pgr">'+''.join(f'<button type="button" class="pti" data-play="{p[0]}" data-w="{p[6]}" style="--c:{p[1]}"><b>{p[3] if SV else p[2]}</b><span>{p[5] if SV else p[4]}</span></button>' for p in q[2])+'</div></div>' for q in picker.PLAY)+'</details>'
 def pbt(t):
-    i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Baccarat':'baccarat','Craps':'craps','Chinese checkers':'chinese','Kalaha':'kalaha','Reversi':'reversi','Chess':'chess','Yatzy':'yatzy','FreeCell':'freecell','Spider':'spider','Four in a row':'fyra',"Nine men's morris":'kvarn','Checkers':'dam','Five in a row':'luffar','Ludo':'fia','Sea battle':'skepp','Code breaker':'koden','Dominoes':'domino','Ten thousand':'tiotusen','Pyramid':'pyramid','TriPeaks':'tripeaks','Yukon':'yukon','Golf solitaire':'golfpat','Scorpion':'skorpion','Forty thieves':'rovare','Canfield':'canfield','Aces up':'idioten'}.get(t)
+    i={**picker.CARDS,'Klondike (Harpan)':'klondike','Backgammon':'backgammon','Blackjack':'blackjack',"Poker: Texas hold'em":'holdem','Roulette':'roulette','Baccarat':'baccarat','Craps':'craps','Chinese checkers':'chinese','Kalaha':'kalaha','Reversi':'reversi','Chess':'chess','Yatzy':'yatzy','FreeCell':'freecell','Spider':'spider','Four in a row':'fyra',"Nine men's morris":'kvarn','Checkers':'dam','Five in a row':'luffar','Ludo':'fia','Sea battle':'skepp','Code breaker':'koden','Dominoes':'domino','Ten thousand':'tiotusen','Pyramid':'pyramid','TriPeaks':'tripeaks','Yukon':'yukon','Golf solitaire':'golfpat','Scorpion':'skorpion','Forty thieves':'rovare','Canfield':'canfield','Aces up':'idioten',"Liar's dice":'liar'}.get(t)
     return f'<button type="button" class="pbt" data-play="{i}">{T("Play here in the app","Spela här i appen")}</button>' if i else ''
 # card lookup, filled by t8_lookup.js
 def kbox(t): return f'<div class="kx" data-kx="{html.escape(t)}"></div>' if t in CARDS else ''
@@ -181,11 +181,12 @@ footer{color:var(--mut);font-size:15px;margin-top:22px}
 js='''(function(){var d=document,H=d.documentElement,A=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};H.className='js';
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 var M=A('main'),R={en:d.getElementById('en'),sv:d.getElementById('sv')};
-function find(m,v){v=v.trim().toLowerCase();var any=false;
-A('.g',m).forEach(function(g){var nm=v&&g.querySelector('.t').textContent.toLowerCase().indexOf(v)>-1,hit=false;
-A('.s',g).forEach(function(s){var h=!v||nm||s.textContent.toLowerCase().indexOf(v)>-1,x=s.classList.contains('x'),p=s.previousElementSibling;s.classList.toggle('f',!!v&&!nm&&h);s.hidden=!h;s.open=v&&!nm?h:!x&&!!p&&(p.className==='gap'||p.classList.contains('x')||p.className==='m'||p.classList.contains('w')||p.classList.contains('pbt'));if(h)hit=true});
+function lc(t){return t.toLowerCase().replace(/[\u2018\u2019\u00b4]/g,"'")}
+function find(m,v){v=lc(v.trim());var any=false;
+A('.g',m).forEach(function(g){var nm=v&&lc(g.querySelector('.t').textContent).indexOf(v)>-1,hit=false;
+A('.s',g).forEach(function(s){var h=!v||nm||lc(s.textContent).indexOf(v)>-1,x=s.classList.contains('x'),p=s.previousElementSibling;s.classList.toggle('f',!!v&&!nm&&h);s.hidden=!h;s.open=v&&!nm?h:!x&&!!p&&(p.className==='gap'||p.classList.contains('x')||p.className==='m'||p.classList.contains('w')||p.classList.contains('pbt'));if(h)hit=true});
 g.hidden=!hit;g.open=!!(v.length>1&&hit);if(hit)any=true});
-A('.pti',m).forEach(function(b){b.hidden=!!v&&(b.textContent+' '+b.getAttribute('data-w')).toLowerCase().indexOf(v)<0;if(!b.hidden)any=true});A('.pgg,.pcat',m).forEach(function(c){c.hidden=!c.querySelector('.pti:not([hidden])')});
+A('.pti',m).forEach(function(b){b.hidden=!!v&&lc(b.textContent+' '+b.getAttribute('data-w')).indexOf(v)<0;if(!b.hidden)any=true});A('.pgg,.pcat',m).forEach(function(c){c.hidden=!c.querySelector('.pti:not([hidden])')});
 /* groups open while searching and go back to how they were afterwards */
 var D=A('.cat',m);if(v&&!m.was)m.was=D.map(function(c){return c.open});D.forEach(function(c,i){if(!c.classList.contains('pcat'))c.hidden=!c.querySelector('.g:not([hidden])');if(v)c.open=true;else if(m.was)c.open=m.was[i]});if(!v)m.was=null;m.querySelector('.rl').hidden=D.slice(1).every(function(c){return c.hidden});m.querySelector('.none').hidden=any}
 M.forEach(function(m){var q=m.querySelector('input[type=search]');q.addEventListener('input',function(){find(m,q.value)})});

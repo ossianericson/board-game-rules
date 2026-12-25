@@ -154,6 +154,11 @@ Eight solitaires asked for by Ossian. The rules are one object each in `PAT` (`t
 - **Canfield** (`canfield`): 13 in the reserve, the next card begins the suits, four columns, three cards at a time, the stock turned over as often as you like, as at Wikipedia, solitairebliss.com and cardgames.io. Sources differ on moving in the columns: standard is the whole column (Wikipedia, cardgames.io) or the last card to its suit; the last card alone may also go to another column here, which follows Wikipedia's "single cards". A part of a column, and one card at a time from the stock, are choices. The reserve fills an empty column by itself. The hints win about 3 % alone, 57 % with one card at a time.
 - **Aces up** (`idioten`, Idioten): checked against Wikipedia and KDE's handbook. Any card in an empty place, or only an ace as a choice. An empty place is filled by the person, not by the app, and a card that lies alone cannot be moved, since that changes nothing. The hints win about 3 % alone; Wikipedia says 1 game in 35.
 
+### Dice games, queue number four
+
+Asked for by Ossian on 25 December 2026. What they share is written first in each file.
+- **Liar's dice** (`liar`, files `t7_liar.js`, `t8_liar.js`, `test_liar.*`, CSS `ld`): on the card table (`SP.liar`, `kbord`), only against the computer, because the dice are secret. Never called Perudo (only a search word). Rules checked against Wikipedia (Dudo) and Board Game Arena: ones are wild, half as many ones rounded up, twice as many and one more to go back, no opening with ones, the loser starts, a special round without wild ones the first time somebody has one die left. Choices: 3 or 5 dice, ones not wild, no special round. Chosen by Claude: no special round with two players left, in that round nobody may change the number (some let players with one die do it), the round ends when tapping Next round or after 12 s, "spot on" is only in the rules. Normal counts the chance of every bid, leans on what others have bid and thinks of how the bid looks to those who do not see its dice. It wins 68 % against one Easy, 52 % against three. `dsv(n)` draws a small flat die, `dnm(q,f)` says "5 fours".
+
 ## Card games against the computer
 
 One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
@@ -391,7 +396,7 @@ The first three queues are done. The whole suite (116 test files, WebKit include
 
 Asked for by Ossian on 25 December 2026, to be done **after** the three queues above, in this order, one commit per game, without asking between them. Same demands as in queue number two: a rules page and playable, Swedish and English, Easy and Normal, two sources, own names and design, 3D dice, nothing hidden between people on one phone, tests, WebKit. 1–9 go under Small games, 10 under Casino games.
 
-1. Liar's Dice (Perudo): bluffing against the computer
+1. Liar's Dice (Perudo): bluffing against the computer: klart
 2. Shut the Box: quick, alone on the phone
 3. Pig (Grisen): one question only, dare you roll again?
 4. Meyer (Mia): lie and call, quicker than Liar's Dice

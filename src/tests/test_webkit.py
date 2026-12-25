@@ -97,4 +97,8 @@ ok('ten thousand',r[1]==[1]*6 and r[3]==True and set(r[4])<={1,.3} and len(r[4])
 r=run(390,664,[(OPEN+"let b='rnbqkbnrpppppppp................................PPPPPPPPRNBQKBNR'.split('');localStorage.play=JSON.stringify({chess:{g:{b:b,w:true,c:'KQkq',e:-1,h:0},P:[{n:'A',c:'white'},{n:'',c:'black',cpu:1}],v:'s',lv:2,h:[],l:null,seen:[],e:0}});location.reload();return 1",0,None)])
 r=run(390,664,[("document.querySelector('[for=sv]').click();document.querySelector('.sv .pti[data-play=chess]').click();let q=[...document.querySelectorAll('#cb button svg')].map(e=>e.getBoundingClientRect());return q.length===32&&q.every(r=>r.width>30&&r.height>30)",0,None),("document.querySelector('#cb [data-i=\"52\"]').click();document.querySelector('#cb [data-i=\"36\"]').click();return document.querySelector('#cd_').disabled",100,None),("let z=JSON.parse(localStorage.play).chess;return [z.h.length,z.g.w,document.querySelector('#cd_').disabled]",6000,'che')])
 ok('chess computer',r==[True,True,[2,True,False]],r)
+# the ten dice games: (id, things that need a size, least width). They are started and looked at
+for id,sel,mw in(('liar','.ld-h .ld,.ld-f button',30),):
+    r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=%s]').click();document.querySelector('#pgo').click();return 1"%id,0,None),("let q=[...document.querySelectorAll('%s')].map(e=>e.getBoundingClientRect());return [q.length>1,q.every(r=>r.width>=%d&&r.height>=%d&&r.right<391&&r.left>=0),document.querySelector('#pf').getBoundingClientRect().bottom<666]"%(sel,mw,mw),2600,id)])
+    ok('dice game '+id,r==[1,[True]*3],r)
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)

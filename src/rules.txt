@@ -293,6 +293,39 @@ A player who has only **3** men left may move to **any** empty point. Agree befo
 - Do not only make mills while setting. Think about being able to move afterwards.
 - **Double mill:** when one man closes a mill each time it moves back and forth, you take a man every turn.
 
+# Liar's dice|1800|#8a3f63|2–6 players · 15–30 min|https://en.wikipedia.org/wiki/Dudo
+## Goal
+Be the last one with dice left. The game is about guessing, and about **bluffing**.
+## Set-up
+- Each player gets **5** dice and a cup. Two to six can play.
+- Everybody rolls at the same time and looks at their own dice in secret.
+## Bids
+- A bid says how many dice of one number there are **at least, under all cups together**. "Five fours" is true if there are 5 fours or more.
+- The next player bids higher or calls.
+- Higher is **more dice**, of any number, or **as many dice of a higher number**.
+| After "4 threes" | |
+| 4 fives | allowed |
+| 5 twos | allowed |
+| 4 twos | not allowed |
+## Ones are wild
+- **Ones** count as the number that was bid.
+- You may change to ones with **half as many**, rounded up. After 5 threes comes 3 ones.
+- From ones back to another number you need **twice as many and one more**. After 3 ones comes 7 twos.
+- Nobody may open with ones.
+## Call
+- If you do not believe the bid, say so. Everybody lifts their cup, and the dice are counted.
+- Are there as many as the bid says, or more, **you** lose a die. Are there fewer, the bidder does.
+- Whoever lost the die starts the next round. If that player is out, the next one starts.
+## One die left
+The first time a player is down to **1** die, a special round is played. Ones are not wild then, and the number in the first bid cannot be changed. The round is left out when only two players remain.
+## Tips
+- With 5 dice each and four players there are 20 dice. About a third of them count for each number, ones included.
+- Your own dice are the only thing you know. Bid on what you have, most of the time.
+- Listen to the bids: whoever names fours probably has fours.
+## Variants
+- **Without wild ones:** ones are an ordinary number.
+- **Spot on:** you may say that the bid is exactly right. If it is, you get a die back. This is not in the app.
+
 # Five in a row|classic|#3d64a0|2 players · 5–20 min|https://www.renju.se/
 ## At a glance
 Get **five** of your own marks in a row on squared paper before the other player does.
