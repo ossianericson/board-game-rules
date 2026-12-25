@@ -176,6 +176,29 @@ Drop discs in a standing grid. First with **four in a row** wins.
 - Look for two threats at once. Your opponent can only stop one.
 - Before you drop a disc, look at the place just **above** it. That is where your opponent can play next.
 
+# Pig|1945|#b05a7a|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Pig_(dice_game)
+## Goal
+Be the first to reach **100** points.
+## You need
+- **1** die, and paper to keep score.
+## A turn
+There is only one question: do you dare to roll again?
+- Roll the die as many times as you like. Add up what you get.
+- **Stop** when you want to. The points are yours, and nobody can take them.
+- If you roll a **1** your turn is over, and you lose everything from that turn. Points from earlier turns are safe.
+## End
+The first to reach **100** wins at once.
+## Tips
+- A good rule is to stop at about **20** points in a turn.
+- If you are far behind, or somebody is close to 100, you have to dare more.
+## Two dice
+- Add up both dice in each roll.
+- A single **1** ends the turn, and it gives nothing.
+- Two 1s end the turn, and you lose **all** your points, the safe ones too.
+## Other variants
+- **Big Pig:** two 1s give 25 points instead, and other doubles count twice. This is not in the app.
+- Play to **50** if you are in a hurry.
+
 # Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
 ## At a glance
 Sow the balls round the board and collect as many as you can in your own **store**, the big bowl. Most balls at the end wins. The game is also called Kalah or Mancala.
@@ -475,6 +498,33 @@ In a tournament the player has to claim a draw for the 3 positions or the 50 mov
 - Rough value: pawn 1, knight 3, bishop 3, rook 5, queen 9.
 - At the start: pawns to the middle, bring out knights and bishops, castle early.
 - Before each move, ask what your opponent threatens.
+# Shut the box|1700|#7a4f2a|1–4 players · 5–15 min|https://en.wikipedia.org/wiki/Shut_the_box
+## Goal
+Fold down as many tiles as you can. What still stands counts against you, so **low is good**.
+## You need
+- **2** dice and a box with tiles numbered **1–9**. Paper and a pencil work too: write 1–9 and cross out.
+## A turn
+- Roll both dice and add them up.
+- Fold down any tiles that still stand and together make **exactly that sum**. Any number of tiles may be used.
+- Roll again. A tile that is down stays down for the rest of your turn.
+- When **7, 8 and 9** are down you may choose to roll only **1** die.
+- Your turn ends when no standing tiles make the sum.
+| Roll | You may fold down |
+| 7 | 7 · 1+6 · 2+5 · 3+4 · 1+2+4 |
+| 11 | 2+9 · 3+8 · 4+7 · 5+6 · 1+2+8 and more |
+## Score
+- Add up the tiles that still stand. If 2, 3 and 9 are left you have **14**.
+- If you fold down everything you have **shut the box** and get 0.
+- Everybody has one turn. The lowest wins. Or play several rounds and add them up.
+## Tips
+- Take the high tiles first. They are the hardest to get rid of.
+- Keep 1, 2 and 3 as long as you can. They fit with almost everything.
+- With the best play about 11 is left on average, and you shut the box in about 1 turn of 10.
+## Variants
+- **12 tiles:** use the numbers 1–12.
+- **Always 2 dice:** you may never roll just one.
+- **Two tiles at most:** each roll may be split on no more than 2 tiles. This is not in the app.
+
 # Sea battle|classic|#1f5f7d|2 players · 15–30 min|https://en.wikipedia.org/wiki/Battleship_(game)
 ## At a glance
 Hide your ships on squared paper and guess where the other player's are. The first to sink the whole fleet wins.

@@ -51,7 +51,7 @@ class Seats:
                     s.open()
             s.start('hh')
             for i in range(8):s.pg.evaluate(s.step);pg.wait_for_timeout(200)
-            a=s.S();pg.click('#px');pg.reload();s.open();s.eq('same game after reload',s.S(),a);pg.click('#px');pg.click('[for=en]');s.open('en');e=pg.locator('#pv').inner_text();s.eq('English has no Swedish',[w for w in SVW if w in e.replace(s.sv,'')],[]);s.shot('en');pg.click('#px');pg.click('[for=sv]');s.open();v=pg.locator('#pv').inner_text();s.eq('Swedish has no English',[w for w in ENW if w in v.replace(s.en,'')],[])
+            a=s.S();pg.click('#px');pg.reload();s.open();s.eq('same game after reload',s.S(),a);pg.click('#px');pg.click('[for=en]');s.open('en');e=pg.locator('#pv').inner_text();s.eq('English has no Swedish',[w for w in SVW if w in e.replace(s.sv,'')],[]);s.shot('en');pg.click('#px');pg.click('[for=sv]');s.open();v=pg.locator('#pv').inner_text();s.eq('Swedish has no English',[w for w in ENW if w in v.replace(s.en,'').replace(s.sv,'')],[])
             pg.evaluate("i=>localStorage.setItem('play',JSON.stringify({[i]:{ver:1,g:{}}}))",s.id);pg.reload();s.open();s.eq('bad save',pg.locator('#pgo').count(),1);pg.click('#px')
             if extra:extra(s)
             for w,h in((320,568),(375,553),(390,664),(430,840),(844,390)):

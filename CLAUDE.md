@@ -158,6 +158,9 @@ Eight solitaires asked for by Ossian. The rules are one object each in `PAT` (`t
 
 Asked for by Ossian on 25 December 2026. What they share is written first in each file.
 - **Liar's dice** (`liar`, files `t7_liar.js`, `t8_liar.js`, `test_liar.*`, CSS `ld`): on the card table (`SP.liar`, `kbord`), only against the computer, because the dice are secret. Never called Perudo (only a search word). Rules checked against Wikipedia (Dudo) and Board Game Arena: ones are wild, half as many ones rounded up, twice as many and one more to go back, no opening with ones, the loser starts, a special round without wild ones the first time somebody has one die left. Choices: 3 or 5 dice, ones not wild, no special round. Chosen by Claude: no special round with two players left, in that round nobody may change the number (some let players with one die do it), the round ends when tapping Next round or after 12 s, "spot on" is only in the rules. Normal counts the chance of every bid, leans on what others have bid and thinks of how the bid looks to those who do not see its dice. It wins 68 % against one Easy, 52 % against three. `dsv(n)` draws a small flat die, `dnm(q,f)` says "5 fours".
+- **The shared screen** (`tbord` in `t8_dice.js`, CSS `tb-` and `tt-`): the seat games below give it a list, a middle, dice and one or two buttons; the logic is one object per game in `TS`, and what a game must have is listed at the top of `t7_box.js` and `t8_dice.js`. After something has happened (`s.w`) the only move is `['n']`, which the app makes by itself after a pause, or when the table is tapped. Tests: `tslib.js` (whole games, odd moves, strength) and `tblib.py` with `seatlib.py` (screen).
+- **Shut the box** (`box`): checked against Wikipedia and Board Game Arena. Any number of tiles, one die when 7, 8 and 9 are down (a choice; other sources allow it when 6 or less is left), what is left is the score. Tiles 1–12 is a choice. Chosen by Claude: 1, 3 or 5 rounds added up, the app greys tiles that cannot be part of the sum. Normal has worked out the average of every position (`table`): 11.0 left on average, against 20.4 for Easy, and all tiles down in 9.8 % of the turns.
+- **Pig** (`gris`, Grisen): checked against Wikipedia. To 100 or 50, one or two dice (then a single 1 costs the turn and two 1s cost everything). Normal stops at about 21, later when behind, and never stops when somebody is within 29 points of the goal. That is the simple rule from Wikipedia, not the perfect one. It wins 74 % against one Easy with one die, 61 % with two. Big Pig is only in the rules.
 
 ## Card games against the computer
 
@@ -397,8 +400,8 @@ The first three queues are done. The whole suite (116 test files, WebKit include
 Asked for by Ossian on 25 December 2026, to be done **after** the three queues above, in this order, one commit per game, without asking between them. Same demands as in queue number two: a rules page and playable, Swedish and English, Easy and Normal, two sources, own names and design, 3D dice, nothing hidden between people on one phone, tests, WebKit. 1–9 go under Small games, 10 under Casino games.
 
 1. Liar's Dice (Perudo): bluffing against the computer: klart
-2. Shut the Box: quick, alone on the phone
-3. Pig (Grisen): one question only, dare you roll again?
+2. Shut the Box: quick, alone on the phone: klart
+3. Pig (Grisen): one question only, dare you roll again?: klart
 4. Meyer (Mia): lie and call, quicker than Liar's Dice
 5. Ship, Captain, Crew: chase 6, 5 and 4 in the right order
 6. Balut: more tactics than Yatzy

@@ -1632,3 +1632,53 @@ Första gången en spelare bara har **1** tärning kvar spelas en särskild rund
 ## Varianter
 - **Utan jokrar:** ettor är ett vanligt tal.
 - **Precis rätt:** du får säga att budet stämmer exakt. Gör det det får du tillbaka en tärning. Det finns inte i appen.
+
+# Shut the box|1–4 spelare · 5–15 min
+## Mål
+Fäll så många brickor du kan. Det som står kvar räknas mot dig, så **lågt är bra**.
+## Du behöver
+- **2** tärningar och en låda med brickor numrerade **1–9**. Papper och penna går också bra: skriv 1–9 och stryk.
+## En tur
+- Slå båda tärningarna och räkna ihop dem.
+- Fäll brickor som fortfarande står och som tillsammans blir **exakt den summan**. Du får använda hur många brickor som helst.
+- Slå igen. En bricka som är nere ligger kvar resten av din tur.
+- När **7, 8 och 9** är nere får du välja att slå bara **1** tärning.
+- Turen är slut när inga stående brickor blir summan.
+| Slag | Du får fälla |
+| 7 | 7 · 1+6 · 2+5 · 3+4 · 1+2+4 |
+| 11 | 2+9 · 3+8 · 4+7 · 5+6 · 1+2+8 med flera |
+## Poäng
+- Räkna ihop brickorna som står kvar. Är 2, 3 och 9 kvar har du **14**.
+- Fäller du allt har du **stängt lådan** och får 0.
+- Alla har en tur var. Lägst vinner. Eller spela flera rundor och lägg ihop dem.
+## Tips
+- Ta de höga brickorna först. De är svårast att bli av med.
+- Spara 1, 2 och 3 så länge du kan. De passar ihop med nästan allt.
+- Med bästa spel står ungefär 11 kvar i snitt, och du stänger lådan i ungefär 1 tur av 10.
+## Varianter
+- **12 brickor:** använd talen 1–12.
+- **Alltid 2 tärningar:** du får aldrig slå bara en.
+- **Högst två brickor:** varje slag får delas på högst 2 brickor. Det finns inte i appen.
+
+# Pig|2–6 spelare · 10–20 min
+## Mål
+Kom först till **100** poäng.
+## Du behöver
+- **1** tärning, och papper för att skriva poäng.
+## En tur
+Det finns bara en fråga: vågar du slå igen?
+- Slå tärningen så många gånger du vill. Räkna ihop det du får.
+- **Stanna** när du vill. Då är poängen dina, och ingen kan ta dem.
+- Slår du en **1** är turen slut, och du förlorar allt från den turen. Poäng från tidigare turer är säkra.
+## Slut
+Den som först når **100** vinner direkt.
+## Tips
+- En bra regel är att stanna vid ungefär **20** poäng på en tur.
+- Ligger du långt efter, eller är någon nära 100, måste du våga mer.
+## Två tärningar
+- Räkna ihop båda tärningarna i varje slag.
+- En ensam **1** avslutar turen, och den ger inget.
+- Två 1:or avslutar turen, och du förlorar **alla** dina poäng, även de säkra.
+## Andra varianter
+- **Stora grisen:** två 1:or ger 25 poäng i stället, och andra dubblar räknas dubbelt. Det finns inte i appen.
+- Spela till **50** om ni har bråttom.
