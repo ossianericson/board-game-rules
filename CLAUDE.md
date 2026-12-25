@@ -272,3 +272,17 @@ Queue asked for on 24 December 2026 (seven steps, two more added later), to be d
 All nine are done. The whole test suite (65 test files) passed on the final version on 25 December 2026. The run after step 5 was cut off at Chinese checkers when the cloud session closed. Its only failures were two in `test_webkit.py`, because that test ran twice at once (see Traps). The final run covers it. `test_small.py` does not include baccarat and craps: their sizes are tested in `test_casino.py`.
 
 Left for Ossian to look at on the real cards: Ark Nova Marine Worlds 131, 227 and 250, Terraforming Mars P01, P50, P80 and P82.
+
+### Kö 25 december 2026: sju kortspel, kortlek och helskärm
+
+Asked for by Ossian on 25 December 2026, to be done in this order, one commit per step, without asking between the steps. "Klart" means built, tested and published. Rules are checked against two sources where they exist, and what Claude has chosen is written down.
+
+1. Krypkasino: rules page and playable
+2. Mulle: rules page and playable
+3. Gurka: rules page and playable
+4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire
+5. Femhundra (500 rummy): rules page and playable
+6. President: rules page and playable
+7. Cribbage: rules page and playable
+8. A choice of card deck (how the cards look), shared by all card games
+9. A button that hides everything except the game. Only an option, and only if it works on an iPhone: Ossian does not want the app rebuilt for it
