@@ -124,6 +124,11 @@ Four in a row, Nine men's morris, checkers and five in a row (asked for by Ossia
 - **Checkers** (`dam`): English draughts on 8 × 8, checked against Wikipedia and ludoteka.com. The number of positions after 1–7 moves agrees with the published figures (`test_dam.js`). A king that goes any distance is a choice, off from the start: it may land on any empty square behind the captured man, and a captured man is taken off at once. Chosen by Claude: a draw after the same position three times or 40 moves each without a capture or a man's move. The app only allows legal moves and marks the men that can move.
 - **Five in a row** (`luffar`): 15 × 15 squares and the first cross in the middle, as described by Svenska Luffarschackförbundet (renju.se), checked against Wikipedia. Three in a row on 3 × 3 is a choice. Chosen by Claude: more than five in a row also wins, and no other limits for the player who starts. The squares are about 25 px wide on a phone, so a finger slides with lines that show the square and the mark is made when it lets go (`wire`). A click without a pointer (screen reader, tests) works too. Easy looks one move ahead and now and then misses a three. Normal finds wins with fours in a row (`fours`) and searches three moves ahead among the best squares, about 0.1 s on a computer. In three in a row Normal never loses, which the test tries in every way.
 
+### Dice games with several seats
+
+Ludo and Ten thousand (asked for by Ossian on 25 December 2026): each seat is a person, computer easy or computer normal, as in Yatzy. Tests share `seatlib.py`. "Skip ahead / Hoppa fram" plays the computer's turns at once. The roll and the move are saved before anything moves.
+- **Ludo** (`fia`, called Fia med knuff in Swedish): logic is `FIA` in `t7_fia.js`, the screen is `t8_fia.js`, CSS `fi-`. Rules from a printed Swedish rule sheet (Akademibokhandeln), compared with English Wikipedia (Ludo): 40 squares, 1 brings out one man and 6 two, a 6 rolls again, no passing your own men. From Wikipedia: the exact number to get home, and only the man on the square where you stop is knocked out. **The Swedish sheet differs there:** as summarised, whoever is passed is also sent home and the man stops there. Not used, and Ossian can say if he wants it. Choices: only 6 (then one man), and two on a square block the way. Chosen by Claude: a move must be made if there is one, two men on a square are both knocked out, no limit for sixes in a row, the starter is drawn, the game ends when the first is home, no undo because the die has already been seen. Easy moves at random but often knocks out, Normal weighs steps gone against the risk of being hit. Normal wins 88 % against one Easy and 48 % against three.
+
 ## Card games against the computer
 
 One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
@@ -320,7 +325,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the queue above, i
 2. Kvarn (Nine men's morris): 1–2 players: klart
 3. Damspel (Checkers): 1–2 players, 8×8: klart
 4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice: klart
-5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die
+5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die: klart
 6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships
 7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer
 8. Domino (Dominoes): against 1–3 computer players
@@ -337,3 +342,16 @@ For each game:
 - A game that gets stuck is skipped, with the reason here, and the next one is taken.
 
 When everything is done: run the whole test suite, send the html file, and tell Ossian what is tested, assumed and uncertain.
+
+### Kö 25 december 2026, nummer tre: patienser
+
+Asked for by Ossian on 25 December 2026, to be done **after** the two queues above, in this order, one commit per game, without asking between them. All go under Solitaire / Patiens, with a rules page and playable, in Swedish and English, and the same demands as in the queue before (two sources, own words and design, tests, WebKit).
+
+1. Pyramiden (Pyramid): remove pairs that add up to 13
+2. TriPeaks: take cards one step up or down. Fast, suits a phone
+3. Yukon: like Harpan but without a stock, and whole groups may be moved even when they are not in order
+4. Golfpatiens (Golf solitaire): clear the table one step at a time. Called so to keep it apart from the card game Golf
+5. Skorpionen (Scorpion): a mix of Spider and Yukon
+6. Fyrtio rövare (Forty thieves): two packs, hard
+7. Canfield: a hard classic with a reserve pile
+8. Idioten (Aces up): quick and simple, only the aces should be left

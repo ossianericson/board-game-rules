@@ -101,6 +101,36 @@ Jump over your opponent's men and capture them all. This is the common version o
 - Stay in the middle. A man at the edge can only go one way.
 - Give away one man if you can capture two in return.
 
+# Ludo|classic|#a8641f|2–4 players · 30–60 min|https://en.wikipedia.org/wiki/Ludo
+## At a glance
+Roll the die, get your four men round the board and home, and knock out whoever is in the way. These are the usual Swedish rules, for the game called Fia med knuff.
+## Setup
+- Each player takes **4** men of one color and puts them in the nest in the corner.
+- Everybody rolls. The highest starts, then play goes clockwise.
+## Getting out
+- **1:** put one man on your start square.
+- **6:** put two men on your start square.
+- You may use the number to move a man that is already out instead.
+## Moving
+- Move **one** man clockwise as many squares as the die shows. If you can move, you must.
+- A **6** always gives you another roll.
+- You may stop on a square with your own men, but not pass them.
+## Knocking out
+- If you land on a square where someone else stands, their man goes back to the nest and must start again. If there are two, both go.
+- Passing somebody does nothing.
+## Getting home
+- After a full lap your man turns up the row in your own color. Nobody else may go there.
+- You need the **exact** number to reach the middle.
+- The first with all **4** men in the middle wins.
+## Agree before you start
+- Does only a **6** bring men out, and then just one man? That is common in other countries.
+- Do two men on the same square **block** the way, so that nobody can land there or pass?
+- If all your men are in the nest, do you get **3** tries?
+- Printed rules differ, so agree before the first roll.
+## Plan ahead
+- You are most at risk 1–6 squares in front of somebody else, and on their start square.
+- Have several men out. Then there is always a good move.
+
 # Four in a row|classic|#2b6a80|2 players · 5–10 min|https://en.wikipedia.org/wiki/Connect_Four
 ## At a glance
 Drop discs in a standing grid. First with **four in a row** wins.

@@ -1261,3 +1261,33 @@ Rita **ett** märke i valfri tom ruta. Märken flyttas eller suddas aldrig.
 ## Bestäm innan ni börjar
 - Är papperet utan gräns, eller 15 × 15 rutor?
 - Räknas 6 i rad? I en del former av spelet gäller bara precis 5.
+
+# Ludo|2–4 spelare · 30–60 min
+## I korthet
+Slå tärningen, få runt dina fyra pjäser och hem, och knuffa ut den som står i vägen. Det här är de vanliga svenska reglerna.
+## Förberedelser
+- Var och en tar **4** pjäser i en färg och ställer dem i boet i hörnet.
+- Alla slår. Högst börjar, sedan går turen medsols.
+## Komma ut
+- **1:** ställ en pjäs på din startruta.
+- **6:** ställ två pjäser på din startruta.
+- Du får i stället använda slaget till att flytta en pjäs som redan är ute.
+## Flytta
+- Flytta **en** pjäs medsols så många rutor som tärningen visar. Kan du flytta måste du.
+- En **6** ger dig alltid ett slag till.
+- Du får stanna på en ruta med dina egna pjäser, men inte gå förbi dem.
+## Knuffa
+- Hamnar du på en ruta där någon annan står går den pjäsen tillbaka till boet och får börja om. Står det två där åker båda.
+- Att gå förbi någon gör ingenting.
+## Komma hem
+- Efter ett helt varv svänger pjäsen upp på raden i din egen färg. Ingen annan får gå dit.
+- Du måste slå **exakt** för att nå mitten.
+- Först med alla **4** pjäser i mitten vinner.
+## Bestäm innan ni börjar
+- Är det bara **6** som tar ut pjäser, och då bara en pjäs? Så är det ofta i andra länder.
+- **Spärrar** två pjäser på samma ruta vägen, så att ingen får hamna där eller gå förbi?
+- Får man **3** försök om alla pjäser står i boet?
+- Tryckta regler skiljer sig, så kom överens före första slaget.
+## Planera
+- Du är mest i fara 1–6 rutor framför någon annan, och på deras startruta.
+- Ha flera pjäser ute. Då finns det alltid ett bra drag.
