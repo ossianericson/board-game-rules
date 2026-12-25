@@ -114,6 +114,8 @@ Spider: logic is `spi...` in `t7_spider.js`, the screen is the solitaire table i
 
 Card deck (`KD` in `t8_shell.js`, asked for by Ossian on 25 December 2026): "Kortlek" in the start panel ("Nytt") of every card game but Uno, which has cards of its own. Five decks (classic, four colors, big signs, old, dark) and four backs, all drawn in CSS, saved as `kort` and shared by all games. `data-kd` and `data-kb` on `#pv` set the variables `--kb` (face), `--ki` (black), `--kr` (red), `--kl` (edge), `--k1` and `--k2` (back) at the top of `play.css`: use these for anything that looks like a card, and the class `fz0`–`fz3` for the suit, so that four colors work. Which decks there are is chosen by Claude. A new card game gets the choice through `kbord`; others are listed in `kdon`. Tests: `test_deck.py`.
 
+Full screen (`fs...` in `t8_shell.js`, asked for by Ossian on 25 December 2026 as an option, only if it works): a button in the start panel of every game where the browser has the Fullscreen API (Android, iPad, computers). Safari on iPhone does not have it, checked in December 2026 (caniuse: partial, iPad only), so there the panel instead says how to put the page on the Home Screen, where it opens without the address bar (`display: standalone` in the manifest). Nothing is shown when it is opened from there. Closing a game leaves full screen. That saved games do not follow from Safari to the Home Screen is general knowledge. Tests: `test_full.py`.
+
 ## Card games against the computer
 
 One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
@@ -174,6 +176,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Femhundra** (`femhundra`, 500 rummy in English): checked against pagat.com and bicyclecards.com: 7 cards, 13 for two, take a card further down with all above it and lay it out at once, points for everybody's own cards on the table, minus the hand, 500. Played without jokers (a variant on pagat) and without calling "Rummy!", both only in the rules. As on pagat the top discard need not be laid out, but may not be thrown the same turn. Chosen by Claude: a tie at the goal means another deal, goals 0, 250 and 500 with 250 as standard, the hand shows finished groups first with a colored line, groups on the table are written short ("4–7♠"). Normal does not guess hidden cards: it weighs points now, chances (`hope`) and what a thrown card gives the others (`danger`), and remembers cards that others have taken from the pile.
 - **President** (`president`): checked against pagat.com and bicyclecards.com, which agree on the play: 3 lowest, 2 highest, as many cards of a higher rank, passing does not shut you out, the last to play leads. The exchange of 2 and 1 cards is from Wikipedia and Board Game Arena; pagat has 1 card. Choices: 2 and 1, 1 or none, and that an equal rank is enough. Chosen by Claude: a 2 ends the round at once when higher is needed, one point for each player beaten, the Swedish titles (luffare, viceluffare), 1, 5 or 10 deals, the best cards are given away by the app. Only in the rules: a single 2 beats everything, four of a kind turns the order round. What two players exchange is not shown to the others.
 - **Cribbage** (`cribbage`): checked against pagat.com and Wikipedia, which agree. Two players, six cards, to 61 or 121. The app counts all hands (`count`) and the play (`peg`); the test checks the average of random hands and that 19, 25, 26 and 27 never happen, both well-known facts. "Go" is said by the app: a player who cannot play is passed over. Not built: muggins (taking points the other missed), double points for a skunk, three and four players. Chosen by Claude: the deal starts with a random dealer, and the hands are shown one at a time with a button. Normal tries every pair for the crib against all start cards.
+
 
 
 ## Score sheets with their own screen
@@ -299,7 +302,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 6. President: rules page and playable: klart
 7. Cribbage: rules page and playable: klart
 8. A choice of card deck (how the cards look), shared by all card games: klart
-9. A button that hides everything except the game. Only an option, and only if it works on an iPhone: Ossian does not want the app rebuilt for it
+9. A button that hides everything except the game. Only an option, and only if it works on an iPhone: Ossian does not want the app rebuilt for it: klart
 
 ### Kö 25 december 2026, nummer två: småspel
 
