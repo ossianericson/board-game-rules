@@ -2462,6 +2462,29 @@ When someone has all six cards face up, everyone else gets **one more turn**. Th
 - Swap high cards first, and turn up unknown cards early.
 - Remember which ranks are gone before you wait for a pair.
 
+# Golf solitaire|classic|#3f7d3f|1 player · 3–5 min|https://en.wikipedia.org/wiki/Golf_(patience)
+## At a glance
+Clear the table one step at a time, up or down. Not to be mixed up with the card game Golf, which is for several players.
+## Setup
+- Shuffle one pack. Deal **7 columns** with 5 cards each, all face up.
+- Turn up **one** card below them. That is the pile you play to.
+- The other **16** cards are the stock, face down.
+## Play
+- Only the **last** card in each column may be taken.
+- Take one that is **one higher or one lower** than the top card of your pile and put it there. Suits do not matter.
+- When nothing fits, turn up one card from the stock onto your pile.
+## Ace and king
+- **Strict rules:** ace and king do not go together, and **nothing** may be put on a king. Then you turn up a new card.
+- **Easier:** ace and king go together, and a queen may be put on a king. This is what the app begins with, since very few games can be won with the strict rules.
+## End
+- You win when all **35** cards on the table are gone.
+- If the stock is empty and nothing fits, count the cards left. As in golf, low is good.
+- The original is played as **9** holes: add up the cards left in 9 games. If you clear the table you take off one point for each card left in the stock. 45 or less is a good round.
+## Plan ahead
+- Plan several steps ahead before you take the first card.
+- With the strict rules: save the kings for the end of a long row.
+- Keep the columns about as long, so that you have many cards to choose from.
+
 # Gurka|classic|#3d7a2a|3–8 players, 3–6 in the app · 20–30 min|https://www.pagat.com/last/cucumber.html
 ## At a glance
 Do not take the **last trick**. Everything before it is only about getting rid of the wrong cards. Called Cucumber in English.

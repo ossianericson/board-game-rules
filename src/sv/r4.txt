@@ -1477,3 +1477,26 @@ Du vinner när alla **52** korten ligger i sina färger.
 - Vänd först upp korten som ligger med baksidan upp. Det är viktigare än långa fina följder.
 - Få ut ess och tvåor tidigt.
 - Töm inte en kolumn om du inte har en kung att lägga där.
+
+# Golf solitaire|1 spelare · 3–5 min
+## I korthet
+Töm bordet ett steg i taget, uppåt eller nedåt. Ska inte blandas ihop med kortspelet Golf, som är för flera spelare.
+## Förberedelser
+- Blanda en kortlek. Lägg **7 kolumner** med 5 kort i varje, alla med framsidan upp.
+- Vänd upp **ett** kort nedanför. Det är högen du spelar till.
+- De andra **16** korten är talongen, med baksidan upp.
+## Spelet
+- Bara det **sista** kortet i varje kolumn får tas.
+- Ta ett som är **ett högre eller ett lägre** än det översta i din hög och lägg det där. Färgen spelar ingen roll.
+- När inget passar vänder du upp ett kort från talongen på din hög.
+## Ess och kung
+- **Stränga regler:** ess och kung passar inte ihop, och **inget** får läggas på en kung. Då vänder du upp ett nytt kort.
+- **Lättare:** ess och kung passar ihop, och en dam får läggas på en kung. Det är så appen börjar, för med de stränga reglerna är det mycket få spel som går att vinna.
+## Slut
+- Du vinner när alla **35** korten på bordet är borta.
+- Är talongen tom och inget passar räknar du korten som är kvar. Som i golf är lågt bra.
+- Originalet spelas som **9** hål: lägg ihop korten som blir kvar i 9 spel. Tömmer du bordet drar du av en poäng för varje kort som är kvar i talongen. 45 eller mindre är en bra runda.
+## Planera
+- Tänk flera steg framåt innan du tar det första kortet.
+- Med de stränga reglerna: spara kungarna till slutet av en lång rad.
+- Håll kolumnerna ungefär lika långa, så att du har många kort att välja på.
