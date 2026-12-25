@@ -1500,3 +1500,27 @@ Töm bordet ett steg i taget, uppåt eller nedåt. Ska inte blandas ihop med kor
 - Tänk flera steg framåt innan du tar det första kortet.
 - Med de stränga reglerna: spara kungarna till slutet av en lång rad.
 - Håll kolumnerna ungefär lika långa, så att du har många kort att välja på.
+
+# Scorpion|1 spelare · 10–15 min
+## I korthet
+En blandning av Spindelharpan och Yukon: bygg följder i samma färg, och flytta hela grupper även om de inte ligger i ordning.
+## Förberedelser
+- Blanda en kortlek. Lägg **7 kolumner** med 7 kort i varje.
+- I de första **4** kolumnerna ligger de första **3** korten med baksidan upp. Alla andra ligger med framsidan upp.
+- De sista **3** korten läggs åt sidan, med baksidan upp.
+## Spelet
+- Lägg ett kort på det som är **ett högre i samma färg**: spader 7 på spader 8. Det finns alltså bara en plats för varje kort.
+- Du får ta **vilket kort som helst med framsidan upp**. Alla kort som ligger på det följer med, oavsett ordning.
+- Inget får läggas på ett ess.
+- När ett kort med baksidan upp blir sist i en kolumn vänder du upp det.
+- Bara en **kung**, med det som ligger på den, får läggas i en tom kolumn.
+## De tre extra korten
+När du har fastnat lägger du ut dem med framsidan upp, ett på var och en av de första 3 kolumnerna. Det går **en gång**.
+## Slut
+Du vinner när du har **4** följder från kung till ess, var och en i samma färg. De ligger kvar i kolumnerna.
+## Variant
+**Getingen** (Wasp): vilket kort som helst får läggas i en tom kolumn. Då går många fler spel att vinna. Appen har det som ett val.
+## Planera
+- Vänd först upp de dolda korten i de första 4 kolumnerna.
+- Se upp för låsningar, till exempel en 5:a som ligger på 4:an i sin egen färg: flytta 5:an innan du täcker den.
+- Spara de tre extra korten tills du inte kan göra något annat.

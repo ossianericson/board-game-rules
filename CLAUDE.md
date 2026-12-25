@@ -145,6 +145,7 @@ Eight solitaires asked for by Ossian. The rules are one object each in `PAT` (`t
 - **TriPeaks** (`tripeaks`): 28 cards in three peaks, 23 in the stock, gone through once, as at Wikipedia and catsatcards.com. Only the second says that ace and king go together, so it is a choice, on from the start. No points. The hints look for the longest row (`PAT.chain`) and win about 54 % alone, 24 % without ace and king. Wikipedia has a scoring system without figures, so it is not built.
 - **Yukon** (`yukon`): 1, 6, 7, 8, 9, 10 and 11 cards, the last five face up, only a king in an empty column, as at Wikipedia and solitairebliss.com. The hints look up to four moves ahead for something that turns a card up, frees a card that is needed or goes to its suit (`PAT.look`), and win about 25 % alone.
 - **Golf solitaire** (`golfpat`, Golfpatiens): seven columns of five, 16 in the stock, strict rules from Wikipedia: no step between ace and king, nothing on a king. The hints win only about 1 % then, so the app begins with *easier* rules (ace and king together, queen on king, both variants at Wikipedia), where they win about 23 %. That is chosen by Claude. Nine holes are only in the rules.
+- **Scorpion** (`skorpion`, Skorpionen): 7 × 7 cards, three face down in the first four columns, three extra cards dealt once on the first three, build in one suit, a king in an empty column, as at Wikipedia, bvssolitaire.com and solitaire.com. Any card in an empty column (Wasp) is a choice. The runs stay in the columns, and the app sees by itself when all four are done. The hints win about 4 % alone, 45 % as Wasp.
 
 ## Card games against the computer
 
@@ -371,7 +372,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the two queues abo
 2. TriPeaks: take cards one step up or down. Fast, suits a phone: klart
 3. Yukon: like Harpan but without a stock, and whole groups may be moved even when they are not in order: klart
 4. Golfpatiens (Golf solitaire): clear the table one step at a time. Called so to keep it apart from the card game Golf: klart
-5. Skorpionen (Scorpion): a mix of Spider and Yukon
+5. Skorpionen (Scorpion): a mix of Spider and Yukon: klart
 6. Fyrtio rövare (Forty thieves): two packs, hard
 7. Canfield: a hard classic with a reserve pile
 8. Idioten (Aces up): quick and simple, only the aces should be left

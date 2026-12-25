@@ -2803,6 +2803,30 @@ In parts of Sweden, Vändtia is also called Skitgubbe. This is the other game.
 - In phase 1, high cards and trumps count, not the number of cards.
 - Losing a trick with two low cards on purpose is often right.
 
+# Scorpion|classic|#96552e|1 player · 10–15 min|https://en.wikipedia.org/wiki/Scorpion_(solitaire)
+## At a glance
+A mix of Spider and Yukon: build runs in one suit, and move whole groups even when they are not in order.
+## Setup
+- Shuffle one pack. Deal **7 columns** with 7 cards each.
+- In the first **4** columns the first **3** cards are face down. All the others are face up.
+- The last **3** cards are put aside, face down.
+## Play
+- Put a card on the card **one higher in the same suit**: the 7 of spades on the 8 of spades. So there is only one place for each card.
+- You may take **any card that is face up**. All the cards that lie on it come along, in whatever order they are.
+- Nothing goes on an ace.
+- When a card face down is left at the end of a column, turn it up.
+- Only a **king**, with what lies on it, goes in an empty column.
+## The three extra cards
+When you are stuck, deal them face up, one on each of the first 3 columns. It can be done **once**.
+## End
+You win when you have **4** runs from king to ace, each in one suit. They stay in the columns.
+## Variant
+**Wasp:** any card may go in an empty column. Then far more games can be won. The app has it as a choice.
+## Plan ahead
+- Turn up the hidden cards in the first 4 columns first.
+- Watch out for loops, such as a 5 that lies on the 4 in its own suit: move the 5 before you cover it.
+- Save the three extra cards until you cannot do anything else.
+
 # Spider|classic|#5a4a94|1 player · 10–30 min|https://en.wikipedia.org/wiki/Spider_(solitaire)
 ## At a glance
 A solitaire with **two packs**. Build runs from king to ace in one suit. You choose how hard it is by playing with 1, 2 or 4 suits.
