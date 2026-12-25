@@ -93,4 +93,8 @@ ok('dominoes',r==[1,[14,True,True,True],True],r)
 # Ten thousand: six dice are thrown and land where they should
 r=run(390,664,[(OPEN+"document.querySelector('.sv .pti[data-play=tiotusen]').click();document.querySelector('#pgo').click();return 1",0,None),(pv,300,None),("document.querySelector('#tt-g').click();return 1",0,None),(FLY%'#pv',450,'tt1'),(pv,2900,'tt2')])
 ok('ten thousand',r[1]==[1]*6 and r[3]==True and set(r[4])<={1,.3} and len(r[4])==6,r)
+# chess: the computer answers a move
+r=run(390,664,[(OPEN+"let b='rnbqkbnrpppppppp................................PPPPPPPPRNBQKBNR'.split('');localStorage.play=JSON.stringify({chess:{g:{b:b,w:true,c:'KQkq',e:-1,h:0},P:[{n:'A',c:'white'},{n:'',c:'black',cpu:1}],v:'s',lv:2,h:[],l:null,seen:[],e:0}});location.reload();return 1",0,None)])
+r=run(390,664,[("document.querySelector('[for=sv]').click();document.querySelector('.sv .pti[data-play=chess]').click();let q=[...document.querySelectorAll('#cb button svg')].map(e=>e.getBoundingClientRect());return q.length===32&&q.every(r=>r.width>30&&r.height>30)",0,None),("document.querySelector('#cb [data-i=\"52\"]').click();document.querySelector('#cb [data-i=\"36\"]').click();return document.querySelector('#cd_').disabled",100,None),("let z=JSON.parse(localStorage.play).chess;return [z.h.length,z.g.w,document.querySelector('#cd_').disabled]",6000,'che')])
+ok('chess computer',r==[True,True,[2,True,False]],r)
 print('webkit problems',bad);raise SystemExit(1 if bad else 0)

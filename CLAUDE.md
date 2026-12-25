@@ -116,6 +116,8 @@ Card deck (`KD` in `t8_shell.js`, asked for by Ossian on 25 December 2026): "Kor
 
 Full screen (`fs...` in `t8_shell.js`, asked for by Ossian on 25 December 2026 as an option, only if it works): a button in the start panel of every game where the browser has the Fullscreen API (Android, iPad, computers). Safari on iPhone does not have it, checked in December 2026 (caniuse: partial, iPad only), so there the panel instead says how to put the page on the Home Screen, where it opens without the address bar (`display: standalone` in the manifest). Nothing is shown when it is opened from there. Closing a game leaves full screen. That saved games do not follow from Safari to the Home Screen is general knowledge. Tests: `test_full.py`.
 
+Chess against the computer (asked for by Ossian on 25 December 2026): `CHE` in `t7_chess.js`, the screen is `t8_board.js` like before. It is a quick copy of the rules in `t7_logic.js` with a search of our own (alpha-beta, a memory of positions, captures followed to the end); the tests check it against the published numbers of positions and against `cmoves` in random games. The values of the squares are simple formulas chosen by Claude, and there is no opening book. Easy looks one move ahead with large errors and now and then does not see what can be taken. Normal looks three moves ahead with small errors. Hard uses at most 450,000 positions (six moves ahead or more, about 0.7 s on a computer). `think` works in steps so that the phone can draw in between. In the test Normal wins every game against Easy, and Hard 8 of 8 against Normal with a sixth of its positions. How strong they are for a person is not known. Chosen by Claude: the computer accepts a draw after 20 moves each unless it stands better, the colors are drawn and then change places. Tests: `test_chess.js`, `test_schack.py`; chess for two is in `test_boards.py`.
+
 ### Board games for two
 
 Four in a row, Nine men's morris, checkers and five in a row (asked for by Ossian on 25 December 2026) share one screen, `t8_duel.js` (`dbord`), and one search, `t7_duel.js` (`SD`, `sdbest`). What a game gives them is listed at the top of the two files. Two people, or one against the computer (Easy, Normal); the players change places after each game; Undo goes back to the latest move by a person. `--h` is the height of the board area. Everything that can be used has the class `do` and a `data-i`. Tests: `duellib.js` (whole games, odd moves refused, Normal beats Easy) and `duellib.py` (screen), one `test_<id>.js` and `.py` per game, and the list `DU` in `test_webkit.py`.
@@ -340,7 +342,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the queue above, i
 7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer: klart
 8. Domino (Dominoes): against 1–3 computer players: klart
 9. Tiotusen (Ten thousand, dice): 1–6 seats, each a person or the computer, 3D dice: klart
-10. Chess against the computer: Easy, Normal and Hard. Chess exists, but only for two people
+10. Chess against the computer: Easy, Normal and Hard. Chess exists, but only for two people: klart
 
 For each game:
 - A rules page and playable, both under Small games, in Swedish and English. Chess has a rules page: update it if needed.
