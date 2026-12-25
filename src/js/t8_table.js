@@ -59,7 +59,7 @@ function again(){begin(s.o)}
 function begin(x){KG='';T.sel=[];T.x={};note='';seen='';s=G.start(o.opt(x),rnd);s.o=cp(x);store();go();heard(['start'])}
 /* places 1, 2, 2, 4 from totals. low: lowest wins */
 T.rank_=function(t,low){return t.map(function(x,i){return[1+t.filter(function(y){return low?y<x:y>x}).length,i,x]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]})};
-T.winner=function(r){var w=r.filter(function(q){return q[0]===1}).map(function(q){return q[1]});return w.length>1?T.list(w.map(T.nm))+X(' share the win',' delar segern'):w[0]===0?X('You win!','Du vinner!'):T.nm(w[0])+X(' wins',' vinner')};
+T.winner=function(r){var w=r.filter(function(q){return q[0]===1}).map(function(q){return q[1]});return w.length>1?T.list(w.map(T.nm))+X(' share the win',' delar segern'):w[0]===0?X('You win!','Du vinner!'):T.nm(w[0])+X(' wins!',' vinner!')};
 /* trick games. The cards lie in front of the players: me at the bottom, then clockwise. A finished trick shows who takes it */
 var SEAT={2:[[50,50],[50,0]],3:[[50,50],[8,6],[92,6]],4:[[50,50],[10,25],[50,0],[90,25]],5:[[50,50],[6,42],[20,0],[80,0],[94,42]]};
 T.trick=function(v,x){var n=v.n,w=v.tr.length===n&&n>1?KO.best_(v.tr,v.tp):-1,P=SEAT[n];return '<div class="ko-t t'+n+'">'+v.tr.map(function(c,k){var i=(v.ld+k)%n,p=P[i];return T.card(c,(k===w?'ko-w ':'')+(k===v.tr.length-1?T.once('k'+(v.gv||0)+'.'+v.pd.length+'.'+c,'ny d'+(i===0?'d':p[0]<40?'l':p[0]>60?'r':'u')):''),'left:'+p[0]+'%;top:'+p[1]+'%;transform:translateX(-'+p[0]+'%);z-index:'+(k+1))}).join('')+(x||'')+'</div>'};
@@ -68,9 +68,9 @@ T.shown=function(v,a,k){return '<div class="ko-t t'+v.n+'">'+a.map(function(c,i)
 T.trump=function(v){return v.tp<0?X('No trumps','Utan trumf'):X('Trumps ','Trumf ')+T.suit(v.tp)};
 T.laytap=function(c,v){if(v.t!==0)return;if(G.lawful(v).indexOf(c)<0){T.no(X('You must follow suit: ','Du måste bekänna färg: ')+T.suitn(csu(v.tr[0])));return}T.act(['p',[c]])};
 T.trickwait=function(v){return v.t<0?1500:850};
-T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is playing …','spelar …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
+T.trickmsg=function(v){if(v.t<0){var w=(v.ld+KO.best_(v.tr,v.tp))%v.n;return T.vb(w,'takes the trick','take the trick','tar sticket')}return v.t?'<b>'+T.nm(v.t)+'</b> '+X('is thinking …','tänker …'):'<b>'+X('Your turn','Din tur')+'</b>'+(v.tr.length?'':' · '+X('you lead','du spelar ut'))};
 T.taken=function(k){return k+(k===1?X(' trick',' stick'):X(' tricks',' stick'))};
 o=make(T);PG[id]={kort:id!=='uno'&&!o.nokort,snd:!!o.snd,n:o.n,fe:o.fe,set:{chips:o.chips},help:o.help,start:function(x){begin(cp(x))},resume:function(z){if(z.ver!==G.ver||!z.h||z.ph==='slut'||!z.o)return false;s=z;T.sel=[];T.x={};note='';seen='';G.view(s,0);go()},layout:function(){if(s&&pq('#ko')){KG='';draw()}}}}
 /* common choices */
 function kchips(a,b){return[['n',['Computer players','Datorspelare'],(function(){var r=[];for(var i=a;i<=b;i++)r.push([i,''+i]);return r})(),Math.min(b,3)],KLV]}
-var KLV=['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Normal','Normal']]],0];
+var KLV=plevel([0,1],0);

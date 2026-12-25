@@ -74,11 +74,11 @@ From / to, using your own numbering.
 - Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
 
 # Balut|1960|#2b6f86|2–4 players · 40–60 min|https://en.wikipedia.org/wiki/Balut_(game)
-## Goal
+## At a glance
 Like Yatzy, but every row is filled in **four** times, and it is not the sum that wins but the **points**.
-## You need
+## Setup
 - **5** dice, and a sheet each with 7 rows and 4 places on each row.
-## A turn
+## Your turn
 - Roll all five dice. Roll as many of them as you like again, **2** more times.
 - Then write the result in a free place on one of the rows. If it does not fit anywhere you have to write **0**.
 - Everybody has **28** turns.
@@ -113,7 +113,7 @@ Then you get points for the sum of everything:
 | 600–649 | 5 |
 | 650 or more | 6 |
 The most points win. If it is a tie, the higher sum decides.
-## Tips
+## Plan ahead
 - 52 fours means 13 dice in 4 places. So one place with 4 dice is needed, and three with 3.
 - Four full houses are the easiest points on the sheet. Never throw one away.
 - For choice you need 25 on average. Save it for good dice, not for bad ones.
@@ -223,27 +223,27 @@ Drop discs in a standing grid. First with **four in a row** wins.
 - Before you drop a disc, look at the place just **above** it. That is where your opponent can play next.
 
 # Pig|1945|#b05a7a|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Pig_(dice_game)
-## Goal
+## At a glance
 Be the first to reach **100** points.
-## You need
+## Setup
 - **1** die, and paper to keep score.
-## A turn
+## Your turn
 There is only one question: do you dare to roll again?
 - Roll the die as many times as you like. Add up what you get.
 - **Stop** when you want to. The points are yours, and nobody can take them.
 - If you roll a **1** your turn is over, and you lose everything from that turn. Points from earlier turns are safe.
 ## End
 The first to reach **100** wins at once.
-## Tips
-- A good rule is to stop at about **20** points in a turn.
-- If you are far behind, or somebody is close to 100, you have to dare more.
 ## Two dice
 - Add up both dice in each roll.
 - A single **1** ends the turn, and it gives nothing.
 - Two 1s end the turn, and you lose **all** your points, the safe ones too.
-## Other variants
+## Agree before you start
 - **Big Pig:** two 1s give 25 points instead, and other doubles count twice. This is not in the app.
 - Play to **50** if you are in a hurry.
+## Plan ahead
+- A good rule is to stop at about **20** points in a turn.
+- If you are far behind, or somebody is close to 100, you have to dare more.
 
 # Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
 ## At a glance
@@ -329,7 +329,7 @@ Find a secret code by guessing and drawing conclusions from the answers. It is a
 ## End
 - You win when the whole code is right.
 - With two people you change places, and the one who needs fewer guesses wins.
-## Variants
+## Agree before you start
 - With **numbers** on paper: 4 different digits from 0 to 9. The game is then often called Bulls and cows.
 - Harder: **5** symbols among **8**, with 12 guesses.
 - Easier: no symbol comes twice.
@@ -363,9 +363,9 @@ A player who has only **3** men left may move to **any** empty point. Agree befo
 - **Double mill:** when one man closes a mill each time it moves back and forth, you take a man every turn.
 
 # Liar's dice|1800|#8a3f63|2–6 players · 15–30 min|https://en.wikipedia.org/wiki/Dudo
-## Goal
+## At a glance
 Be the last one with dice left. The game is about guessing, and about **bluffing**.
-## Set-up
+## Setup
 - Each player gets **5** dice and a cup. Two to six can play.
 - Everybody rolls at the same time and looks at their own dice in secret.
 ## Bids
@@ -387,13 +387,13 @@ Be the last one with dice left. The game is about guessing, and about **bluffing
 - Whoever lost the die starts the next round. If that player is out, the next one starts.
 ## One die left
 The first time a player is down to **1** die, a special round is played. Ones are not wild then, and the number in the first bid cannot be changed. The round is left out when only two players remain.
-## Tips
+## Agree before you start
+- **Without wild ones:** ones are an ordinary number.
+- **Spot on:** you may say that the bid is exactly right. If it is, you get a die back. This is not in the app.
+## Plan ahead
 - With 5 dice each and four players there are 20 dice. About a third of them count for each number, ones included.
 - Your own dice are the only thing you know. Bid on what you have, most of the time.
 - Listen to the bids: whoever names fours probably has fours.
-## Variants
-- **Without wild ones:** ones are an ordinary number.
-- **Spot on:** you may say that the bid is exactly right. If it is, you get a die back. This is not in the app.
 
 # Five in a row|classic|#3d64a0|2 players · 5–20 min|https://www.renju.se/
 ## At a glance
@@ -482,9 +482,9 @@ The loser pays **double** the points. Experienced players often need at least **
 - Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
 - Every tile you claim shows your plan. Claim only when it really helps.
 # Mexico|1950|#a8522f|2–6 players · 10–15 min|https://en.wikipedia.org/wiki/Mexico_(game)
-## Goal
+## At a glance
 Do not have the lowest throw. The last one with lives left wins.
-## You need
+## Setup
 - **2** dice.
 - Everybody has **5** lives. Matches, coins or a die in front of you will do.
 ## What the dice are worth
@@ -503,16 +503,16 @@ The higher die is the tens. 4 and 6 are **64**.
 - If the first player gets it, the next one decides how many rolls the others get.
 ## End
 Without lives you are out. The last one left wins.
-## Tips
+## Agree before you start
+The rules differ from table to table. Agree on ties and on what Mexico costs. A common start is 6 lives, shown on a die.
+## Plan ahead
 - If you are first with a good throw, stop at once. Then nobody else gets a second try.
 - If you are not the lowest, stop. You do not win anything by having the best throw.
-## Variants
-The rules differ from table to table. Agree on ties and on what Mexico costs. A common start is 6 lives, shown on a die.
 
 # Mia|1800|#2f6284|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Mia_(game)
-## Goal
+## At a glance
 Lie well, and see through the others. The last one with lives left wins. The game is also called **Meyer**.
-## Set-up
+## Setup
 - **2** dice, a cup, and something to throw them on.
 - Everybody has **6** lives. A die in front of you can show how many are left.
 ## What the dice are worth
@@ -521,7 +521,7 @@ The higher die is the tens. 4 and 6 are **64**, not 10.
 | Mia | 21 |
 | Pairs | 66 · 55 · 44 · 33 · 22 · 11 |
 | The rest | 65 · 64 · 63 · 62 · 61 · 54 · 53 · 52 · 51 · 43 · 42 · 41 · 32 · 31 |
-## A turn
+## Your turn
 - Throw the dice under the cup, look in secret, and say what you got.
 - You may tell the truth or **lie**. But you must always say **more** than the last player did.
 - Pass the cup on without lifting it. The next player chooses:
@@ -535,21 +535,21 @@ The higher die is the tens. 4 and 6 are **64**, not 10.
 Nothing beats **21**. When somebody says Mia you have two choices:
 - **Give up** without looking, and lose 1 life.
 - **Lift the cup.** If it is Mia you lose 2 lives. If not, the liar loses 1.
-## Tips
-- About every other throw is 61 or better. So 65 is not very hard to believe.
-- A pair or better comes in 8 throws of 36. Mia comes in 2 of 36.
-- If you have to lie, go a step or two higher than you must. The lowest lie is what everybody expects.
-## Variants
+## Agree before you start
 - **Little Mia:** 31 is the second best, just below 21. Common in Denmark.
 - **The same is enough:** you may say the same as the last player.
 - **3 lives** for a quicker game.
+## Plan ahead
+- About every other throw is 61 or better. So 65 is not very hard to believe.
+- A pair or better comes in 8 throws of 36. Mia comes in 2 of 36.
+- If you have to lie, go a step or two higher than you must. The lowest lie is what everybody expects.
 
 # Poker dice|1880|#8a3044|2–6 players · 10–15 min|https://en.wikipedia.org/wiki/Poker_dice
-## Goal
+## At a glance
 Throw a better poker hand than the others.
-## You need
+## Setup
 - **5** poker dice with **9, 10, jack, queen, king and ace**. Ordinary dice work too: let 1 be 9, 2 be 10, and so on up to 6, the ace.
-## A turn
+## Your turn
 - Roll all five dice. You may then roll as many of them as you like, **2** more times.
 - You may stop earlier. The hand you have after your last roll counts.
 ## The hands
@@ -566,11 +566,11 @@ Throw a better poker hand than the others.
 ## Rounds
 - The best hand wins the round. The first to win **3** rounds wins the game.
 - Take turns to begin. Being last is good, because then you know what you have to beat.
-## Tips
+## Agree before you start
+- In some homes the straight beats the full house, because it is rarer. In older rules straights do not count at all.
+## Plan ahead
 - After three rolls most players have at least three of a kind.
 - Do not chase a straight unless you lack only one die.
-## Variants
-- In some homes the straight beats the full house, because it is rarer. In older rules straights do not count at all.
 
 # Reversi|classic|#2c6e47|2 players · about 20 min|https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english
 ## At a glance
@@ -636,11 +636,11 @@ In a tournament the player has to claim a draw for the 3 positions or the 50 mov
 - At the start: pawns to the middle, bring out knights and bishops, castle early.
 - Before each move, ask what your opponent threatens.
 # Shut the box|1700|#7a4f2a|1–4 players · 5–15 min|https://en.wikipedia.org/wiki/Shut_the_box
-## Goal
+## At a glance
 Fold down as many tiles as you can. What still stands counts against you, so **low is good**.
-## You need
+## Setup
 - **2** dice and a box with tiles numbered **1–9**. Paper and a pencil work too: write 1–9 and cross out.
-## A turn
+## Your turn
 - Roll both dice and add them up.
 - Fold down any tiles that still stand and together make **exactly that sum**. Any number of tiles may be used.
 - Roll again. A tile that is down stays down for the rest of your turn.
@@ -649,25 +649,25 @@ Fold down as many tiles as you can. What still stands counts against you, so **l
 | Roll | You may fold down |
 | 7 | 7 · 1+6 · 2+5 · 3+4 · 1+2+4 |
 | 11 | 2+9 · 3+8 · 4+7 · 5+6 · 1+2+8 and more |
-## Score
+## Scoring
 - Add up the tiles that still stand. If 2, 3 and 9 are left you have **14**.
 - If you fold down everything you have **shut the box** and get 0.
 - Everybody has one turn. The lowest wins. Or play several rounds and add them up.
-## Tips
-- Take the high tiles first. They are the hardest to get rid of.
-- Keep 1, 2 and 3 as long as you can. They fit with almost everything.
-- With the best play about 11 is left on average, and you shut the box in about 1 turn of 10.
-## Variants
+## Agree before you start
 - **12 tiles:** use the numbers 1–12.
 - **Always 2 dice:** you may never roll just one.
 - **Two tiles at most:** each roll may be split on no more than 2 tiles. This is not in the app.
+## Plan ahead
+- Take the high tiles first. They are the hardest to get rid of.
+- Keep 1, 2 and 3 as long as you can. They fit with almost everything.
+- With the best play about 11 is left on average, and you shut the box in about 1 turn of 10.
 
 # Ship, captain, crew|1950|#25698c|2–6 players · 10 min|https://en.wikipedia.org/wiki/Ship,_captain,_and_crew
-## Goal
+## At a glance
 Find a ship, a captain and a crew, in that order, and bring home as much cargo as you can.
-## You need
+## Setup
 - **5** dice, and paper to keep score.
-## A turn
+## Your turn
 You have up to **3** rolls.
 1. First you need a **6**, the ship. Lay it aside.
 2. Then a **5**, the captain. Lay it aside.
@@ -682,11 +682,11 @@ You have up to **3** rolls.
 ## Points
 - With ship, captain and crew you get the cargo. Without, you get **0**.
 - Play 5 rounds. The highest total wins.
-## Tips
+## Agree before you start
+- **One round:** the highest cargo wins at once. If it is a tie, those players roll again.
+## Plan ahead
 - Two dice give 7 on average. With one roll left you should try again with 6 or less.
 - If you are last you know what you have to beat.
-## Variants
-- **One round:** the highest cargo wins at once. If it is a tie, those players roll again.
 
 # Sea battle|classic|#1f5f7d|2 players · 15–30 min|https://en.wikipedia.org/wiki/Battleship_(game)
 ## At a glance
@@ -718,11 +718,11 @@ The first to sink all **5** ships wins.
 - Do not put all your ships along the edges.
 
 # Threes|1950|#54529a|2–6 players · 10 min|https://gamerules.com/rules/threes-away/
-## Goal
+## At a glance
 Get as **few** points as you can.
-## You need
+## Setup
 - **5** dice, and paper to keep score.
-## A turn
+## Your turn
 - Roll all the dice. Lay aside **at least one**, and more if you like.
 - Roll the rest. Lay aside at least one again. Go on until all five are laid aside.
 - A die that is laid aside may not be rolled again.
@@ -734,13 +734,13 @@ Get as **few** points as you can.
 | 3 1 1 4 6 | 12 |
 ## End
 Play **5** rounds and add up. The lowest total wins.
-## Tips
+## Agree before you start
+- **Highest wins:** play it the other way round. Threes still count as 0.
+- In some homes every 3 has to be kept.
+## Plan ahead
 - Always keep threes, and nearly always ones.
 - A 2 is worth keeping most of the time. Do not lay aside a 4, 5 or 6 unless you have to.
 - With the best play you get about 6 points a turn.
-## Variants
-- **Highest wins:** play it the other way round. Threes still count as 0.
-- In some homes every 3 has to be kept.
 
 # Ten thousand|classic|#96502f|1–6 players · 20–40 min|https://en.wikipedia.org/wiki/Dice_10000
 ## At a glance

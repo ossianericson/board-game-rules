@@ -4,7 +4,7 @@ MD=[[1,['1 number','1 nummer'],35],[2,['2','2'],17],[3,['3','3'],11],[4,['4','4'
 OUT=[['low','1–18','1–18'],['even','Even','Jämnt'],['red','Red','Rött'],['black','Black','Svart'],['odd','Odd','Udda'],['high','19–36','19–36']];
 function num(n){return String(n).replace(/\B(?=(\d{3})+$)/g,'\u00a0')}
 function shrt(n){return n<1000?n:n<1e6?+(n/1e3).toFixed(n<1e4?1:0)+'k':+(n/1e6).toFixed(1)+'M'}
-function nm(i){return esc(pnm(s.P[i],i))}
+function nm(i){return esc(pwho(s.P,i))}
 function sg(d){return d>0?'+'+num(d):d<0?'−'+num(-d):'±0'}
 function name(k){var i,a;for(i=0;i<6;i++)if(OUT[i][0]===k)return OUT[i][1+L()];a=rouNums(k);if(k[0]==='k')return X('column ','kolumn ')+k[1];return a.length>4?a[0]+'–'+a[a.length-1]:a.join('+')}
 function over(){return s.R&&s.r>=s.R||s.ch.every(function(c){return c<ROUMIN})}
@@ -31,12 +31,12 @@ pqa('[data-p]').forEach(function(b){b.onclick=function(){s.a=+b.getAttribute('da
 pqa('[data-k]').forEach(function(b){b.onclick=function(){put(b.getAttribute('data-k'));re('[data-k="'+b.getAttribute('data-k')+'"]')}});
 pq('.rou-n').onclick=function(e){var r=pq('.rou-n').getBoundingClientRect(),b=e.target.closest('[data-n]'),x=e.clientX,y=e.clientY;if(!e.detail&&b){var q=b.getBoundingClientRect();x=q.left+q.width/2;y=q.top+q.height/2}put(near((x-r.left)/r.width*3,(y-r.top)/r.height*13,r));if(b)re('[data-n="'+b.getAttribute('data-n')+'"]')};
 head()}
-function head(t){var me=rouSum(s.b[s.a]);msg((t||'<b>'+X('Round ','Runda ')+s.r+(s.R?X(' of ',' av ')+s.R:'')+'</b> · '+(me?nm(s.a)+X(' has bet ',' har satsat ')+num(me):X('tap the table to bet','tryck på bordet för att satsa')))+(s.hi.length?'<small class="rou-h">'+s.hi.slice(0,9).map(pill).join('')+'</small>':''))}
+function head(t){var me=rouSum(s.b[s.a]);msg((t||'<b>'+X('Round ','Runda ')+s.r+(s.R?X(' of ',' av ')+s.R:'')+'</b> · '+(me?psay(s.P,s.a,'has bet ','have bet ','har satsat ',1)+num(me):X('tap the table to bet','tryck på bordet för att satsa')))+(s.hi.length?'<small class="rou-h">'+s.hi.slice(0,9).map(pill).join('')+'</small>':''))}
 function re(q){var b=pq(q);if(b)b.focus({preventScroll:true})}
 /* the nearest bet of the chosen kind. The zero row holds the bets with 0 */
 function near(x,y,r){if(m===3)return y<1?x<1.5?'z1':'z2':'t'+((Math.min(12,Math.floor(y))-1)*3+1);if(m===6)return 'l'+((Math.max(1,Math.min(11,Math.round(y)-1))-1)*3+1);if(m===4&&y<1)return 'f';
 var b=null,z=1e9;SP.forEach(function(q){if(q.m!==m||q.k==='f')return;var dx=(q.x-x)*r.width/3,dy=(q.y-y)*r.height/13,w=dx*dx+dy*dy;if(m===1){w=y<1?q.k==='s0'?0:1:q.k!=='s0'&&Math.abs(q.x-x)<=.5&&Math.abs(q.y-y)<=.5?0:w+1}if(w<z){z=w;b=q.k}});return b}
-function put(k){if(s.f!=='bet')return;if(!rouPut(s,s.a,[[k,v]])){head('<b>'+nm(s.a)+'</b> '+X('has too few chips','har för få marker'));return}hl=SP.some(function(q){return q.k===k})?rouNums(k):[];psave(s);bets();head('<b>'+name(k)+'</b>: '+num(s.b[s.a][k])+' · '+X('in all ','totalt ')+num(rouSum(s.b[s.a])))}
+function put(k){if(s.f!=='bet')return;if(!rouPut(s,s.a,[[k,v]])){head(psay(s.P,s.a,'has too few chips','have too few chips','har för få marker'));return}hl=SP.some(function(q){return q.k===k})?rouNums(k):[];psave(s);bets();head('<b>'+name(k)+'</b>: '+num(s.b[s.a][k])+' · '+X('in all ','totalt ')+num(rouSum(s.b[s.a])))}
 /* the wheel */
 function at(a,r){a=(a-90)*Math.PI/180;return (200+r*Math.cos(a)).toFixed(2)+' '+(200+r*Math.sin(a)).toFixed(2)}
 function wheel(){var w=360/37,F={red:'#b8172a',black:'#1b1b1b',green:'#1d8a4c'},h='<svg viewBox="0 0 400 400" role="img" aria-label="'+X('Roulette wheel','Roulettehjul')+'"><circle cx="200" cy="200" r="198" fill="#5a3518"/><circle cx="200" cy="200" r="186" fill="#7b4b24"/><circle cx="200" cy="200" r="170" fill="#3b2110"/><g id="rou-r">';
@@ -60,8 +60,8 @@ function show(){if(!pq('.rou-w'))frame();pose(wa,wa+pocket(),114);pq('#rou-q').i
 msg('<b>'+s.n+'</b>, '+what(s.n)+'<small class="rou-h">'+s.hi.slice(0,9).map(pill).join('')+'</small>');
 var e=over();pq('#pf').innerHTML='<div class="rou-f two2">'+(s.e?pbtn('re',X('Play again','Spela igen'),'go'):e?pbtn('re',X('See the result','Se resultatet'),'go'):pbtn('re',X('End game','Avsluta'))+pbtn('rn',X('Next round','Nästa runda'),'go'))+'</div>';pq('#re').onclick=s.e?again:end;if(pq('#rn'))pq('#rn').onclick=next}
 function next(){s.r++;s.f='bet';for(var i=0;i<s.P.length&&out(s.a);i++)s.a=(s.a+1)%s.P.length;psave(s);frame();bets()}
-function end(){s.e=1;psave(null);show();var one=s.P.length<2,x=s.ch[0]-s.S,M=Math.max.apply(null,s.ch),w=[];s.P.forEach(function(p,i){if(s.ch[i]===M)w.push(pnm(p,i))});
-pend(one?x>0?X('You beat the bank!','Du slog banken!'):x<0?X('The bank won','Banken vann'):X('Even','Jämnt'):M<ROUMIN?X('The bank won','Banken vann'):esc(w.join(X(' and ',' och ')))+(w.length>1?X(' share the win',' delar segern'):X(' wins!',' vinner!')),'<ol class="ord">'+s.P.map(function(p,i){return[p,s.ch[i],i]}).sort(function(a,b){return b[1]-a[1]}).map(function(q,i){return '<li><b>'+(i+1)+'</b>'+dot(q[0].c)+'<span>'+nm(q[2])+'</span><em>'+num(q[1])+' ('+sg(q[1]-s.S)+')</em></li>'}).join('')+'</ol><p>'+X('Chips after ','Marker efter ')+s.r+(s.r===1?X(' round.',' runda.'):X(' rounds.',' rundor.'))+'</p>','',again)}
+function end(){s.e=1;psave(null);show();var one=s.P.length<2,x=s.ch[0]-s.S,M=Math.max.apply(null,s.ch),w=[];s.P.forEach(function(p,i){if(s.ch[i]===M)w.push(i)});
+pend(one?x>0?X('You beat the bank!','Du slog banken!'):x<0?X('The bank won','Banken vann'):X('Even','Jämnt'):M<ROUMIN?X('The bank won','Banken vann'):pwon(s.P,w),'<ol class="ord">'+s.P.map(function(p,i){return[p,s.ch[i],i]}).sort(function(a,b){return b[1]-a[1]}).map(function(q,i){return '<li><b>'+(i+1)+'</b>'+dot(q[0].c)+'<span>'+nm(q[2])+'</span><em>'+num(q[1])+' ('+sg(q[1]-s.S)+')</em></li>'}).join('')+'</ol><p>'+X('Chips after ','Marker efter ')+s.r+(s.r===1?X(' round.',' runda.'):X(' rounds.',' rundor.'))+'</p>','',again)}
 function again(){start(s.P,s.S,s.R)}
 function start(P,S,R){m=1;v=10;hl=[];s={P:P,S:S,R:R,r:1,e:0,f:'bet',a:0,n:null,ch:P.map(function(){return S}),b:P.map(function(){return{}}),h:P.map(function(){return[]}),l:P.map(function(){return null}),w:[],hi:[]};psave(s);frame();bets()}
 PG.roulette={n:['Roulette','Roulette'],fe:'#12402c',set:{chips:[['n',['How many are playing?','Hur många är med?'],[[1,'1'],[2,'2'],[3,'3'],[4,'4']],1],['s',['Chips at the start','Marker från början'],[[500,'500'],[1000,'1000'],[2000,'2000']],1000],['r',['Rounds','Rundor'],[[10,'10'],[20,'20'],[0,['No limit','Utan gräns']]],0]]},count:function(x){return x.n},

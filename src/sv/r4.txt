@@ -1339,7 +1339,7 @@ Hitta en hemlig kod genom att gissa och dra slutsatser av svaren. Det är ett ga
 ## Slut
 - Du vinner när hela koden är rätt.
 - Är ni två byter ni plats, och den som behöver färre gissningar vinner.
-## Varianter
+## Bestäm innan ni börjar
 - Med **siffror** på papper: 4 olika siffror från 0 till 9. På engelska heter det då ofta Bulls and cows.
 - Svårare: **5** symboler bland **8**, med 12 gissningar.
 - Lättare: ingen symbol kommer två gånger.
@@ -1601,7 +1601,7 @@ Bara ett **ess** får läggas på en tom plats. Då går knappt 1 spel av 270 at
 - Fyll en tom plats innan du lägger nya kort.
 
 # Liar's dice|2–6 spelare · 15–30 min
-## Mål
+## I korthet
 Var den sista som har tärningar kvar. Spelet går ut på att gissa, och på att **bluffa**.
 ## Förberedelser
 - Alla får **5** tärningar och en bägare. Man kan vara två till sex.
@@ -1625,20 +1625,20 @@ Var den sista som har tärningar kvar. Spelet går ut på att gissa, och på att
 - Den som förlorade tärningen börjar nästa runda. Är den spelaren ute börjar nästa.
 ## En tärning kvar
 Första gången en spelare bara har **1** tärning kvar spelas en särskild runda. Då är ettor inte jokrar, och talet i första budet får inte bytas. Rundan hoppas över när bara två spelare är kvar.
-## Tips
+## Bestäm innan ni börjar
+- **Utan jokrar:** ettor är ett vanligt tal.
+- **Precis rätt:** du får säga att budet stämmer exakt. Gör det det får du tillbaka en tärning. Det finns inte i appen.
+## Planera
 - Med 5 tärningar var och fyra spelare finns 20 tärningar. Ungefär en tredjedel räknas för varje tal, om ettorna är med.
 - Dina egna tärningar är det enda du vet säkert. Bjud oftast på det du har.
 - Lyssna på buden: den som säger fyror har nog fyror.
-## Varianter
-- **Utan jokrar:** ettor är ett vanligt tal.
-- **Precis rätt:** du får säga att budet stämmer exakt. Gör det det får du tillbaka en tärning. Det finns inte i appen.
 
 # Shut the box|1–4 spelare · 5–15 min
-## Mål
+## I korthet
 Fäll så många brickor du kan. Det som står kvar räknas mot dig, så **lågt är bra**.
-## Du behöver
+## Förberedelser
 - **2** tärningar och en låda med brickor numrerade **1–9**. Papper och penna går också bra: skriv 1–9 och stryk.
-## En tur
+## Din tur
 - Slå båda tärningarna och räkna ihop dem.
 - Fäll brickor som fortfarande står och som tillsammans blir **exakt den summan**. Du får använda hur många brickor som helst.
 - Slå igen. En bricka som är nere ligger kvar resten av din tur.
@@ -1651,40 +1651,40 @@ Fäll så många brickor du kan. Det som står kvar räknas mot dig, så **lågt
 - Räkna ihop brickorna som står kvar. Är 2, 3 och 9 kvar har du **14**.
 - Fäller du allt har du **stängt lådan** och får 0.
 - Alla har en tur var. Lägst vinner. Eller spela flera rundor och lägg ihop dem.
-## Tips
-- Ta de höga brickorna först. De är svårast att bli av med.
-- Spara 1, 2 och 3 så länge du kan. De passar ihop med nästan allt.
-- Med bästa spel står ungefär 11 kvar i snitt, och du stänger lådan i ungefär 1 tur av 10.
-## Varianter
+## Bestäm innan ni börjar
 - **12 brickor:** använd talen 1–12.
 - **Alltid 2 tärningar:** du får aldrig slå bara en.
 - **Högst två brickor:** varje slag får delas på högst 2 brickor. Det finns inte i appen.
+## Planera
+- Ta de höga brickorna först. De är svårast att bli av med.
+- Spara 1, 2 och 3 så länge du kan. De passar ihop med nästan allt.
+- Med bästa spel står ungefär 11 kvar i snitt, och du stänger lådan i ungefär 1 tur av 10.
 
 # Pig|2–6 spelare · 10–20 min
-## Mål
+## I korthet
 Kom först till **100** poäng.
-## Du behöver
+## Förberedelser
 - **1** tärning, och papper för att skriva poäng.
-## En tur
+## Din tur
 Det finns bara en fråga: vågar du slå igen?
 - Slå tärningen så många gånger du vill. Räkna ihop det du får.
 - **Stanna** när du vill. Då är poängen dina, och ingen kan ta dem.
 - Slår du en **1** är turen slut, och du förlorar allt från den turen. Poäng från tidigare turer är säkra.
 ## Slut
 Den som först når **100** vinner direkt.
-## Tips
-- En bra regel är att stanna vid ungefär **20** poäng på en tur.
-- Ligger du långt efter, eller är någon nära 100, måste du våga mer.
 ## Två tärningar
 - Räkna ihop båda tärningarna i varje slag.
 - En ensam **1** avslutar turen, och den ger inget.
 - Två 1:or avslutar turen, och du förlorar **alla** dina poäng, även de säkra.
-## Andra varianter
+## Bestäm innan ni börjar
 - **Stora grisen:** två 1:or ger 25 poäng i stället, och andra dubblar räknas dubbelt. Det finns inte i appen.
 - Spela till **50** om ni har bråttom.
+## Planera
+- En bra regel är att stanna vid ungefär **20** poäng på en tur.
+- Ligger du långt efter, eller är någon nära 100, måste du våga mer.
 
 # Mia|2–6 spelare · 10–20 min
-## Mål
+## I korthet
 Ljug bra, och genomskåda de andra. Den sista som har liv kvar vinner. Spelet kallas också **Mia**.
 ## Förberedelser
 - **2** tärningar, en bägare och något att slå på.
@@ -1695,7 +1695,7 @@ Den högre tärningen är tiotalet. 4 och 6 är **64**, inte 10.
 | Meyer | 21 |
 | Par | 66 · 55 · 44 · 33 · 22 · 11 |
 | Resten | 65 · 64 · 63 · 62 · 61 · 54 · 53 · 52 · 51 · 43 · 42 · 41 · 32 · 31 |
-## En tur
+## Din tur
 - Slå tärningarna under bägaren, titta i hemlighet och säg vad du fick.
 - Du får tala sanning eller **ljuga**. Men du måste alltid säga **mer** än den förra spelaren.
 - Skicka bägaren vidare utan att lyfta på den. Nästa spelare väljer:
@@ -1709,21 +1709,21 @@ Den högre tärningen är tiotalet. 4 och 6 är **64**, inte 10.
 Inget slår **21**. När någon säger Meyer har du två val:
 - **Ge dig** utan att titta, och förlora 1 liv.
 - **Lyfta på bägaren.** Är det Meyer förlorar du 2 liv. Är det inte det förlorar den som ljög 1.
-## Tips
-- Ungefär vartannat slag är 61 eller bättre. Därför är 65 inte så svårt att tro på.
-- Ett par eller bättre kommer i 8 slag av 36. Meyer kommer i 2 av 36.
-- Måste du ljuga, gå ett eller två steg högre än du behöver. Den lägsta lögnen är vad alla väntar sig.
-## Varianter
+## Bestäm innan ni börjar
 - **Lilla Meyer:** 31 är näst bäst, strax under 21. Vanligt i Danmark.
 - **Lika räcker:** du får säga samma som den förra spelaren.
 - **3 liv** för ett snabbare spel.
+## Planera
+- Ungefär vartannat slag är 61 eller bättre. Därför är 65 inte så svårt att tro på.
+- Ett par eller bättre kommer i 8 slag av 36. Meyer kommer i 2 av 36.
+- Måste du ljuga, gå ett eller två steg högre än du behöver. Den lägsta lögnen är vad alla väntar sig.
 
 # Ship, captain, crew|2–6 spelare · 10 min
-## Mål
+## I korthet
 Hitta ett skepp, en kapten och en besättning, i den ordningen, och ta hem så mycket last du kan.
-## Du behöver
+## Förberedelser
 - **5** tärningar, och papper för att skriva poäng.
-## En tur
+## Din tur
 Du har upp till **3** slag.
 1. Först behöver du en **6**, skeppet. Lägg undan den.
 2. Sedan en **5**, kaptenen. Lägg undan den.
@@ -1738,16 +1738,16 @@ Du har upp till **3** slag.
 ## Poäng
 - Med skepp, kapten och besättning får du lasten. Annars får du **0**.
 - Spela 5 rundor. Högst summa vinner.
-## Tips
+## Bestäm innan ni börjar
+- **En runda:** högst last vinner direkt. Blir det lika slår de spelarna igen.
+## Planera
 - Två tärningar ger 7 i snitt. Med ett slag kvar bör du försöka igen på 6 eller lägre.
 - Är du sist vet du vad du måste slå.
-## Varianter
-- **En runda:** högst last vinner direkt. Blir det lika slår de spelarna igen.
 
 # Mexico|2–6 spelare · 10–15 min
-## Mål
+## I korthet
 Ha inte det lägsta slaget. Den sista som har liv kvar vinner.
-## Du behöver
+## Förberedelser
 - **2** tärningar.
 - Alla har **5** liv. Tändstickor, mynt eller en tärning framför sig går bra.
 ## Vad tärningarna är värda
@@ -1766,18 +1766,18 @@ Den högre tärningen är tiotalet. 4 och 6 är **64**.
 - Får den första spelaren det bestämmer nästa hur många slag de andra får.
 ## Slut
 Utan liv är du ute. Den sista som är kvar vinner.
-## Tips
+## Bestäm innan ni börjar
+Reglerna skiljer sig från bord till bord. Kom överens om lika slag och om vad Mexico kostar. Vanligt är att börja med 6 liv, som visas på en tärning.
+## Planera
 - Är du först och har ett bra slag, stanna direkt. Då får ingen annan ett andra försök.
 - Är du inte lägst, stanna. Du vinner inget på att ha det bästa slaget.
-## Varianter
-Reglerna skiljer sig från bord till bord. Kom överens om lika slag och om vad Mexico kostar. Vanligt är att börja med 6 liv, som visas på en tärning.
 
 # Threes|2–6 spelare · 10 min
-## Mål
+## I korthet
 Få så **få** poäng du kan.
-## Du behöver
+## Förberedelser
 - **5** tärningar, och papper för att skriva poäng.
-## En tur
+## Din tur
 - Slå alla tärningar. Lägg undan **minst en**, och fler om du vill.
 - Slå resten. Lägg undan minst en igen. Fortsätt tills alla fem är undanlagda.
 - En tärning som är undanlagd får inte slås om.
@@ -1789,20 +1789,20 @@ Få så **få** poäng du kan.
 | 3 1 1 4 6 | 12 |
 ## Slut
 Spela **5** rundor och räkna ihop. Lägst summa vinner.
-## Tips
+## Bestäm innan ni börjar
+- **Högst vinner:** spela tvärtom. Treor räknas ändå som 0.
+- I en del hem måste varje 3 behållas.
+## Planera
 - Behåll alltid treor, och nästan alltid ettor.
 - En 2 är oftast värd att behålla. Lägg inte undan en 4, 5 eller 6 om du inte måste.
 - Med bästa spel får du ungefär 6 poäng per tur.
-## Varianter
-- **Högst vinner:** spela tvärtom. Treor räknas ändå som 0.
-- I en del hem måste varje 3 behållas.
 
 # Poker dice|2–6 spelare · 10–15 min
-## Mål
+## I korthet
 Slå en bättre pokerhand än de andra.
-## Du behöver
+## Förberedelser
 - **5** pokertärningar med **9, 10, knekt, dam, kung och ess**. Vanliga tärningar går också: låt 1 vara 9, 2 vara 10 och så vidare upp till 6, som är ess.
-## En tur
+## Din tur
 - Slå alla fem tärningar. Sedan får du slå om så många av dem du vill, **2** gånger till.
 - Du får stanna tidigare. Handen du har efter sista slaget gäller.
 ## Händerna
@@ -1819,18 +1819,18 @@ Slå en bättre pokerhand än de andra.
 ## Rundor
 - Bästa handen vinner rundan. Den som först vinner **3** rundor vinner spelet.
 - Turas om att börja. Det är bra att vara sist, för då vet du vad du måste slå.
-## Tips
+## Bestäm innan ni börjar
+- I en del hem slår stegen kåken, eftersom den är ovanligare. I äldre regler räknas stegar inte alls.
+## Planera
 - Efter tre slag har de flesta minst triss.
 - Jaga inte en stege om det fattas mer än en tärning.
-## Varianter
-- I en del hem slår stegen kåken, eftersom den är ovanligare. I äldre regler räknas stegar inte alls.
 
 # Balut|2–4 spelare · 40–60 min
-## Mål
+## I korthet
 Som Yatzy, men varje rad fylls i **fyra** gånger, och det är inte summan som vinner utan **poängen**.
-## Du behöver
+## Förberedelser
 - **5** tärningar, och ett papper var med 7 rader och 4 platser på varje rad.
-## En tur
+## Din tur
 - Slå alla fem tärningar. Slå om så många av dem du vill, **2** gånger till.
 - Skriv sedan resultatet på en ledig plats på en av raderna. Passar det ingenstans måste du skriva **0**.
 - Alla har **28** turer.
@@ -1865,7 +1865,7 @@ Sedan får du poäng för summan av allt:
 | 600–649 | 5 |
 | 650 eller mer | 6 |
 Flest poäng vinner. Blir det lika avgör den högre summan.
-## Tips
+## Planera
 - 52 i fyror betyder 13 tärningar på 4 platser. Det krävs alltså en plats med 4 tärningar och tre med 3.
 - Fyra kåkar är de lättaste poängen på papperet. Släng aldrig bort en.
 - I valfritt behöver du 25 i snitt. Spara den till bra tärningar, inte till dåliga.

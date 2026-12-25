@@ -11,12 +11,13 @@ msg(s), wtxt(s)           what the person can do, and what happened when s.w is 
 show(m,s)                 marks what the computer is about to do in T.sel, returns true if there is something to see
 stxt(s), did(m,s)          what is said after somebody stops, and what to do after any move (marks to keep)
 end(s)                    [[place, seat, text], ...]. rec(s): for one player [key, value, 1 when low is best, text, text for a record value]
-T has: s() the state, sel (marked things), x, act(move), draw(), nm(i) name, B(i) bold name, no(text), num(n), rank(totals, low).
+msg starts with a small letter: it stands after "Your turn" or the name.
+T has: s() the state, sel (marked things), x, act(move), draw(), nm(i) name, sh(i) short name, say(i, he, you, sv) "Red takes" or "You take", no(text), num(n), rank(totals, low).
 The dice and the new state are saved before the dice move. */
 var tbcur=null;
 function tbord(id,make){var s=null,busy=false,note='',o,G=TS[id],T={sel:[],x:{}},HR=null;
 T.s=function(){return s};T.num=function(n){return String(n).replace(/(\d)(?=(\d{3})+$)/g,'$1\u00a0').replace('-','−')};
-T.nm=function(i){var p=s.P[i];return p.cpu?cn(p.c)+X(' (computer)',' (datorn)'):(p.n||'').trim()||cn(p.c)};T.B=function(i){return '<b>'+esc(T.nm(i))+'</b>'};
+T.nm=function(i){return pwho(s.P,i)};T.sh=function(i){return esc(s.P[i].cpu&&!pone(s.P)?cn(s.P[i].c):T.nm(i))};T.say=function(i,he,you,sv){return psay(s.P,i,he,you,sv)};
 T.rank=function(t,low){return t.map(function(x,i){return[1+t.filter(function(y){return low?y<x:y>x}).length,i,x]}).sort(function(a,b){return a[0]-b[0]||a[1]-b[1]})};
 function cpuT(){return s.ph==='spel'&&!!s.P[s.t].cpu}
 function store(){psave(s.ph==='slut'?null:s)}
@@ -35,19 +36,19 @@ function after(){if(s.ph==='slut'){later(calm()?200:900,over);return}if(s.w){wai
 function step(){note='';var m=G.cpu(s,s.P[s.t].lv,rnd);if(o.show&&o.show(m,s)){draw();wait(950,function(){doit(m)||doit(G.legal(s)[0])})}else doit(m)||doit(G.legal(s)[0])}
 function skip(){ptok++;busy=false;note='';HR=null;T.sel=[];while(cpuT())G.play(s,G.cpu(s,s.P[s.t].lv,rnd),rnd);s.ro=null;store();draw();after()}
 function draw(go){if(!pq('#tb')||tbcur!==T)build();var c=cpuT(),over_=s.ph==='slut',D=o.dice?o.dice(s):s.D.map(function(v){return{f:v-1}}),B=over_||c?[]:o.btn(s),g=pq('#tb-g'),z=pq('#tb-s'),t;
-pq('.tt-l').className='tt-l n'+s.n;pq('.tt-l').innerHTML=s.P.map(function(p,i){var r=o.row(s,i);return '<div class="'+(i===s.t&&!over_?'cu':'')+(o.out&&o.out(s,i)?' ej':'')+'">'+(o.bar?'<i style="width:'+Math.max(0,Math.min(100,100*o.bar(s,i)))+'%;background:'+C[p.c][2]+'"></i>':'')+'<span>'+dot(p.c)+esc(p.cpu?X('Computer','Datorn'):T.nm(i))+'</span><small>'+r[0]+'</small><b>'+r[1]+'</b></div>'}).join('');
+pq('.tt-l').className='tt-l n'+s.n;pq('.tt-l').innerHTML=s.P.map(function(p,i){var r=o.row(s,i);return '<div class="'+(i===s.t&&!over_?'cu':'')+(o.out&&o.out(s,i)?' ej':'')+'">'+(o.bar?'<i style="width:'+Math.max(0,Math.min(100,100*o.bar(s,i)))+'%;background:'+C[p.c][2]+'"></i>':'')+'<span>'+dot(p.c)+esc(pshort(s.P,i))+'</span><small>'+r[0]+'</small><b>'+r[1]+'</b></div>'}).join('');
 t=o.mid(s,busy);if(pq('.tb-m').innerHTML!==t)pq('.tb-m').innerHTML=t;
 t=c?s.P.every(function(p){return p.cpu})?X('Skip to the end','Hoppa till slutet'):X('Skip ahead','Hoppa fram'):B[0]?B[0][0]:X('Roll','Slå');if(g.innerHTML!==t)g.innerHTML=t;g.disabled=over_||!c&&(busy||!!s.w||!B[0]||!!B[0][2]);t=B[1]?B[1][0]:'';if(z.innerHTML!==t)z.innerHTML=t;z.hidden=!B[1];z.disabled=over_||busy||!!s.w||!B[1]||!!B[1][2];
-msg(over_?'':note||(busy?T.B(s.t)+X(' rolls …',' slår …'):s.w?o.wtxt(s):c?T.B(s.t)+' '+X('is thinking …','tänker …'):T.B(s.t)+' '+o.msg(s)));
+msg(over_?'':note||(busy?T.say(s.t,'rolls …','roll …','slår …'):s.w?o.wtxt(s):c?pthink(s.P,s.t):pturn(s.P,s.t,o.msg(s))));
 var E=pqa('.tt-d .die');E.forEach(function(e,i){var d_=D[i]||{};e.hidden=!!d_.gone;e.setAttribute('aria-label',d_.blank?X('not rolled','inte slagen'):o.dl?o.dl(s,i):d_.f+1);if(o.tapd)e.setAttribute('aria-pressed',!!d_.mk)});
 D3.show(pq('.d3'),E.map(function(e,i){var d_=D[i];return d_&&!d_.gone?{el:e,f:d_.f,set:d_.set||'d6',S:d_.S||D6S,bg:DW,fg:DK,mk:d_.mk?'#ffd54a':'',tk:!!d_.tk&&!busy,blank:!!d_.blank}:null}).filter(function(x){return x}),go)}
 T.draw=function(){draw()};
-function over(){var e=o.end(s),w=e.filter(function(q){return q[0]===1}).map(function(q){return esc(T.nm(q[1]))}),r,k,b,nb;if(s.n===1){r=o.rec(s);k=id+r[0];b=PSE[k];nb=b==null||(r[2]?r[1]<b:r[1]>b);if(nb){PSE[k]=r[1];save('playSets',PSE)}pend(r[3],'<p>'+(nb?X('Best so far with these choices!','Bäst hittills med de här valen!'):X('Your best: ','Ditt bästa: ')+(r[4]?r[4](b):T.num(b))+'.')+'</p>','',again);return}
-pend(w.join(X(' and ',' och '))+(w.length>1?X(' share the win',' delar segern'):X(' wins!',' vinner!')),'<ol class="ord">'+e.map(function(q){return '<li><b>'+q[0]+'</b>'+dot(s.P[q[1]].c)+'<span>'+esc(T.nm(q[1]))+'</span><em>'+q[2]+'</em></li>'}).join('')+'</ol>','',again)}
+function over(){var e=o.end(s),w=e.filter(function(q){return q[0]===1}).map(function(q){return q[1]}),r,k,b,nb;if(s.n===1){r=o.rec(s);k=id+r[0];b=PSE[k];nb=b==null||(r[2]?r[1]<b:r[1]>b);if(nb){PSE[k]=r[1];save('playSets',PSE)}pend(r[3],'<p>'+(nb?X('Best so far with these choices!','Bäst hittills med de här valen!'):X('Your best: ','Ditt bästa: ')+(r[4]?r[4](b):T.num(b))+'.')+'</p>','',again);return}
+pend(pwon(s.P,w),'<ol class="ord">'+e.map(function(q){return '<li><b>'+q[0]+'</b>'+dot(s.P[q[1]].c)+'<span>'+esc(T.nm(q[1]))+'</span><em>'+q[2]+'</em></li>'}).join('')+'</ol>','',again)}
 function again(){go(s.P,s.x)}
-function go(P,x){var q=o.opt(x);q.n=P.length;s=G.start(q,rnd);s.ver=o.ver||1;s.P=P;s.x=x;busy=false;T.sel=[];T.x={};HR=null;store();note=P.length>1?T.B(s.t)+X(' starts.',' börjar.'):'';build();draw();note='';after()}
+function go(P,x){var q=o.opt(x);q.n=P.length;s=G.start(q,rnd);s.ver=o.ver||1;s.P=P;s.x=x;busy=false;T.sel=[];T.x={};HR=null;store();note=P.length>1?pstart(P,s.t,o.msg(s)):'';build();draw();note='';after()}
 o=make(T);var mi=o.min||1,cn_=[],i;for(i=mi;i<=o.max;i++)cn_.push([i,''+i]);
-function seat(i){return['p'+i,['Player '+(i+1),'Spelare '+(i+1)],[['h',['Person','Person']],[0,['Computer easy','Dator lätt']],[1,['Computer normal','Dator vanlig']]],i===1?0:'h',function(x){return i<x.n&&x.n>1}]}
+function seat(i){return['p'+i,['Player '+(i+1),'Spelare '+(i+1)],PSEAT,i===1?0:'h',function(x){return i<x.n&&x.n>1}]}
 var S_=[['n',['How many are playing?','Hur många är med?'],cn_,o.defn||2]];for(i=0;i<o.max;i++)S_.push(seat(i));
 PG[id]={n:o.n,fe:o.fe,d3:1,set:{chips:S_.concat(o.chips||[])},skip:function(x,i){return x.n>1&&x['p'+i]!=='h'},count:function(x){return x.n},help:o.help,
 start:function(x,N){var k={};(o.chips||[]).forEach(function(c){k[c[0]]=x[c[0]]});go(N.map(function(p,i){var v=x['p'+i];return x.n<2||v==='h'?{n:p.n,c:p.c}:{n:'',c:p.c,cpu:1,lv:v}}),k)},

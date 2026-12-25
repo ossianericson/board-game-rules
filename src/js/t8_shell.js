@@ -41,14 +41,36 @@ function pset(){var o=PC.g.set||{},s=PSE[PC.id]=PSE[PC.id]||{};(o.chips||[]).for
 function pcount(s){var g=PC.g;return g.count?g.count(s):0}
 function pnames(n,cols){var u={},r=[];for(var i=0;i<n;i++){var q=last[i]||{},c=cols?cols[i]:q.c;if(!C[c]||u[c]||STD.indexOf(c)<0)c=STD.filter(function(x){return !u[x]&&(cols||last.every(function(l,j){return j<=i||l.c!==x}))})[0];u[c]=1;r.push({n:(PSE.names||[])[i]!=null?PSE.names[i]:q.n||'',c:c})}return r}
 function psetup(can){var g=PC.g,s=pset(),o=g.set||{};can=can&&!!PST[PC.id];
+/* a shadow over Start as long as there are more choices under it */
+function edge(){var b=pq('.pgs'),n=b&&b.nextElementSibling;if(n)b.classList.toggle('up',n.getBoundingClientRect().top-b.getBoundingClientRect().bottom>6)}
 function draw(){var n=pcount(s),N=pnames(n,g.cols),h='<h3>'+g.n[L()]+'</h3>';(o.chips||[]).forEach(function(c){if(c[4]&&!c[4](s))return;h+='<p class="ph2">'+c[1][L()]+'</p><div class="chs" data-c="'+c[0]+'">'+c[2].map(function(v,i){return '<button type="button" data-i="'+i+'" aria-pressed="'+(v[0]===s[c[0]])+'">'+(Array.isArray(v[1])?v[1][L()]:v[1])+'</button>'}).join('')+'</div>'});
-if(n&&!(g.skip&&N.every(function(p,i){return g.skip(s,i)})))h+='<p class="ph2">'+X('Names (optional)','Namn (valfritt)')+'</p>'+N.map(function(p,i){return g.skip&&g.skip(s,i)?'':'<label class="nm">'+dot(p.c)+'<input type="text" maxlength="16" autocomplete="off" data-n="'+i+'" value="'+esc(p.n)+'" placeholder="'+(g.pn?g.pn[i][L()]:cn(p.c))+'" aria-label="'+X('Name of player ','Namn på spelare ')+(i+1)+'"></label>'}).join('');
-var kx=pq('#kdx');h+=pbtn('pgo',can?X('Start a new game','Starta nytt'):X('Start','Starta'),'go')+(can?pbtn('pno',X('Keep playing','Fortsätt spela'),'go2'):'')+fsbox()+(kdon(g,PC.id)?kdbox(kx&&kx.open):'')+(g.help?'<details class="hlp"'+(can?'':' open')+'><summary>'+X('How to play','Så spelar man')+'</summary>'+g.help[L()]+'</details>':'');ppanel(h);kdwire();if(pq('#fsb'))pq('#fsb').onclick=function(){var on=!fson();fsgo(on);if(on&&pq('#pno'))pq('#pno').click()};
+if(n&&!(g.skip&&N.every(function(p,i){return g.skip(s,i)})))h+='<p class="ph2">'+(N.filter(function(p,i){return !(g.skip&&g.skip(s,i))}).length>1?X('Names (optional)','Namn (valfritt)'):X('Your name (optional)','Ditt namn (valfritt)'))+'</p>'+N.map(function(p,i){return g.skip&&g.skip(s,i)?'':'<label class="nm">'+dot(p.c)+'<input type="text" maxlength="16" autocomplete="off" data-n="'+i+'" value="'+esc(p.n)+'" placeholder="'+(g.pn?g.pn[i][L()]:cn(p.c))+'" aria-label="'+X('Name of player ','Namn på spelare ')+(i+1)+'"></label>'}).join('');
+var kx=pq('#kdx');/* always in sight, see .pgs in play.css */h+='<div class="pgs">'+pbtn('pgo',can?X('Start a new game','Starta nytt'):X('Start','Starta'),'go')+(can?pbtn('pno',X('Keep playing','Fortsätt spela'),'go2'):'')+'</div>'+fsbox()+(kdon(g,PC.id)?kdbox(kx&&kx.open):'')+(g.help?'<details class="hlp"'+(can?'':' open')+'><summary>'+X('How to play','Så spelar man')+'</summary>'+g.help[L()]+'</details>':'');/* a choice far down does not send you back to the top */var q=pq('#pp'),y=q.hidden?0:q.scrollTop;ppanel(h).scrollTop=y;q.onscroll=edge;edge();kdwire();if(pq('#fsb'))pq('#fsb').onclick=function(){var on=!fson();fsgo(on);if(on&&pq('#pno'))pq('#pno').click()};
 pqa('[data-c] button').forEach(function(b){b.onclick=function(){var k=b.parentNode.getAttribute('data-c');s[k]=o.chips.filter(function(c){return c[0]===k})[0][2][+b.getAttribute('data-i')][0];save('playSets',PSE);var i=b.getAttribute('data-i');draw();var e=pq('[data-c="'+k+'"] [data-i="'+i+'"]');if(e)e.focus({preventScroll:true})}});
 pqa('[data-n]').forEach(function(i){i.oninput=function(){PSE.names=PSE.names||last.map(function(p){return p.n});PSE.names[+i.getAttribute('data-n')]=i.value;save('playSets',PSE)}});
 pq('#pgo').onclick=function(){save('playSets',PSE);ppoff();ptok++;g.start(s,pnames(pcount(s),g.cols))};if(pq('#pno'))pq('#pno').onclick=ppoff}draw()}
-function pnm(p,i){return p.cpu?X('Computer','Datorn'):(p.n||'').trim()||(PC.g.pn?PC.g.pn[i][L()]:cn(p.c))}
-var DUEL=[['m',['Opponent','Motståndare'],[['2',['Two players','Två spelare']],['c',['The computer','Datorn']]],'c'],['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Medium','Medel']],[2,['Hard','Svår']]],1,function(s){return s.m==='c'}]];
+/* how the games speak, the same in all of them. One person at the table is "you": "Your turn · roll", "You win!". Several persons go by their names or colors: "Red · roll", "Red wins!". P = the players, i = a seat */
+function pone(P){return P.filter(function(p){return !p.cpu}).length<2}
+function pme(P,i){return !P[i].cpu&&pone(P)}
+/* the name of a seat. One computer player is called that, several go by their colors */
+function pwho(P,i){var p=P[i];return p.cpu?P.filter(function(q){return q.cpu}).length<2?X('Computer','Datorn'):cn(p.c)+(pone(P)?'':X(' (computer)',' (datorn)')):(p.n||'').trim()||(pone(P)?X('You','Du'):PC.g.pn?PC.g.pn[i][L()]:cn(p.c))}
+/* the same where there is little room */
+function pshort(P,i){return P[i].cpu&&!pone(P)?X('Computer','Datorn'):pwho(P,i)}
+/* the name as the first word of a sentence */
+function pfirst(P,i){var n=pwho(P,i);return pme(P,i)?X('You','Du'):P[i].cpu&&n==='Computer'?'The computer':esc(n)}
+/* whose turn it is, and t = what to do now */
+function pturn(P,i,t){return '<b>'+(pme(P,i)?X('Your turn','Din tur'):esc(pwho(P,i)))+'</b>'+(t?' · '+t:'')}
+/* something a player does: another "takes", you "take", in Swedish "tar". plain = nothing in bold */
+function psay(P,i,he,you,sv,plain){var n=pfirst(P,i);return(plain?n:'<b>'+n+'</b>')+' '+X(pme(P,i)?you:he,sv)}
+/* who begins, and for a person also what to do */
+function pstart(P,i,t){return '<b>'+pfirst(P,i)+' '+X(pme(P,i)?'start':'starts','börjar')+'</b>'+(P[i].cpu?'':' · '+t)}
+function pthink(P,i){return psay(P,i,'is thinking …','','tänker …')}
+/* w = the winner, or a list of them */
+function pwon(P,w){w=[].concat(w);return w.length>1?w.map(function(i){return esc(pwho(P,i))}).join(X(' and ',' och '))+X(' share the win',' delar segern'):psay(P,w[0],'wins!','win!','vinner!',1)}
+/* one set of names for the levels. plevel([0,2,3],2) = Easy, Normal and Hard are 0, 2 and 3 in that game, and Normal is chosen from the start */
+var PLV=[['Easy','Lätt'],['Normal','Normal'],['Hard','Svår']],PSEAT=[['h',['Person','Person']],[0,['Computer easy','Dator lätt']],[1,['Computer normal','Dator normal']]];
+function plevel(v,std,when){return['l',['Level','Nivå'],v.map(function(x,i){return[x,PLV[i]]}),std,when]}
+var DUEL=[['m',['Opponent','Motståndare'],[['2',['Two players','Två spelare']],['c',['The computer','Datorn']]],'c'],plevel([0,1,2],1,function(s){return s.m==='c'})];
 function duel(s,N,cols){var P=[{n:N[0].n,c:cols[0]},{n:N[1]?N[1].n:'',c:cols[1]}];if(s.m==='c'){P[1]={n:'',c:cols[1],cpu:1};if(rnd(2))P=[{n:'',c:cols[0],cpu:1},{n:N[0].n,c:cols[1]}]}return P}
 var SU='♠♥♦♣',RK=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
 function kf(c){var r=RK[crk(c)],s=SU[csu(c)]+'\uFE0E';if(L()&&crk(c)===10)r='Kn';if(L()&&crk(c)===11)r='D';return '<span class="kt fz'+csu(c)+'">'+r+'<i>'+s+'</i></span><span class="km fz'+csu(c)+'">'+s+'</span>'}

@@ -57,12 +57,14 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 | `src/js/t7_box.js`, `t8_dice.js` | The contract (`TS`) and the screen (`tbord`) shared by the dice games with several seats from queue number four |
 | `src/tests/duellib.*`, `patlib.*`, `seatlib.py` | Shared tests for the board games for two, the solitaires, and the dice games with several seats (`tslib.js` and `tblib.py` for those in `TS`) |
 | `src/tests/test_webkit.py` | The dice in WebKit, the engine of Safari. All other screen tests run in Chrome only. What to install is at the top of the file |
+| `src/tests/test_same.py` | That all games speak the same way and that Start is in sight, on four phone sizes |
 | `src/tests/cardlib.js`, `cardlib.py` | The shared logic test and screen test for the card games |
 
 ## Rules for the content
 
 - Write rules in own words, short and plain. Never copy rulebook text.
 - Every text exists in both languages. Names printed on English components stay in English.
+- The same thing has the same heading on every page: "At a glance / I korthet" first, then "Setup / Förberedelser", "Your turn / Din tur", "Agree before you start / Bestäm innan ni börjar" and last "Plan ahead / Planera". A page may have other headings for what is special in that game.
 - Check facts against a rulebook. If something is from general knowledge or assumed, tell Ossian.
 - The rules themselves must work without JavaScript, because the iPhone file preview runs none. Tools and games may need it.
 - Everything runs offline in one file. No servers, no outside libraries, no tracking.
@@ -88,6 +90,12 @@ Requirements from Ossian: no server, no hidden hands between people on the same 
 Add a game with `PG.id={n:[en,sv], fe:'#background', set:{chips:[...]}, count, help:[en,sv], start(settings, players), resume(state), layout}` and a line in the right group of `PLAY` in `picker.py`, and for a card game also in `CARDS`. Useful helpers in `t8_shell.js`: `psave(state)`, `later(ms, fn)` (cancelled when the game is closed), `msg(html)`, `pend(title, html, button, again)`, `duel()`, `deck()`, `kf(card)`. Always escape names with `esc()`. Draw random numbers with `rnd(n)`.
 
 Game in progress: `psave(state)`. Finished: `psave(null)`.
+
+**The games speak the same way** (Ossian, 25 December 2026; `test_same.py` checks every game). Use `pturn`, `psay`, `pthink`, `pstart`, `pwon` and `pwho` in `t8_shell.js`, or `T.nm` and `T.vb` at the card table, and never put a name and a verb together by hand:
+- One person at the table is "you": "Din tur · slå", "Du får inget", "Du vinner!". Several go by name or color: "Röd · slå", "Röd vinner!". What to do comes after the dot, as a request with a small first letter.
+- One computer player is called "Datorn", several go by their colors, at the card table by name. They all "tänker …".
+- The levels are Lätt, Normal and Svår (Easy, Normal, Hard), from `plevel` and `PSEAT`.
+- Start is always in sight in the start panel: `.pgs` sticks to the bottom edge while the choices roll under it, with a shadow (`up`) as long as there are more of them below. A choice far down does not send you back to the top.
 
 Now there: Klondike, FreeCell, Spider and the eight solitaires below, Yatzy, chess for two or against the computer, the small games from 25 December 2026 (see below), Reversi, backgammon, Find pairs, six-card Golf, blackjack, baccarat, craps, sic bo, Texas hold'em, roulette, the dice games in queue number four, Chinese checkers, kalaha, and the card games in the queue below that are marked done.
 
@@ -442,7 +450,7 @@ All 64 games were opened and looked at on 390 × 664, and the 24 on the card tab
 
 1. **Putsa:** words broken in the middle in the small boxes of the other players (President, Uno, Vändåtta), the winner of Liar's dice is called "ute" when the game is over, "Summa" is cut off in Balut, the timer's sound is silenced in silent mode as the dice were, first person in the rules ("i versionen jag hittade": Power Grid France, Concordia Corsica, Brass): klart. "Passade" is now "Pass" and "Hoppades över" "Står över" in the small boxes. The timer asks for `playback` only while it sounds and then closes the loudspeaker, so that music from other apps is disturbed as little as possible (`hush` in `t2_timer.js`); that the music comes back by itself is not tried
 2. **Hitta snabbt:** a row "Senast" at the top with the four latest games or rules pages and "pågår" on those that are saved (Ossian has seen a picture of it): klart. **Not asked for and not decided:** to show the saved copy of the page at once. `sw.js` always asks the net first, about 640 kB, which is slow on a bad connection, but then a new version is seen one visit later
-3. **Samma språk överallt:** "Din tur" when one person plays against the computer (now "Röd ska slå", "Spelare 2 drar"), one set of names for the levels (now Lätt/Normal, Lätt/Vanlig/Svår and Lätt/Medel/Svår), Start always in sight (now below the edge in 9 games on 390 × 664 and 18 on 375 × 553), the same headings on the nine dice pages as on the other rules pages: not started
+3. **Samma språk överallt:** "Din tur" when one person plays against the computer (now "Röd ska slå", "Spelare 2 drar"), one set of names for the levels (now Lätt/Normal, Lätt/Vanlig/Svår and Lätt/Medel/Svår), Start always in sight (now below the edge in 9 games on 390 × 664 and 18 on 375 × 553), the same headings on the nine dice pages as on the other rules pages: klart. Also: "tänker …" everywhere (it was "spelar …" in half of the games), who lost is named in Nine men's morris and checkers ("Du kan inte flytta", not "den andra"), and the roulette table fits 390 × 664 without scrolling
 4. **Lära sig medan man spelar:** "Tips" in every game against the computer, what level Normal would do with the same view (now only the solitaires, and something like it in Canasta, Femhundra, Kasino and Mulle), and a button from a game to its whole rules page: not started
 5. ~~Minnas hur det gick: won and lost for each game and level, and a backup to a file.~~ Not chosen.
 6. **Ljud och rörelse i fler spel:** cards and chips get sounds from the same collection as the dice, and the pieces in the board games glide instead of jumping: not started

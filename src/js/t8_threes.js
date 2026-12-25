@@ -8,6 +8,6 @@ dice:function(s){return s.D.map(function(v,i){return{f:v-1,tk:!s.q||s.K[i],mk:T.
 tapd:function(i,s){if(!s.q||s.K[i])return;var k=T.sel.indexOf(i);if(k>-1)T.sel.splice(k,1);else T.sel.push(i);T.draw()},
 did:function(m,s){if(s.q&&!s.w&&free(s)===1&&!s.P[s.t].cpu)T.sel=[s.K.indexOf(0)]},
 btn:function(s){if(!s.q)return[[X('Roll','Slå'),['r']]];var l=free(s)-T.sel.length;return[[!T.sel.length?X('Keep at least one','Behåll minst en'):l?X('Keep and roll ','Behåll och slå ')+l:X('Keep','Behåll'),['h',mark()],!T.sel.length]]},
-msg:function(s){return !s.q?X('to roll','ska slå'):X('chooses what to keep','väljer vad som ska behållas')},wtxt:function(s){return T.B(s.t)+X(' gets ',' får ')+'<b>'+G.sum(s)+'</b>'},
+msg:function(s){return !s.q?X('roll','slå'):X('choose what to keep','välj vad du behåller')},wtxt:function(s){return T.say(s.t,'gets ','get ','får ')+'<b>'+G.sum(s)+'</b>'},
 show:function(m,s){if(m[0]!=='h')return false;T.sel=[0,1,2,3,4].filter(function(i){return m[1][i]});return true},
 end:function(s){return T.rank(s.T,1)},rec:function(s){return['.'+s.rn,s.T[0],1,s.T[0]+X(' points',' poäng')]}}});

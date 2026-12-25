@@ -11,5 +11,5 @@ def extra(t):
     t.put(st(['3s 6c 2s','9c 4c'],'5h Kd'));card('3s');tb('5h');t.eq('lacks the card',pm(),'Du har inget annat kort som tar ett bygge på 8')
     t.put(st(['8c As 6d','9c 4c'],'8d',bd=[B(8,"5h 3s",0)]));card('6d');t.eq('owner may not leave a card',(pm(),pg.locator('[data-b=l]').is_disabled()),('Du äger ett bygge: ta eller bygg',True));card('8c');pg.click('[data-b=v]');t.eq('takes build and card',foot(),['Rensa','Ta 3 kort']);pg.click('[data-b=k]');t.eq('tabbe',t.S()['tb'],[1,0])
     t.put(st(['8c As 9d 2h 3h 4h 5s 6s','9c 4c','7s Qh','6s 6d'],"Kd Kc Qd 4d 2s Jd 7c",bd=[B(8,"5h 3s 7d Ac 8d",1,1),B(16,"Td 6c",2),B(14,'Ks Ah',3)]));t.fits('three builds');t.shot('builds')
-    t.put(st(['Kc','3h'],'9d 5s',st=[],lt=1));card('Kc');pg.click('[data-b=l]');pg.wait_for_timeout(5000);t.eq('over',t.S(),None);t.eq('winner',pg.locator('.pc h3').inner_text(),'Ada vinner');pg.click('#pno');t.fits('over');t.shot('over');pg.click('#px')
+    t.put(st(['Kc','3h'],'9d 5s',st=[],lt=1));card('Kc');pg.click('[data-b=l]');pg.wait_for_timeout(5000);t.eq('over',t.S(),None);t.eq('winner',pg.locator('.pc h3').inner_text(),'Ada vinner!');pg.click('#pno');t.fits('over');t.shot('over');pg.click('#px')
 T.run(extra)

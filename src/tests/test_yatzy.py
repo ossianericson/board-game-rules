@@ -35,7 +35,7 @@ with sync_playwright() as p:
     t=pg.locator('.pc').inner_text();ok('whole game to the end',rolls>=15 and 'vinner' in t or 'delar' in t,t.replace('\n',' ')[:90]);ok('skipped, left and undone',skipped and left and undone)
     pg.click('#pag');z=S(pg);ok('play again keeps the seats',[bool(q.get('cpu')) for q in z['P']]==[False,True] and z['P'][1]['lv']==1);pg.context.close()
     # records only by people
-    pg=ctx();op(pg,'101');pg.click('#pgo');pg.wait_for_timeout(100);ok('only computers: skip to the end','slutet' in pg.inner_text('#yf'));pg.click('#yf');pg.wait_for_selector('#pag');ok('three computers by color, no record','(datorn)' in pg.inner_text('.pc') and 'rekord' not in pg.inner_text('.pc').lower() and not pg.evaluate("JSON.parse(localStorage.getItem('playSets')).yb"),pg.inner_text('.pc').replace('\n',' ')[:120]);ok('cleared',S(pg) is None);pg.context.close()
+    pg=ctx();op(pg,'101');pg.click('#pgo');pg.wait_for_timeout(100);ok('only computers: skip to the end','slutet' in pg.inner_text('#yf'));pg.click('#yf');pg.wait_for_selector('#pag');ok('three computers by color, no record',all(c in pg.inner_text('.pc') for c in('Röd','Blå','Grön')) and 'rekord' not in pg.inner_text('.pc').lower() and not pg.evaluate("JSON.parse(localStorage.getItem('playSets')).yb"),pg.inner_text('.pc').replace('\n',' ')[:120]);ok('cleared',S(pg) is None);pg.context.close()
     # the choice depends only on the dice and the own column: other columns and names changed
     pg=ctx();op(pg,'h1');pg.click('#pgo');H=[]
     for k in range(3):
@@ -52,5 +52,5 @@ with sync_playwright() as p:
         pg=ctx(w,h);op(pg,'h01h10');pg.evaluate("window.scrollTo(0,0)");pg.click('#pgo');pg.wait_for_timeout(120);ok('six seats %dx%d'%(w,h),not pg.evaluate(FIT),pg.evaluate(FIT));pg.screenshot(path='/tmp/yz_%d.png'%w);pg.context.close()
     pg=ctx();pg.click('[for=en]');op(pg,'h1','en');pg.click('#pgo');s=S(pg)
     if not s['P'][s['t']].get('cpu'):pg.click('#yr');pg.wait_for_timeout(50);pg.locator('tr.ok').first.click()
-    ok('English','Computer' in pg.inner_text('#pm') and pg.inner_text('#yf')=='Skip ahead',pg.inner_text('#pm'));pg.context.close()
+    ok('English','The computer' in pg.inner_text('#pm') and pg.inner_text('#yf')=='Skip ahead',pg.inner_text('#pm'));pg.context.close()
 print('yatzy screen problems',bad,'errors',err);raise SystemExit(1 if bad or err else 0)
