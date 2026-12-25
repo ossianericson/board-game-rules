@@ -1184,3 +1184,28 @@ Släpp brickor i ett stående rutnät. Först med **fyra i rad** vinner.
 - Mittkolumnen är med i flest linjer. Börja där.
 - Leta efter två hot på en gång. Motståndaren kan bara stoppa ett.
 - Titta på platsen precis **ovanför** innan du släpper en bricka. Där kan motståndaren spela härnäst.
+
+# Nine men's morris|2 spelare · 10–20 min
+## I korthet
+Få tre brickor i rad, en **kvarn**, och ta bort motståndarens brickor en efter en. Ett av de äldsta brädspel som finns.
+## Förberedelser
+- Brädet har tre kvadrater inuti varandra, förenade med linjer: **24 punkter**.
+- Var och en har **9 brickor** i en färg. Brädet börjar tomt. Vit börjar.
+## 1. Sätt ut brickorna
+Turas om att lägga en bricka på en tom punkt tills båda har lagt ut alla nio.
+## 2. Flytta
+Turas sedan om att flytta en bricka **ett steg** längs en linje till en tom punkt intill. Man får inte hoppa.
+## Kvarn
+- Tre egna i rad **längs en linje** är en kvarn. Varje gång du får en, när du sätter ut eller flyttar, tar du bort en av motståndarens brickor.
+- Du får inte ta en bricka som är med i en kvarn, om inte **alla** är det.
+- Du får öppna din egen kvarn genom att flytta ut en bricka och stänga den igen med nästa drag. Det är en ny kvarn.
+- Två kvarnar med samma drag tar ändå bara en bricka.
+## Tre brickor kvar
+Den som bara har **3** brickor kvar får flytta till **vilken** tom punkt som helst. Kom överens innan ni börjar, för alla spelar inte så.
+## Slut
+- Du vinner när motståndaren bara har **2** brickor kvar, eller inte kan flytta.
+- Det är oavgjort om samma ställning kommer **3** gånger, eller efter **50** drag i rad när ingen tar något. Källorna har ingen fast regel för oavgjort, så här gör appen.
+## Planera
+- Punkter där fyra linjer möts ger dig mest frihet.
+- Gör inte bara kvarnar när du sätter ut. Tänk på att kunna flytta sedan.
+- **Dubbelkvarn:** när en bricka stänger en kvarn varje gång den går fram och tillbaka tar du en bricka varje tur.

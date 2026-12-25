@@ -12,13 +12,15 @@ var DLV=['l',['Level','Nivå'],[[0,['Easy','Lätt']],[1,['Normal','Normal']]],0,
 function dbord(id,make){var s,busy=false,note='',tk=0,G=SD[id],o,T={x:{}};
 function store(){psave(s.e?null:s)}function nm(i){return esc(pnm(s.P[i],i))}T.nm=nm;T.col=function(i){return C[o.cols[i]][2]};
 function build(){pq('#pb').innerHTML='<div id="db" class="d-'+id+'"></div>';pq('#pf').innerHTML=pbtn('du_',X('Undo','Ångra'))+'<div id="rs"></div>';pq('#du_').onclick=undo;var e=pq('#db');if(o.wire)o.wire(e,T);else e.onclick=function(ev){var b=ev.target.closest('[data-i]');if(!b)return;if(s.e)return;if(busy||s.P[s.g.t].cpu){return}note='';o.tap(+b.getAttribute('data-i'),s.g)};draw()}
-function draw(){T.g=s.g;T.w=s.w||null;T.l=s.l;T.P=s.P;T.hum=!busy&&!s.e&&!s.P[s.g.t].cpu;var e=pq('#db');e.style.setProperty('--h',e.clientHeight+'px');var h=o.board(s.g);pq('#db').innerHTML=h;if(o.after)o.after(pq('#db'));pq('#rs').innerHTML=s.P.map(function(p,i){return '<span class="'+(i===s.g.t&&!s.e?'cu':'')+'">'+dot(o.cols[i])+'<b>'+(o.seat?o.seat(s.g,i):'')+'</b><small>'+nm(i)+'</small></span>'}).join('');pq('#du_').disabled=!s.h.length||busy;
+function draw(){T.g=s.g;T.w=s.w||null;T.l=s.l;T.P=s.P;T.hum=!busy&&!s.e&&!s.P[s.g.t].cpu;var e=pq('#db');e.style.setProperty('--h',e.clientHeight+'px');var h=o.board(s.g);pq('#db').innerHTML=h;if(o.after)o.after(pq('#db'));pq('#rs').innerHTML=s.P.map(function(p,i){return '<span class="'+(i===s.g.t&&!s.e?'cu':'')+'">'+dot(o.cols[i])+'<b>'+(o.seat?o.seat(s.g,i):'')+'</b><small>'+nm(i)+'</small></span>'}).join('');pq('#du_').disabled=!s.h.length&&!half()||busy;
 msg(s.e?'':note||'<b>'+nm(s.g.t)+'</b> '+(s.P[s.g.t].cpu?X('is thinking …','tänker …'):(o.msg&&o.msg(s.g))||X('to move','drar')))}
 T.draw=draw;T.say=function(t){note=t;draw();var k=++tk;later(2600,function(){if(k===tk&&note===t){note='';draw()}})};
 T.act=function(m){if(busy||s.e||s.P[s.g.t].cpu)return false;var b=JSON.stringify([s.g,s.l]);if(!put(m))return false;s.h.push(b);if(!s.e)store();draw();return true};
 function put(m){var n=G.play(s.g,m),w;if(!n)return false;note='';T.x={};s.l=m;s.g=n;w=G.win(n);if(w){s.e=1;s.w=w;busy=false;psave(null);draw();later(calm()?300:1300,function(){over(w)});return true}store();think();return true}
 function think(){if(s.e||!s.P[s.g.t].cpu){draw();return}busy=true;draw();later(calm()?60:o.pause||650,function(){var m=G.cpu(s.g,s.lv,rnd);busy=false;put(m)})}
-function undo(){if(busy||s.e||!s.h.length)return;var z=JSON.parse(s.h.pop());s.g=z[0];s.l=z[1];note='';T.x={};store();draw()}
+/* a move that has been begun is only cancelled */
+function half(){return Object.keys(T.x).length>0}
+function undo(){if(busy||s.e)return;if(half()){T.x={};note='';draw();return}if(!s.h.length)return;var z=JSON.parse(s.h.pop());s.g=z[0];s.l=z[1];note='';T.x={};store();draw()}
 function over(w){pend(w.w<0?X('A draw','Oavgjort'):nm(w.w)+X(' wins!',' vinner!'),(o.end?'<p>'+o.end(s.g,w)+'</p>':''),'',function(){go([s.P[1],s.P[0]].map(function(p,i){return{n:p.n,cpu:p.cpu,c:o.cols[i]}}),s.lv,s.x)})}
 function go(P,lv,x){busy=false;note='';T.x={};s={ver:G.ver||1,g:G.start(x),P:P,lv:lv,x:x,h:[],l:null,e:0};store();build();think()}
 o=make(T);PG[id]={n:o.n,fe:o.fe,set:{chips:[DUEL[0],DLV].concat(o.chips||[])},cols:o.cols,pn:o.pn||[['Player 1','Spelare 1'],['Player 2','Spelare 2']],count:function(x){return x.m==='c'?1:2},help:o.help,

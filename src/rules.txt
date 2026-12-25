@@ -157,6 +157,31 @@ Agree before you start.
 - Use the others' pieces, and look at which ladders you leave open for them.
 - Fill the tip of the goal first, so the way in stays open.
 
+# Nine men's morris|classic|#7d5a36|2 players · 10–20 min|https://en.wikipedia.org/wiki/Nine_men%27s_morris
+## At a glance
+Get three men in a row, a **mill**, and remove your opponent's men one by one. One of the oldest board games there is.
+## Setup
+- The board has three squares inside each other, joined by lines: **24 points**.
+- Each player has **9 men** in one color. The board starts empty. White starts.
+## 1. Set your men
+Take turns to put one man on an empty point until you both have set all nine.
+## 2. Move
+Then take turns to move one man **one step** along a line to an empty point next to it. You may not jump.
+## Mill
+- Three of your own in a row **along a line** is a mill. Each time you make one, while setting or moving, you remove one of your opponent's men.
+- You may not take a man that is part of a mill, unless **all** of them are.
+- You may open your own mill by moving a man out and close it again with the next move. That is a new mill.
+- Two mills with the same move still take only one man.
+## Three men left
+A player who has only **3** men left may move to **any** empty point. Agree before you start, since not everyone plays that way.
+## End
+- You win when your opponent has only **2** men left, or cannot move.
+- It is a draw if the same position comes **3** times, or after **50** moves in a row when nobody takes anything. Sources give no fixed rule for draws, so this is how the app does it.
+## Plan ahead
+- Points where four lines meet give you the most freedom.
+- Do not only make mills while setting. Think about being able to move afterwards.
+- **Double mill:** when one man closes a mill each time it moves back and forth, you take a man every turn.
+
 # Mahjong for two|classic|#1d5c4f|2 players · 20–30 min a hand · Chinese style|https://sloperama.com/mjfaq/mjfaq13b.html
 ## At a glance
 Take and discard tiles until you have **four sets and a pair**. Mahjong is made for four, so there is no single official two-player game. This is a common Chinese-style version. Tick a variant above for others.
