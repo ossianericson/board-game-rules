@@ -2145,6 +2145,33 @@ When someone has all six cards face up, everyone else gets **one more turn**. Th
 - Swap high cards first, and turn up unknown cards early.
 - Remember which ranks are gone before you wait for a pair.
 
+# Gurka|classic|#3d7a2a|3–8 players, 3–6 in the app · 20–30 min|https://www.pagat.com/last/cucumber.html
+## At a glance
+Do not take the **last trick**. Everything before it is only about getting rid of the wrong cards. Called Cucumber in English.
+## Setup
+- Deal **6 cards** each. The rest are put aside unseen.
+- Ace is highest, 2 is lowest. Suits do not matter.
+- The player left of the dealer leads.
+## A trick
+- The first player plays any card.
+- Everyone else plays a card that is **equal to or higher** than the highest on the table, **or their lowest card**. You choose which, but nothing in between.
+- The highest card takes the trick and leads the next one. If several are equal, the last one played takes it.
+## The last trick
+Whoever has the **highest card** in the sixth trick gets its value in points. If several are equal, they all get the points.
+| Card | Ace | King | Queen | Jack | 2–10
+| Points | 14 | 13 | 12 | 11 | Face value
+## End of the game
+At **30** points you are out: you have become a cucumber. Deal again until only one player is left.
+## Agree before you start
+- Must you beat the highest card, or only the **card before**? Many Swedes now play the second way.
+- After an **ace**, must the next player play their lowest card, even with an ace of their own?
+- Are you out at 30, or already at 21?
+- May someone who is out buy back in once, with the same points as the player who is worst off?
+## Plan ahead
+- Save a 2 or 3 for the last trick, and some high cards that let you keep it until then.
+- Cards in the middle are the dangerous ones. Play them while they still can beat something.
+- A player who puts down a 7 without beating anything has nothing lower. Remember it.
+
 # Klondike (Harpan)|classic|#4a5568|1 player · 10 min|
 ## At a glance
 The best-known solitaire. Build all four suits from ace to king.

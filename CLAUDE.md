@@ -165,6 +165,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Guessing by trying** (`t7_roll.js`): the Normal level of the games from 25 December 2026. `KO.roll` fills in the hidden cards at random many times, plays each allowed move to a stop with quick moves (`fast`) and keeps the best. `G.ap` plays without checking. `KF` has the sums of table cards for Krypkasino and Mulle.
 - **Krypkasino** (`krypkasino`, files `kryp`): checked against pagat.com and catsatcards.com, which agree: two packs, a card that can take must take all it can, a card that can clear the table must be played, tabbe 5 and −5, double tabbe 10 and −10, 42 points. Pictures are put aside after the first deal and whenever all hands are empty. Chosen by Claude: every player's points are shown all the time, 1 to 3 games, the app marks the cheapest way to take, and a tabbe on the very first card gives the dealer −5. Not built: pairs, the extra point for the last capture. In the test a deal always adds up to 42.
 - **Mulle** (`mulle`): sources differ. Followed: kortspel.se, qort.se, pappahaj.se and pagat.com (Sassersson and Glimne). Two agree or more: 8 cards each and 8 on the table, builds of two cards, a mulle takes only the two cards and never from a build, aces, lillan and storan make a mulle at 14, 15 and 16 also from a build and are never laid in builds from the hand, 40 points in the packs. Chosen by Claude: nobody has to take (qort.se says one must), a build that is not locked can only be raised, not lowered (pappahaj.se), 1, 2 or 4 deals, two players or two pairs, an orange line under a card whose twin lies on the table. Points are kept per side (`seat % 2`).
+- **Gurka** (`gurka`): the Swedish rules on pagat.com, checked against gamerules.com, which agree: 6 cards, equal or higher than the highest card, or the lowest, the last of equal cards takes the trick, equal cards in the last trick all get the points, out at 30. Choices: only the card before has to be beaten (pagat says most Swedes play so now), the lowest card after an ace, 21 points, and the game ends when someone is out. Chosen by Claude: 3 to 6 players in the app, the highest card as standard, buying back in is only in the rules, and if the last players go out together the lowest total wins. Normal remembers that whoever could not beat a card has nothing lower (`lo`). When the person is out the deals go on by themselves and can be skipped.
 
 ## Score sheets with their own screen
 
@@ -282,7 +283,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 
 1. Krypkasino: rules page and playable: klart
 2. Mulle: rules page and playable: klart
-3. Gurka: rules page and playable
+3. Gurka: rules page and playable: klart
 4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire
 5. Femhundra (500 rummy): rules page and playable
 6. President: rules page and playable

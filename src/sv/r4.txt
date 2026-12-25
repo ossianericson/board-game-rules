@@ -1005,3 +1005,30 @@ Bara korten är värda **40** poäng. Låt alla ge en gång.
 ## Planera
 - Lägg inte ut ett kort vars tvilling du inte har sett.
 - Bygg till 14, 15 eller 16 runt ett ess, lillan eller storan när du har tvillingen.
+
+# Gurka|3–8 spelare, 3–6 i appen · 20–30 min
+## I korthet
+Ta inte **sista sticket**. Allt före det handlar bara om att bli av med fel kort. Heter Cucumber på engelska.
+## Förberedelser
+- Dela ut **6 kort** var. Resten läggs åt sidan osedda.
+- Ess är högst, 2 är lägst. Färgen spelar ingen roll.
+- Spelaren till vänster om givaren spelar ut.
+## Ett stick
+- Den första lägger vilket kort som helst.
+- Alla andra lägger ett kort som är **lika högt eller högre** än det högsta på bordet, **eller sitt lägsta kort**. Du väljer vilket, men inget däremellan.
+- Högsta kortet tar sticket och spelar ut nästa. Är flera lika tar det som lades sist.
+## Sista sticket
+Den som har det **högsta kortet** i sjätte sticket får dess värde i poäng. Är flera lika får alla de poängen.
+| Kort | Ess | Kung | Dam | Knekt | 2–10
+| Poäng | 14 | 13 | 12 | 11 | Sitt värde
+## Slut
+Vid **30** poäng är du ute: du har blivit en gurka. Ge igen tills bara en spelare är kvar.
+## Bestäm innan ni börjar
+- Måste man slå det högsta kortet, eller bara **kortet före**? Många i Sverige spelar numera på det andra sättet.
+- Måste nästa spelare efter ett **ess** lägga sitt lägsta kort, även med ett eget ess?
+- Är man ute vid 30, eller redan vid 21?
+- Får den som är ute köpa in sig igen en gång, med samma poäng som den som ligger sämst till?
+## Planera
+- Spara en 2:a eller 3:a till sista sticket, och några höga kort som låter dig behålla den tills dess.
+- Korten i mitten är de farliga. Spela dem medan de fortfarande kan slå något.
+- En spelare som lägger en 7:a utan att slå något har inget lägre. Kom ihåg det.
