@@ -1432,3 +1432,26 @@ Vänd de använda korten och gå igenom dem igen, högst **2** gånger. Det här
 - Se efter vilka kort som ligger på sin egen partner, till exempel en 4:a långt under en 9:a.
 - Ta först par där båda korten ligger i pyramiden.
 - Ta kungar så fort de är fria.
+
+# TriPeaks|1 spelare · 3–5 min
+## I korthet
+Töm tre toppar av kort genom att ta kort ett steg upp eller ner. En snabb patiens där långa rader avgör.
+## Förberedelser
+- Blanda en kortlek. Lägg **tre toppar** bredvid varandra: 3 kort i första raden, 6 i den andra och 9 i den tredje, alla med baksidan upp.
+- Lägg en sista rad med **10** kort med framsidan upp, så att varje kort ovanför täcks av två.
+- Vänd upp **ett** kort bredvid. Det är högen du spelar till.
+- De andra **23** korten är talongen, med baksidan upp.
+## Spelet
+- Ta ett fritt kort som är **ett högre eller ett lägre** än det översta i din hög och lägg det där. Färgen spelar ingen roll: 8, 9, 8, 7 går bra.
+- Ess och kung passar ihop, så du får gå kung, ess, 2.
+- Ett kort är fritt när inget kort ligger på det. Vänd upp det direkt.
+- När inget passar vänder du upp **ett** kort från talongen på din hög.
+## Slut
+- Du vinner när alla **28** korten i topparna är borta.
+- Talongen går du igenom bara en gång. Är den tom och inget passar är spelet slut.
+## Kom överens med dig själv
+Källorna skiljer sig om ess och kung. Det är svårare om de inte passar ihop.
+## Planera
+- Leta efter den längsta raden innan du börjar: upp och ner så många gånger du kan.
+- Har du två kort att välja på tar du det som vänder upp ett nytt.
+- Töm inte en topp och glöm de andra.

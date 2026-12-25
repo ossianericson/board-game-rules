@@ -34,7 +34,7 @@ class Pat:
     def hints(s,n):
         k=0
         for _ in range(n):
-            if s.S() is None:s.pg.wait_for_selector('.pc');break
+            if s.S() is None:s.pg.wait_for_selector('.pc',timeout=5000);break
             s.pg.click('#kh')
             if not s.pg.locator('.hi').count() or s.pg.locator('.pc').count():break
             e=s.pg.evaluate("p=>{let q=[...document.querySelectorAll('.hi')].sort((a,b)=>a.getBoundingClientRect().y-b.getBoundingClientRect().y)[0],r=q.getBoundingClientRect(),t=document.querySelector('.ht'),u=t&&t.getBoundingClientRect();return [[r.x+6,r.y+5],p&&u?[u.x+u.width/2,u.y+u.height/2]:null]}",bool(s.o.get('two')))
@@ -61,8 +61,9 @@ class Pat:
                     if not pg.locator('#pv').is_visible():s.open()
                     s.start(**k)
                     for _ in range(5):
-                        s.hints(14);F+=pg.evaluate(FIT)
-                        if pg.locator('.pc').count():pg.click('#pno')
+                        s.hints(14)
+                        if pg.locator('.pc').count():pg.click('#pno');F+=pg.evaluate(FIT);break
+                        F+=pg.evaluate(FIT)
                     z=s.S()
                     if z:s.eq('no cards lost',sorted(-c-1 if c<0 else c for a in z['p'] for c in a),list(range(s.all)))
                 s.eq('fits %dx%d'%(w,h),F[:2],[]);s.shot('w%dx%d'%(w,h));pg.context.close()

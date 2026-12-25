@@ -2804,6 +2804,29 @@ You win when all **8** runs are put away.
 - An empty column is the best thing you have. Use it to sort runs into the right suit.
 - Do everything you can before you deal new cards.
 
+# TriPeaks|1989|#2d7d72|1 player · 3–5 min|https://en.wikipedia.org/wiki/Tri_Peaks_(game)
+## At a glance
+Clear three peaks of cards by taking cards one step up or down. A quick solitaire where long runs decide.
+## Setup
+- Shuffle one pack. Deal **three peaks** next to each other: 3 cards in the first row, 6 in the second and 9 in the third, all face down.
+- Deal a last row of **10** cards face up, so that every card above is covered by two.
+- Turn up **one** card beside them. That is the pile you play to.
+- The other **23** cards are the stock, face down.
+## Play
+- Take a free card that is **one higher or one lower** than the top card of your pile and put it there. Suits do not matter: 8, 9, 8, 7 is fine.
+- Ace and king go together, so you may go king, ace, 2.
+- A card is free when no card lies on it. Turn it up at once.
+- When nothing fits, turn up **one** card from the stock onto your pile.
+## End
+- You win when all **28** cards in the peaks are gone.
+- The stock is gone through only once. Is it empty and nothing fits, the game is over.
+## Agree with yourself
+The sources differ on ace and king. It is harder if they do not go together.
+## Plan ahead
+- Look for the longest row before you begin: up and down as many times as you can.
+- With two cards to choose from, take the one that turns up a new card.
+- Do not empty one peak and forget the others.
+
 # Uno|1971|#b3202c|2–10 players · 15–30 min|https://service.mattel.com//instruction_sheets/GMM14-Eng.pdf
 ## At a glance
 Match the color, number or symbol and get rid of your cards first. Say **"Uno"** when you have one card left. First to **500 points** wins, or just play single rounds.
