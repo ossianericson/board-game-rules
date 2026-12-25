@@ -915,3 +915,41 @@ Satsa på att ett tal kommer före en 7:a. Kallas place bets.
 - Det banken behåller i snitt: Pass 1,41 %, Don't pass 1,36 %, odds 0, Fält 2,78 %, 6 och 8 1,52 %, 5 och 9 4 %, 4 och 10 6,67 %.
 - 7 är den vanligaste summan: 6 av de 36 sätt som tärningarna kan landa på.
 - Tärningarna minns inget. En 7:a är aldrig på väg.
+
+# Krypkasino|2–6 spelare · 20–40 min
+## I korthet
+Kasino baklänges: ta så **få** poäng du kan. Två kortlekar blandas ihop. Lägst poäng vinner.
+## Förberedelser
+| Spelare | 2 | 3 | 4 | 5 | 6
+| Kort var | 6 | 5 | 5 | 4 | 5
+| På bordet | 4 | 5 | 4 | 4 | 2
+- När händerna är tomma delar ni ut **4** nya kort var. Bordet får inga fler. Fortsätt tills båda lekarna är slut.
+- Lägg knektar, damer och kungar på bordet åt sidan efter första given, och igen varje gång alla händer är tomma.
+## Värden
+| Kort | Ess | 2–10 | Knekt | Dam | Kung
+| På handen | 14 | Sitt värde | 11 | 12 | 13
+| På bordet | 1 | Sitt värde | 11 | 12 | 13
+## Din tur
+Spela ett kort:
+- Kan det ta något så **måste** det. Det tar kort med samma värde och grupper som blir värdet tillsammans, tills inget mer går att ta.
+- Finns det flera sätt att ta väljer du själv.
+- Tar det inget ligger det kvar på bordet. Det kallas att **krypa**.
+En 9:a tar en 9:a, och även 3 + 6, i samma tur.
+## Tabbe
+- Kan ett av dina kort ta **allt** på bordet? Då måste du spela det.
+- Du får **5** straffpoäng, och spelaren före dig får **−5**.
+- **Dubbeltabbe:** det enda kortet på bordet tas av sin tvilling, samma värde och färg. Då blir det **10** och **−10**. Det går inte med ess, eftersom ett ess på handen är 14.
+- Lägg kortet du tog med uppvänt för att minnas det.
+## När lekarna är slut
+Den som tog **sist** får det som ligger kvar på bordet och de klädda korten som lagts åt sidan.
+## Straffpoäng
+| Kort | Poäng
+| Ruter 10, storan | 3
+| Spader 2, lillan | 2
+| Spader ess | 2
+| Varje annat ess | 1
+| Varje annan spader | 1
+Alla kort tillsammans är värda **42** poäng. Tabbarna tar ut varandra. Låt alla ge lika många gånger.
+## Planera
+- Ett bord som är värt 14 eller mindre kan ofta rensas med ett kort. Lämna ett sådant till nästa spelare, inte till dig själv.
+- Bli av med kort som inte passar till något medan du kan. Senare kan det ligga mer på bordet.

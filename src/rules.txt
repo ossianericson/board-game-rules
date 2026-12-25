@@ -2238,6 +2238,44 @@ Ties for most cards or spades give nothing. Play to **16**, or a total you agree
 - Do not leave a total on the table that one card can clear.
 - Count spades. They are worth more than you think.
 
+# Krypkasino|classic|#a03c1c|2–6 players · 20–40 min|https://www.pagat.com/fishing/krypkasino.html
+## At a glance
+Kasino turned around: capture as **few** points as you can. Two packs of cards are shuffled together. Lowest score wins.
+## Setup
+| Players | 2 | 3 | 4 | 5 | 6
+| Cards each | 6 | 5 | 5 | 4 | 5
+| On the table | 4 | 5 | 4 | 4 | 2
+- When hands are empty, deal **4** new cards each. The table gets no more. Go on until both packs are used up.
+- Put jacks, queens and kings on the table aside after the first deal, and again each time all hands are empty.
+## Values
+| Card | Ace | 2–10 | Jack | Queen | King
+| In hand | 14 | Face value | 11 | 12 | 13
+| On the table | 1 | Face value | 11 | 12 | 13
+## Your turn
+Play one card:
+- If it can take something, it **must**. It takes cards of the same value and groups that add up to it, until nothing more can be taken.
+- If there are several ways to take, you choose.
+- If it takes nothing, it stays on the table. That is to **creep**.
+A 9 takes a 9, and also 3 + 6, in the same turn.
+## Tabbe
+- Can one of your cards take **everything** on the table? Then you must play it.
+- You get **5** penalty points, and the player before you gets **−5**.
+- **Double tabbe:** the only card on the table is taken by its twin, same value and suit. Then it is **10** and **−10**. It does not work with aces, since an ace in hand is 14.
+- Leave the capturing card face up to remember it.
+## End of the packs
+Whoever captured **last** gets what is left on the table and the pictures put aside.
+## Penalty points
+| Card | Points
+| 10 of diamonds, storan | 3
+| 2 of spades, lillan | 2
+| Ace of spades | 2
+| Each other ace | 1
+| Each other spade | 1
+All cards together are worth **42** points. Tabbar add up to zero. Let everyone deal the same number of times.
+## Plan ahead
+- A table worth 14 or less can often be cleared with one card. Leave one like that for the next player, not for yourself.
+- Get rid of cards that match nothing while you can. Later there may be more on the table.
+
 # Plump|classic|#5b4a9c|3–5 players, 2 or more possible · 45 min|https://cdn.spfseniorerna.se/publishedmedia/7n4sm79qjvcl9zjbfxzb/Spelregler_Plump.pdf
 ## At a glance
 Guess **exactly** how many tricks you will take. Guess right and score. Guess wrong and you get a plump.

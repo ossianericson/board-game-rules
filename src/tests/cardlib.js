@@ -1,7 +1,7 @@
 // Shared test for the playable card games: whole games, legal moves, no lost cards, hidden cards, Normal beats Easy
 const fs=require('fs'),path=require('path');
 const J=f=>fs.readFileSync(path.join(__dirname,'../js',f),'utf8');
-exports.load=(...f)=>new Function([ 't7_cards.js',...f].map(J).join('\n')+';return {SP,KO}')();
+exports.load=(...f)=>new Function([ 't7_cards.js',...f].map(J).join('\n')+';return {SP,KO,KF:typeof KF==="undefined"?null:KF}')();
 exports.rng=seed=>{let a=seed>>>0;return n=>{a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return Math.floor(((t^t>>>14)>>>0)/4294967296*n)}};
 exports.C=t=>t.trim()?t.trim().split(/\s+/).map(x=>'shdc'.indexOf(x[1])*13+'A23456789TJQK'.indexOf(x[0])):[];
 let bad=0;const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
