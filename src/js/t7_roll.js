@@ -1,9 +1,9 @@
 /* Shared by Krypkasino, Mulle, Gurka, Femhundra, President and Cribbage: the Normal level by trying moves in guessed deals.
 KO.fillin(v,all,R,cards) -> a copy of a view where every -1 in the hands (h) and the stock (st) is one of the cards that has not been seen. all = every card in the game, cards(v) = the visible ones
-KO.roll(G,v,L,R,o) -> the move in L that did best on average. o: n = guessed deals, all, fast(s,R) = a quick move for anybody, stop(s) = far enough, gain(s,me) = how good it became for me, base(m) = a small extra for the move, fix(s,me,R) = make a guess agree with what everyone has seen. G.ap(s,m,R) plays without checking */
+KO.roll(G,v,L,R,o) -> the move in L that did best on average. o: n = guessed deals, all, fast(s,R) = a quick move for anybody, stop(s,me) = far enough, gain(s,me) = how good it became for me, base(m) = a small extra for the move, fix(s,me,R) = make a guess agree with what everyone has seen. G.ap(s,m,R) plays without checking */
 KO.D104=KO.D52.concat(KO.D52.map(function(c){return c+54}));
 KO.fillin=function(v,all,R,cards){var w=KO.cp(v),seen={},un;cards(v).forEach(function(c){if(c>=0)seen[c]=1});un=KO.mix(all.filter(function(c){return !seen[c]}),R);w.h.concat([w.st||[]]).forEach(function(h){for(var i=0;i<h.length;i++)if(h[i]<0)h[i]=un.pop()});return w};
-KO.roll=function(G,v,L,R,o){if(L.length<2)return L[0];var me=v.t,sum=L.map(function(m){return o.base?o.base(m)*o.n:0}),k,i,w,s,q,b=0;for(k=0;k<o.n;k++){w=KO.fillin(v,o.all,R,G.cards);if(o.fix)o.fix(w,me,R);for(i=0;i<L.length;i++){s=KO.cp(w);G.ap(s,L[i],R);q=0;while(s.ph==='spel'&&!o.stop(s)&&q++<400)G.ap(s,s.t<0?['go']:o.fast(s,R),R);sum[i]+=o.gain(s,me)}}
+KO.roll=function(G,v,L,R,o){if(L.length<2)return L[0];var me=v.t,sum=L.map(function(m){return o.base?o.base(m)*o.n:0}),k,i,w,s,q,b=0;for(k=0;k<o.n;k++){w=KO.fillin(v,o.all,R,G.cards);if(o.fix)o.fix(w,me,R);for(i=0;i<L.length;i++){s=KO.cp(w);G.ap(s,L[i],R);q=0;while(s.ph==='spel'&&!o.stop(s,me)&&q++<400)G.ap(s,s.t<0?['go']:o.fast(s,R),R);sum[i]+=o.gain(s,me)}}
 for(i=1;i<L.length;i++)if(sum[i]>sum[b]+1e-9)b=i;return L[b]};
 /* Sums of table cards, where every card has one value (ace 1, king 13) */
 var KF={v:function(c){return c%54%13+1},

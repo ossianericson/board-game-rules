@@ -2415,6 +2415,40 @@ Most points after all rounds wins.
 - Look at the bids so far. If they add up to more than the tricks, everyone will fight for them.
 - Middle cards are the dangerous ones. Throw them when you cannot follow suit.
 
+# President|classic|#8a2f4a|3–7 players, 3–6 in the app · 5–10 min a deal|https://www.pagat.com/climbing/president.html
+## At a glance
+Get rid of your cards first and become **president**. Last one out is the scum, and has to give away their best cards before the next deal.
+## Setup
+- Deal **all 52 cards**, one at a time. Some may get one card more.
+- Order: **3** is lowest, then 4, 5 … king, ace, and **2** is highest. Suits do not matter.
+- In the first deal the player left of the dealer leads.
+## Play
+- Lead one card, or **2, 3 or 4 of the same rank**.
+- The others in turn play **as many** cards of a **higher** rank, or pass. Two 6s can be beaten by two 9s, not by one 9 or three 9s.
+- You may pass even if you can play, and you may still join in again later.
+- When everyone else has passed, the cards are put aside. The last one to play leads again.
+- If that player has no cards left, the next one leads.
+## Places
+| Place | Four players | Points
+| First | President | 3
+| Second | Vice president | 2
+| Third | Vice scum | 1
+| Last | Scum | 0
+With 3 players there are no vices. With 5 or more, those in the middle are citizens. A point for each player you beat is one way to count. Many just play for the titles.
+## Exchange before the next deal
+1. The scum gives the president their **2 best** cards. The president gives back any 2.
+2. The vice scum gives the vice president their **best** card and gets any card back.
+3. The president leads.
+## Agree before you start
+- Is an **equal** rank enough? In some versions the next player is then skipped.
+- Does a **single 2** beat everything, also pairs and threes?
+- Do four of a kind turn the order round, so that 3 becomes highest?
+- Do you exchange 2 cards, 1 card or none?
+## Plan ahead
+- Get rid of low single cards early, while others still have low cards.
+- Keep a 2 or an ace to take over the lead when you have few cards left.
+- Do not split a pair or three without a reason.
+
 # Skitgubbe|classic|#6b4f2a|3 players best, 2–4 possible · 20 min|https://www.pagat.com/beating/skitgubbe.html
 ## At a glance
 Two games in one. First **collect** good cards, then **get rid** of them. The last one with cards is the skitgubbe.

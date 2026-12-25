@@ -1091,3 +1091,37 @@ Rummy där du får poäng för allt du **lägger ut**, och får ta kort långt n
 - En stor hög är värd att ta även för en liten grupp. Korten du inte behöver nu kan bli grupper senare.
 - Titta på de slängda korten innan du slänger. Två av samma valör där gör den tredje farlig.
 - När någon har få kort kvar lägger du ut det du har och slänger höga kort.
+
+# President|3–7 spelare, 3–6 i appen · 5–10 min per giv
+## I korthet
+Bli av med korten först och bli **president**. Den som är sist blir luffare och måste ge bort sina bästa kort före nästa giv.
+## Förberedelser
+- Dela ut **alla 52 kort**, ett i taget. Några kan få ett kort mer.
+- Ordning: **3** är lägst, sedan 4, 5 … kung, ess, och **2** är högst. Färgen spelar ingen roll.
+- I första given börjar spelaren till vänster om givaren.
+## Spelet
+- Börja med ett kort, eller **2, 3 eller 4 av samma valör**.
+- De andra lägger i tur och ordning **lika många** kort av en **högre** valör, eller passar. Två 6:or kan slås av två 9:or, inte av en 9:a eller tre 9:or.
+- Du får passa även om du kan lägga, och du får komma med igen senare.
+- När alla andra har passat läggs korten åt sidan. Den som lade sist börjar igen.
+- Har den spelaren inga kort kvar börjar nästa.
+## Placeringar
+| Plats | Fyra spelare | Poäng
+| Först | President | 3
+| Tvåa | Vicepresident | 2
+| Trea | Viceluffare | 1
+| Sist | Luffare | 0
+Med 3 spelare finns inga vice. Med 5 eller fler är de i mitten medborgare. Ett poäng för varje spelare du slår är ett sätt att räkna. Många spelar bara om titlarna.
+## Byte före nästa giv
+1. Luffaren ger presidenten sina **2 bästa** kort. Presidenten ger tillbaka vilka 2 som helst.
+2. Viceluffaren ger vicepresidenten sitt **bästa** kort och får vilket kort som helst tillbaka.
+3. Presidenten börjar.
+## Bestäm innan ni börjar
+- Räcker det med **lika** valör? I en del versioner hoppas då nästa spelare över.
+- Slår en **ensam 2:a** allt, även par och tretal?
+- Vänder fyra lika på ordningen, så att 3 blir högst?
+- Byter ni 2 kort, 1 kort eller inga?
+## Planera
+- Bli av med låga ensamma kort tidigt, medan andra också har låga kort.
+- Spara en 2:a eller ett ess för att ta över när du har få kort kvar.
+- Dela inte ett par eller tretal utan anledning.

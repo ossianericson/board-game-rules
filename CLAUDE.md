@@ -170,6 +170,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Gurka** (`gurka`): the Swedish rules on pagat.com, checked against gamerules.com, which agree: 6 cards, equal or higher than the highest card, or the lowest, the last of equal cards takes the trick, equal cards in the last trick all get the points, out at 30. Choices: only the card before has to be beaten (pagat says most Swedes play so now), the lowest card after an ace, 21 points, and the game ends when someone is out. Chosen by Claude: 3 to 6 players in the app, the highest card as standard, buying back in is only in the rules, and if the last players go out together the lowest total wins. Normal remembers that whoever could not beat a card has nothing lower (`lo`). When the person is out the deals go on by themselves and can be skipped.
 
 - **Femhundra** (`femhundra`, 500 rummy in English): checked against pagat.com and bicyclecards.com: 7 cards, 13 for two, take a card further down with all above it and lay it out at once, points for everybody's own cards on the table, minus the hand, 500. Played without jokers (a variant on pagat) and without calling "Rummy!", both only in the rules. As on pagat the top discard need not be laid out, but may not be thrown the same turn. Chosen by Claude: a tie at the goal means another deal, goals 0, 250 and 500 with 250 as standard, the hand shows finished groups first with a colored line, groups on the table are written short ("4–7♠"). Normal does not guess hidden cards: it weighs points now, chances (`hope`) and what a thrown card gives the others (`danger`), and remembers cards that others have taken from the pile.
+- **President** (`president`): checked against pagat.com and bicyclecards.com, which agree on the play: 3 lowest, 2 highest, as many cards of a higher rank, passing does not shut you out, the last to play leads. The exchange of 2 and 1 cards is from Wikipedia and Board Game Arena; pagat has 1 card. Choices: 2 and 1, 1 or none, and that an equal rank is enough. Chosen by Claude: a 2 ends the round at once when higher is needed, one point for each player beaten, the Swedish titles (luffare, viceluffare), 1, 5 or 10 deals, the best cards are given away by the app. Only in the rules: a single 2 beats everything, four of a kind turns the order round. What two players exchange is not shown to the others.
 
 ## Score sheets with their own screen
 
@@ -291,7 +292,7 @@ Asked for by Ossian on 25 December 2026, to be done in this order, one commit pe
 3. Gurka: rules page and playable: klart
 4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire: klart
 5. Femhundra (500 rummy): rules page and playable: klart
-6. President: rules page and playable
+6. President: rules page and playable: klart
 7. Cribbage: rules page and playable
 8. A choice of card deck (how the cards look), shared by all card games
 9. A button that hides everything except the game. Only an option, and only if it works on an iPhone: Ossian does not want the app rebuilt for it
