@@ -389,6 +389,35 @@ In a tournament the player has to claim a draw for the 3 positions or the 50 mov
 - Rough value: pawn 1, knight 3, bishop 3, rook 5, queen 9.
 - At the start: pawns to the middle, bring out knights and bishops, castle early.
 - Before each move, ask what your opponent threatens.
+# Sea battle|classic|#1f5f7d|2 players · 15–30 min|https://en.wikipedia.org/wiki/Battleship_(game)
+## At a glance
+Hide your ships on squared paper and guess where the other player's are. The first to sink the whole fleet wins.
+## Setup
+- Each player draws two grids of **10 × 10** squares, with letters across and numbers down. One is for your own ships, the other for your shots.
+- Do not let the other player see your paper.
+- Draw five ships in straight lines, across or down, never slanting:
+| Ship | Squares |
+| Carrier | 5 |
+| Battleship | 4 |
+| Cruiser | 3 |
+| Submarine | 3 |
+| Destroyer | 2 |
+## Your turn
+1. Say a square, such as **B7**.
+2. The other player answers **miss**, **hit** or **sunk**. A ship is sunk when all its squares have been hit.
+3. Mark the answer on your grid. Then it is the other player's turn.
+## End
+The first to sink all **5** ships wins.
+## Agree before you start
+- May ships lie **next to each other**? Many play that there must be at least one empty square between them, corners included.
+- Does a **hit** give another shot?
+- Do you say **which** ship was sunk? In the app you always hear it.
+- The number of ships and their sizes differ a lot on paper. Both players must have the same.
+## Plan ahead
+- When you hit, fire at the squares beside it until the ship is sunk.
+- When you search, leave gaps. While the smallest ship has 2 squares, every second square is enough.
+- Do not put all your ships along the edges.
+
 # Yatzy|classic|#8a5a12|1 or more players · about 15 min for 2|https://en.wikipedia.org/wiki/Yatzy
 ## At a glance
 Roll five dice and fill the 15 rows of the score sheet, one each turn. Highest total wins.

@@ -129,6 +129,10 @@ Four in a row, Nine men's morris, checkers and five in a row (asked for by Ossia
 Ludo and Ten thousand (asked for by Ossian on 25 December 2026): each seat is a person, computer easy or computer normal, as in Yatzy. Tests share `seatlib.py`. "Skip ahead / Hoppa fram" plays the computer's turns at once. The roll and the move are saved before anything moves.
 - **Ludo** (`fia`, called Fia med knuff in Swedish): logic is `FIA` in `t7_fia.js`, the screen is `t8_fia.js`, CSS `fi-`. Rules from a printed Swedish rule sheet (Akademibokhandeln), compared with English Wikipedia (Ludo): 40 squares, 1 brings out one man and 6 two, a 6 rolls again, no passing your own men. From Wikipedia: the exact number to get home, and only the man on the square where you stop is knocked out. **The Swedish sheet differs there:** as summarised, whoever is passed is also sent home and the man stops there. Not used, and Ossian can say if he wants it. Choices: only 6 (then one man), and two on a square block the way. Chosen by Claude: a move must be made if there is one, two men on a square are both knocked out, no limit for sixes in a row, the starter is drawn, the game ends when the first is home, no undo because the die has already been seen. Easy moves at random but often knocks out, Normal weighs steps gone against the risk of being hit. Normal wins 88 % against one Easy and 48 % against three.
 
+### Sea battle and Code breaker
+
+- **Sea battle** (`skepp`, Sänka skepp in Swedish): logic is `SKE` in `t7_skepp.js`, the screen is `t8_skepp.js`, CSS `sk-`. Only against the computer. Never called Battleship as a title, since that is Hasbro's trademark (only a ship and a search word). 10 × 10 and ships of 5, 4, 3, 3 and 2, checked against Wikipedia and several rule pages. Choices: ships may lie next to each other (off, as is common on paper), a hit gives another shot (off). Chosen by Claude: the app always says which ship was sunk, the starter is drawn, your fleet is kept for the next game. The computer only gets `view`: its own shots and which lengths are left. Easy fires at random and next to hits (about 65 shots to sink all), Normal counts how many ways the ships that are left can lie (about 40). The screen never holds the ships that have not been found.
+
 ## Card games against the computer
 
 One person (seat 0) against computer players, partners included. Levels Easy and Normal. To add one:
@@ -326,7 +330,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the queue above, i
 3. Damspel (Checkers): 1–2 players, 8×8: klart
 4. Luffarschack (Five in a row): 1–2 players, large board, three in a row as a choice: klart
 5. Fia med knuff (Ludo): 2–4 seats, each a person or the computer, 3D die: klart
-6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships
+6. Sänka skepp (Battleships): only against the computer, because two people would see each other's ships: klart
 7. Knäck koden (Code breaker, the same kind of game as Mastermind): 1 player, the computer makes the code, no levels for the computer
 8. Domino (Dominoes): against 1–3 computer players
 9. Tiotusen (Ten thousand, dice): 1–6 seats, each a person or the computer, 3D dice

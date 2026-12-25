@@ -1291,3 +1291,32 @@ Slå tärningen, få runt dina fyra pjäser och hem, och knuffa ut den som står
 ## Planera
 - Du är mest i fara 1–6 rutor framför någon annan, och på deras startruta.
 - Ha flera pjäser ute. Då finns det alltid ett bra drag.
+
+# Sea battle|2 spelare · 15–30 min
+## I korthet
+Göm dina skepp på rutat papper och gissa var den andras ligger. Först att sänka hela flottan vinner.
+## Förberedelser
+- Var och en ritar två rutnät med **10 × 10** rutor, med bokstäver åt sidan och siffror neråt. Det ena är för dina egna skepp, det andra för dina skott.
+- Låt inte den andra se ditt papper.
+- Rita fem skepp i raka linjer, vågrätt eller lodrätt, aldrig snett:
+| Skepp | Rutor |
+| Hangarfartyg | 5 |
+| Slagskepp | 4 |
+| Kryssare | 3 |
+| Ubåt | 3 |
+| Jagare | 2 |
+## Din tur
+1. Säg en ruta, till exempel **B7**.
+2. Den andra svarar **bom**, **träff** eller **sänkt**. Ett skepp är sänkt när alla dess rutor är träffade.
+3. Markera svaret i ditt rutnät. Sedan är det den andras tur.
+## Slut
+Först att sänka alla **5** skepp vinner.
+## Bestäm innan ni börjar
+- Får skepp ligga **intill varandra**? Många spelar att det måste vara minst en tom ruta mellan dem, även i hörnen.
+- Ger en **träff** ett skott till?
+- Säger ni **vilket** skepp som sänktes? I appen får du alltid veta det.
+- Antalet skepp och hur stora de är skiljer sig mycket på papper. Båda måste ha lika.
+## Planera
+- När du träffar: skjut på rutorna bredvid tills skeppet är sänkt.
+- När du letar: lämna luckor. Så länge det minsta skeppet har 2 rutor räcker det med varannan ruta.
+- Lägg inte alla skepp längs kanterna.
