@@ -435,6 +435,41 @@ The loser pays **double** the points. Experienced players often need at least **
 - Discard lone winds and dragons first.
 - Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
 - Every tile you claim shows your plan. Claim only when it really helps.
+# Mia|1800|#2f6284|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Mia_(game)
+## Goal
+Lie well, and see through the others. The last one with lives left wins. The game is also called **Meyer**.
+## Set-up
+- **2** dice, a cup, and something to throw them on.
+- Everybody has **6** lives. A die in front of you can show how many are left.
+## What the dice are worth
+The higher die is the tens. 4 and 6 are **64**, not 10.
+| Best first | |
+| Mia | 21 |
+| Pairs | 66 · 55 · 44 · 33 · 22 · 11 |
+| The rest | 65 · 64 · 63 · 62 · 61 · 54 · 53 · 52 · 51 · 43 · 42 · 41 · 32 · 31 |
+## A turn
+- Throw the dice under the cup, look in secret, and say what you got.
+- You may tell the truth or **lie**. But you must always say **more** than the last player did.
+- Pass the cup on without lifting it. The next player chooses:
+1. **Believe it:** throw, look, and say something even higher.
+2. **Lift the cup:** everybody sees the dice.
+## When the cup is lifted
+- If the dice show what was said, **or more**, the one who lifted loses a life.
+- If they show less, the one who lied loses a life.
+- The player after the one who lost begins the next round.
+## Mia
+Nothing beats **21**. When somebody says Mia you have two choices:
+- **Give up** without looking, and lose 1 life.
+- **Lift the cup.** If it is Mia you lose 2 lives. If not, the liar loses 1.
+## Tips
+- About every other throw is 61 or better. So 65 is not very hard to believe.
+- A pair or better comes in 8 throws of 36. Mia comes in 2 of 36.
+- If you have to lie, go a step or two higher than you must. The lowest lie is what everybody expects.
+## Variants
+- **Little Mia:** 31 is the second best, just below 21. Common in Denmark.
+- **The same is enough:** you may say the same as the last player.
+- **3 lives** for a quicker game.
+
 # Reversi|classic|#2c6e47|2 players · about 20 min|https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english
 ## At a glance
 Trap your opponent's discs between your own and they turn to your color. Most discs at the end wins. Othello is the same game with a fixed starting position.

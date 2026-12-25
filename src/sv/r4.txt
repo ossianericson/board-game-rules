@@ -1682,3 +1682,38 @@ Den som först når **100** vinner direkt.
 ## Andra varianter
 - **Stora grisen:** två 1:or ger 25 poäng i stället, och andra dubblar räknas dubbelt. Det finns inte i appen.
 - Spela till **50** om ni har bråttom.
+
+# Mia|2–6 spelare · 10–20 min
+## Mål
+Ljug bra, och genomskåda de andra. Den sista som har liv kvar vinner. Spelet kallas också **Mia**.
+## Förberedelser
+- **2** tärningar, en bägare och något att slå på.
+- Alla har **6** liv. En tärning framför dig kan visa hur många som är kvar.
+## Vad tärningarna är värda
+Den högre tärningen är tiotalet. 4 och 6 är **64**, inte 10.
+| Bäst först | |
+| Meyer | 21 |
+| Par | 66 · 55 · 44 · 33 · 22 · 11 |
+| Resten | 65 · 64 · 63 · 62 · 61 · 54 · 53 · 52 · 51 · 43 · 42 · 41 · 32 · 31 |
+## En tur
+- Slå tärningarna under bägaren, titta i hemlighet och säg vad du fick.
+- Du får tala sanning eller **ljuga**. Men du måste alltid säga **mer** än den förra spelaren.
+- Skicka bägaren vidare utan att lyfta på den. Nästa spelare väljer:
+1. **Tro på det:** slå, titta och säg något ännu högre.
+2. **Lyfta på bägaren:** alla ser tärningarna.
+## När bägaren lyfts
+- Visar tärningarna det som sades, **eller mer**, förlorar den som lyfte ett liv.
+- Visar de mindre förlorar den som ljög ett liv.
+- Spelaren efter den som förlorade börjar nästa runda.
+## Meyer
+Inget slår **21**. När någon säger Meyer har du två val:
+- **Ge dig** utan att titta, och förlora 1 liv.
+- **Lyfta på bägaren.** Är det Meyer förlorar du 2 liv. Är det inte det förlorar den som ljög 1.
+## Tips
+- Ungefär vartannat slag är 61 eller bättre. Därför är 65 inte så svårt att tro på.
+- Ett par eller bättre kommer i 8 slag av 36. Meyer kommer i 2 av 36.
+- Måste du ljuga, gå ett eller två steg högre än du behöver. Den lägsta lögnen är vad alla väntar sig.
+## Varianter
+- **Lilla Meyer:** 31 är näst bäst, strax under 21. Vanligt i Danmark.
+- **Lika räcker:** du får säga samma som den förra spelaren.
+- **3 liv** för ett snabbare spel.
