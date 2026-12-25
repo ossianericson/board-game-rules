@@ -1,7 +1,7 @@
 # Every card game on small phones: games by random taps, nothing may stick out, overlap or need scrolling. Run with game ids to test only those: test_small.py uno,plump
 import sys,collections
 from cardlib import *
-G=dict(vandatta=('Vändåtta',[dict(n=3,r=0)]),uno=('Uno',[dict(n=4,g=0,v=0),dict(n=2,g=0,v=1),dict(n=3,g=0,v=3)]),vandtia=('Vändtia',[dict(n=2)]),sjon=('Finns i sjön',[dict(n=3)]),whist=('Whist',[dict(g=0)]),hearts=('Hearts',[dict(n=1,g=0),dict(n=0,g=0)]),plump=('Plump',[dict(n=2,m=2,t=1)]),fyrman=('Fyrmanswhist',[dict(g=1)]),bismarck=('Bismarck',[dict(d=1)]),chicago=('Chicago',[dict(n=2)]),kasino=('Kasino',[dict(n=2,g=0),dict(n=2,g=0,b=1)]),gin=('Gin rummy',[dict(g=0),dict(g=0,k=1)]),skitgubbe=('Skitgubbe',[dict(n=2)]),canasta=('Canasta',[dict(n=0,g=0),dict(n=1,g=0)]),bridge=('Bridge',[dict(g=1)]),krypkasino=('Krypkasino',[dict(n=2,g=0),dict(n=4,g=1)]))
+G=dict(vandatta=('Vändåtta',[dict(n=3,r=0)]),uno=('Uno',[dict(n=4,g=0,v=0),dict(n=2,g=0,v=1),dict(n=3,g=0,v=3)]),vandtia=('Vändtia',[dict(n=2)]),sjon=('Finns i sjön',[dict(n=3)]),whist=('Whist',[dict(g=0)]),hearts=('Hearts',[dict(n=1,g=0),dict(n=0,g=0)]),plump=('Plump',[dict(n=2,m=2,t=1)]),fyrman=('Fyrmanswhist',[dict(g=1)]),bismarck=('Bismarck',[dict(d=1)]),chicago=('Chicago',[dict(n=2)]),kasino=('Kasino',[dict(n=2,g=0),dict(n=2,g=0,b=1)]),gin=('Gin rummy',[dict(g=0),dict(g=0,k=1)]),skitgubbe=('Skitgubbe',[dict(n=2)]),canasta=('Canasta',[dict(n=0,g=0),dict(n=1,g=0)]),bridge=('Bridge',[dict(g=1)]),mulle=('Mulle',[dict(n=0,g=0),dict(n=1,g=1)]),krypkasino=('Krypkasino',[dict(n=2,g=0),dict(n=4,g=1)]))
 want=sys.argv[1].split(',') if len(sys.argv)>1 else list(G)
 bad=0
 with sync_playwright() as p:
@@ -11,7 +11,7 @@ with sync_playwright() as p:
         for w,h in((320,568),(375,553),(390,664),(390,760)):
             pg=T.pg=T.ctx(b,w,h,reduced_motion='reduce');pg.add_init_script("{let f=window.setTimeout;window.setTimeout=(g,m,...a)=>f(g,(m||0)/60,...a)};("+DRIVE+")()");pg.goto(U);c=collections.Counter();n=0
             for k in sets*(2 if len(want)<4 else 1):
-                pg.evaluate("()=>localStorage.removeItem('play')");pg.reload();T.open();T.start(**k)
+                pg.evaluate("()=>{for(let i=0;i<2e5;i++)clearTimeout(i);localStorage.removeItem('play')}");pg.reload();T.open();T.start(**k)
                 for _ in range(260):
                     r=pg.evaluate("()=>{let r='',i=0;while(i++<2&&r!=='end')r=TAP();return r}")
                     if r=='end':break

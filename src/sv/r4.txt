@@ -953,3 +953,55 @@ Alla kort tillsammans är värda **42** poäng. Tabbarna tar ut varandra. Låt a
 ## Planera
 - Ett bord som är värt 14 eller mindre kan ofta rensas med ett kort. Lämna ett sådant till nästa spelare, inte till dig själv.
 - Bli av med kort som inte passar till något medan du kan. Senare kan det ligga mer på bordet.
+
+# Mulle|2 spelare, eller 4 i par · 20–30 min per giv
+## I korthet
+En större släkting till Kasino, med **två kortlekar**, byggen och stora poäng för att ta ett kort med sin **tvilling**. Reglerna varierar mycket, så kom överens först.
+## Förberedelser
+- Blanda ihop två kortlekar: 104 kort. Är ni 4 sitter partnerna mitt emot varandra.
+- Dela ut **8 kort** var och **8 uppvända** på bordet, fyra åt gången.
+- När händerna är tomma delar ni ut 8 nya. Bordet får inga fler. Säg "båt" före sista utdelningen.
+- Spelaren till vänster om givaren börjar.
+## Värden
+| Kort | På handen | På bordet
+| Ess | 14 | 1
+| Spader 2, lillan | 15 | 2
+| Ruter 10, storan | 16 | 10
+| Knekt, dam, kung | 11, 12, 13 | 11, 12, 13
+| Övriga | Sitt värde | Sitt värde
+## Din tur
+Spela ett kort:
+- **Ta** kort med samma värde, grupper som blir värdet tillsammans, byggen med det värdet, eller allt på en gång.
+- **Bygg**, för att ta korten senare.
+- **Lägg** kortet på bordet.
+## Mulle
+- Ta ett kort med sin tvilling, samma värde **och** färg, så får du lika många poäng som kortet är värt. Klöver 8 med klöver 8 är en mulle på 8.
+- Du tar bara de två korten, även om det finns andra som passar. Tvillingen måste ligga löst, inte i ett bygge.
+- Ess, lillan och storan räknas med sitt **höga** värde. Storan från handen tar den andra storan tillsammans med en 6:a, eftersom det blir 16, och du får 16 poäng.
+- Lägg ett av de två korten uppvänt för att minnas det.
+**Tabbe:** töm hela bordet för 1 poäng.
+## Byggen
+- Lägg ett kort från handen på **ett** kort på bordet och säg vad de blir: 3 på 5 är ett bygge på 8. Du måste ha ett annat kort på handen som tar det, och spara det.
+- Lägg till fler par med samma summa, eller ett ensamt kort med det värdet. Då är bygget **låst**.
+- Alla får ta ett bygge. Ett bygge som inte är låst får höjas av någon annan med ett kort från handen. Då blir det deras.
+- Så länge du äger ett bygge får du inte lägga ett kort på bordet. Kan du inget annat måste du ta det.
+- Ess, lillan och storan läggs aldrig i ett bygge från handen, men får vara med om de låg på bordet.
+## När lekarna är slut
+Den som tog **sist** får det som ligger kvar på bordet. Det är ingen tabbe.
+## Poäng
+| Vad | Poäng
+| Varje spader | 1
+| Spader ess, i stället | 2
+| Varje annat ess | 1
+| Spader 2, lillan, i stället | 2
+| Ruter 10, storan | 2
+| Varje tabbe | 1
+| Varje mulle | Kortets värde
+Bara korten är värda **40** poäng. Låt alla ge en gång.
+## Bestäm innan ni börjar
+- Får man ta andra kort tillsammans med en mulle? En del spelar så.
+- Måste man ta när man kan? Här väljer man själv.
+- En del spelar med 5 poäng för varje mulle, eller med 4 eller 5 kort på handen.
+## Planera
+- Lägg inte ut ett kort vars tvilling du inte har sett.
+- Bygg till 14, 15 eller 16 runt ett ess, lillan eller storan när du har tvillingen.

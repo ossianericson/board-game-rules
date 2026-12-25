@@ -2249,8 +2249,8 @@ Kasino turned around: capture as **few** points as you can. Two packs of cards a
 - Put jacks, queens and kings on the table aside after the first deal, and again each time all hands are empty.
 ## Values
 | Card | Ace | 2–10 | Jack | Queen | King
-| In hand | 14 | Face value | 11 | 12 | 13
-| On the table | 1 | Face value | 11 | 12 | 13
+| Hand | 14 | Face value | 11 | 12 | 13
+| Table | 1 | Face value | 11 | 12 | 13
 ## Your turn
 Play one card:
 - If it can take something, it **must**. It takes cards of the same value and groups that add up to it, until nothing more can be taken.
@@ -2275,6 +2275,58 @@ All cards together are worth **42** points. Tabbar add up to zero. Let everyone 
 ## Plan ahead
 - A table worth 14 or less can often be cleared with one card. Leave one like that for the next player, not for yourself.
 - Get rid of cards that match nothing while you can. Later there may be more on the table.
+
+# Mulle|classic|#23635d|2 players, or 4 in pairs · 20–30 min a deal|https://pagat.com/fishing/nordic_casino.html
+## At a glance
+A bigger cousin of Kasino, with **two packs**, builds and big points for taking a card with its **twin**. Rules vary a lot, so agree first.
+## Setup
+- Shuffle two packs together: 104 cards. With 4 players, partners sit across from each other.
+- Deal **8 cards** each and **8 face up** on the table, four at a time.
+- When hands are empty, deal 8 new ones. The table gets no more. Say "båt" before the last deal.
+- The player left of the dealer starts.
+## Values
+| Card | In hand | On the table
+| Ace | 14 | 1
+| 2 of spades, lillan | 15 | 2
+| 10 of diamonds, storan | 16 | 10
+| Jack, queen, king | 11, 12, 13 | 11, 12, 13
+| Others | Face value | Face value
+## Your turn
+Play one card:
+- **Take** cards of the same value, groups that add up to it, builds of that value, or all at once.
+- **Build**, to take the cards later.
+- **Leave** the card on the table.
+## Mulle
+- Take a card with its twin, same value **and** suit, and you score as many points as the card is worth. The 8 of clubs with the 8 of clubs is a mulle of 8.
+- You take only those two cards, even if there are others that fit. The twin must lie loose, not in a build.
+- Aces, lillan and storan count at their **high** value. Storan from the hand takes the other storan together with a 6, since that makes 16, and you score 16.
+- Keep one of the two cards face up to remember it.
+**Tabbe:** clear the whole table for 1 point.
+## Builds
+- Put a card from your hand on **one** card on the table and say what they make: 3 on 5 is a build of 8. You must have another card in hand that takes it, and keep it.
+- Add more pairs with the same total, or a single card of that value. Then the build is **locked**.
+- Anyone may take a build. A build that is not locked may be raised by someone else with a card from their hand. Then it is theirs.
+- As long as you own a build you may not leave a card on the table. If you can do nothing else, you must take it.
+- Aces, lillan and storan are never laid in a build from the hand, but may be in it if they were on the table.
+## End of the packs
+Whoever took **last** gets what is left on the table. That is not a tabbe.
+## Scoring
+| Item | Points
+| Each spade | 1
+| Ace of spades, instead | 2
+| Each other ace | 1
+| 2 of spades, lillan, instead | 2
+| 10 of diamonds, storan | 2
+| Each tabbe | 1
+| Each mulle | Value of the card
+The cards alone are worth **40** points. Let everyone deal once.
+## Agree before you start
+- May you take other cards together with a mulle? Some play that way.
+- Must you take when you can? Here you choose.
+- Some play with 5 points for every mulle, or with 4 or 5 cards in hand.
+## Plan ahead
+- Do not leave a card if you have not seen its twin.
+- Build to 14, 15 or 16 around an ace, lillan or storan when you hold the twin.
 
 # Plump|classic|#5b4a9c|3–5 players, 2 or more possible · 45 min|https://cdn.spfseniorerna.se/publishedmedia/7n4sm79qjvcl9zjbfxzb/Spelregler_Plump.pdf
 ## At a glance

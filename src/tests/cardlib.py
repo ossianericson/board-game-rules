@@ -57,7 +57,7 @@ class Test:
             pg=s.pg=s.ctx(b,reduced_motion='reduce');pg.add_init_script("{let f=window.setTimeout;window.setTimeout=(g,m,...a)=>f(g,(m||0)/60,...a)};("+DRIVE+")()");pg.goto(U);G=0;F=[]
             sets=s.o.get('sets',[{}])
             for i,k in enumerate(sets):
-                pg.evaluate("()=>localStorage.removeItem('play')");pg.reload();s.open();s.start(**k)
+                pg.evaluate("()=>{for(let i=0;i<2e5;i++)clearTimeout(i);localStorage.removeItem('play')}");pg.reload();s.open();s.start(**k)
                 def each(n):
                     if len(F)<3:F.extend(pg.evaluate(FIT) if pg.locator('#ko').count() else [])
                 n=s.play(pg,each=each)
@@ -69,7 +69,7 @@ class Test:
             s.eq('whole games',G,len(sets));s.eq('fits during games',F[:3],[])
             # leave in the middle, come back, change language: same game
             for i,k in enumerate(sets[:2]):
-                pg.evaluate("()=>localStorage.removeItem('play')");pg.reload();s.open();s.start(**k)
+                pg.evaluate("()=>{for(let i=0;i<2e5;i++)clearTimeout(i);localStorage.removeItem('play')}");pg.reload();s.open();s.start(**k)
                 for _ in range(s.o.get('mid',25)):
                     if pg.evaluate('TAP()')=='end':break
                     pg.wait_for_timeout(5)
@@ -81,7 +81,7 @@ class Test:
             for w,h in((390,760),(390,664),(375,553),(320,568),(430,840)):
                 s.pg=pg=s.ctx(b,w,h,reduced_motion='reduce');pg.add_init_script("("+DRIVE+")()");pg.goto(U)
                 for i,k in enumerate(s.o.get('big',sets[-1:])):
-                    pg.evaluate("()=>localStorage.removeItem('play')");pg.reload();s.open();s.start(**k)
+                    pg.evaluate("()=>{for(let i=0;i<2e5;i++)clearTimeout(i);localStorage.removeItem('play')}");pg.reload();s.open();s.start(**k)
                     for _ in range(40):
                         if pg.locator('.ko-me.cu').count():break
                         pg.evaluate("()=>document.querySelector('#ko-m').click()");pg.wait_for_timeout(5)

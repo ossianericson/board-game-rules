@@ -164,6 +164,7 @@ Asked for by Ossian on 24 December 2026, in this order, one commit per game. "Kl
 - **Bridge:** auction and play checked against pagat.com, points and zones with the functions of the score sheet (`brg...`). 1, 4 or 8 deals. Files `t7_bridge2.js`, `t8_bridge2.js`, `test_bridge2.*`. The bidding system is a simple natural one, chosen by Claude, and is written once, in `read()`: it says what each call promises. The computer only makes calls that are true for its hand (game and slam bids excepted), guesses the hidden hands so that they agree with the calls, and the screen shows the same promises in words. No artificial calls; double is always for penalty. `t` is who decides and `pl` the hand that plays, because declarer plays dummy. When Bo is declarer the person is dummy and can skip to the end.
 - **Guessing by trying** (`t7_roll.js`): the Normal level of the games from 25 December 2026. `KO.roll` fills in the hidden cards at random many times, plays each allowed move to a stop with quick moves (`fast`) and keeps the best. `G.ap` plays without checking. `KF` has the sums of table cards for Krypkasino and Mulle.
 - **Krypkasino** (`krypkasino`, files `kryp`): checked against pagat.com and catsatcards.com, which agree: two packs, a card that can take must take all it can, a card that can clear the table must be played, tabbe 5 and −5, double tabbe 10 and −10, 42 points. Pictures are put aside after the first deal and whenever all hands are empty. Chosen by Claude: every player's points are shown all the time, 1 to 3 games, the app marks the cheapest way to take, and a tabbe on the very first card gives the dealer −5. Not built: pairs, the extra point for the last capture. In the test a deal always adds up to 42.
+- **Mulle** (`mulle`): sources differ. Followed: kortspel.se, qort.se, pappahaj.se and pagat.com (Sassersson and Glimne). Two agree or more: 8 cards each and 8 on the table, builds of two cards, a mulle takes only the two cards and never from a build, aces, lillan and storan make a mulle at 14, 15 and 16 also from a build and are never laid in builds from the hand, 40 points in the packs. Chosen by Claude: nobody has to take (qort.se says one must), a build that is not locked can only be raised, not lowered (pappahaj.se), 1, 2 or 4 deals, two players or two pairs, an orange line under a card whose twin lies on the table. Points are kept per side (`seat % 2`).
 
 ## Score sheets with their own screen
 
@@ -280,7 +281,7 @@ Left for Ossian to look at on the real cards: Ark Nova Marine Worlds 131, 227 an
 Asked for by Ossian on 25 December 2026, to be done in this order, one commit per step, without asking between the steps. "Klart" means built, tested and published. Rules are checked against two sources where they exist, and what Claude has chosen is written down.
 
 1. Krypkasino: rules page and playable: klart
-2. Mulle: rules page and playable
+2. Mulle: rules page and playable: klart
 3. Gurka: rules page and playable
 4. Spindelharpan (Spider): rules page and playable, 1, 2 or 4 suits, under Solitaire
 5. Femhundra (500 rummy): rules page and playable
