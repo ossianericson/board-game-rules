@@ -385,6 +385,8 @@ Asked for by Ossian on 25 December 2026, to be done **after** the two queues abo
 7. Canfield: a hard classic with a reserve pile: klart
 8. Idioten (Aces up): quick and simple, only the aces should be left: klart
 
+The first three queues are done. The whole suite (116 test files, WebKit included) ran on that version on 25 December 2026. One real fault: the last column of Mulle's result table was cut off at 320 px. It is mended, and `test_small.py mulle` passed three times after that.
+
 ### Kö 25 december 2026, nummer fyra: tärningsspel
 
 Asked for by Ossian on 25 December 2026, to be done **after** the three queues above, in this order, one commit per game, without asking between them. Same demands as in queue number two: a rules page and playable, Swedish and English, Easy and Normal, two sources, own names and design, 3D dice, nothing hidden between people on one phone, tests, WebKit. 1–9 go under Small games, 10 under Casino games.
