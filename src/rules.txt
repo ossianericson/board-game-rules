@@ -2919,3 +2919,25 @@ The simple ancestor of bridge. Win more tricks than the other pair.
 ## Plan ahead
 - Lead your longest suit.
 - Second player low, third player high.
+
+# Yukon|classic|#3a7196|1 player · 10–15 min|https://en.wikipedia.org/wiki/Yukon_(solitaire)
+## At a glance
+Like Klondike, but without a stock, and you may move whole groups even when they are not in order.
+## Setup
+- Shuffle one pack and deal **all** the cards into 7 columns with 1, 6, 7, 8, 9, 10 and 11 cards.
+- The last **5** cards in each column are face up, the others face down. The only card in the first column is face up.
+- Leave room for four suits above.
+## Play
+- Build **down in alternating colors** on the columns: a red 7 on a black 8.
+- You may take **any card that is face up**. All the cards that lie on it come along, in whatever order they are. Only the card you take has to fit where it lands.
+- When a card face down is left at the end of a column, turn it up.
+- Only a **king**, with what lies on it, goes in an empty column.
+- Build the four suits **up from ace to king** above the columns, one card at a time.
+## End
+You win when all **52** cards lie in their suits.
+## Variant
+**Russian solitaire** is the same game, but you build down in the same suit. It is much harder.
+## Plan ahead
+- Turn up the cards that are face down first. That matters more than long tidy runs.
+- Get the aces and twos out early.
+- Do not empty a column unless you have a king to put there.

@@ -143,6 +143,7 @@ Ludo and Ten thousand (asked for by Ossian on 25 December 2026): each seat is a 
 Eight solitaires asked for by Ossian. The rules are one object each in `PAT` (`t7_pat.js` and `t7_<id>.js`), the screens `patgame(id, o)` in `t8_pat.js` and `t8_<id>.js`, on the same table as Klondike, FreeCell and Spider (`table` in `t8_cards.js`). What a game gives is listed at the top of the two files. Everything that changes lies in the piles and `s.x`, so Undo works by itself. Hints are used for taps too: a card goes where the hint says if there are several places. "No more moves" is shown when nothing can be done. Tests: `patlib.js` (deals, whole games by the hints and at random, no card lost) and `patlib.py` (screen, five sizes), one `test_<id>.js` and `.py` per game. Rules checked against Wikipedia and at least one more site.
 - **Pyramid** (`pyramid`): pairs from the pyramid, the card just turned up and the used cards, as at Wikipedia, which lets the two last also go together. Turning the stock over 0, 2 or any number of times is a choice; 2 is the standard, as at catsatcards.com, semicolon.com and Arkadium. Chosen by Claude: you win when the pyramid is gone ("relaxed" in the sources), and a card may not be taken together with a card it lies on. The hints alone win about 28 %.
 - **TriPeaks** (`tripeaks`): 28 cards in three peaks, 23 in the stock, gone through once, as at Wikipedia and catsatcards.com. Only the second says that ace and king go together, so it is a choice, on from the start. No points. The hints look for the longest row (`PAT.chain`) and win about 54 % alone, 24 % without ace and king. Wikipedia has a scoring system without figures, so it is not built.
+- **Yukon** (`yukon`): 1, 6, 7, 8, 9, 10 and 11 cards, the last five face up, only a king in an empty column, as at Wikipedia and solitairebliss.com. The hints look up to four moves ahead for something that turns a card up, frees a card that is needed or goes to its suit (`PAT.look`), and win about 25 % alone.
 
 ## Card games against the computer
 
@@ -367,7 +368,7 @@ Asked for by Ossian on 25 December 2026, to be done **after** the two queues abo
 
 1. Pyramiden (Pyramid): remove pairs that add up to 13: klart
 2. TriPeaks: take cards one step up or down. Fast, suits a phone: klart
-3. Yukon: like Harpan but without a stock, and whole groups may be moved even when they are not in order
+3. Yukon: like Harpan but without a stock, and whole groups may be moved even when they are not in order: klart
 4. Golfpatiens (Golf solitaire): clear the table one step at a time. Called so to keep it apart from the card game Golf
 5. Skorpionen (Scorpion): a mix of Spider and Yukon
 6. Fyrtio rövare (Forty thieves): two packs, hard

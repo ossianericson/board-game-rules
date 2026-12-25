@@ -1455,3 +1455,25 @@ Källorna skiljer sig om ess och kung. Det är svårare om de inte passar ihop.
 - Leta efter den längsta raden innan du börjar: upp och ner så många gånger du kan.
 - Har du två kort att välja på tar du det som vänder upp ett nytt.
 - Töm inte en topp och glöm de andra.
+
+# Yukon|1 spelare · 10–15 min
+## I korthet
+Som Harpan, men utan talong, och du får flytta hela grupper även om de inte ligger i ordning.
+## Förberedelser
+- Blanda en kortlek och lägg ut **alla** korten i 7 kolumner med 1, 6, 7, 8, 9, 10 och 11 kort.
+- De sista **5** korten i varje kolumn ligger med framsidan upp, de andra med baksidan upp. Det enda kortet i första kolumnen ligger med framsidan upp.
+- Lämna plats för fyra färger ovanför.
+## Spelet
+- Bygg **nedåt med varannan röd och svart** i kolumnerna: en röd 7:a på en svart 8:a.
+- Du får ta **vilket kort som helst med framsidan upp**. Alla kort som ligger på det följer med, oavsett ordning. Bara kortet du tar i behöver passa där det hamnar.
+- När ett kort med baksidan upp blir sist i en kolumn vänder du upp det.
+- Bara en **kung**, med det som ligger på den, får läggas i en tom kolumn.
+- Bygg de fyra färgerna **uppåt från ess till kung** ovanför kolumnerna, ett kort i taget.
+## Slut
+Du vinner när alla **52** korten ligger i sina färger.
+## Variant
+**Rysk patiens** är samma spel, men du bygger nedåt i samma färg. Det är mycket svårare.
+## Planera
+- Vänd först upp korten som ligger med baksidan upp. Det är viktigare än långa fina följder.
+- Få ut ess och tvåor tidigt.
+- Töm inte en kolumn om du inte har en kung att lägga där.
