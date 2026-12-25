@@ -1552,3 +1552,28 @@ Appen har två val som gör det lättare:
 - Töm en kolumn så tidigt du kan. Det är nyckeln till hela spelet.
 - Fyll den inte direkt igen. Använd den för att komma åt ett kort du behöver.
 - Gör hellre drag på bordet än att vända upp nya kort.
+
+# Canfield|1 spelare · 10–15 min
+## I korthet
+En svår klassiker med en reservhög på 13 kort. Den sägs komma från Richard Canfields kasino på 1890-talet. I Storbritannien heter den Demon.
+## Förberedelser
+- Blanda en kortlek. Lägg **13** kort i en hög till vänster, med baksidan upp, och vänd upp det översta. Det är **reserven**.
+- Vänd upp nästa kort ovanför kolumnerna. Det börjar den första färgen, och de andra tre färgerna måste börja på **samma valör**.
+- Lägg **4 kolumner** med ett öppet kort i varje.
+- De andra **34** korten är talongen, med baksidan upp.
+## Spelet
+- Bygg de fyra färgerna **uppåt** ovanför kolumnerna. Efter kung kommer ess, tills det ligger 13 kort i färgen.
+- Bygg **nedåt med varannan röd och svart** i kolumnerna. Under ess kommer kung.
+- Det översta kortet i reserven och det översta av de använda får alltid spelas.
+- Från en kolumn flyttar du det sista kortet till sin färg, eller **hela kolumnen** till en annan kolumn.
+- En tom kolumn fylls genast med det översta kortet i **reserven**. När reserven är slut får du lägga vilket kort som helst där.
+## Talongen
+- Vänd upp **3** kort i taget på de använda korten. Bara det översta får spelas.
+- När talongen är slut vänder du de använda korten utan att blanda. Det får du göra hur ofta du vill.
+## Slut
+Du vinner när alla **52** korten ligger i sina färger. Det sägs hända i ungefär 1 spel av 30.
+## Kom överens med dig själv
+Källorna skiljer sig om vad som får flyttas mellan kolumnerna. Att flytta bara en del av en kolumn gör det lättare, och det gör även ett kort i taget från talongen. Appen har båda som val.
+## Planera
+- Bli av med reserven först. Så länge den finns är spelet svårt att vinna.
+- Flytta inte en kolumn bara för att det går. En tom kolumn tar ett kort från reserven, och det är det du vill.

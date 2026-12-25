@@ -2188,6 +2188,31 @@ Add the cards you melded. Subtract those left in your hand.
 - The discard pile wins games. Watch what your opponents collect and do not feed them.
 - Do not go out too fast if you are far ahead on the table.
 
+# Canfield|classic|#5b578e|1 player · 10–15 min|https://en.wikipedia.org/wiki/Canfield_(solitaire)
+## At a glance
+A hard classic with a reserve pile of 13 cards. It is said to come from Richard Canfield's casino in the 1890s. In Britain it is called Demon.
+## Setup
+- Shuffle one pack. Put **13** cards in a pile at the left, face down, and turn up the top one. That is the **reserve**.
+- Turn up the next card above the columns. It begins the first suit, and the other three suits must begin with the **same rank**.
+- Deal **4 columns** with one open card each.
+- The other **34** cards are the stock, face down.
+## Play
+- Build the four suits **up** above the columns. After the king comes the ace, until there are 13 cards in the suit.
+- Build **down in alternating colors** on the columns. Below the ace comes the king.
+- The top card of the reserve and the top one of the used cards may always be played.
+- From a column you move the last card to its suit, or the **whole column** to another column.
+- An empty column is filled at once with the top card of the **reserve**. When the reserve is empty you may put any card there.
+## The stock
+- Turn up **3** cards at a time onto the used cards. Only the top one may be played.
+- When the stock is empty, turn the used cards over without shuffling. You may do it as often as you like.
+## End
+You win when all **52** cards lie in their suits. That is said to happen in about 1 game in 30.
+## Agree with yourself
+Sources differ on what may be moved between columns. Moving only a part of a column makes it easier, and so does turning up one card at a time. The app has both as choices.
+## Plan ahead
+- Get rid of the reserve first. As long as it is there, the game is hard to win.
+- Do not move a column just because you can. An empty column takes a card from the reserve, and that is what you want.
+
 # Chicago|classic|#2f5d8a|2–4 players · 30–45 min|https://pagat.com/last/chicago.html
 ## At a glance
 Poker hands and tricks in one game. First to **52 points** wins.
