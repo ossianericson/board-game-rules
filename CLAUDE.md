@@ -77,13 +77,15 @@ Pages deploys in about a minute. Check with `gh api repos/ossianericson/board-ga
 Agreed with Ossian on 24 December 2026, changed by him the same day. `test_order.py` checks it.
 
 0. "Latest / Senast", between the search and the tools, only when there is something to show: the four games and rules pages that were opened last. A saved game says "pågår" there and has a white dot on its tile. Asked for by Ossian on 25 December 2026. It has its own buttons (`.snt`, `data-sen`), so that a test that looks for `.pti` finds one tile only. The browser must not scroll by itself when a game is closed (`history.scrollRestoration` in `playOpen`).
-1. "Play here / Spela här", open: tiles for every game that can be played, in four groups: Small games, Solitaire / Patiens, Card games / Kortspel, Casino games (`PLAY` in `picker.py`). Patiens is only for card games you play alone (11 of them).
-2. "Rules / Regler", last, folded from the start: Board games, Card games, Small games, Casino games (`KO` in `build.py`; the order in `rules.txt` does not matter). Board games come first because they cannot be played in the app. Swedish names are in `CAT` in `build.py`.
+1. "Play here / Spela här", open: tiles for every game that can be played, in five groups: Small games / Småspel, Dice games / Tärningsspel, Solitaire / Patiens, Card games / Kortspel, Casino games / Casinospel (`PLAY` in `picker.py`). Patiens is only for card games you play alone (11 of them).
+2. "Rules / Regler", last, folded from the start: Board games, Card games, Small games, Dice games, Casino games (`KO` in `build.py`; the order of the `@@` blocks in `rules.txt` does not matter, but inside a block the games stand in the order they are shown). Board games come first because they cannot be played in the app. Swedish names are in `CAT` in `build.py`.
 
 - **A card game that can be played goes in three places:** a tile in `PLAY`, its rules page, and `CARDS` in `picker.py`, which gives the button "Play here in the app / Spela här i appen" in the rules.
 - Searching unfolds the groups with a hit. When the search is cleared they go back to how they were.
 - Inside each group A–Z **by the Swedish name**, in both languages, because the language switch needs the same order. "The" does not count. One exception: Vändtia stays first among the rules of the card games, but not among the tiles.
-- A new small game or casino game that can be played goes in both places. The category follows the type of game: blackjack, baccarat, craps, sic bo and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
+- A new small game, dice game or casino game that can be played goes in both places. The category follows the type of game: blackjack, baccarat, craps, sic bo and Texas hold'em are casino games, and mahjong is a small game although it cannot be played in the app.
+- **Dice games / Tärningsspel** (asked for by Ossian on 26 December 2026, 11 games that used to lie among the small games): only games that are nothing but dice. Backgammon and Ludo have a board and stay among the small games, craps and sic bo among the casino games.
+- The white dot on the tile of a saved game stays as it is: Ossian was asked on 26 December 2026 whether it should say "pågår" instead, and said no.
 - Do not move rules into "Play here": that part is hidden without JavaScript.
 
 ## Playable games
@@ -455,7 +457,7 @@ The first three queues are done. The whole suite (116 test files, WebKit include
 
 ### Kö 25 december 2026, nummer fyra: tärningsspel
 
-Asked for by Ossian on 25 December 2026, to be done **after** the three queues above, in this order, one commit per game, without asking between them. Same demands as in queue number two: a rules page and playable, Swedish and English, Easy and Normal, two sources, own names and design, 3D dice, nothing hidden between people on one phone, tests, WebKit. 1–9 go under Small games, 10 under Casino games.
+Asked for by Ossian on 25 December 2026, to be done **after** the three queues above, in this order, one commit per game, without asking between them. Same demands as in queue number two: a rules page and playable, Swedish and English, Easy and Normal, two sources, own names and design, 3D dice, nothing hidden between people on one phone, tests, WebKit. 1–9 go under Small games, 10 under Casino games. (1–9 were moved to Dice games on 26 December 2026.)
 
 1. Liar's Dice (Perudo): bluffing against the computer: klart
 2. Shut the Box: quick, alone on the phone: klart

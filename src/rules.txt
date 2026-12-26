@@ -73,52 +73,6 @@ From / to, using your own numbering.
 - Doubling: many players take with a **25%** chance or better, and drop below it.
 - Chance of hitting with a direct shot runs from 11 in 36 (1 away) to 17 in 36 (6 away).
 
-# Balut|1960|#2b6f86|2–4 players · 40–60 min|https://en.wikipedia.org/wiki/Balut_(game)
-## At a glance
-Like Yatzy, but every row is filled in **four** times, and it is not the sum that wins but the **points**.
-## Setup
-- **5** dice, and a sheet each with 7 rows and 4 places on each row.
-## Your turn
-- Roll all five dice. Roll as many of them as you like again, **2** more times.
-- Then write the result in a free place on one of the rows. If it does not fit anywhere you have to write **0**.
-- Everybody has **28** turns.
-## The rows
-| Row | What you write |
-| Fours | the sum of the fours |
-| Fives | the sum of the fives |
-| Sixes | the sum of the sixes |
-| Straight | 1–5 gives 15, 2–6 gives 20 |
-| Full house | the sum of all dice |
-| Choice | the sum of all dice, whatever they are |
-| Balut | five of a kind: 20 and the sum of the dice |
-## Points
-When everything is filled in, count the points.
-| What | Points |
-| Fours, 52 or more in all | 2 |
-| Fives, 65 or more in all | 2 |
-| Sixes, 78 or more in all | 2 |
-| Four straights | 4 |
-| Four full houses | 3 |
-| Choice, 100 or more in all | 2 |
-| Each balut | 2 |
-Then you get points for the sum of everything:
-| Sum | Points |
-| below 300 | −2 |
-| 300–349 | −1 |
-| 350–399 | 0 |
-| 400–449 | 1 |
-| 450–499 | 2 |
-| 500–549 | 3 |
-| 550–599 | 4 |
-| 600–649 | 5 |
-| 650 or more | 6 |
-The most points win. If it is a tie, the higher sum decides.
-## Plan ahead
-- 52 fours means 13 dice in 4 places. So one place with 4 dice is needed, and three with 3.
-- Four full houses are the easiest points on the sheet. Never throw one away.
-- For choice you need 25 on average. Save it for good dice, not for bad ones.
-- If you must write 0, balut is often the best place.
-
 # Checkers|classic|#8a4a32|2 players · 15–30 min|https://en.wikipedia.org/wiki/English_draughts
 ## At a glance
 Jump over your opponent's men and capture them all. This is the common version on **8 × 8** squares, called checkers or English draughts.
@@ -221,29 +175,6 @@ Drop discs in a standing grid. First with **four in a row** wins.
 - The middle column is part of the most lines. Start there.
 - Look for two threats at once. Your opponent can only stop one.
 - Before you drop a disc, look at the place just **above** it. That is where your opponent can play next.
-
-# Pig|1945|#b05a7a|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Pig_(dice_game)
-## At a glance
-Be the first to reach **100** points.
-## Setup
-- **1** die, and paper to keep score.
-## Your turn
-There is only one question: do you dare to roll again?
-- Roll the die as many times as you like. Add up what you get.
-- **Stop** when you want to. The points are yours, and nobody can take them.
-- If you roll a **1** your turn is over, and you lose everything from that turn. Points from earlier turns are safe.
-## End
-The first to reach **100** wins at once.
-## Two dice
-- Add up both dice in each roll.
-- A single **1** ends the turn, and it gives nothing.
-- Two 1s end the turn, and you lose **all** your points, the safe ones too.
-## Agree before you start
-- **Big Pig:** two 1s give 25 points instead, and other doubles count twice. This is not in the app.
-- Play to **50** if you are in a hurry.
-## Plan ahead
-- A good rule is to stop at about **20** points in a turn.
-- If you are far behind, or somebody is close to 100, you have to dare more.
 
 # Kalaha|classic|#a5482c|2 players · 10–20 min|https://en.wikipedia.org/wiki/Kalah
 ## At a glance
@@ -362,39 +293,6 @@ A player who has only **3** men left may move to **any** empty point. Agree befo
 - Do not only make mills while setting. Think about being able to move afterwards.
 - **Double mill:** when one man closes a mill each time it moves back and forth, you take a man every turn.
 
-# Liar's dice|1800|#8a3f63|2–6 players · 15–30 min|https://en.wikipedia.org/wiki/Dudo
-## At a glance
-Be the last one with dice left. The game is about guessing, and about **bluffing**.
-## Setup
-- Each player gets **5** dice and a cup. Two to six can play.
-- Everybody rolls at the same time and looks at their own dice in secret.
-## Bids
-- A bid says how many dice of one number there are **at least, under all cups together**. "Five fours" is true if there are 5 fours or more.
-- The next player bids higher or calls.
-- Higher is **more dice**, of any number, or **as many dice of a higher number**.
-| After "4 threes" | |
-| 4 fives | allowed |
-| 5 twos | allowed |
-| 4 twos | not allowed |
-## Ones are wild
-- **Ones** count as the number that was bid.
-- You may change to ones with **half as many**, rounded up. After 5 threes comes 3 ones.
-- From ones back to another number you need **twice as many and one more**. After 3 ones comes 7 twos.
-- Nobody may open with ones.
-## Call
-- If you do not believe the bid, say so. Everybody lifts their cup, and the dice are counted.
-- Are there as many as the bid says, or more, **you** lose a die. Are there fewer, the bidder does.
-- Whoever lost the die starts the next round. If that player is out, the next one starts.
-## One die left
-The first time a player is down to **1** die, a special round is played. Ones are not wild then, and the number in the first bid cannot be changed. The round is left out when only two players remain.
-## Agree before you start
-- **Without wild ones:** ones are an ordinary number.
-- **Spot on:** you may say that the bid is exactly right. If it is, you get a die back. This is not in the app.
-## Plan ahead
-- With 5 dice each and four players there are 20 dice. About a third of them count for each number, ones included.
-- Your own dice are the only thing you know. Bid on what you have, most of the time.
-- Listen to the bids: whoever names fours probably has fours.
-
 # Five in a row|classic|#3d64a0|2 players · 5–20 min|https://www.renju.se/
 ## At a glance
 Get **five** of your own marks in a row on squared paper before the other player does.
@@ -481,6 +379,202 @@ The loser pays **double** the points. Experienced players often need at least **
 - Discard lone winds and dragons first.
 - Watch the discards. If your opponent throws no bamboo, they are probably collecting it.
 - Every tile you claim shows your plan. Claim only when it really helps.
+# Reversi|classic|#2c6e47|2 players · about 20 min|https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english
+## At a glance
+Trap your opponent's discs between your own and they turn to your color. Most discs at the end wins. Othello is the same game with a fixed starting position.
+## Setup
+- A board of 8 × 8 squares and 64 discs, black on one side and white on the other.
+- Put 4 discs in the middle: 2 black and 2 white, each color on its own diagonal.
+- One player is black, the other white. **Black starts.**
+## Play
+- Place a disc on an empty square so that at least one **straight line** of opposing discs is trapped between it and a disc of yours that is already there.
+- Lines count in all 8 directions: sideways, up and down, and diagonally.
+- **Every** trapped disc turns to your color, in all directions at once.
+- You must turn at least one disc. If you cannot, you pass. If you can, you may **not** pass.
+- A disc is never moved or taken away, only turned.
+## End
+- The game is over when neither of you can place a disc, usually because the board is full.
+- Most discs in your color wins. With the same number it is a draw.
+## Easily missed
+- A disc that has been turned does not trap others in the same turn. Only the disc you placed counts.
+- The trapped discs must be in one line without gaps.
+## Plan ahead
+- **Corners** can never be turned. Get them, and avoid the squares beside an empty corner.
+- Few discs early on is often good: it gives you more to choose from and your opponent less.
+- Edges are strong, but mostly together with a corner.
+# Chess|classic|#44525d|2 players · from 5 min to several hours|https://rcc.fide.com/fide-laws-of-chess_fulltexthtml/
+## At a glance
+Attack your opponent's king so that it cannot get away: **checkmate**.
+## Setup
+- Each player has a light corner square at their **right hand**.
+- Back row from the left for White: rook, knight, bishop, **queen**, **king**, bishop, knight, rook. Black's pieces stand straight across from them.
+- The queen stands on her own color: the white queen on a light square, the black one on a dark square.
+- The 8 pawns stand in the row in front. **White starts.**
+## How the pieces move
+| Piece | Moves
+| King | 1 step in any direction
+| Queen | Any distance straight or diagonally
+| Rook | Any distance straight
+| Bishop | Any distance diagonally
+| Knight | 2 steps straight and 1 to the side. The only piece that may jump
+| Pawn | 1 step forward, or 2 from its starting square. Captures 1 step diagonally forward
+- You capture by moving to the square of an opposing piece. You may not move to a square with a piece of your own.
+- A pawn cannot capture straight ahead and is stopped by any piece in front of it.
+## Special moves
+- **Castling:** the king moves 2 steps towards a rook, and the rook goes to the square the king passed. Neither of them may have moved before, the squares between them must be empty, and the king may not be in check, pass an attacked square or end up on one.
+- **En passant:** if a pawn moves 2 steps and lands beside your pawn, you may capture it as if it had moved 1 step. Only in your very next move.
+- **Promotion:** a pawn that reaches the last row becomes a queen, rook, bishop or knight at once, whichever you choose.
+## Check and checkmate
+- **Check:** the king is attacked. You must get out of it: move the king, capture the attacker or put a piece in between.
+- You may never make a move that leaves your own king in check.
+- **Checkmate:** the king is in check and nothing helps. The game is over. The king itself is never captured.
+## Draw
+- **Stalemate:** the player to move has no legal move but is not in check.
+- **Too few pieces** for either side to give checkmate, such as king against king and knight.
+- The same position for the **3rd time**, with the same player to move.
+- **50 moves** by each player without a capture or a pawn move.
+- You agree on it.
+In a tournament the player has to claim a draw for the 3 positions or the 50 moves. The app ends the game by itself.
+## Table manners
+- Touch-move: if you touch a piece of your own you must move it, if you touch an opposing one you must capture it, if it is legal. Agree on whether this holds at home.
+- Castle with the king first, and with one hand.
+## Plan ahead
+- Rough value: pawn 1, knight 3, bishop 3, rook 5, queen 9.
+- At the start: pawns to the middle, bring out knights and bishops, castle early.
+- Before each move, ask what your opponent threatens.
+# Sea battle|classic|#1f5f7d|2 players · 15–30 min|https://en.wikipedia.org/wiki/Battleship_(game)
+## At a glance
+Hide your ships on squared paper and guess where the other player's are. The first to sink the whole fleet wins.
+## Setup
+- Each player draws two grids of **10 × 10** squares, with letters across and numbers down. One is for your own ships, the other for your shots.
+- Do not let the other player see your paper.
+- Draw five ships in straight lines, across or down, never slanting:
+| Ship | Squares
+| Carrier | 5
+| Battleship | 4
+| Cruiser | 3
+| Submarine | 3
+| Destroyer | 2
+## Your turn
+1. Say a square, such as **B7**.
+2. The other player answers **miss**, **hit** or **sunk**. A ship is sunk when all its squares have been hit.
+3. Mark the answer on your grid. Then it is the other player's turn.
+## End
+The first to sink all **5** ships wins.
+## Agree before you start
+- May ships lie **next to each other**? Many play that there must be at least one empty square between them, corners included.
+- Does a **hit** give another shot?
+- Do you say **which** ship was sunk? In the app you always hear it.
+- The number of ships and their sizes differ a lot on paper. Both players must have the same.
+## Plan ahead
+- When you hit, fire at the squares beside it until the ship is sunk.
+- When you search, leave gaps. While the smallest ship has 2 squares, every second square is enough.
+- Do not put all your ships along the edges.
+
+@@ Dice games
+
+# Balut|1960|#2b6f86|2–4 players · 40–60 min|https://en.wikipedia.org/wiki/Balut_(game)
+## At a glance
+Like Yatzy, but every row is filled in **four** times, and it is not the sum that wins but the **points**.
+## Setup
+- **5** dice, and a sheet each with 7 rows and 4 places on each row.
+## Your turn
+- Roll all five dice. Roll as many of them as you like again, **2** more times.
+- Then write the result in a free place on one of the rows. If it does not fit anywhere you have to write **0**.
+- Everybody has **28** turns.
+## The rows
+| Row | What you write |
+| Fours | the sum of the fours |
+| Fives | the sum of the fives |
+| Sixes | the sum of the sixes |
+| Straight | 1–5 gives 15, 2–6 gives 20 |
+| Full house | the sum of all dice |
+| Choice | the sum of all dice, whatever they are |
+| Balut | five of a kind: 20 and the sum of the dice |
+## Points
+When everything is filled in, count the points.
+| What | Points |
+| Fours, 52 or more in all | 2 |
+| Fives, 65 or more in all | 2 |
+| Sixes, 78 or more in all | 2 |
+| Four straights | 4 |
+| Four full houses | 3 |
+| Choice, 100 or more in all | 2 |
+| Each balut | 2 |
+Then you get points for the sum of everything:
+| Sum | Points |
+| below 300 | −2 |
+| 300–349 | −1 |
+| 350–399 | 0 |
+| 400–449 | 1 |
+| 450–499 | 2 |
+| 500–549 | 3 |
+| 550–599 | 4 |
+| 600–649 | 5 |
+| 650 or more | 6 |
+The most points win. If it is a tie, the higher sum decides.
+## Plan ahead
+- 52 fours means 13 dice in 4 places. So one place with 4 dice is needed, and three with 3.
+- Four full houses are the easiest points on the sheet. Never throw one away.
+- For choice you need 25 on average. Save it for good dice, not for bad ones.
+- If you must write 0, balut is often the best place.
+
+# Pig|1945|#b05a7a|2–6 players · 10–20 min|https://en.wikipedia.org/wiki/Pig_(dice_game)
+## At a glance
+Be the first to reach **100** points.
+## Setup
+- **1** die, and paper to keep score.
+## Your turn
+There is only one question: do you dare to roll again?
+- Roll the die as many times as you like. Add up what you get.
+- **Stop** when you want to. The points are yours, and nobody can take them.
+- If you roll a **1** your turn is over, and you lose everything from that turn. Points from earlier turns are safe.
+## End
+The first to reach **100** wins at once.
+## Two dice
+- Add up both dice in each roll.
+- A single **1** ends the turn, and it gives nothing.
+- Two 1s end the turn, and you lose **all** your points, the safe ones too.
+## Agree before you start
+- **Big Pig:** two 1s give 25 points instead, and other doubles count twice. This is not in the app.
+- Play to **50** if you are in a hurry.
+## Plan ahead
+- A good rule is to stop at about **20** points in a turn.
+- If you are far behind, or somebody is close to 100, you have to dare more.
+
+# Liar's dice|1800|#8a3f63|2–6 players · 15–30 min|https://en.wikipedia.org/wiki/Dudo
+## At a glance
+Be the last one with dice left. The game is about guessing, and about **bluffing**.
+## Setup
+- Each player gets **5** dice and a cup. Two to six can play.
+- Everybody rolls at the same time and looks at their own dice in secret.
+## Bids
+- A bid says how many dice of one number there are **at least, under all cups together**. "Five fours" is true if there are 5 fours or more.
+- The next player bids higher or calls.
+- Higher is **more dice**, of any number, or **as many dice of a higher number**.
+| After "4 threes" | |
+| 4 fives | allowed |
+| 5 twos | allowed |
+| 4 twos | not allowed |
+## Ones are wild
+- **Ones** count as the number that was bid.
+- You may change to ones with **half as many**, rounded up. After 5 threes comes 3 ones.
+- From ones back to another number you need **twice as many and one more**. After 3 ones comes 7 twos.
+- Nobody may open with ones.
+## Call
+- If you do not believe the bid, say so. Everybody lifts their cup, and the dice are counted.
+- Are there as many as the bid says, or more, **you** lose a die. Are there fewer, the bidder does.
+- Whoever lost the die starts the next round. If that player is out, the next one starts.
+## One die left
+The first time a player is down to **1** die, a special round is played. Ones are not wild then, and the number in the first bid cannot be changed. The round is left out when only two players remain.
+## Agree before you start
+- **Without wild ones:** ones are an ordinary number.
+- **Spot on:** you may say that the bid is exactly right. If it is, you get a die back. This is not in the app.
+## Plan ahead
+- With 5 dice each and four players there are 20 dice. About a third of them count for each number, ones included.
+- Your own dice are the only thing you know. Bid on what you have, most of the time.
+- Listen to the bids: whoever names fours probably has fours.
+
 # Mexico|1950|#a8522f|2–6 players · 10–15 min|https://en.wikipedia.org/wiki/Mexico_(game)
 ## At a glance
 Do not have the lowest throw. The last one with lives left wins.
@@ -572,69 +666,6 @@ Throw a better poker hand than the others.
 - After three rolls most players have at least three of a kind.
 - Do not chase a straight unless you lack only one die.
 
-# Reversi|classic|#2c6e47|2 players · about 20 min|https://www.worldothello.org/about/about-othello/othello-rules/official-rules/english
-## At a glance
-Trap your opponent's discs between your own and they turn to your color. Most discs at the end wins. Othello is the same game with a fixed starting position.
-## Setup
-- A board of 8 × 8 squares and 64 discs, black on one side and white on the other.
-- Put 4 discs in the middle: 2 black and 2 white, each color on its own diagonal.
-- One player is black, the other white. **Black starts.**
-## Play
-- Place a disc on an empty square so that at least one **straight line** of opposing discs is trapped between it and a disc of yours that is already there.
-- Lines count in all 8 directions: sideways, up and down, and diagonally.
-- **Every** trapped disc turns to your color, in all directions at once.
-- You must turn at least one disc. If you cannot, you pass. If you can, you may **not** pass.
-- A disc is never moved or taken away, only turned.
-## End
-- The game is over when neither of you can place a disc, usually because the board is full.
-- Most discs in your color wins. With the same number it is a draw.
-## Easily missed
-- A disc that has been turned does not trap others in the same turn. Only the disc you placed counts.
-- The trapped discs must be in one line without gaps.
-## Plan ahead
-- **Corners** can never be turned. Get them, and avoid the squares beside an empty corner.
-- Few discs early on is often good: it gives you more to choose from and your opponent less.
-- Edges are strong, but mostly together with a corner.
-# Chess|classic|#44525d|2 players · from 5 min to several hours|https://rcc.fide.com/fide-laws-of-chess_fulltexthtml/
-## At a glance
-Attack your opponent's king so that it cannot get away: **checkmate**.
-## Setup
-- Each player has a light corner square at their **right hand**.
-- Back row from the left for White: rook, knight, bishop, **queen**, **king**, bishop, knight, rook. Black's pieces stand straight across from them.
-- The queen stands on her own color: the white queen on a light square, the black one on a dark square.
-- The 8 pawns stand in the row in front. **White starts.**
-## How the pieces move
-| Piece | Moves
-| King | 1 step in any direction
-| Queen | Any distance straight or diagonally
-| Rook | Any distance straight
-| Bishop | Any distance diagonally
-| Knight | 2 steps straight and 1 to the side. The only piece that may jump
-| Pawn | 1 step forward, or 2 from its starting square. Captures 1 step diagonally forward
-- You capture by moving to the square of an opposing piece. You may not move to a square with a piece of your own.
-- A pawn cannot capture straight ahead and is stopped by any piece in front of it.
-## Special moves
-- **Castling:** the king moves 2 steps towards a rook, and the rook goes to the square the king passed. Neither of them may have moved before, the squares between them must be empty, and the king may not be in check, pass an attacked square or end up on one.
-- **En passant:** if a pawn moves 2 steps and lands beside your pawn, you may capture it as if it had moved 1 step. Only in your very next move.
-- **Promotion:** a pawn that reaches the last row becomes a queen, rook, bishop or knight at once, whichever you choose.
-## Check and checkmate
-- **Check:** the king is attacked. You must get out of it: move the king, capture the attacker or put a piece in between.
-- You may never make a move that leaves your own king in check.
-- **Checkmate:** the king is in check and nothing helps. The game is over. The king itself is never captured.
-## Draw
-- **Stalemate:** the player to move has no legal move but is not in check.
-- **Too few pieces** for either side to give checkmate, such as king against king and knight.
-- The same position for the **3rd time**, with the same player to move.
-- **50 moves** by each player without a capture or a pawn move.
-- You agree on it.
-In a tournament the player has to claim a draw for the 3 positions or the 50 moves. The app ends the game by itself.
-## Table manners
-- Touch-move: if you touch a piece of your own you must move it, if you touch an opposing one you must capture it, if it is legal. Agree on whether this holds at home.
-- Castle with the king first, and with one hand.
-## Plan ahead
-- Rough value: pawn 1, knight 3, bishop 3, rook 5, queen 9.
-- At the start: pawns to the middle, bring out knights and bishops, castle early.
-- Before each move, ask what your opponent threatens.
 # Shut the box|1700|#7a4f2a|1–4 players · 5–15 min|https://en.wikipedia.org/wiki/Shut_the_box
 ## At a glance
 Fold down as many tiles as you can. What still stands counts against you, so **low is good**.
@@ -687,35 +718,6 @@ You have up to **3** rolls.
 ## Plan ahead
 - Two dice give 7 on average. With one roll left you should try again with 6 or less.
 - If you are last you know what you have to beat.
-
-# Sea battle|classic|#1f5f7d|2 players · 15–30 min|https://en.wikipedia.org/wiki/Battleship_(game)
-## At a glance
-Hide your ships on squared paper and guess where the other player's are. The first to sink the whole fleet wins.
-## Setup
-- Each player draws two grids of **10 × 10** squares, with letters across and numbers down. One is for your own ships, the other for your shots.
-- Do not let the other player see your paper.
-- Draw five ships in straight lines, across or down, never slanting:
-| Ship | Squares
-| Carrier | 5
-| Battleship | 4
-| Cruiser | 3
-| Submarine | 3
-| Destroyer | 2
-## Your turn
-1. Say a square, such as **B7**.
-2. The other player answers **miss**, **hit** or **sunk**. A ship is sunk when all its squares have been hit.
-3. Mark the answer on your grid. Then it is the other player's turn.
-## End
-The first to sink all **5** ships wins.
-## Agree before you start
-- May ships lie **next to each other**? Many play that there must be at least one empty square between them, corners included.
-- Does a **hit** give another shot?
-- Do you say **which** ship was sunk? In the app you always hear it.
-- The number of ships and their sizes differ a lot on paper. Both players must have the same.
-## Plan ahead
-- When you hit, fire at the squares beside it until the ship is sunk.
-- When you search, leave gaps. While the smallest ship has 2 squares, every second square is enough.
-- Do not put all your ships along the edges.
 
 # Threes|1950|#54529a|2–6 players · 10 min|https://gamerules.com/rules/threes-away/
 ## At a glance

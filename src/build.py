@@ -42,7 +42,7 @@ for l in open('rules.txt',encoding='utf8'):
     elif l.startswith('## '): g['s'].append((l[3:],[]))
     else: g['s'][-1][1].append(l)
 # order of the rules on the front page
-KO=['Board games','Card games','Small games','Casino games'];games.sort(key=lambda g:KO.index(g['k']))
+KO=['Board games','Card games','Small games','Dice games','Casino games'];games.sort(key=lambda g:KO.index(g['k']))
 X={};cur=None
 for l in open('exp.txt',encoding='utf8'):
     l=l.rstrip()
@@ -80,7 +80,7 @@ P=[]
 SR,SM=svload.load([f'sv/r{i}.txt' for i in (1,2,3,4)],svload.secs('rules.txt',0),P)
 SE,_=svload.load(['sv/e1.txt','sv/e2.txt'],svload.secs('exp.txt',1),P)
 assert not P,P
-CAT={'Small games':'Småspel','Casino games':'Casinospel','Board games':'Brädspel','Card games':'Kortspel'}
+CAT={'Small games':'Småspel','Dice games':'Tärningsspel','Casino games':'Casinospel','Board games':'Brädspel','Card games':'Kortspel'}
 NAME={'Chinese checkers':'Kinaschack','Mahjong for two':'Mahjong för två','Klondike (Harpan)':'Harpan (Klondike)','Find pairs':'Hitta par','Chess':'Schack','Sic bo':'Sic Bo','Balut':'Balut','Poker dice':'Pokertärningar','Threes':'Threes','Mexico':'Mexico','Ship, captain, crew':'Skepp, kapten, besättning','Mia':'Meyer','Pig':'Grisen','Shut the box':'Shut the Box',"Liar's dice":"Liar’s Dice",'Aces up':'Idioten','Canfield':'Canfield','Forty thieves':'Fyrtio rövare','Scorpion':'Skorpionen','Golf solitaire':'Golfpatiens','Yukon':'Yukon','TriPeaks':'TriPeaks','Pyramid':'Pyramiden','Ten thousand':'Tiotusen','Dominoes':'Domino','Code breaker':'Knäck koden','Sea battle':'Sänka skepp','Ludo':'Fia med knuff','Five in a row':'Luffarschack','Checkers':'Damspel',"Nine men's morris":'Kvarn','Four in a row':'Fyra i rad','Spider':'Spindelharpan','500 rummy':'Femhundra'}
 H=[];XC=[]
 def exps(gi,g):
